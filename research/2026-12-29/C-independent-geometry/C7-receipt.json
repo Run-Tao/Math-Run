@@ -1,0 +1,65 @@
+{
+  "chenCore": 65,
+  "weights": 3411,
+  "starVectors": 1456,
+  "edgeDoubleCount": 6,
+  "parityIdentities": 1456,
+  "localFactors": 8736,
+  "inclusions": 6240,
+  "samples": [
+    {
+      "N": 800,
+      "h": 12,
+      "k": 92,
+      "activeVectorPairs": 28,
+      "all": 144,
+      "incidences": 343,
+      "max": 28
+    },
+    {
+      "N": 1458,
+      "h": 16,
+      "k": 183,
+      "activeVectorPairs": 52,
+      "all": 256,
+      "incidences": 1240,
+      "max": 58
+    },
+    {
+      "N": 2500,
+      "h": 12,
+      "k": 251,
+      "activeVectorPairs": 29,
+      "all": 144,
+      "incidences": 807,
+      "max": 68
+    },
+    {
+      "N": 3000,
+      "h": 16,
+      "k": 391,
+      "activeVectorPairs": 52,
+      "all": 256,
+      "incidences": 2209,
+      "max": 104
+    },
+    {
+      "N": 5336,
+      "h": 16,
+      "k": 388,
+      "activeVectorPairs": 46,
+      "all": 256,
+      "incidences": 1462,
+      "max": 74
+    },
+    {
+      "N": 11664,
+      "h": 20,
+      "k": 1058,
+      "activeVectorPairs": 76,
+      "all": 400,
+      "incidences": 5900,
+      "max": 239
+    }
+  ]
+}
