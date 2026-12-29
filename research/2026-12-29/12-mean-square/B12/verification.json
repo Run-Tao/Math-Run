@@ -1,0 +1,72 @@
+{
+  "finiteDomainAndEulerExpansion": {
+    "X": 16384,
+    "B": 0.7,
+    "D": 0.05,
+    "Y": 10,
+    "fixedRrange": [
+      27,
+      78
+    ],
+    "fixedMrange": [
+      5462,
+      21845
+    ],
+    "fixedJrange": [
+      63,
+      1256
+    ],
+    "sampleN": [
+      16385,
+      17067,
+      17750,
+      18432,
+      19115,
+      19798,
+      20480,
+      21163,
+      21846,
+      22528,
+      23211,
+      23893,
+      24576,
+      25259,
+      25941,
+      26624,
+      27307,
+      27989,
+      28672,
+      29354,
+      30037,
+      30720,
+      31402,
+      32085,
+      32768,
+      30030,
+      24570,
+      27300,
+      32760
+    ],
+    "acceptedPairs": 2798,
+    "nonunitExceptionPairs": 0,
+    "nonzeroCoprimalityCorrections": 162,
+    "boxesTraversed": 223170,
+    "cutoffTerms": 203,
+    "maxErrM0": 4.547473508864641e-13,
+    "maxErrM1": 9.094947017729282e-13,
+    "maxErrE": 1.1368683772161603e-12,
+    "maxErrorIfGcdDNMaskDiscarded": 117.28735511359287
+  },
+  "sampledParseval": {
+    "K": 512,
+    "convL2Squared": 1583.8192013226765,
+    "frequencyProductMean": 1583.8192013226667,
+    "absoluteResidual": 9.777068044058979e-12,
+    "F2": 723.0372020362616,
+    "F2ViaDFT": 723.0372020362582,
+    "maxGridHSquared": 5.40400916217759,
+    "gridUpperBudget": 3907.299664399207,
+    "note": "Discrete grid validates Parseval only, not the continuous supremum bound."
+  },
+  "status": "Verified finite algebra/partition independently in V8; no numerical bound claimed for asymptotic exceptions."
+}
