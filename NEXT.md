@@ -1,4 +1,8 @@
-# 当前最小研究缺口｜2026-12-29 19:50
+# 当前最小研究缺口｜2026-12-29 19:52
+
+## B38 已完成：真实 cofactor 的两个超带素因子、主尺度正矩（GRH）
+
+[完整证明](research/2026-12-29/38-two-large-cofactor/B38/B38-true-two-large-cofactor-weighted-lower-GRH-zh.md)，pin bfc489e4f023edbd3db325e76d7f277faf3bf025，主审复跑80+80+720 exact integer及9910 convexity numeric。选 B37 polynomial tuple u 的 logu/L∈[θ−2ε,θ−ε]，t=θL−logu∈[εL,2εL]，z=exp(L/(C log L))，真正 prime n、P squarefree、h=P/u。Rankin bad rad_z(P)>N^{ε/2} 集合 ≤N L^{-Cε/2}，weighted absolute NL^{19/2−Cε/4}；其余 h at most one large prime 为 bq，q>e^t，F_t(h)=t (b=1),logb (b prime),0 (b≥2 factors)，真实两线性 upper sieve total ≤(2C0 ε+o(1))NS J_f，b≤z prime cost O(log z/L)。ε固定足小，选择f后C足大；扣除得 **Σ actual Λμ² Σ_{u|P,ω_{>z}(h)≥2} W_f(u)F_t(h)≥.5|I|S J_f**。真实主尺度而非 vanishing small sign sector；至少 ≫N L^-19 个 n 对应指定 r 大因子外另有≥2 distinct primes>z。仍是有号 ramp 正矩、非 μ(h) parity、非固定 N^δ cutoff、非 Goldbach。B39 正在测试 ultra-rough no-prime model 是否甚至满足该主尺度限制及普通 BV。
 
 ## A33 已完成：多项式规模 prime-power 因子的统一临界分块方差（GRH）
 
