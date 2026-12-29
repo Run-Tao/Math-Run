@@ -1,0 +1,36 @@
+{
+  "integerCheck": {
+    "ranksAll": [
+      122,
+      1275,
+      3081
+    ],
+    "ranksLargeQ": [
+      56,
+      223,
+      177
+    ],
+    "fullQuartics": 1275,
+    "additionalRank6Tests": 67,
+    "margins": {
+      "lo4H": 0.002964,
+      "hi35H": 0,
+      "hi4J": -0.001482,
+      "lo35J": -0.000098,
+      "hi4K": -0.000018
+    },
+    "integerScale": 1000
+  },
+  "lean": {
+    "version": "Lean 4.19.0, commit 6caaee842e94",
+    "exit": 0,
+    "names": [
+      "semi_nonnegative",
+      "semi_flat_after",
+      "triple_flat_after",
+      "triple_left_of_endpoint",
+      "single_flat_after"
+    ],
+    "axioms": "[propext, Quot.sound] each, no sorryAx"
+  }
+}
