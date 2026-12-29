@@ -1,0 +1,2 @@
+PASS 9 superincreasing even orders: full L1 area, reflection, zero signed mass;
+PASS 936 exact extraction comparisons against all-subsets centered difference
