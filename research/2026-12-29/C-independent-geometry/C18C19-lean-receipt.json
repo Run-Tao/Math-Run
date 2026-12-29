@@ -1,0 +1,13 @@
+{
+  "lean": "4.19.0 commit 6caaee842e94",
+  "sourceSHA256": "dc5805f7347e2ccf716116469eca6f28474b10e558b95c5fe08057e9569e1cff",
+  "exitCode": 0,
+  "output": [
+    "'CBoundary.survivorPacket' depends on axioms: [propext, Quot.sound]",
+    "'CBoundary.chenPacket' depends on axioms: [propext, Quot.sound]",
+    "'CBoundary.signedPacket' depends on axioms: [propext, Quot.sound]",
+    "'CBoundary.dustErasure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CBoundary.thresholdComparison' does not depend on any axioms"
+  ],
+  "scope": "integer-scale finite packet and dust-ramp kernel only; no Dickman or arithmetic asymptotics."
+}
