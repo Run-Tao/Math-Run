@@ -4,7 +4,11 @@
 
 [真实全 low Euler 核与双符号定理](research/2026-12-29/25-full-cutoff-euler/B25/B25-full-cutoff-euler-and-sign-barrier-zh.md)（固定提交 d193749168046861b974b93ccc70931e0cbdb089）。无条件 uniform C_Q(x)=S(Q)^−1[log x+γ+Σ_{p|Q} log p/(p−1)]+O_A(L^-A)，x≥exp(Cℓ²/logℓ)；全域 S C_Q≪log(2x)+ℓ。真实低导子含 r=1 的 F_R(P) 精确足以归为 S(N)F_R=Σ_{d|P,d≤R} μ(d)[log(R/d)+c_N+Σ_{p|d}log p/(p−1)]，在 gcd(P,N)=1 下误差 τ(P)ℓ L^-A+(H+ℓ)D_near(P)。近截断绝对误差 O(N(H+ℓ)(H+1)) 不够。中心子集几何：奇 k≥3 恒0，k2非负，k4非正，但 k6 已双符号（−18 与 +56），通过真六素数乘积 P、N=2P+2 转移至真实全部 low f_r 点态系数，非仅模型。n=P+2 未知为素数，不是 Λ-weighted 反例。主审已独立重跑 3200+7+330+792 及两组64子集核验，全通过，未新增Lean。
 
-后续 B26：取消固定 ω 限制，目标用 B20/B23 把**全部 marked 物理 P 的真实 low/high 导子 prime−Cramér 差**及完整 Cramér signed sum 消去（GRH），并保留 J_{r,N} 与 nonunit 修正；这只归约至 few-mark 物理 P，不能称全 Goldbach。高导子 f_r/b(r) 的局部 d,q 展开系数 μ(d)1_{d|P}/φ(q)，e≤exp(H)，可分离真实正部 log ramp。独立待审 B27：p_min 配对精确短区间、一大素因子 sector 的 affine 消去、prime P 有利项与 semiprime 负项。A23 正审 fixed d,e,j actual reflected 非零长同余；依赖 B19/B20，不自动对增长 d,e 求和。B21主项仍 N𝔖(1−o(1))；Goldbach 未证。
+后续 B26：取消固定 ω 限制，目标用 B20/B23 把**全部 marked 物理 P 的真实 low/high 导子 prime−Cramér 差**及完整 Cramér signed sum 消去（GRH），并保留 J_{r,N} 与 nonunit 修正；这只归约至 few-mark 物理 P，不能称全 Goldbach。高导子 f_r/b(r) 的局部 d,q 展开系数 μ(d)1_{d|P}/φ(q)，e≤exp(H)，可分离真实正部 log ramp。独立待审 B27：p_min 配对精确短区间、一大素因子 sector 的 affine 消去、prime P 有利项与 semiprime 负项。A23 已完成并独立复核 fixed d,e,j actual reflected 非零长同余（详下）；A24 攻可量化慢增截断，不自动对增长 d,e 求和。B21主项仍 N𝔖(1−o(1))；Goldbach 未证。
+
+## A23 完成（固定非零长同余，独立主审通过）
+
+[完整证明](research/2026-12-29/23-fixed-mobius-block/A23-unit-macro/FIXED_MOBIUS_CONGRUENCE_BLOCK.md)，固定提交 cb41989a4ba6edecaebe820e07e751a008514aa8。对 fixed 正 coprime slopes A,B，固定 j≠0，(AB,N)=1，r,k~N，Ar−Bk=jN，(rk,N)=1，光滑有界变差权，Σ μ(r)μ(k)H_N=O(N/loglog N)=o(N)（GRH + 已归档 B19/B20）。剥固定 C=rad(|j|AB) primes 后除 gcd，非空必减化 slopes 与 ν=−j'N coprime；F(P=an+ν=bm) 强制源 n 与 ν 单位，Type I q=ay，small cond Vℓ 分解 smooth×D(Pν)^2，Type II m=asd 适配 B19，未标记 m 元素数经简单数论二阶矩 O(N/ℓ)。非直接套用原 Hughes fixed shift。由此 A21 每个固定 d,e actual 非零同余 weighted reflected block=o(1)，主项/中心 subtraction 已分别小；归纳对某无效慢增截断有效，不掌控正常多幂区长和。独立重跑 167240 精确有限恒等式，全通过，非解析 Lean 证书。A24 攻 strict complementary separated Mellin-zero 支撑 |u−v|≥c_gap，使 ν 与产品尺度仍宏观同比，从而试显式缓增长 d,e cutoff 及真实权数追踪，不自动声称整体 ratio asymptotic。
 
 ## 第二十二至二十四轮完成（最新，18:08）
 
