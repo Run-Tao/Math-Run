@@ -1,4 +1,12 @@
-# 当前最小研究缺口｜2026-12-29 20:55
+# 当前最小研究缺口｜2026-12-29 21:11
+
+## D9/D10 无条件真实算术高阶截断；F7/F8 角空间等距；B48 真奇偶平衡（GRH）
+- **D9** [全因子阶实际角能量上筛](research/2026-12-29/D-independent-sieve/D9-all-orders-real-angular-energy.zh.md), pin 6453d97be48cd9a1f569217a776fd17971a11070；主审全文通过。对固定 σ∈(0,1), rough unit squarefree P=N−n、y=exp(L^σ)，任意阶子集与均匀阈值有限线性组合，真 Λ 加权角平方和/L ≤ (4+o)NS×连续角能量 + O_A(NL^-A)。无条件双组 BV、Landau–Page 例外剔除、Selberg 上筛；并非等式。
+- **D10** [真实统一绝对因子阶尾](research/2026-12-29/D-independent-sieve/D10-uniform-absolute-factor-order-tail.zh.md), pin 07be5c1d231fcb28e457caa8c13b06e9065ef3af；主审全文通过，独立整数检验 K200/240。对所有充分大偶数 N，未标记粗糙平方自由中心余数，偶阶 k≥K 真绝对尾 limsup/NS ≤228(100/111)^(K/2)。K200 <.007；K240 <.001。D10 本身无条件，接 B29 的原始归约仍依赖 GRH。剩余有限低阶逐 N **带符号**预算未解决。不得以平均值代替点态。
+- **F7** [角等距/桥核](research/2026-12-29/F-independent-audit/F7-angular-bridge-isometry.md), pin 0dabfc7e5edcaba4cb834fe0db92ab6a23941ef7；主审完整证明通过：Σ_k ∫R_{k,s}R_{k,t}=min(s,t)；扣 k1 得 min(s,t)−st，确定性连续角模型，不是假设素数随机。**F8** (pin ed3dda2a507c75e46ea67c7a0aee5fdf95b1ad8c) 独立 H¹ 等距与谱多项式，主审通过。
+- **B48** pin e4e1d28af3390e37ee7e367ae58f224e3c2c7e2f，全文主审及独立 16+91 断言；真实粗糙余数奇偶因子数带 Λ 权等半主项（GRH），指定有限大素因子后仍成立；z≤exp(L^.5−ε)、总 marker 指数<.5。不是 N−p 必为素数。
+- **A40** pin e9db03392b457d8efc2c335f07832d124ab30ceb 主审全证明：全部单位字符及 primitive FE 真实同物理尺度定点抽取 G_N/2，不定号。A41 已存真粗糙奇偶复合通道 Gram 投影，待主审。 
+- Lean E8 实际 Lean 4.19 编译10条新公开有限系数定理，总188条；并非全解析证明。F10精确能谱、D7固定阶几乎处处、C13/C14真实奇偶模型尚待主审。
 
 ## B44–47 实际 signed 频率及短 divisor ramp 已审；F4–5 实际均值认证
 
