@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "crt_primitive_orthogonality_exact": 432,
+  "marker_normalization_exact": 3,
+  "true_prime_support_examples": 93,
+  "reweighted_moments_exact": 16,
+  "solved_blocks": 4,
+  "nonnegative_small_reweighted_blocks_observed": 3,
+  "engine": "V8 exact integer/BigInt rational finite checks with unit weights; positivity observed at finite sizes, theorem asymptotic",
+  "lean_run": false
+}
