@@ -1,0 +1,43 @@
+{
+  "source": "independent saw no external program execution; all finite inequalities exact BigInt directed",
+  "thetaWitness": {
+    "theta": "27/50",
+    "U": "11/100",
+    "V": "1/2",
+    "cells": 1000,
+    "T1Lower": "5.049277194703",
+    "T2Upper": "5.045540309368",
+    "LBLower": "0.003736885335"
+  },
+  "missingBox": {
+    "M": 24,
+    "U": "1/12",
+    "k": 11,
+    "bins": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "interior": "t_i=1/11"
+  },
+  "invalidP3Upper": {
+    "M": 24,
+    "bins": [
+      8,
+      8,
+      9
+    ],
+    "midpointCells": 45,
+    "midpointUpper": "0.010607822584",
+    "exactIntegralLower": "27/(4*24^2) = 0.01171875"
+  },
+  "note": "The theta witness is conditional on the corrected common A^- distribution hypothesis, NOT a Goldbach proof and NOT a proof of the optimal threshold."
+}
