@@ -12,6 +12,7 @@
 | 05 | 有界商完整分类与 Chen 真混合分支障碍 | [合并报告](05-quotient-and-parity/overview.zh.md) |
 | 06 | 物理 Mellin 近零模逆定理与 Huang–Li 锐单侧残差 | [合并报告](06-physical-and-hyperbolic/overview.zh.md) |
 | 07 | 跨尺度真实L函数约束与平滑低导子消元 | [合并报告](07-cross-scale-and-smooth/overview.zh.md) |
-| 08 | 统一有限谱约束、真实局部 Gram、首次双AI交叉审稿 | [最新合并报告](08-uniform-spectral-and-gram/overview.zh.md) |
+| 08 | 统一有限谱约束、真实局部 Gram、首次双AI交叉审稿 | [合并报告](08-uniform-spectral-and-gram/overview.zh.md) |
+| 09 | 高缩放高度反例、近平方根导子与 Dickman 过渡层 | [最新合并报告](09-high-frequency-and-transition/overview.zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
