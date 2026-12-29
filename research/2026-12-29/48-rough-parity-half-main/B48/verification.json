@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exact_local_euler_checks": 16,
+  "exact_cofactor_parity_checks": 91,
+  "lean_run": false
+}
