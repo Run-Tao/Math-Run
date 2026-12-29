@@ -1,0 +1,38 @@
+{
+  "source": "A34A35NearGeometry.lean",
+  "source_commit": "efaa6aa20ec5e6bf1442f1238fa897731a7b3451",
+  "source_blob": "dcdcb279ef6f3fb94881b17796c3b35d7c57304a",
+  "source_sha256": "fbe4d5c62f27ca3a1070aef34678fb5c075b2eca325580f7ac1350cc21a4bbef",
+  "source_load": "retrieved committed blob verified byte-for-byte at UTF-8 string level against compiler stdin, including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < A34A35NearGeometry.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "named_theorem_declarations": [
+    "smallMultiple",
+    "positiveNearDiagonal",
+    "negativeNearLocation",
+    "subtractResidues",
+    "negativeNearUnique",
+    "rowSpan",
+    "rowCardinality",
+    "cancelCoprimeRight",
+    "commonMultiplierDiagonal",
+    "commonMultiplierNoNegative",
+    "gcdDividesIndex",
+    "negativeWindowIff",
+    "negativeEndpoint",
+    "clusterBound",
+    "visitsBound",
+    "negativeSupportCardinality"
+  ],
+  "theorem_count_including_helpers": 16,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std"
+  ],
+  "scope": "Unconditional finite integer and gcd geometry only, not a prime estimate or the analytic Goldbach bound. Row count for sorted distinct candidates. Negative aggregate bounds any sorted nonempty list of distinct centers d|m, each with an increasing nonempty fiber inside [lo,hi] and -H<=2z-m<=H: sum card <= (1+floor((2(hi-lo)+2H)/d))(H+1), including multiplicity. Exact negative-condition equivalence ensures the windows coincide with the elementary near-congruence condition. A35 cancellation applies to gcd=1. Positive diagonal already for d>H (A34) or d>=V (common multiplier). Negative cutoff is strict d>2V and endpoint is realized. No distribution of primes, comparison with circle norms, or analytic gains formally verified."
+}
