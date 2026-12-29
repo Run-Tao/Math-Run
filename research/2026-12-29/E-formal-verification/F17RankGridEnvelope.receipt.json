@@ -1,0 +1,47 @@
+{
+  "source": "F17RankGridEnvelope.lean",
+  "source_sha256": "dc7660edd2acf86bdce4c29ed85c6f8be5219f022dafe7a1432674233d31af20",
+  "source_commit": "2ec436ded13952db4c3f1f49f0588be4ed5dbf82",
+  "source_blob": "6b96fe0de9ed1a306fc653b058379ba83145b557",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "(29057568814167877, 112194170178468470)\n",
+  "command": "lean --stdin < F17RankGridEnvelope.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "rank_grid_cell",
+    "rank_grid_boundary",
+    "rank_grid_monotone",
+    "rank_grid_upper",
+    "rank_tail_upper",
+    "strip_budget_exact",
+    "tail_margin_exact",
+    "pinned_tail_num_caps"
+  ],
+  "private_helpers_excluded": [
+    "ceil_cover",
+    "row_boundary",
+    "row_step_nonnegative"
+  ],
+  "scope": [
+    "Arbitrary finite integer grid and positive cell scale M: exact upward ceil recurrence, support boundary, monotone row; if any common-denominator candidate table satisfies base, wall and local cell product inequality, every cell and arbitrary finite rank-tail sum are bounded by the computed upper grid.",
+    "Independent exact integer arithmetic proof of F17 thirteen-strip allocation, gross 5017973/59400000, net 570893/59400000 > .009 > .008; exact inequalities on pinned BigInt tail totals.",
+    "Independent Lean #eval runtime (Nat arrays) for M=500,Q=10^17,stop=14100 gives exact two pinned totals, matching independently executed JS checker; efficient array recurrence not formally equated to recursive grid in this file."
+  ],
+  "external_checker": {
+    "source_pin": "ba84dc448",
+    "blob_sha": "0b574e849044fa47afa2afff35614855198b6b2c",
+    "execution_exit": 0,
+    "stdout": "{\"grid_denominator\":500,\"scale\":\"100000000000000000\",\"last_u\":\"141/5\",\"tail_h_at_least_6_upper\":\"29057568814167877/100000000000000000\",\"tail_h_at_least_5_upper\":\"112194170178468470/100000000000000000\",\"raw_margin_after_semiprime_and_middle\":\"5017973/59400000\",\"net_after_all_h_at_least_5\":\"570893/59400000\",\"advertised_rank_range\":[3,6]}\n"
+  },
+  "limitations": "Conditional finite algebra/rational tables only: the real Buchstab integral derivative, logarithmic prime profiles, true upper sieve and BV estimates are not formalized. Runtime #eval is not a theorem of integrals or primes, and not included in declaration count.",
+  "public_declarations": 8
+}
