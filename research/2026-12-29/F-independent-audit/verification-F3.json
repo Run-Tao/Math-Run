@@ -1,0 +1,30 @@
+{
+  "finite": {
+    "ok": true,
+    "checks": {
+      "products": 46064,
+      "groupings": 178509,
+      "translatedTents": 1790430,
+      "exactReconstructions": 178509,
+      "supportAndHeight": 1790430,
+      "wideConfigurations": 88213,
+      "localMajorants": 14652,
+      "maxJ": 7,
+      "perOrder": {
+        "2": 46064,
+        "3": 45658,
+        "4": 43358,
+        "5": 31568,
+        "6": 10926,
+        "7": 935
+      }
+    },
+    "scope": "exact finite translated-tent reconstructions and local sieve product, not asymptotics or Goldbach"
+  },
+  "lean": {
+    "command": "lean --stdin < AuditF3.lean",
+    "version": "4.19.0 (6caaee842e94)",
+    "exit": 0,
+    "stdout": "'GoldbachAuditF3.commute_one' depends on axioms: [propext, Quot.sound]\n'GoldbachAuditF3.peel_two' depends on axioms: [propext, Quot.sound]\n'GoldbachAuditF3.translate_outside' depends on axioms: [propext, Quot.sound]\n"
+  }
+}
