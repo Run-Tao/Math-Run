@@ -20,6 +20,7 @@
 | 13 | GRH 后谱能量重归约、全真实双曲余项均方 | [合并报告](13-post-grh/overview.zh.md) |
 | 14 | 交叉窗负 Gamma 对角、增长移位范围与GRH均方 | [合并报告](14-cross-window/overview.zh.md) |
 | 15 | Mellin 零点选择器、规范 detν 矩阵联合根分布 | [合并报告](15-weak-ratios/overview.zh.md) |
-| 16 | 单反向固定圆比值归约、宏观整格块有号 trace | [最新合并报告](16-antidiagonal-ratios/overview.zh.md) |
+| 16 | 单反向固定圆比值归约、宏观整格块有号 trace | [合并报告](16-antidiagonal-ratios/overview.zh.md) |
+| 17 | 实际 reciprocal 短多项式下界、GRH 宏观主弧角色均方 | [最新合并报告](17-reciprocal-mollifier/overview.zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
