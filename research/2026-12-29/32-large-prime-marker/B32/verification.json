@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "selberg_exact": 168,
+  "unit_product_residues": 473,
+  "raw_common_prime_congruences": 676,
+  "comparison_divided_congruences": 564,
+  "macro_mod_N_equality": 166649,
+  "sieve_total_factor": 2.772588722239781,
+  "ideal_level_factor": 1.3862943611198906,
+  "slice_0_point1": 0.4214420626313054,
+  "engine": "V8 / BigInt rational and integers; finite checks only",
+  "lean_run": false
+}
