@@ -1,0 +1,15 @@
+{
+  "compiler": "Lean 4.19.0",
+  "source": "GoldbachCenterFour.lean",
+  "source_commit": "acdc717c9b45fbd0bf46c82f2c9a5a7e755ca524",
+  "source_sha256": "33164b640c48588ad1105a3aeafb426779247fdf7e71aaf9a8bb84f545bacb00",
+  "new_general_theorems": [
+    "absDiffLe",
+    "fourCenterFormula",
+    "fourCenterNonpositive"
+  ],
+  "exit_code": 0,
+  "stdout_bytes": 0,
+  "stderr_bytes": 0,
+  "scope": "Integer-coordinate general ordered four-factor centered ramp, not real analytic transfer or Goldbach proof."
+}
