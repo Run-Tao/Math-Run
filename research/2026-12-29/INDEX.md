@@ -23,6 +23,7 @@
 | 16 | 单反向固定圆比值归约、宏观整格块有号 trace | [合并报告](16-antidiagonal-ratios/overview.zh.md) |
 | 17 | 实际 reciprocal 短多项式下界、GRH 宏观主弧角色均方 | [合并报告](17-reciprocal-mollifier/overview.zh.md) |
 | 18 | 常规 mollifier 系数能量障碍、平衡单位宏观双线性定理 | [合并报告](18-coefficient-energy/overview.zh.md) |
-| 19 | 偶模全奇角色障碍、完整幂区宏观单位双线性估计 | [最新合并报告](19-even-modulus/overview.zh.md) |
+| 19 | 偶模全奇角色障碍、完整幂区宏观单位双线性估计 | [合并报告](19-even-modulus/overview.zh.md) |
+| 20 | 实际 direct ratios 积分、中心反射放大筛模型 | [最新合并报告](20-joint-ratio-projection/overview.zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
