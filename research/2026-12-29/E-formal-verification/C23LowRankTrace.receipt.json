@@ -1,0 +1,59 @@
+{
+  "source": "C23LowRankTrace.lean",
+  "source_sha256": "206f187b6a3781c8d903b85ee06a7b25d8d83bf37c0fcc943c7c0556fac6594f",
+  "source_commit": "52f1f991c7f0a837be327d675bcd6cbdc3355701",
+  "source_blob": "3e43dfe760e1de67a58c99f1e3f197b6ad9409bc",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < C23LowRankTrace.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "quartic_sorted_extrema",
+    "quartic_any_order_extremal",
+    "quartic_uniform_gap",
+    "quartic_zero_iff_large_factor",
+    "center_rank_3_to_5_nonpositive",
+    "ramp_lipschitz_one_sided",
+    "ramp_lipschitz_window",
+    "low_rank_drop",
+    "rank_drop_trace",
+    "quartic_marker_gap_or_large",
+    "complementary_positive_balance"
+  ],
+  "private_helpers_excluded": [
+    "tailNonneg",
+    "headNonneg",
+    "zeroBelow",
+    "upperAffine",
+    "affineTwo",
+    "affineClass",
+    "sgParity",
+    "reflection",
+    "deltaSub",
+    "mirrorRamp",
+    "lowerEdge",
+    "delta_pair_commute",
+    "delta_perm",
+    "total_perm",
+    "list_length_four",
+    "centered_quartic",
+    "quartic_bridge",
+    "centered_odd_zero"
+  ],
+  "scope": [
+    "Arbitrary unsorted four-slot lists sorted by proven permutation; exact true member extrema; uniform gap and centered zero iff some true factor reaches half the total for positive coordinates.",
+    "Every rank3–5 packet with nonnegative coordinates has nonpositive center; arbitrary factor-list 2^rank Lipschitz envelope and explicit negative short-step trace margin at finite any time within d of true center when 64d≤gamma.",
+    "Quartic near-large-marker split forces centered negative gap or small residual product-log sum; arbitrary finite signed trace balancing requires complementary positive mass, not an odd parity assertion."
+  ],
+  "limitations": "C23 agent's existing ordered quartic and E1 reflection facts copied only as PRIVATE lemmas to make standalone reproducible source; not counted. True arithmetic prime-weighted trace total, F18 positive mass, B42 covariance, asymptotic errors, and Goldbach are not Lean formalized.",
+  "public_declarations": 11
+}
