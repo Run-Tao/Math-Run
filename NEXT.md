@@ -1,4 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 18:54
+# 当前最小研究缺口｜2026-12-29 19:02
+
+## A28 完成（完整实际反射化为中心 Ramanujan 对偶乘积卷积，独立主审通过）
+
+[完整证明](research/2026-12-29/28-dual-products/A28-centered-ramanujan/DUAL_PRODUCT_CENTERED_CONVOLUTION.md)，pin2b347a74d1d6a84851889ed1d4ed6d7a7f24c7cc，独立实际 PASS3700837。GRH via A21 regularization；全固定 shift disk |w|≤.01 的 actual compact reflected expression（不是单项模型）。Inclusion-exclusion s,t|N,g=(s,t), s'=s/g,t'=t/g, n=N/g, s't'|n；dual t' k h1+s' r h2≡0 modn, units ⇒ h1=s'H1,h2=t'H2；z1=kH1,z2=rH2，q=N/lcm(s,t) 条件 z1+z2≡0，实际 Fourier args z_i/(XN) 独立 s,t。对于 l=lcm(s,t)，Σ μ(s)μ(t)=μ(l)，congruence pref c_N(z1+z2)/(X N²)。背景用 z1=(N/s)kh1,z2=(N/t)rh2，units 保证 divisor mask，独立 factor Σ_{s:N/s|z}μ(s)/s=c_N(z)/N。两项合并 centered **K_N(z1,z2)=c_N(z1+z2)−c_N(z1)c_N(z2)/φ**，c_N(0)=φ使**整条两轴在 actual smoothed absolutely-convergent sum 中严格消失**，包括未受约束的 divisor sum，未偷换发散级数。Offaxis r|z2,k|z1，所以 |zi|≤XN N^ν (ν<ε) actual ψ removal arbitrary power；large product Fourier Schwartz uniform even around damping, all s,t 已重整。于是 **J^vee_N(X,w)=1/(XN²) Σ_{z1,z2≠0} b_{N,w}(|z1|) b_{N,−w}(|z2|) B_w(z1/(XN),z2/(XN)) K_N(z1,z2)+O(N^-B)**，b=∏_{p|m,p∤N}(1−p^-w), B actual test reciprocal-coordinate Fourier. 非重叠 A25–27 删除总和，而是整体新表达。
+
+取 X=N，固定 disk Cauchy derivative：b_0 只 support N-prime-supported smooth integers (#≤N^η in polynomial box via Rankin), shifted Ramanujan L1≪(U+N)τ(N) uniform, so every derivative≤2 term with one such side O(N^-1+η)，J(0),J′(0)同阶。二阶 only mixed first derivatives surviving，**J^{vee}''(N,0)=−2/N³ Σ_{z_i≠0}Λ_N^*(|z1|)Λ_N^*(|z2|) B_0(z1/N²,z2/N²) K_N(z1,z2)+O(N^-1+η)**，Λ_N^*(z)=Λ(remove all p|N factors)，即两边 external prime-power×N-smooth，正负 z 仍全。剩余真正 N² scale prime-pair centered residue correlation，高模 critical：单位 prime q 的 kernel q/φ Σ_{χ≠χ0}χ(-1)χ(z1)χ̄(z2)，GRH 每 prime sum O(N polylog) times O(N) chars normalization N³，仅 O(polylog)，非 o(1)。新 A29 正审 Ramanujan local effective modulus / Gauss coefficients suppress proper powers, large smooth factors / small effective modulus and signed offdiag；不宣称本式已足够 inverse parity A16 或 Goldbach。B32 即将完成 GRH bilinear semiprime upper comparison候选 factor4 log ratios，仍 >目标1，不得当证明。No new Lean.
 
 ## A27/B31 完成（全对偶等式消去；连续几何约束的严格模型障碍）
 
