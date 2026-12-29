@@ -1,4 +1,9 @@
-# 当前最小研究缺口｜2026-12-29 19:34
+# 当前最小研究缺口｜2026-12-29 19:36
+
+## B35 完成（剩余 rough physical P 内 exact even/odd prime factors 的真实下界）
+
+[真实独立高带计数](research/2026-12-29/35-disjoint-band-parity/B35/B35-exact-even-factor-and-parity-gap-GRH-zh.md)，pindbce7509865cd0e4e932b32a69362965211121f2。GRH+B20/B23。取另一 admissible band family 的最后 K 个选带，ϑ1>原ϑ0，min selected p≫原 bands/y，a=Πp∈A_T, h prime≫band, P=ah prime factors unique exactly K+1 and original U0 y-rough。任意 bounded nonnegative multiplicative ξ，
+**Σ_{n,h prime,P=ah,n∈I} log n log h ξ(a)=|I|S(N)Π_iΣ_{p∈band_i}ξ_i(p)/p +O_A(NL^-A)**。B20 γ(h)=1_prime logh/L, model e≤N^.01,h≡N a^-1 mod e true GRH AP errors ≤N^.51+o total since #a=N^o, e tail before aggregation, local c_w∏(1−1/(p−1))=(1+O(L/w))S(N), h≫w. ξ1 exact both-weight prime count, actual ΣΛ(n) ~NS/L ×∏V_i, K fixed sufficiently large odd/even can select parity. For fixed even m≥K+1 and odd K, dominant h>√P, D_m=(m)_K(L/2)^{m−K}Πlog p_i(1+o), ξ_i=logp/(c w_i) normalized, W_i=Σlogp/p∼(c−1)w_i, actual D_m subset ≍NS L^{m−1−K(1−ϑ1)}. All even Ω T_m≥0 (r>m vanish polynomial), hence **M_m^-≥−M_m^+ +c NS L^{m−1−K(1−ϑ1)}**, genuine parity gap δ_N→0, not fixed; odd parity symmetric. For K≥2 D1 exactly0 dominant h, not a Goldbach lower. Main independently rerun 77+310+3400+4800 finite pass. No new Lean. Next B36 real localized polynomial prime tuple constraints and parity cofactor (not merely abstract). A32 pending fixed-even-cofactor N=mq half-block high-scale incoherent spectral/prime norm baseline plus explicit cross-block coherence. 
 
 ## A31/B34 完成 + Lean 实际编译成功
 
