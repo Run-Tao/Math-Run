@@ -1,0 +1,8 @@
+{
+  "checks": 8435,
+  "finiteCutoffs": 6381,
+  "exactZeroOnsets": 2038,
+  "actualTripleIncidences": 121,
+  "radialCrossChecks": 6,
+  "scope": "finite rank identity, cube onset and local Euler means, not sieve asymptotics"
+}
