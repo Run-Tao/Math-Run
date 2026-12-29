@@ -1,0 +1,77 @@
+{
+  "mesh": 500,
+  "tuples": 59521,
+  "survivor": 7654598,
+  "odd": 2317450,
+  "ramp": 1720885,
+  "chen": 59521,
+  "boundary": 7,
+  "indicativeMasses": [
+    {
+      "D": 0.5,
+      "approximateBox": 0.75958,
+      "approximateCore": 0.1545
+    },
+    {
+      "D": 0.502,
+      "approximateBox": 0.73976,
+      "approximateCore": 0.14705
+    },
+    {
+      "D": 0.504,
+      "approximateBox": 0.71996,
+      "approximateCore": 0.14705
+    },
+    {
+      "D": 0.506,
+      "approximateBox": 0.70007,
+      "approximateCore": 0.13974
+    },
+    {
+      "D": 0.508,
+      "approximateBox": 0.68021,
+      "approximateCore": 0.13974
+    },
+    {
+      "D": 0.51,
+      "approximateBox": 0.66024,
+      "approximateCore": 0.1327
+    },
+    {
+      "D": 0.512,
+      "approximateBox": 0.64031,
+      "approximateCore": 0.1327
+    },
+    {
+      "D": 0.514,
+      "approximateBox": 0.62027,
+      "approximateCore": 0.12581
+    },
+    {
+      "D": 0.516,
+      "approximateBox": 0.60026,
+      "approximateCore": 0.12581
+    },
+    {
+      "D": 0.518,
+      "approximateBox": 0.58014,
+      "approximateCore": 0.11917
+    },
+    {
+      "D": 0.52,
+      "approximateBox": 0.56005,
+      "approximateCore": 0.11917
+    },
+    {
+      "D": 0.522,
+      "approximateBox": 0.53986,
+      "approximateCore": 0.11268
+    },
+    {
+      "D": 0.524,
+      "approximateBox": 0.52054,
+      "approximateCore": 0.11268
+    }
+  ],
+  "proofUsesExactF12Certificate": true
+}
