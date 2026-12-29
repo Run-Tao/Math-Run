@@ -1,0 +1,3 @@
+PASS 245 exact independent labeled-composition/Legendre angular Gram tests
+PASS 420 rational PGF recurrence instances; 7500 exact binomial-basis coefficient identities
+PASS 49 raw ordered-composition Dirichlet inner products and 161 exact Legendre energy telescopes
