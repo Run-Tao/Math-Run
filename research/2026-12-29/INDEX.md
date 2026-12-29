@@ -54,5 +54,8 @@
 | B36 | 真 rough/unmarked 中心 D1 正负扇区渐近（GRH） | [独立证明](36-thin-centered-sign/B36/B36-real-favorable-and-unfavorable-thin-sectors-GRH-zh.md) |
 | B37 | 真 polynomial-factor 局部短 ramp 矩与 signed 剩余（GRH） | [独立证明](37-localized-factor-geometry/B37/B37-polynomial-factor-localized-moments-GRH-zh.md) |
 | Lean | 新增三条四坐标一般定理，实际编译成功 | [源码](34-lean-verification/GoldbachCenterFour.lean)；[回执](34-lean-verification/four-verification.json) |
+| A33 | 含多项式规模素数幂因子的统一分块方差（GRH） | [独立证明](33-uniform-prime-power-blocks/A33-polynomial-prime-power/UNIFORM_PRIME_POWER_BLOCK_GRAM.md) |
+| B38 | 真实至少两个超带 cofactor 素因子的主尺度正矩（GRH） | [独立证明](38-two-large-cofactor/B38/B38-true-two-large-cofactor-weighted-lower-GRH-zh.md) |
+| B39 | Ultra-rough 无素数 per-N 模型兼容已测约束与全余类固定幂 BV（GRH） | [独立证明](39-ultrarough-bv-barrier/B39/B39-ultrarough-all-band-bv-model-GRH-zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
