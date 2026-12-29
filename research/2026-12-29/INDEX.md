@@ -88,5 +88,9 @@
 | F5,F7–8,F10 | 有号角系数、桥核 H¹ 等距、精确中心能谱（连续模型，非真实素数等式） | [F5](F-independent-audit/F5-signed-coefficients-and-three-quarter-obstruction.md)；[F7](F-independent-audit/F7-angular-bridge-isometry.md)；[F8](F-independent-audit/F8-order-resolved-sobolev-spectrum.md)；[F10](F-independent-audit/F10-DF-exact-centered-energy-spectrum.md) |
 | E8 | F7 有限系数恒等式，实际Lean 4.19（非积分形式化） | [E8](E-formal-verification/F7MixedCycleCoefficientIsometry.lean) |
 
+| D13 | **无条件逐个偶数中心预算与有限带号层归约，双重复审通过（未证低阶界）** | [D13 完整证明](D-independent-sieve/D13-unconditional-centered-rough-budget.zh.md) |
+| F12 | 三因子换两因子的正几何密度模型：保留短矩而消去素数层 | [F12 完整证明](F-independent-audit/F12-three-to-two-no-prime-angular-trade.md) |
+| E9 | F8谱多项式递推、系数非负与归一化的实际 Lean 编译 | [Lean 源码](E-formal-verification/F8SpectralPolynomialPositivity.lean) |
+
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
