@@ -61,5 +61,12 @@
 | B40 | 真素数支撑跨有限中心删集谱界、共同重权障碍（GRH） | [独立证明](40-cross-center-true-prime-spectral/B40/B40-cross-center-prime-supported-spectral-obstruction-GRH-zh.md) |
 | A35 | 小导子全协方差、极端尺度与同外部素数删除（GRH） | [独立证明](35-far-centered-localization/A35-shifted-prime-products/CENTERED_FAR_SHIFTED_PRIME_LOCALIZATION.md) |
 | B41 | 跨有限中心真正素数支撑的非负 polynomial-Q 共同模型（GRH） | [独立证明](41-positive-polynomial-marker-model/B41/B41-nonnegative-common-prime-support-model-GRH-zh.md) |
+| A36 | matched singular-series 模型精确抵消及真实 discrepancy | [独立证明](36-matched-singular-series/A36-hardy-littlewood-model/MATCHED_SINGULAR_SERIES_MODEL_AND_DISCREPANCY.md) |
+| C1 | 全邻域真实素数共同同余通道二部图（GRH） | [独立证明](C-independent-geometry/C1-prime-bicliques-GRH.md) |
+| C2 | 无条件真实 prime subset 的有限靶选择性删除障碍 | [独立证明](C-independent-geometry/C2-selective-prime-deletion.md) |
+| D1 | 无条件 Chen 真双素因子四坐标非集中 | [独立证明](D-independent-sieve/D1-rough-Chen-cells.zh.md) |
+| D2 | 无条件稀薄 Goldbach 时真实乘法 prime rectangles | [独立证明](D-independent-sieve/D2-true-prime-rectangles.zh.md) |
+| E | 39 个新一般整数代数及同余几何 Lean 声明，实际编译 | [B36/B38](E-formal-verification/B38B36SignedRamps.lean)；[A34/A35](E-formal-verification/A34A35NearGeometry.lean) |
+| F1 | 平衡紧光滑变换删真实移位式稠密主角色修正 | [独立证明](F-independent-audit/F1-balanced-compact-genuine-shifts.md)；[有限 Lean](F-independent-audit/AuditF1.lean) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
