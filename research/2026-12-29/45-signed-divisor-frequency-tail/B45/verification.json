@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "exact_exponent_checks": 2,
+  "finite_center_pairing_checks": 5044,
+  "delta": 0.24875124875124874,
+  "signed_tail_exponent": -0.037502497502497505,
+  "lean_run": false
+}
