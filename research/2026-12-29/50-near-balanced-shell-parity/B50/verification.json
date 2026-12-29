@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exact_cofactor_parity_checks": 272,
+  "finite_split_uniqueness_checks": 512,
+  "lean_run": false
+}
