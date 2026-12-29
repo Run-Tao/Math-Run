@@ -31,5 +31,6 @@
 | 22–24 | 反射长块删减、全部素导子、固定复合导子层 | [最新合并报告](22-dyadic-reflected/overview.zh.md) |
 | B25 | 全真实低导子 Euler affine 核、六因子双符号 | [独立证明](25-full-cutoff-euler/B25/B25-full-cutoff-euler-and-sign-barrier-zh.md) |
 | A23 | 固定非零反射同余的 μμ 抵消（GRH） | [独立证明](23-fixed-mobius-block/A23-unit-macro/FIXED_MOBIUS_CONGRUENCE_BLOCK.md) |
+| B26 | 全真实导子 marked/Cramér 消去，余物理少标记整数（GRH） | [独立证明](26-full-marked-residual/B26/B26-full-marked-and-cramer-residual-GRH-zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
