@@ -58,5 +58,6 @@
 | B38 | 真实至少两个超带 cofactor 素因子的主尺度正矩（GRH） | [独立证明](38-two-large-cofactor/B38/B38-true-two-large-cofactor-weighted-lower-GRH-zh.md) |
 | B39 | Ultra-rough 无素数 per-N 模型兼容已测约束与全余类固定幂 BV（GRH） | [独立证明](39-ultrarough-bv-barrier/B39/B39-ultrarough-all-band-bv-model-GRH-zh.md) |
 | A34 | 全偶数临界方差及实际长近物理对消除（GRH） | [独立证明](34-all-moduli-near-deletion/A34-ramanujan-conductor-gram/ALL_MODULI_NEAR_SEPARATION_AND_GRAM.md) |
+| B40 | 真素数支撑跨有限中心删集谱界、共同重权障碍（GRH） | [独立证明](40-cross-center-true-prime-spectral/B40/B40-cross-center-prime-supported-spectral-obstruction-GRH-zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
