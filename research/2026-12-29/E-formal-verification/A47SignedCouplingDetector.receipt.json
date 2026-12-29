@@ -1,0 +1,53 @@
+{
+  "source": "A47SignedCouplingDetector.lean",
+  "source_sha256": "40c4d3661c63186d18a200849db2a7e4967c9a5311d8165e48397d5322d6e1e1",
+  "source_commit": "084e23214b8a7c046b8352fe5e8e83ebc582f71a",
+  "source_blob": "231e6a35bde4e890a1aa9e16bd502eeba8cc3d28",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < A47SignedCouplingDetector.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "simultaneous_mark_split",
+    "residual_K_exact",
+    "semi_large_factor_H",
+    "semi_small_factor_H",
+    "prime_remainder_H_exact",
+    "F19_prime_signed_margin",
+    "F19_semiprime_signed_margin",
+    "packet_margin",
+    "finite_selected_margin",
+    "F19_natural_scale_constant"
+  ],
+  "private_helpers_excluded": [
+    "tailNonneg",
+    "headNonneg",
+    "zeroBelow",
+    "upperAffine",
+    "affineTwo",
+    "affineClass",
+    "sgParity",
+    "reflection",
+    "deltaSub",
+    "mirrorRamp",
+    "singleton_linear",
+    "prime_case_ramps",
+    "tent"
+  ],
+  "scope": [
+    "Exact two jointly conditioned signed marker entries (A47.1), and exact K detector (A47.7) on arbitrary nonempty cofactor factor list under true radius relation B=2u+a+b: prime B, odd composite zero, even composite signed small shift.",
+    "Arbitrary scaled integer log coordinates in the selected F19 marker/rough bands: separate prime, large-residual-factor plateau, and small-residual-factor tent cases; all yield strict H>.0006L after clearing 150 normalization.",
+    "Any finite actual nonnegative weighted selected packet list inherits common lower signed mixture margin; arithmetic coefficient conversion to 1e-7 is exact."
+  ],
+  "limitations": "Earlier affine/reflection and tent facts private, not counted. Does not formalize F19 true sieve lower, wall volume, D9/D11 angular error control, unrestricted signed mean or Goldbach.",
+  "public_declarations": 10
+}
