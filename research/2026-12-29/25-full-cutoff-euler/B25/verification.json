@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "convolutions": 3200,
+  "derivative": 7,
+  "neg": {
+    "a": [
+      14,
+      9,
+      27,
+      43,
+      17,
+      91
+    ],
+    "sum": 201,
+    "twoRamp": -36,
+    "below": 32,
+    "above": 32
+  },
+  "pos": {
+    "a": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "sum": 75,
+    "twoRamp": 112,
+    "below": 32,
+    "above": 32
+  },
+  "odd": 792,
+  "four": 330
+}
