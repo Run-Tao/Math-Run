@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "two_marker_step_sign": 1271,
+  "three_marker_step_sign": 40131,
+  "any_fixed_k_subset_identity": 170,
+  "strict_power_budget": [
+    420,
+    485
+  ],
+  "finite_checks_only": true,
+  "lean_run": false
+}
