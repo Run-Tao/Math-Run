@@ -1,0 +1,7 @@
+{
+  "checks": 36601,
+  "diagonalSites": 1879,
+  "unitCellChecks": 26282,
+  "rankBrackets": 10239,
+  "scope": "finite exact diagonal cells, local Euler factors and moving-window inclusions only"
+}
