@@ -1,0 +1,34 @@
+{
+  "source": "F7MixedCycleCoefficientIsometry.lean",
+  "source_commit": "926deab8244a525334f655b6de417070f58f3e19",
+  "source_blob": "a871e1502f042b74e3685eefddc151acaedb6889",
+  "source_sha256": "5aa3e68bb269bf0b41834ccee066861bc042ad1585520b9a91573aea5394cc9c",
+  "source_load": "retrieved committed UTF-8 source compared exactly to compiled stdin including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < F7MixedCycleCoefficientIsometry.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "public_theorem_declarations": [
+    "mixedCycleRationalCoefficients",
+    "mixedCyclePDE",
+    "mixedLogDerivative",
+    "formalExponentialRecurrence",
+    "exponentialCoefficientUnique",
+    "pascalFactorial",
+    "monomialGramCoefficient",
+    "mixedLogFactorial",
+    "finiteRectangleScaledUnique",
+    "finiteRectangleMonomialGram"
+  ],
+  "public_new_theorem_count": 10,
+  "private_helper_count_excluded": 18,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std",
+    "Lean"
+  ],
+  "scope": "Formal two-variable coefficient algebra for the F7 short polynomial proof. Series coefs represented by Nat→Nat→Int, convolution finite rectangles, derivative/shift operators. Proved Pascal lattice factorial identity; candidate E=1+uv/(1-u-v) via exact (1-u-v)E=(1-u)(1-v); mixed log derivative L' with coefficient B(m,n) when n>0 and zero otherwise identified with the factorial mixed-cycle exponent derivative, proved Q L'=v for Q=(1-u)(1-u-v); shift-convolution compatibility and injectivity; E_u=L'*E, unique with E(0,v)=1. Common-denominator-scaled uniqueness on any finite coefficient rectangle, covering rational formal exponential coefficients (no need for a single denominator globally). Monomial Dirichlet factor normalization proves m!n!/(m+n-1)! coefficient = mn/(m+n-1) for m,n>=1 as exact cross-product with positive denominator. This is a coefficient-recursion formalization, not an analytic exponential function or an independently formalized bridge from multinomial inclusion-exclusion and simplex integration to that coefficient recurrence. No Dirichlet integral, real derivative, H1 density, infinite-Hilbert direct sum, permutation cycle-law, actual primes, or Goldbach claim is proved in Lean."
+}
