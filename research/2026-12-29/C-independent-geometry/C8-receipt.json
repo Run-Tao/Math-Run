@@ -1,0 +1,77 @@
+{
+  "images": 3490,
+  "degreeIdentities": 2713,
+  "sieveRootPairs": 20940,
+  "incidenceIdentities": 6,
+  "correctionWitnesses": 2854,
+  "diagonalEquivalences": 7331,
+  "integerTailDecompositions": 1398,
+  "samples": [
+    {
+      "N": 400,
+      "U": 15,
+      "h": 3,
+      "roots": 47,
+      "paths": 35,
+      "allTriples": 135,
+      "positiveTriples": 4,
+      "fullConfigurations": 9,
+      "max": 4
+    },
+    {
+      "N": 558,
+      "U": 18,
+      "h": 4,
+      "roots": 70,
+      "paths": 53,
+      "allTriples": 288,
+      "positiveTriples": 11,
+      "fullConfigurations": 22,
+      "max": 4
+    },
+    {
+      "N": 1170,
+      "U": 20,
+      "h": 5,
+      "roots": 162,
+      "paths": 110,
+      "allTriples": 500,
+      "positiveTriples": 13,
+      "fullConfigurations": 65,
+      "max": 9
+    },
+    {
+      "N": 2556,
+      "U": 27,
+      "h": 7,
+      "roots": 284,
+      "paths": 222,
+      "allTriples": 1323,
+      "positiveTriples": 39,
+      "fullConfigurations": 183,
+      "max": 14
+    },
+    {
+      "N": 4500,
+      "U": 40,
+      "h": 9,
+      "roots": 515,
+      "paths": 503,
+      "allTriples": 3240,
+      "positiveTriples": 98,
+      "fullConfigurations": 658,
+      "max": 26
+    },
+    {
+      "N": 8832,
+      "U": 48,
+      "h": 12,
+      "roots": 827,
+      "paths": 822,
+      "allTriples": 6912,
+      "positiveTriples": 211,
+      "fullConfigurations": 1917,
+      "max": 34
+    }
+  ]
+}
