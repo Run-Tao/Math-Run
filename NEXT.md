@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 15:33
+# 当前最小研究缺口｜2026-12-29 17:14
 
-## 第十四轮完成（最新）
+## 第十五轮完成（最新，17:14）
+
+[第十五轮主审](research/2026-12-29/15-weak-ratios/overview.zh.md)。A15 移动η∼1/logq、双对数高度成对 ratios 误差 φ*(q)o(log^-2 q) 足以推出定性中央 Goldbach 渐近。W=−(u∂u+v∂v+1)[(1−u−v)fg] 保留 target u+v=1 正权，Mellin(s+t−1) 抵消 parity inverse 的 sin 奇点；两条 numerator shift 圆周 L¹ 即足，Cauchy log² 成本仍在。真正 ratios 未证，移动线一致性不能由原固定η自动推得。B15 平衡 A,B=X^.5+o、宏观ν~X、规范 Mν detν，S⊥ν,Q|radν, SQ=X^o，联合根密度 AB/(ζ2|SL2(S)|) ρν/(Qφ(Q)^2)，误差 AB X^-1/200+o，固定小Q路径单位局部因子 Π(1−s_p/p)。shear 与 root geometry 恢复，全部 ν 掩码及有号迹仍待证。第16轮 A探索消Cauchy成本；B尝试按 unit slope lattice 的全块 Schatten trace compression 与同格宽窗，另 Bonferroni 备选。无新Lean。
+
+## 第十四轮完成
 
 [第十四轮主审](research/2026-12-29/14-cross-window/overview.zh.md)。新 A14：不交左右镜窗的奇χ交叉投影无 O(log N) 对角，Weil 同索引根项精确负常数 \(\kappa_o=\iint f(u)g(v)u/(v^2-u^2)\)，\(G_{fg}=\kappa_o-\Re O^-+o(1)\)，显式窗 κ≥11/640，异索引（含重根不同索引）≤11/1280 足够；偶奇 off-index 和不含Goldbach、差有真实G；\(\kappa_o\le\pi/2\|f\|_2\|g\|_2\)尖。真正点态异根有号差未证。B14：最新移位/Chowla原文固定参数不覆盖随N增长负反射；Hughes Lemma31 正规化代数可用，Lemma32增长ν的root依赖剪切使旧路径/导数误差失败，需 joint eqdist+单位mask。GRH 下 Baker–Harman μ sup≤z^.75+ε 将全E均方提升至 X^(23/8+ε)，异常X^(7/8+ε)，非点态或新经典记录。第15轮 A 查更弱ratios输入及 parity inverse，B 攻增长ν的模逆联合分布。 
 ## 第十三轮完成（最高优先级：GRH 后新主线）
