@@ -1,0 +1,10 @@
+D8 exact integer receipts, 2026-12-29
+Command: OPENBLAS_NUM_THREADS=1 python3 verify_d8.py 100 56 64 512
+numerator 110798851231689068 denominator 841813590016000000 upper 0.1316192237162424 fourfold 0.5264768948649696
+Command: OPENBLAS_NUM_THREADS=1 python3 verify_d8.py 240 120 128 768
+numerator 6612622896507355700 denominator 53436265109913600000 upper 0.12374784957192993 fourfold 0.4949913982877197
+Check 800*numerator < 99*denominator (4 times angular upper < .495): true
+Command: OPENBLAS_NUM_THREADS=1 python3 verify_d8_lower.py 112 72 64 512
+numerator 85931804645168856 denominator 1955054819488038912 lower 0.0439536547970923
+Lean 4.19.0, lean --stdin < SixFactorTents.lean, exit 0
+'DEight.sixUpper' depends on axioms: [propext, Quot.sound]
