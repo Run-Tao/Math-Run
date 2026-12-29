@@ -1,0 +1,1 @@
+主审独立核对 Huang–Li arXiv:2005.03811v2 (18), Lemma1/2，Pintz (2.26)-(2.27),(3.8)，核验 α=√N/log^D 时 BV 选参、锐常数与短除数概率加权L2。A Node复跑与rerun.json字节完全一致；B Python实际执行596组端点、primorial与五点权重验证，退出0。本轮无新增Lean，合成谱不是真实Dirichlet零点，条件性充分估计未证明。

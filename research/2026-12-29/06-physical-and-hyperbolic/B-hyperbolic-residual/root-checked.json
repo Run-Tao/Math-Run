@@ -1,0 +1,63 @@
+{
+  "endpoint_checks": 596,
+  "wrong_unrestricted_changes": 432,
+  "max_repaired_abs_error": 1.1368683772161603e-13,
+  "N6_alpha2": {
+    "original": 1.206948960812582,
+    "repaired": 1.206948960812582,
+    "wrong": 1.6874019747307836
+  },
+  "primorial_truncated_examples": [
+    {
+      "x": 10,
+      "prime_cutoff": 2000000,
+      "value": 0.7280698256812882
+    },
+    {
+      "x": 100,
+      "prime_cutoff": 2000000,
+      "value": 1.2691917945354485
+    },
+    {
+      "x": 1000,
+      "prime_cutoff": 2000000,
+      "value": 1.4999485964832917
+    },
+    {
+      "x": 10000,
+      "prime_cutoff": 2000000,
+      "value": 1.5902124528146395
+    }
+  ],
+  "euler_constant_exp": 1.781072417990198,
+  "five_point_example": {
+    "N": 1099511627776,
+    "K": 1048576,
+    "p": [
+      5407,
+      7151,
+      14281
+    ],
+    "q": [
+      101674847,
+      76878181,
+      38495617
+    ],
+    "m1_m2_m3_m0_m123": [
+      549755897729,
+      549755872331,
+      549755906377,
+      549755813911,
+      552181391417
+    ],
+    "weights": [
+      3,
+      3,
+      4,
+      4,
+      0
+    ],
+    "defect": 2
+  },
+  "scope": "Floating checks (exact rational inequalities and integer factors). No theorem proved by finite samples; no Lean run."
+}
