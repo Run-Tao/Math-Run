@@ -49,5 +49,10 @@
 | A31 | 实际双尺度方差与临界线酉 Gauss 相位（GRH） | [独立证明](31-scale-variance/A31-unitary-gauss-phase/SCALE_VARIANCE_AND_UNITARY_GAUSS_PHASE.md) |
 | B34 | 完整单小素因子扇区移除，剩余 y-rough（GRH） | [独立证明](34-rough-centered-residual/B34/B34-single-small-prime-elimination-GRH-zh.md) |
 | Lean | 26 个新增实际编译声明，有限与一般整数代数 | [有限源码](34-lean-verification/GoldbachFiniteChecks.lean)；[一般定理](34-lean-verification/GoldbachCenterGeneral.lean) |
+| A32 | 固定偶余因子半块方差主项与奇偶常数（GRH） | [独立证明](32-high-scale-block-gram/A32-fixed-even-cofactor/FIXED_COFACTOR_BLOCK_GRAM_BASELINE.md) |
+| B35 | 高带真实精确奇偶因子数与高阶微小间隙（GRH） | [独立证明](35-disjoint-band-parity/B35/B35-exact-even-factor-and-parity-gap-GRH-zh.md) |
+| B36 | 真 rough/unmarked 中心 D1 正负扇区渐近（GRH） | [独立证明](36-thin-centered-sign/B36/B36-real-favorable-and-unfavorable-thin-sectors-GRH-zh.md) |
+| B37 | 真 polynomial-factor 局部短 ramp 矩与 signed 剩余（GRH） | [独立证明](37-localized-factor-geometry/B37/B37-polynomial-factor-localized-moments-GRH-zh.md) |
+| Lean | 新增三条四坐标一般定理，实际编译成功 | [源码](34-lean-verification/GoldbachCenterFour.lean)；[回执](34-lean-verification/four-verification.json) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
