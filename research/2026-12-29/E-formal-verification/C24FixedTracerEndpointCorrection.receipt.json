@@ -1,0 +1,57 @@
+{
+  "source": "C24FixedTracerEndpointCorrection.lean",
+  "source_sha256": "e9beda1c5efa6a6e6a84a8d87b0e3329d114ac611ce9e330b8fb7b3fa188f8a5",
+  "source_commit": "43aa8b7a07f15b02098f622e5dd500d8c6f57c73",
+  "source_blob": "61d610db555194e81e29c459a1e8ac7490d83292",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < C24FixedTracerEndpointCorrection.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "full_subset_endpoint_correction",
+    "quadratic_mixed_rank",
+    "two_endpoint_moments",
+    "fixed_bracket_positive",
+    "fixed_tracer_formula",
+    "composite_tracer_sign",
+    "semiprime_tracer_margin",
+    "prime_tracer_nonpositive",
+    "fixed_marked_tracer_invariant",
+    "selected_average_lower_budget",
+    "selected_average_odd_lower"
+  ],
+  "private_helpers_excluded": [
+    "tailNonneg",
+    "headNonneg",
+    "zeroBelow",
+    "upperAffine",
+    "affineTwo",
+    "affineClass",
+    "sgParity",
+    "saturated_kernel_agree",
+    "square_two",
+    "square_three_or_more",
+    "pos_linear_correction",
+    "pos_square_correction",
+    "single_ramp_bounds",
+    "single_quadratic_bound",
+    "delta_zero_below",
+    "forget_marker_pair"
+  ],
+  "scope": [
+    "Arbitrary indexed list and arbitrary two kernels agreeing on nonnegative inputs: when all proper subset sums fit, their mixed-difference discrepancy is exactly the parity-signed FULL subset correction. Quadratic untruncated mixed differences rank2=2ab, rank≥3=0, and simultaneous first/squared positive-ramp endpoint formulas.",
+    "C24 fixed H at arbitrary common integer scale m: exact formula with robust bracket ≥0, and ≥2025m² when x>0. All even composite residual orders give H≥0, all odd composite residual orders H≤0, rank2 gives exact margin≥2738m², rank1 H≤0. Two markers larger than either fixed threshold leave both ramp moments unchanged.",
+    "Conditional selected-sample average proof: if a genuinely jointly selected sample has even value≥M, odd value≥−C, and its true weighted average≤(M−δ)W, then odd weight at least δW/(M+C) in cross-multiplied form. No replacement by a differently restricted average."
+  ],
+  "limitations": "Finite algebra on scaled integer log coordinates; original E1 affine facts private and not counted. Does not formalize C24 BV cancellation, analytic integral conversion, jointly selected average estimate, lower mass of large-q branch, or Goldbach.",
+  "public_declarations": 11
+}
