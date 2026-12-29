@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "local_euler_exact": 28,
+  "conditional_split_exact": 7280,
+  "phi_overlap_exact": 806,
+  "occupancy_constant_exact": 36,
+  "model_exact": 4988,
+  "engine": "V8 / BigInt rational; finite algebra checks only",
+  "lean_run": false
+}
