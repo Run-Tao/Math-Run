@@ -1,0 +1,59 @@
+{
+  "source": "PR4CubicObstructionAndCaps.lean",
+  "source_sha256": "2be45f2e16437c004065f1acb1dd000871c3f6993fa1e01fd531b51bfc507ca7",
+  "source_commit": "afcebb1480aec2e59d515e500315fb6ed70330f5",
+  "source_blob": "0f6d6dc81e1d224c1e90a0f049ac7c7bf360e2da",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < PR4CubicObstructionAndCaps.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "P2_cubic_identity",
+    "P1_cubic_identity",
+    "P1_single_active_zero",
+    "P1_cubic_zero_iff",
+    "P2_four_active_floor",
+    "single_active_ramp",
+    "actual_P2_cubic_general",
+    "equal_five_actual_cubic_counterexample",
+    "actual_P1_cubic_preserved",
+    "actual_P1_single_small_counterpart",
+    "P2_rough_table",
+    "P2_rough_sign_classes",
+    "quarter_rough_counterexample",
+    "J_rational_bound",
+    "normalized_layer_cap_exceeds_four"
+  ],
+  "private_helpers_excluded": [
+    "pullConst3",
+    "pullConst2",
+    "triple_lower",
+    "triples4_floor",
+    "triples5_drop_a",
+    "triples5_drop_b",
+    "triples5_drop_c",
+    "triples5_drop_d",
+    "ramp_supported",
+    "ramp_no_shift",
+    "short_triple",
+    "short_semiprime",
+    "short_prime"
+  ],
+  "scope": [
+    "Arbitrary integer five active coordinates P2 cubic transform exactly -6 times all ten distinct triple monomials; any four nonnegative active coordinates ≥g forces <=-24g³. P1 cubic exact formula and zero iff pairwise products vanish under explicitly stated nonnegative strict 2s>sum(w) chamber; zero cross-products always sufficient.",
+    "Actual arbitrary indexed pairwise-single-active truncated ramp formula, with proper distinct-slot pair bounds rather than a self-pair assumption. Under stated pair and complement cutoff geometry, actual P2 cube-of-ramp transform exactly equals polynomial identity, and actual P1 single-active transform vanishes. Equal five witness at scale100, s21 evaluates actual six-rank packet terms to -60 (normalized -60/10^6).",
+    "Exact complete rough-count DeltaU c=0..5 table -6,-3,-1,0,0,0 and signs, actual equal five packet rough delta at 25/100 = -6, at 20/100=0.",
+    "Given supplied independent rational integral J upper≤332012042779/10^12, exact rational result 3J<1 and positive reciprocal normalization rho=1+1/J>4."
+  ],
+  "limitations": "Independent PR4 audit, no PR4 upstream edits. Only finite algebra/counterexample and conditional rational cap inequality. No continuum integration, maximum rough-drop bound asserted by prior PR, or prime arithmetic proof. Cubing a signed ramp is NOT the same as the signed truncated-cubic polynomial detector.",
+  "public_declarations": 15
+}
