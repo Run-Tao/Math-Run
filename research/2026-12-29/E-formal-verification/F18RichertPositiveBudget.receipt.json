@@ -1,0 +1,43 @@
+{
+  "source": "F18RichertPositiveBudget.lean",
+  "source_sha256": "4bc32b743d4bde48d28d7f1bb780c63c73732f6231d7c2677088179df155a5a1",
+  "source_commit": "34c6e67059a3384e3848e9194545adaf40763a05",
+  "source_blob": "c3adc74dcbc464caad4a1cb0c0a2661561cb7f35",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < F18RichertPositiveBudget.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "richert_penalty_lower",
+    "richert_high_rank_nonpositive",
+    "richert_positive_cap",
+    "acceptable_iff",
+    "high_rank_positive_zero",
+    "bad_classes_exact",
+    "packet_positive_split",
+    "finite_positive_subtraction",
+    "good_weight_cap",
+    "per_record_mark_cap",
+    "marker_count_three"
+  ],
+  "private_helpers_excluded": [
+    "penalty_nonnegative"
+  ],
+  "scope": [
+    "Arbitrary finite log-factor list: exact summed truncated linear penalty lower bound; high-rank signed numerator nonpositive, low-rank positive part capped by normalized min.",
+    "True finite marked packets: good iff other rank2–4 and at least one distinct extra slot forms large pair; all positive bad packets are in rank1,5,6 or all-pairs-failing rank2–4; rank>=7 positive part zero.",
+    "Signed value always bounded by sum of good positive and bad positive, even if weights have negative signed values. Arbitrary finite weighted aggregate admits subtraction of upper-bounded BAD POSITIVE mass only, and nonnegative marker weights give per-record mark cap.",
+    "At most three marks with cutoff >270 on total log budget1000."
+  ],
+  "limitations": "Finite common-denominator log geometry only. No true prime mass, BV, sieve exponents or asymptotic statement proved by Lean. Does not isolate a single rank or Goldbach.",
+  "public_declarations": 11
+}
