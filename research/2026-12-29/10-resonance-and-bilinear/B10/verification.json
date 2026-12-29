@@ -1,0 +1,131 @@
+{
+  "note": "Finite examples, not an asymptotic proof. Shell R=sqrt(N)/8, alpha=sqrt(N)/4 diagnostic, NOT large B in B9.",
+  "layers": [
+    {
+      "N": 30030,
+      "R": 21.661457707181203,
+      "J": 1386.3332932595972,
+      "alpha": 43.322915414362406,
+      "primeConductors": 6,
+      "acceptedPrimeHeads": 174,
+      "properPowerPairs": 2,
+      "integerHistogram": [
+        0,
+        154,
+        20
+      ],
+      "LambdaHistogram": [
+        0,
+        1483.1910736650543,
+        192.28657941857836
+      ],
+      "M0": -1290.904494246476,
+      "M1": 1417.8100048731062,
+      "exactE": 2950.44239094713,
+      "absoluteMass": 3857.7155900424136,
+      "absGroupedResidual": 1.3642420526593924e-12,
+      "integerParity": -134,
+      "finiteDifferenceParity": [
+        -134,
+        -134,
+        -134,
+        -134
+      ]
+    },
+    {
+      "N": 510510,
+      "R": 89.31247813155785,
+      "J": 5715.998600419703,
+      "alpha": 178.6249562631157,
+      "primeConductors": 16,
+      "acceptedPrimeHeads": 1721,
+      "properPowerPairs": 4,
+      "integerHistogram": [
+        0,
+        1241,
+        480
+      ],
+      "LambdaHistogram": [
+        0,
+        15443.905794972574,
+        5969.123375472452
+      ],
+      "M0": -9474.782419500101,
+      "M1": 10499.107976446445,
+      "exactE": 22157.936532387066,
+      "absoluteMass": 51105.37884005847,
+      "absGroupedResidual": 8.731149137020111e-11,
+      "integerParity": -761,
+      "finiteDifferenceParity": [
+        -761,
+        -761,
+        -761,
+        -761
+      ]
+    }
+  ],
+  "kernel": [
+    {
+      "y": 25,
+      "xi": -0.6931471805599453,
+      "actualT": 5.036403912305105,
+      "leadingError": -0.15791415713957324,
+      "twoTermError": 0.05478000950217066
+    },
+    {
+      "y": 50,
+      "xi": -0.6931471805599453,
+      "actualT": 6.131842329561928,
+      "leadingError": -0.18101125372618387,
+      "twoTermError": 0.031682912915560024
+    },
+    {
+      "y": 100,
+      "xi": -0.6931471805599453,
+      "actualT": 7.212432188547399,
+      "leadingError": -0.21895690858414696,
+      "twoTermError": -0.006262741942403061
+    },
+    {
+      "y": 200,
+      "xi": -0.6931471805599453,
+      "actualT": 8.385629268905662,
+      "leadingError": -0.16429534206931606,
+      "twoTermError": 0.048398824572427834
+    },
+    {
+      "y": 400,
+      "xi": -0.6931471805599453,
+      "actualT": 9.458538891622446,
+      "leadingError": -0.20992123319596523,
+      "twoTermError": 0.002772933445778669
+    },
+    {
+      "y": 800,
+      "xi": -0.6931471805599453,
+      "actualT": 10.573371688401517,
+      "leadingError": -0.21362395026032743,
+      "twoTermError": -0.0009297836185835351
+    }
+  ],
+  "momentBarriers": [
+    {
+      "n": 8,
+      "equalOrders": 8,
+      "evenMass": "128",
+      "oddMass": "128"
+    },
+    {
+      "n": 16,
+      "equalOrders": 16,
+      "evenMass": "32768",
+      "oddMass": "32768"
+    },
+    {
+      "n": 24,
+      "equalOrders": 24,
+      "evenMass": "8388608",
+      "oddMass": "8388608"
+    }
+  ]
+}
