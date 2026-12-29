@@ -1,5 +1,9 @@
 # 当前最小研究缺口｜2026-12-29 15:33
 
+## 第十轮完成（最新）
+
+[第十轮主审](research/2026-12-29/10-resonance-and-bilinear/overview.zh.md)。A：有限正余量谱跨尺度饱和必须有显式短整数非零慢拍频，卷积窗把上界从 \(1/(hD)\) 改成 \(e(2+\log(1/D))/h\)，固定间隙为 \(O(J\log(2J)/h)\)，并证局部 Haar 陪集及 Hessian 必要条件。真实L根组合的负核质量尚未控制。B：B9 primorial 真素导子子层二项 Dickman 核精度 \(O(N/(L\ell))\)，无条件窗口外 \(\Omega(j)\) 绝对尾可忽略，窗口内只缺真实 \(P_N(-1)/P_N(1)=o(1/\ell)\) 奇偶信息；不是全层或全Goldbach。第十一轮 A 研究移动探针窄簇平移不变排除；B 暂优先独立审另一个 AI 的 PR #2（未合并）。
+
 ## 第九轮完成（最新）
 
 [第九轮主审](research/2026-12-29/09-high-frequency-and-transition/overview.zh.md)。A9：高 g 合成模式可通过全部 A7 RP、低 d 排除和跨尺度非负性而精确分离，但巨大谱族不满足真实 log-free 密度，非真实零点反例。B9：统一 Euler 卷积把低导子提至 \(R=\sqrt N\exp[-C_A(\log\log N)^2/\log\log\log N]\)。真实 primorial 固定 log 幂补商有 Dickman 偏差，宽 log2 的高素导子绝对量达 \(N\log\log N/\log N\)，净有号未证。第十轮 A 攻快相位共振和实际密度，B 攻近平方根素数–Möbius 双线性符号。
