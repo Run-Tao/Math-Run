@@ -1,0 +1,232 @@
+{
+  "shearChecks": 20576,
+  "unitChecks": 20576,
+  "goodnessChecks": 3856,
+  "crtChecks": 8074,
+  "noncoprimeSPairs": 946,
+  "scaledInverseChecks": 22969,
+  "masks": [
+    {
+      "Q": 2,
+      "pathLength": 2,
+      "accepted": 1,
+      "total": 2
+    },
+    {
+      "Q": 2,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 2
+    },
+    {
+      "Q": 2,
+      "pathLength": 4,
+      "accepted": 0,
+      "total": 2
+    },
+    {
+      "Q": 2,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 2
+    },
+    {
+      "Q": 3,
+      "pathLength": 2,
+      "accepted": 8,
+      "total": 12
+    },
+    {
+      "Q": 3,
+      "pathLength": 3,
+      "accepted": 4,
+      "total": 12
+    },
+    {
+      "Q": 3,
+      "pathLength": 4,
+      "accepted": 0,
+      "total": 12
+    },
+    {
+      "Q": 3,
+      "pathLength": 3,
+      "accepted": 8,
+      "total": 12
+    },
+    {
+      "Q": 6,
+      "pathLength": 2,
+      "accepted": 8,
+      "total": 24
+    },
+    {
+      "Q": 6,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 24
+    },
+    {
+      "Q": 6,
+      "pathLength": 4,
+      "accepted": 0,
+      "total": 24
+    },
+    {
+      "Q": 6,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 24
+    },
+    {
+      "Q": 30,
+      "pathLength": 2,
+      "accepted": 512,
+      "total": 1920
+    },
+    {
+      "Q": 30,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 1920
+    },
+    {
+      "Q": 30,
+      "pathLength": 4,
+      "accepted": 0,
+      "total": 1920
+    },
+    {
+      "Q": 30,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 1920
+    },
+    {
+      "Q": 42,
+      "pathLength": 2,
+      "accepted": 1728,
+      "total": 6048
+    },
+    {
+      "Q": 42,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 6048
+    },
+    {
+      "Q": 42,
+      "pathLength": 4,
+      "accepted": 0,
+      "total": 6048
+    },
+    {
+      "Q": 42,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 6048
+    },
+    {
+      "Q": 210,
+      "pathLength": 2,
+      "accepted": 110592,
+      "total": 483840
+    },
+    {
+      "Q": 210,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 483840
+    },
+    {
+      "Q": 210,
+      "pathLength": 4,
+      "accepted": 0,
+      "total": 483840
+    },
+    {
+      "Q": 210,
+      "pathLength": 3,
+      "accepted": 0,
+      "total": 483840
+    }
+  ],
+  "lines": [
+    {
+      "p": 3,
+      "nu": 1,
+      "countPerLine": 6
+    },
+    {
+      "p": 3,
+      "nu": 2,
+      "countPerLine": 6
+    },
+    {
+      "p": 3,
+      "nu": 7,
+      "countPerLine": 6
+    },
+    {
+      "p": 3,
+      "nu": 19,
+      "countPerLine": 6
+    },
+    {
+      "p": 5,
+      "nu": 1,
+      "countPerLine": 20
+    },
+    {
+      "p": 5,
+      "nu": 2,
+      "countPerLine": 20
+    },
+    {
+      "p": 5,
+      "nu": 7,
+      "countPerLine": 20
+    },
+    {
+      "p": 5,
+      "nu": 19,
+      "countPerLine": 20
+    },
+    {
+      "p": 7,
+      "nu": 1,
+      "countPerLine": 42
+    },
+    {
+      "p": 7,
+      "nu": 2,
+      "countPerLine": 42
+    },
+    {
+      "p": 7,
+      "nu": 19,
+      "countPerLine": 42
+    },
+    {
+      "p": 11,
+      "nu": 1,
+      "countPerLine": 110
+    },
+    {
+      "p": 11,
+      "nu": 2,
+      "countPerLine": 110
+    },
+    {
+      "p": 11,
+      "nu": 7,
+      "countPerLine": 110
+    },
+    {
+      "p": 11,
+      "nu": 19,
+      "countPerLine": 110
+    }
+  ],
+  "note": "Exact integer identities/counts only; no finite verification of asymptotic Kloosterman/root law."
+}
