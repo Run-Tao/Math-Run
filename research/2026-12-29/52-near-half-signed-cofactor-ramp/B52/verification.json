@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exact_centered_cofactor_including_prime_identity": 2048,
+  "exact_duplicate_marker_small_ramp_identity": 1000,
+  "lean_run": false
+}
