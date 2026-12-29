@@ -1,4 +1,8 @@
-# 当前最小研究缺口｜2026-12-29 19:52
+# 当前最小研究缺口｜2026-12-29 19:57
+
+## B39 已完成：更强的无素数模型障碍（GRH）
+
+[完整证明](research/2026-12-29/39-ultrarough-bv-barrier/B39/B39-ultrarough-all-band-bv-model-GRH-zh.md)，pin eac33e1d2da15a31fc9a35543d3e47734bbf8733。A_N(n)=Λ_w(n)(1+μ(P)R_Z(P)) central unit，Z=exp(L^ζ), ζ>.5，所有 central prime P 权重恰0；在全部原/新 subpower bands 上 A=Λ_w exactly（B20、B35、B36）。GRH uniform reciprocal μ sums O(N^{.5+ε}) after nonunit residue exact gcd lift，Bonferroni n/P 两级尾先 aggregate moduli（∑q(q,u)/q≤L τ(u)，e,u共因时不可有项），普通 maximal BV 任意固定 δ>0，Q=N^{.5−δ} 所有 reduced classes 任意 log saving（非 √N/log^B）。B30/B33/B34/B37 unsigned moments 以及 B38 至少两个超带 prime cofactor 的正 lower 均匹配（后者用真 q AP Cramér fixed a 上界，z_B38≫Z 不能自动）。B39 模型仅 per N，不支持真实 n prime 或跨 N coherence，亦未匹配未知真实 signed cofactor parity；不能作为 Goldbach 反例。主审复验972820+4900精确，4500数值。下 B40 研究跨 N 真实 prime support/joint structure，避免继续增加同类 unsigned constraints。
 
 ## B38 已完成：真实 cofactor 的两个超带素因子、主尺度正矩（GRH）
 
