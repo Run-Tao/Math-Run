@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "prime_cofactor_affine_ramp": 80,
+  "one_small_prime_times_large_prime": 80,
+  "composite_small_part_cancellation": 720,
+  "rankin_convexity_numeric": 9910,
+  "engine": "V8 exact integer ramp tests plus numeric convexity",
+  "lean_run": false
+}
