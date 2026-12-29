@@ -1,0 +1,5 @@
+Lean 4.19.0, --stdin, exit status 0, input F5-witness.lean
+'GoldbachAuditF5.witness_term' depends on axioms: [propext, Quot.sound]
+'GoldbachAuditF5.finite_witness' depends on axioms: [propext, Quot.sound]
+'GoldbachAuditF5.exact_endpoint_aggregation' does not depend on any axioms
+'GoldbachAuditF5.certificate_crosses_three_quarters' does not depend on any axioms
