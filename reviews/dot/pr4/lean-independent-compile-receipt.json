@@ -1,0 +1,72 @@
+{
+  "scope": "Independent audit of the unmodified PR4 Lean file only; original PR and source left unchanged.",
+  "pr": 4,
+  "head": "ecf4f34eebc2b3d833066d86c4f58dc8eb01ada9",
+  "path": "research/2026-12-29/09-antigravity-multi-rank-trades/Round09MultiRankTrades.lean",
+  "blob_sha": "b365b58e2b930200f8e16130d4340485039d1ff2",
+  "source_sha256": "794bd45bb475327547dfa90e2890c73a65a86986380ae2d82b4f18f6fd988de3",
+  "source_review": "Read the entire pinned UTF-8 file before executing. Only import Std; pure Nat/Int/Binomial/List functions and decide/omega tactics; print axioms commands. No external I/O, dynamic code loading, project build hooks, install, or external commands were executed. Source was not edited.",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "official_release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < Round09MultiRankTrades.lean (exact pinned text via heredoc)",
+  "actual_exit_code": 0,
+  "actual_combined_stdout_stderr": "'GoldbachRound09.P2_divisor_cancellations' does not depend on any axioms\n'GoldbachRound09.P2_unsigned_rough_and_chen' depends on axioms: [propext, Quot.sound]\n'GoldbachRound09.P2_signed_center_ramp' depends on axioms: [propext, Quot.sound]\n'GoldbachRound09.P3_divisor_and_rough_cancellations' does not depend on any axioms\n'GoldbachRound09.Pr_hierarchy_orders_1_to_5' does not depend on any axioms\n'GoldbachRound09.chamber_automatic_compactness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GoldbachRound09.f12_p2_triple_chambers_disjoint' depends on axioms: [propext, Quot.sound]\n'GoldbachRound09.Tcb_support_floor' depends on axioms: [propext, Quot.sound]\n'GoldbachRound09.c21_unique_pair_in_Tgamma' depends on axioms: [propext, Quot.sound]\n'GoldbachRound09.c21_case1_exact_bound' does not depend on any axioms\n",
+  "actual_warnings": 0,
+  "actual_errors": 0,
+  "custom_axioms": 0,
+  "sorry": 0,
+  "actual_checked_declaration_scopes": [
+    {
+      "declaration": "P2_divisor_cancellations",
+      "proved": "Three fixed integer marginal coefficient equalities (orders 0,1,2).",
+      "not_proved": "A general actual divisor multiset identity from arbitrary factor tuples."
+    },
+    {
+      "declaration": "P2_unsigned_rough_and_chen",
+      "proved": "Three fixed binomial identities for c=3,4,5 and inequality 3≤3c−6 for all integer c≥3.",
+      "not_proved": "Analytic Chen prime-reflection asymptotic or signed parity mass."
+    },
+    {
+      "declaration": "P2_signed_center_ramp",
+      "proved": "Under x1+...+x5=2M, coefficient expression 0−0+3 sum−6M=0.",
+      "not_proved": "Reduction of actual truncated-subset ramp to this expression; pair-sum chamber hypothesis is not present in the Lean type."
+    },
+    {
+      "declaration": "P3_divisor_and_rough_cancellations",
+      "proved": "Seven exact fixed finite integer/binomial identities.",
+      "not_proved": "General all-r rank hierarchy or analytic measure invariance."
+    },
+    {
+      "declaration": "Pr_hierarchy_orders_1_to_5",
+      "proved": "Exact finite Boolean decide computation for r∈{1,2,3,4,5}, corresponding divisor and rough indexes and central coefficient.",
+      "not_proved": "Universal statement over all ranks r."
+    },
+    {
+      "declaration": "chamber_automatic_compactness",
+      "proved": "General integer total and order inequalities imply 0<2D−S≤x1.",
+      "not_proved": "Continuum density, feasible trade measure or real sample."
+    },
+    {
+      "declaration": "f12_p2_triple_chambers_disjoint",
+      "proved": "General integer D>S/2, c≤S−D and c≥D are contradictory.",
+      "not_proved": "Actual supports or non-overlap after unspecified transformations."
+    },
+    {
+      "declaration": "Tcb_support_floor",
+      "proved": "General integer affine support floor from the three stated inequalities.",
+      "not_proved": "Full continuum region mass."
+    },
+    {
+      "declaration": "c21_unique_pair_in_Tgamma",
+      "proved": "General statement for any one y<gamma≤a,b: y fails with a or b, while a,b meet cutoff.",
+      "not_proved": "Indexed all-pairs list enumeration or actual arithmetic prime markers."
+    },
+    {
+      "declaration": "c21_case1_exact_bound",
+      "proved": "Fixed cleared-denominator identity and 23/576<1/25.",
+      "not_proved": "The continuous integral estimate whose arithmetic coefficient this certifies."
+    }
+  ],
+  "conclusion": "Unmodified original passes Lean 4.19.0. All 10 printed declarations have only standard Lean axioms or none; the file's DRAFT/UNCOMPILED comment is now stale for this exact pinned head. This does not verify universal all-r hierarchy, analytic C21/F19 claims, or any Goldbach proof. No changes made to external PR."
+}
