@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "exact_exponent_checks": 4,
+  "analytic_upper": {
+    "coarse_low": -0.36,
+    "coarse_high": -2.5199999999999996,
+    "sharp_low": -0.03189999999999993,
+    "sharp_high": -0.05689999999999973
+  },
+  "note": "Elementary log bounds are analytic inputs, not established by finite JS.",
+  "lean_run": false
+}
