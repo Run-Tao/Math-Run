@@ -1,4 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 19:02
+# 当前最小研究缺口｜2026-12-29 19:06
+
+## A29 完成（对偶二阶导数局域到真素数 N² 高导子，独立主审通过）
+
+[严格真素数局域证明](research/2026-12-29/29-prime-pair-localization/A29-gauss-proper-powers/DUAL_TRUE_PRIME_LOCALIZATION.md)，pin7e24468d06a959ca96edc73b595cb468f2a204a2；主审实际 PASS44573 finite。由 A28 二阶 J″ normalized N^-3，z_i=ε_i M_i p_i^a_i，M_i N-supported smooth，external p_i unit. 真实 centered character expansion K_N(C1 x,C2 y)=Σ_{χ≠χ0} G_N(C1,χ̄)G_N(C2,χ)/φ·χ(x)χ̄(y)，C_i=ε_i M_i。g_i=(N,M_i),q_i=N/g_i，G_N=φ(N)/φ(q_i)G_{q_i}(unit,χ_qi) if factoring, else0. Additive Parseval unit frequencies gives ≤√q_i even imprimitive. Thus |Aχ|≤N^{1+o}/√q1q2, #χ≤min(q1,q2), total ℓ¹≤N^{1+o}, M_i q_i≥N. B0 Schwartz, two-variable Abel uniform even powers due monotone substitution. Trunc z≤N^{2+ν} power-small. a≥3 trivial size N^{2/3+ν/3}, other prime GRH or proper power trivial N^{1+ν/2} ⇒ normalized N^-1/3+5ν/6+o. Square χ² nonprincipal GRH sqrt base N^.5+ν/4, exceptional χ²=1 count2^{ω+1}=N^o and side bound √(N^{1+ν}q_i) gives exceptional N^-1+ν+o. Hence **所有实际 proper external powers power-small**（如N^-1/4）。真 prime pairs further delete M_i≥N^Δ, p_i≤N^{2−Δ} (or |zi| small), effective q_i≤N^{1−Δ} or primitive conductor≤N^{1−Δ}, via uniform GRH and coefficient counts, power margin fixed 0<ν≪Δ. Only true external primes at N² exponent and small smooth multipliers high conductor remain; no GRH-only o(1).
+
+Signed B Mellin rigorous Abel damping: Γ(s)Γ(t)(2π)^−s−t e^(−iπ(ε1s+ε2t)/2) W̃(t,s). Four signs even 4coscos, odd −4sinsin; factors none zero on critical plane, W only kills γ1+γ2=0 matching-sum. For prime unit Aχ=qχ(−1)/φ, signs overall same pref cosine/sine norms; universal PSD Mellin-zero compact W impossible, since ∫W(t,t)dt=0 and PSD diagonal≥0 implies W≡0. Separable V scale derivative is derivative norm, not guaranteed monotone. Literature Chandee et al arxiv1211.6725 avg primitive family |α|<2 vs fixed modulus exact α=2，Kandhil et al Math Ann 2026 DOI 10.1007/s00208-026-03383-y q≤√x/log³x,T≥(x/q)logx not our low-height fixed N²; no direct theorem. A30 audit exact parity FE/trig inverse multiplier vs dual test (compact W ≠ original rational noncompact), potential cancellations/tautologies, must preserve aliases. User19:06已获A28/A29合并连结。B32半素数 bilinear upper 候选待核。Goldbach 未证，無新 Lean。
 
 ## A28 完成（完整实际反射化为中心 Ramanujan 对偶乘积卷积，独立主审通过）
 
