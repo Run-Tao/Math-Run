@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "exact_local_ratio": 13,
+  "nontrivial_avoidance_split": 2006,
+  "signed_cofactor_lcm_identity": 36720,
+  "phi_overlap": 684,
+  "engine": "V8 BigInt rational and exact integers",
+  "lean_run": false
+}
