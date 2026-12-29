@@ -1,0 +1,27 @@
+{
+  "finite": {
+    "ok": true,
+    "checks": {
+      "squarefree": 7865,
+      "tents": 13566,
+      "canceledOutside": 6966,
+      "strictlyPositiveTents": 6600,
+      "aggExact": 7865,
+      "onePrimeAbs": 7865,
+      "centerSigns": [
+        514,
+        3285,
+        4066
+      ],
+      "crtPrimeCounts": 21100,
+      "largeSecond": 3766
+    },
+    "scope": "exact rational products testing real-log divisor comparisons without floating point; no asymptotic sieve or Goldbach certification"
+  },
+  "lean": {
+    "command": "lean --stdin < AuditF2.lean",
+    "version": "4.19.0 (6caaee842e94)",
+    "exit": 0,
+    "stdout": "'GoldbachAuditF2.tent_pieces' depends on axioms: [propext, Quot.sound]\n'GoldbachAuditF2.tent_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GoldbachAuditF2.tent_support' depends on axioms: [propext, Quot.sound]\n"
+  }
+}
