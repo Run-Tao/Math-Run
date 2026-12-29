@@ -1,4 +1,11 @@
-# 当前最小研究缺口｜2026-12-29 21:57
+# 当前最小研究缺口｜2026-12-29 22:02
+
+## D16b：无条件真实粗半素数分支指数 .2644
+- [D16b 完整证明](research/2026-12-29/D-independent-sieve/D16b-earlier-buchstab-balanced-02644.md), pin ab4cd048949d110c22630d06b0a6aa93c49da024；root全文+B独立 analytic source/packing 复审通过，E和B独立 exact BigInt rerun .00211425739956386555> .00211。每个充分大偶 N 的真 prime+prime 或 prime+two distinct prime factors≥N^.2644 合计≥(.00211−o)NS/L²。初始粗筛 .139,h=.554, f<4；真实 least-prime Buchstab h=min(b+3a,.4994+a/2,.889−1.5b), 残筛F3且每个最小标记r已独自超过prefix T。普通 BV+合法 moving shift Prop5.2，D15真三阶上筛扣除；不用未经证明的联合奇偶分布、GRH或全体超半模数估计。旧cap4也可证U=.262。尚未排除半素数分支、实际 prime pair 仍未知。
+- **A46** [真实双标记的非负符号几何](research/2026-12-29/46-true-sign-geometry-markers/A46-fixed-rough-dual-marker/TRUE_FIXED_RANK_DUAL_MARKERS_IN_SIGN_GEOMETRY.md) pin9dd09c3655e08ac66009ae6be8c6e5f43677ad75，已审。较小 r窗 (.025,.026], rq>N^.527, rough γ=1/60，真 rank3..6 ≥NS/(3000L²)，因 q>√P、logk<g，signed cofactor精确为log k iff k prime，否则0。另一窗(.048,.049] D=.550 rank3..7；不是所有对象有严格正值。
+- **C23** [真实3–5阶短增量负贡献及带标记rank投影](research/2026-12-29/C-independent-geometry/C23-low-rank-drop-and-marked-short-parity.md) pin de6ba2213aa75fd4bd25ee459b8d26968ac97fc0 全文已审；F18真每个N低阶样本负 mixed ramp≥cNSL in magnitude，而B42全样本≈0强制正补偿；尚缺选择样本的真odd均值。
+- **C22** [GRH下真实粗余数 PD(1)×micro Poisson×公平符号](research/2026-12-29/C-independent-geometry/C22-PD-partition-micro-Poisson-and-sign-GRH.md), pin36749d26c012af3aca9d5ce231c3caafc26590aa，主审通过；subpower粗性、fixed polynomial smooth cutoff, 不解析罕见的NS/L真低阶层。已有固定p−1 PD文献，不能称首创。B52 真旧unmarked near-half 奇复合余因子净负中心 (2+o)NSg/L 已审(GRH), 非全壳符号。
+- **E14** F18双端点递推网格及Richert正部截尾，实际 Lean 4.19 新公开20条，总303（有限数学，不是完整解析数论），[F18](research/2026-12-29/E-formal-verification/F18DoubleEndpointGrid.lean) source da8379cf2215054ce5adfc59a6e653d3d40a0f88。
 
 ## D14–16 逐个偶数的实际粗半素数下界跨四次方根；F18–19 递推实际分支
 - **D14/D14a** [粗半素数真实阈值](research/2026-12-29/D-independent-sieve/D14-rough-chen-profile-moving-shift.zh.md) (pin6239a604f99a4081c93cc8b3c6b2e639049133f6) 与 [moving residue sieve](research/2026-12-29/D-independent-sieve/D14a-moving-shift-rosser-dispersion.md) (pin90ab423cc1c1476573f7bb279c2b954b3ec3ca0c) 主审+A/B 独立 primary source 通过。原 Rosser 大/小分离、Prop5.2 raw factorization、uniform a=N、HB源、真模型 gluing、Iwaniec one-sided local density均检查。真 prime或two semiprime factors≥N^U的数量 c1+c2≥.3387/.1927/.0224 对应 U=.21/.23/.237，无条件。无优先权声明。
