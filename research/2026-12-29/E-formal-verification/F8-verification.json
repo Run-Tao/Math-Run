@@ -1,0 +1,37 @@
+{
+  "source": "F8SpectralPolynomialPositivity.lean",
+  "source_commit": "4d1e5d286621b03d0740aedf43e30cb340713373",
+  "source_blob": "df05ef44b0b5114c25a4d61e665ffe836e5c95bb",
+  "source_sha256": "7147d11ca8071c9125a1022d7ea70692b604665138a7f3fbf6ec68c7ff7ca031",
+  "source_load": "committed UTF-8 source equals compiler stdin including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < F8SpectralPolynomialPositivity.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "public_theorem_declarations": [
+    "spectralContiguousPolynomial",
+    "spectralRawRecurrence",
+    "spectralRawZeroRecurrence",
+    "rawOutsideSupport",
+    "rawFactorial",
+    "rawEqualsBinomialProduct",
+    "spectralBinomialRecurrence",
+    "spectralMonomialRecurrence",
+    "spectralInitialMonomials",
+    "spectralMonomialPositiveParity",
+    "spectralBasisExists",
+    "spectralDegreeBound",
+    "spectralProbabilityNormalization"
+  ],
+  "public_new_theorem_count": 13,
+  "private_helper_count_excluded": 20,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std",
+    "Lean"
+  ],
+  "scope": "Complete finite F8 algebra. For arbitrary integer n and natural r, derive raw contiguous identities without division, and identify raw(n,r) with r!²*C(n,r)*C(n+r,r) for n>=0 including r>n zero; derive exact binomial-basis recurrence for all n>=1,r>=0 including boundary. Define falling-factorial polynomial ordinary coefficient arrays, construct common denominator D=(R+2)! explicitly for every finite range R, prove z B_j=j B_j+(j+1)B_{j+1} after scaling and exact finite endpoint reindexing, then derive the actual explicit W_n monomial coefficient recurrence from the binomial-basis recurrence. For W_n(z) as in F8, prove n<=R initial W0=z W1=z², all scaled monomial coefficients nonnegative, support restricted to degree k congruent n+1 mod2 and k<=n+1, and total mass W_n(1)=1 (scaled sum equals D) whenever the coefficient cutoff includes all degrees. Pascal/factorial auxiliary theorem reused from E8 is private/excluded from new count. This does not prove the analytical Legendre spectral integral relation, H1 angular isometry, infinite order tails, actual prime or Goldbach theorem."
+}
