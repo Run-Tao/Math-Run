@@ -1,0 +1,14 @@
+{
+  "status": "compiled",
+  "lean_version": "Lean 4.19.0 x86_64-unknown-linux-gnu, commit 6caaee842e94, Release",
+  "source": "GoldbachCenterGeneral.lean",
+  "source_sha256": "1d06bb93e4e2c3223f1b737d65e29668bba24a17e3eed671d381ba3380dba7da",
+  "github_blob_sha": "a65a54c52a87e02087618617f8d258b4283af883",
+  "command": "lean GoldbachCenterGeneral.lean",
+  "actual_exit_code": 0,
+  "compiler_output_bytes": 0,
+  "theorem_declarations": 12,
+  "verified_at_utc": "2026-12-29T11:31:00Z",
+  "key_theorem": "oddCenterSignedSubsetSum: arbitrary odd-length integer list of length >=3 has zero signed centered subset positive-part sum",
+  "limitations": "General integer-coordinate geometric lemma; not a formalization of real logarithms, GRH, weighted asymptotic reduction, or Goldbach."
+}
