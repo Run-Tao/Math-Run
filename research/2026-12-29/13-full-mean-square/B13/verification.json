@@ -1,0 +1,32 @@
+{
+  "X": 256,
+  "U": 512,
+  "D": 0.5,
+  "K": 75,
+  "distinctRatios": 23546,
+  "conditionedTests": 2477,
+  "numberOfTargetsAndCutoffs": 28,
+  "Ns": [
+    257,
+    258,
+    270,
+    291,
+    300,
+    320,
+    330,
+    360,
+    390,
+    420,
+    450,
+    480,
+    510,
+    512
+  ],
+  "strictIntegerAlphaTests": 14,
+  "boxRuns": 3175,
+  "maxAbsErrorFullE": 7.958078640513122e-13,
+  "maxErrorDiscardingGcdMask": 1115.3379218144737,
+  "maxErrorReplacingStrictByWeakEndpoint": 122.97399513107189,
+  "maxWeightedCauchyRatio": 1,
+  "status": "Actual independent V8 finite execution. All number-theoretic weights exact integers; only logarithmic weights and final sums floating. Not an analytic proof."
+}
