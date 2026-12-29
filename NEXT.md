@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:14
+# 当前最小研究缺口｜2026-12-29 17:22
 
-## 第十五轮完成（最新，17:14）
+## 第十六轮完成（最新，17:22）
+
+[第十六轮主审](research/2026-12-29/16-antidiagonal-ratios/overview.zh.md)。A16 仅需固定 |w|=.01 的反方向 (u,v)=(w,−w) direct/reflected untwisted ratios 圆周 L¹ **绝对**误差 φ*(q)o(1)，η∼1/logq、doublelog heights。实际纯二阶独立另一 Mellin 变量，积分只 O(N^-1/2 polylog)，模型轴恒Δ；z保持不变，Mellin-zero 消奇，Cauchy无需log²。固定半径是新的未证一致性，不能假称原RC逻辑弱化；自然 q^|Rew| 加权 o(1) 不足的功能方程兼容/轴零解析误差模型已构造，非真实L反例。B16 **平衡单位 restricted minor-arc 图的全有号 trace/pairing** 已用 detν unit slope 格扩图和全Schatten压缩解决，扩root两行primitive主密度φ(ν)/ν（非ρν），误差AB X^-1/200+o；全路径格分布传递到原 model Theorem24；同格宽窗消Oν邻窗。comparison 配对绝对粗界恢复 O(1)。主审独立全ν短路径 Bonferroni 计数也通过，不能替代全迹。仍缺完整 major arc、真实归约、Type I、unbalanced及真正点态。第17轮 A攻实际ratio family截断及负矩，B攻macro major arc：lift提取ν整除，modνr归一化角色平均、稀有band高矩、GRH稀疏角色Gram。未新Lean。
+
+## 第十五轮完成（17:14）
 
 [第十五轮主审](research/2026-12-29/15-weak-ratios/overview.zh.md)。A15 移动η∼1/logq、双对数高度成对 ratios 误差 φ*(q)o(log^-2 q) 足以推出定性中央 Goldbach 渐近。W=−(u∂u+v∂v+1)[(1−u−v)fg] 保留 target u+v=1 正权，Mellin(s+t−1) 抵消 parity inverse 的 sin 奇点；两条 numerator shift 圆周 L¹ 即足，Cauchy log² 成本仍在。真正 ratios 未证，移动线一致性不能由原固定η自动推得。B15 平衡 A,B=X^.5+o、宏观ν~X、规范 Mν detν，S⊥ν,Q|radν, SQ=X^o，联合根密度 AB/(ζ2|SL2(S)|) ρν/(Qφ(Q)^2)，误差 AB X^-1/200+o，固定小Q路径单位局部因子 Π(1−s_p/p)。shear 与 root geometry 恢复，全部 ν 掩码及有号迹仍待证。第16轮 A探索消Cauchy成本；B尝试按 unit slope lattice 的全块 Schatten trace compression 与同格宽窗，另 Bonferroni 备选。无新Lean。
 
