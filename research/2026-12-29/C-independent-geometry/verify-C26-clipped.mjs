@@ -11,6 +11,6 @@ function verify(){
  if(T>tau)tops++;n[xs.length]++;tot++;worst=Math.min(worst,sign*truncated);errmax=Math.max(errmax,err);
  }
  function enumerate(a,rem,start){if(a.length)check(a);for(let v=start;v<=rem;v+=3)enumerate([...a,v],rem-v,v+1);}
- enumerate([],240,38);return {grid:1000,K,kappa,countsByCofactorRank:n.slice(1),total:tot,topClips:tops,lowerBound:c,minObserved:worst,maxResidual:errmax};}
+ enumerate([],240,38);for(let j=0;j<36;j++)check([37.1,37.2,37.3,37.4,37.5,37.6].map(x=>x+j*.07));return {grid:1000,K,kappa,countsByCofactorRank:n.slice(1),total:tot,topClips:tops,lowerBound:c,minObserved:worst,maxResidual:errmax};}
 
 console.log(JSON.stringify(verify(),null,2))
