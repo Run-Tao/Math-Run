@@ -34,5 +34,7 @@
 | B26 | 全真实导子 marked/Cramér 消去，余物理少标记整数（GRH） | [独立证明](26-full-marked-residual/B26/B26-full-marked-and-cramer-residual-GRH-zh.md) |
 | A24 | 显式增长实际反射子窗（严格分离检测器，GRH） | [独立证明](24-growing-separated-window/A24-polylog-block/GROWING_SEPARATED_NUMERATOR_WINDOW.md) |
 | B27 | 真 prime 有利半项、精确 semiprime 和 dominant-prime 扇区 | [独立证明](27-dominant-and-semiprime/B27/B27-dominant-prime-and-semiprime-GRH-zh.md) |
+| A25 | Mellin-zero 共同因子径向聚合，幂尺度删除（GRH） | [独立证明](25-radial-gcd-cancellation/A25-common-factor/RADIAL_COMMON_FACTOR_DELETION.md) |
+| B28 | 双重筛消去全 near-divisor 边界及两个中小素因子扇区 | [独立证明](28-double-sieve-and-two-primes/B28/B28-double-sieve-ramp-and-two-primes-zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
