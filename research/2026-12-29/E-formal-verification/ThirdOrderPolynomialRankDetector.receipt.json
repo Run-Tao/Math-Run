@@ -1,0 +1,59 @@
+{
+  "source": "ThirdOrderPolynomialRankDetector.lean",
+  "source_sha256": "6d97c9fb63722136924fd79c5c98b2e5af8f7421a8d9572f4281d33092453394",
+  "source_commit": "0d7c447084fed5617d739c086fe3e333848239d1",
+  "source_blob": "8cf6f4771b82008265d10920f59a19677d14a163",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < ThirdOrderPolynomialRankDetector.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "cubic_reflected_polynomial",
+    "reflected_third_exact",
+    "midpoint_third_exact",
+    "midpoint_third_nonnegative",
+    "midpoint_third_positive_iff",
+    "finite_rank_three_detector"
+  ],
+  "private_helpers_excluded": [
+    "tailNonneg",
+    "headNonneg",
+    "zeroBelow",
+    "upperAffine",
+    "affineTwo",
+    "affineClass",
+    "sgParity",
+    "reflection",
+    "deltaSub",
+    "square_two",
+    "square_three_or_more",
+    "quadratic_mixed_rank",
+    "linear_reflected",
+    "deltaAdd",
+    "square_reflected",
+    "square_single",
+    "pullConst3",
+    "pullConst2",
+    "cube_single",
+    "cube_pair",
+    "cube_triple",
+    "cube_four_or_more",
+    "midpoint_double_reflected"
+  ],
+  "scope": [
+    "Arbitrary indexed nonempty list, C_t=delta of positive-part CUBIC (not cube of delta). Exact reflected antisymmetry C_t-mu C_(B-t)=full cubic mixed difference.",
+    "By exact low-degree polynomial differences plus arbitrary-list induction killing every rank>=4, the third detector 2L3-3(2t-B)L2+(6t²-6Bt+B²)L1 isolates 12abc at rank3 only, at ANY pair of reflection thresholds.",
+    "At actual half total center, exact (1-mu)(4C_t-B²F_t)=24abc if rank3 else zero; nonnegative on all nonnegative coordinates, strictly positive iff rank3 for positive logs. Exact finite weighted aggregate equals only rank3 packet mass."
+  ],
+  "limitations": "Finite integer/common-denominator log algebra, not cubic(F) or a cube-of-signed-ramp moment. No true prime-weighted signed average, no proof it is positive for any target, no analytic sieve/BV/Goldbach. Prior linear/quadratic/reflection identities invoked privately and not counted.",
+  "public_declarations": 6
+}
