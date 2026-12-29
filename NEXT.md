@@ -1,4 +1,8 @@
-# 当前最小研究缺口｜2026-12-29 20:11
+# 当前最小研究缺口｜2026-12-29 20:16
+
+## B41 已完成：共同真实素数支撑、非负 polynomial Q 权重（GRH）
+
+[完整证明](research/2026-12-29/41-positive-polynomial-marker-model/B41/B41-nonnegative-common-prime-support-model-GRH-zh.md)，pin3b608e724f4e1379f3e5745a4f40e3c15352f749；独立复验432+3+93+16，finite 3/4 corrected blocks nonnegative（theorem由 asymptotic sup correction）。固定 finite r centers，a_*(n)=Λ(n)1_true prime Π_i[H_i^-1 Σ_{p in disjoint [X^{a_i},X^{b_i}],p|N_i−n,p⊥N_i}1]，H_i exact Σ1/(p−1)，all p>Q=X^α. Common nonnegative support forces every counterpart composite. Actual GRH CRT weighted mean |J|/φ(q) exact main, error X^.5+rβ, total ordinary max AP arbitrary interval power if α+rβ<.5. Block length X^γ, .5+rβ+2α<γ<1−α, Gram near identity & moment discrepancy ≤X^.5+rβ log², exact common character correction sup=o(1), remains nonnegative, prefix error O(Q X^γ). Thus any α<1/(2(r+3)) possible for finite r. Not near original Λ, not same as B39 unsigned model: short-ramp conditional marker can cancel its expected main if θ>b, θ+b<.5; cannot combine model properties. Next B42 actual constraints/joint short moments and true parity, no Goldbach conclusion.
 
 ## A35 已完成：实际小导子全协方差删除、物理窗与异素数移位（GRH）
 
