@@ -1,0 +1,2082 @@
+[
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/Goldbach-reflection-obstruction-zh.md",
+    "bytes": 16828,
+    "sha256": "bdd9ed9db25922d37aab905989d0dbf925375ee123b71c654dbbd2d59c02016a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/README.zh.md",
+    "bytes": 1407,
+    "sha256": "6830dc62d0ae7f582526ab613e9438ea64f4e665a12945310d2881998f8e0899"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/SHA256SUMS",
+    "bytes": 2149,
+    "sha256": "95bb050edf1b254d9e194090b57430a652ae3e03f6375d4d092d2f17f71f447d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/README.zh.md",
+    "bytes": 6132,
+    "sha256": "bd96c94d617e867bbdd2ca143b08c9c252831a0256e970949e42c28fb06dc253"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/RECEIPT-core.txt",
+    "bytes": 842,
+    "sha256": "13d2ae2f73fd19cb9afdf5dab934643fa2aacabf648cd81f3b51c9d1fae7853c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/RECEIPT-spectrum.txt",
+    "bytes": 871,
+    "sha256": "ff07cceba8684ad4f74e01be0ef94dd5337fcf219a864c752ac5778f22b40fe5"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/RECEIPT-wheel.txt",
+    "bytes": 367,
+    "sha256": "7e0f48c7115b3c76b87d670d7b949a07ddc8526343aca98657a032b0936ef97c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/ReflectionBarrier.lean",
+    "bytes": 2659,
+    "sha256": "b99f83672018e95ca328860a7eefd532ae6b962afcf051c34dbf8adbfbf43c65"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/ReflectionSpectrum.lean",
+    "bytes": 2277,
+    "sha256": "3526cdbc7c90711b68c1d4e26dab1b090fd93666d0e46320c75f9235808375e1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/SHA256SUMS",
+    "bytes": 930,
+    "sha256": "775ca6bb4cd5c2b54c16e6ac03275414f1b3a5ec33eab86f558094aa9b93c714"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/Wheel2310.lean",
+    "bytes": 1443,
+    "sha256": "d7627cbbd8bf3e8a31979e34dcb3ee070b000f66693a28345cde57c46e5a4603"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/lakefile.toml",
+    "bytes": 196,
+    "sha256": "9ea3bc258951cce5d72fcf308cd2753290cd28b7ab851820f8d2de1fad4b18df"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/numerical_receipt.json",
+    "bytes": 1492,
+    "sha256": "2c854847f737bd90084eae42c6ee7228a2a1b2135c29148ad59151b1dbeefe1a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/deterministic_wheel/verify_reflection.py",
+    "bytes": 3142,
+    "sha256": "fbe85c52aca860f89989e092c3cbe502dc7d68f7b43355d348b91be27cd32181"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_density_one/Fixed-density-one-Fourier-barrier.md",
+    "bytes": 12095,
+    "sha256": "4c02ac3953d2e1d49bb509657fd2e23295701cb0930d8fbf0ae3179a1b2457ae"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_density_one/README.zh.md",
+    "bytes": 1849,
+    "sha256": "8d438578986882f8ba03779c2acc7bbc4554ec96071c999b05fa3b54f8780208"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_density_one/SHA256SUMS",
+    "bytes": 364,
+    "sha256": "31040beb1c8883b38e7a1adc9fab627f0b6c954d1a70cf9fc584526dde3e11b2"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_density_one/finite-demonstration.json",
+    "bytes": 1631,
+    "sha256": "515f5cc29d77fd76f6ada1d03772418b150e8117f8d912baadd75471731c53f1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_density_one/verify_fixed_barrier.py",
+    "bytes": 3671,
+    "sha256": "1d0b8e142df1d7c54d649517cab7cc75aa6ce2639dee238cf2979defd5dd5b8b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_prime_subset_demo.json",
+    "bytes": 1829,
+    "sha256": "73a803730066f2fe6af9c80e1214a0b19c73141f338f78df0815c66490a9333b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Reflection-Obstruction-Supplement-2026-12-29/fixed_prime_subset_demo.py",
+    "bytes": 2448,
+    "sha256": "34de0e99e8d5c0c42068f267b3f3d2ee3cb59449ed3585a8663de8957b7e27c4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Research-Report-2026-12-29-zh.md",
+    "bytes": 38717,
+    "sha256": "3aafab5b08652ca4c12bec5f0185ef17f5c61eabd675790000c234fb21f540cb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Obstruction-zh.md",
+    "bytes": 26804,
+    "sha256": "39d1ccece1fe5a6d3db36dbcc9d3adb1511ff9098192f6f354ef3ac7ad145ae2"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/Goldbach-Whole-Plane-Obstruction-zh.md",
+    "bytes": 26804,
+    "sha256": "39d1ccece1fe5a6d3db36dbcc9d3adb1511ff9098192f6f354ef3ac7ad145ae2"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/README.zh.md",
+    "bytes": 1147,
+    "sha256": "5463a36448b1e96f58390238e1ce920f7a4df6b420771c0ba8867751deca2f35"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/SHA256SUMS",
+    "bytes": 3328,
+    "sha256": "3f5e6b5325ca79b0d4d6fd3662defef7ceaf6b7c2ea0f0c88dd6a0e8c3f0d9ca"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/Fixed-density-one-Fourier-barrier.md",
+    "bytes": 12095,
+    "sha256": "4c02ac3953d2e1d49bb509657fd2e23295701cb0930d8fbf0ae3179a1b2457ae"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/MANIFEST.sha256",
+    "bytes": 893,
+    "sha256": "2e116a9cb4413111e1b0ada1589e9e480c2e6e8cc16a550c02995708457f6952"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/Matched-actual-targets-and-rigidity.md",
+    "bytes": 5071,
+    "sha256": "902147b9d329ca172f8e9758ed4f3691bd1def2f8cbb62c7e9a2e8245eff1408"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/Mixed-twists-and-holomorphic-discrepancy.md",
+    "bytes": 3484,
+    "sha256": "7400ca400fcacaef79f1792cda622eb89aaf86b19fbb08a553b01d0a21d9a6f9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/Paired-orbit-critical-strip.md",
+    "bytes": 6006,
+    "sha256": "70186bee45afba9b72622fbe0842fc7b4057c698a04e4829e9d4ae420d8353ee"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/Whole-plane-README.zh.md",
+    "bytes": 3216,
+    "sha256": "bd45384302eaf5b6fb0602ad9ba346f1a4915f6abb2057f8dcfab5fcf5d1764a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/Whole-plane-polar-agreement-and-Fourier-barrier.md",
+    "bytes": 16073,
+    "sha256": "06702c932d72d35d564077b146a32c612b907507abab168e4d8b16e2bcbc293a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/certify_local_moment_repair.py",
+    "bytes": 5722,
+    "sha256": "425340d707e933f974d94bed8661912e7fbfa6556094bfd37c941bb1d31869cb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/finite-demonstration.json",
+    "bytes": 1631,
+    "sha256": "515f5cc29d77fd76f6ada1d03772418b150e8117f8d912baadd75471731c53f1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/local-moment-certificate.json",
+    "bytes": 3531,
+    "sha256": "80aa100ff361847592699985f61efd1f286225cdcebfaaf7eb08abb74cbe572a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/independent_proof/verify_fixed_barrier.py",
+    "bytes": 3671,
+    "sha256": "1d0b8e142df1d7c54d649517cab7cc75aa6ce2639dee238cf2979defd5dd5b8b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_four_point/README.zh.md",
+    "bytes": 2587,
+    "sha256": "c897532edbbd8a525107c6c790550eb1c3c482f7459deb2516236c6b106d0c6a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_four_point/RECEIPT.txt",
+    "bytes": 1272,
+    "sha256": "bb54809910456c89608bf575b0b0fcc399b83a16db70d64acdbf9fc57a5b5b5b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_four_point/ReflectionBlock.lean",
+    "bytes": 4793,
+    "sha256": "feb9cf3fe884bc1dda6f5d7e89544c871a2368d69df9d1258ac4d652cecff4ee"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_four_point/SHA256SUMS",
+    "bytes": 405,
+    "sha256": "0a96c8ee4dcbd9e9773c3a4c6d9d341340dbc3d48c8b252e038cf9acddfb8446"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_four_point/lakefile.toml",
+    "bytes": 196,
+    "sha256": "9ea3bc258951cce5d72fcf308cd2753290cd28b7ab851820f8d2de1fad4b18df"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_four_point/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_moment_repair/MomentRepair.lean",
+    "bytes": 2692,
+    "sha256": "8dca0562b392a97b259b3fca5813c4953aed8b1203aab7824a9983ccb4d18e6d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_moment_repair/README.zh.md",
+    "bytes": 1007,
+    "sha256": "cb0947acd97fdf1cf4c27226e569b51330583421fa6a21d68f7dbf01be85ea8d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_moment_repair/RECEIPT.txt",
+    "bytes": 783,
+    "sha256": "33c9ce6074ed9b2cc1f29fad658802bb671bf40a0ec5a4415e7ad1491267c635"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_moment_repair/SHA256SUMS",
+    "bytes": 402,
+    "sha256": "ec96f2327abe3427def9b982b53578356fa6a587dd1e08cd2a5605c108a9a84d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_moment_repair/lakefile.toml",
+    "bytes": 196,
+    "sha256": "9ea3bc258951cce5d72fcf308cd2753290cd28b7ab851820f8d2de1fad4b18df"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/lean_moment_repair/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/root_verification/fixed_prime_subset_demo.py",
+    "bytes": 2448,
+    "sha256": "34de0e99e8d5c0c42068f267b3f3d2ee3cb59449ed3585a8663de8957b7e27c4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/root_verification/independent-local-moment-certificate.json",
+    "bytes": 3531,
+    "sha256": "80aa100ff361847592699985f61efd1f286225cdcebfaaf7eb08abb74cbe572a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/root_verification/moment_repair_certificate.json",
+    "bytes": 7238,
+    "sha256": "816c8558f414d759fc72131e823a2895b4516f4454aa5b8deb0792a046f3cc2d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/root_verification/moment_repair_certificate.py",
+    "bytes": 4393,
+    "sha256": "05e45f6045f018f795e6e9e2b2d8e903d305b12a8c0e7a9f7d9e0ed6bac4a098"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/root_verification/paired_critical_strip_demo.json",
+    "bytes": 3557,
+    "sha256": "04a1e90f9d3552382e8bcdd4be8aadce287f49678e20bc37fdc87f720a0207fd"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-Whole-Plane-Research-Supplement-2026-12-29/root_verification/paired_critical_strip_demo.py",
+    "bytes": 3545,
+    "sha256": "1725e0d955ef11169bc1268f7de8c3635e0ca88ef0707bb703b489dfc10035ec"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/CHECKPOINT-SHA256SUMS.txt",
+    "bytes": 32636,
+    "sha256": "419bb2c9cb5b220f01d0a3f2885227a725c6f26740fe094b84c5e27fcf705dbc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/README.zh.md",
+    "bytes": 4388,
+    "sha256": "67be77e2d3cdf7f80c88ad5e531ece832c9d81385738eba99884370a8bd94832"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/ReflectionDeletion.lean",
+    "bytes": 1789,
+    "sha256": "fb4940da16b2a8f0187106a1f07126dc3cbd21603b6c5dbde925bdf6da80fcfe"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/explicit-powers-of-two.zh.md",
+    "bytes": 5540,
+    "sha256": "44e26004864889a36a7d4b0d2dbba2b1b2cbde236f9ea49d2c1055830ce89a30"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/finite-deletion-h1.json",
+    "bytes": 2310,
+    "sha256": "3640bb9a69d69326b7103405c963746cab73c5d530fc16f4a684400f78dbb530"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/finite-deletion-h3.json",
+    "bytes": 2185,
+    "sha256": "db1c406f1971ebf0032412375a4807f4f5c7aaa1018753e3216208fdd8380b40"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/finite-powers-output.json",
+    "bytes": 1038,
+    "sha256": "fa7f6770ba6d347b3cc18e09768b9200b44b0d7f03b9b0b8004c2355d5ce2b25"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/fourier-main-scale-obstruction.zh.md",
+    "bytes": 4568,
+    "sha256": "33105393a8fd4f13ce96e11e2681042d88bea6a03a8a5d22b0bc0540f7a34d13"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/multivariate-extension-and-checks.zh.md",
+    "bytes": 5821,
+    "sha256": "c2e5c3218c026c834a1968d17db63f8cc4c30e8a4254278dfc784c50ac1885e3"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/powers_of_two.py",
+    "bytes": 1219,
+    "sha256": "68b20b9077f37b158c8df7119badb0d48b42b3743cca80c0ab96cf3aab1bad3e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/real-prime-deletion-theorem.zh.md",
+    "bytes": 5849,
+    "sha256": "5224819cf4e8eb9a6464b96f3313092d5426a68a9ea3d8397506905f9dfd5596"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/real_prime_deletion.py",
+    "bytes": 3181,
+    "sha256": "132d4f41fb1309da8cc0d8b88101113ea3f0645d1b9b74c97ddf8cc91a333400"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/reflection-lean.log",
+    "bytes": 473,
+    "sha256": "0f823564fe694bfa25312f19f0b06772a6f33c20e3ae0956f4c0a3418f003c65"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/README.zh.md",
+    "bytes": 1165,
+    "sha256": "7b04e2ab038f22bda42e1da7156aea6b82c11a52f2067a033582ea0f27b56d73"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/complex-parameter-barrier.zh.md",
+    "bytes": 7747,
+    "sha256": "d70b68680816cfe0506b868ee4493d10b5db573d13888a962162c328f2bfc398"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/fixed-parameter-average-and-hard-term.zh.md",
+    "bytes": 3437,
+    "sha256": "0d9777e8985fe6c3ac107aaab8f24220d785580afa1927e8fa8d081f5b1cbcf9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/soft-sieve-certified.json",
+    "bytes": 4525,
+    "sha256": "0f222d4720ac3504aa45a89bd8e4c1ed8b199e978b7aa92c1ce03d9f3becff0b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/soft-sieve-grid.json",
+    "bytes": 25666,
+    "sha256": "fc5449b038efdb7a4a6dd83b1d0418953193a6fe217e078b83745d06956079ad"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/soft-sieve-selector.zh.md",
+    "bytes": 8652,
+    "sha256": "170d295a6b79d41d8ac7b154f6d534661cbd6f58a23214cf2179e89552b8a5db"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round2/soft_sieve_experiment.py",
+    "bytes": 4805,
+    "sha256": "8ae253230309bb93c19a1f08de603a69e51eda095c5eb78de97aeff9a71ff4cf"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/asymmetric-tail.zh.md",
+    "bytes": 7715,
+    "sha256": "f5bbcb536719ed3c7a9f277d3b835d56b8550effe310998559432cfeee5aa73c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/centered-tail-data.json",
+    "bytes": 9227,
+    "sha256": "df1ac53d40e7c88ec917283866a74c29641d335441d6d70410e1aba2411a0190"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/centered-truncated-von-mangoldt.zh.md",
+    "bytes": 7733,
+    "sha256": "76f321dbe1e578c5be38cc8768cba20a41085cdfc3b34f052bc7472f98da777b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/centered_tail_experiment.py",
+    "bytes": 2922,
+    "sha256": "5191dbbf7074f5e1e527993a68b5118230d6ac5468fa48c1d42327083c8b5c10"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/crt-bilinear-theorem.zh.md",
+    "bytes": 6608,
+    "sha256": "67e88e029e07df248cb7d92bd91729b7552f1aa67dbe109c0e4ba20ae01d0c3a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/crt-block-data.json",
+    "bytes": 19716,
+    "sha256": "d3adf8b141eb4748c5d0a52e33f48e3014fe19ef643d08eeeed0c8d7874c42db"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/crt_block_experiment.py",
+    "bytes": 3946,
+    "sha256": "1b3d2c21de5f651ae7bc318ca3d7a0ffef1968e5b2710bd2e149e7571f8798d2"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/mobius-truncated-main.zh.md",
+    "bytes": 7127,
+    "sha256": "746ae9fa6f8355cf5fe38adc736d41c1b3bb0f9315259c56244409a996364efa"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/small-cofactor-data.json",
+    "bytes": 19759,
+    "sha256": "cb5cffc976dd9a1d4b90d44fda205544ff4552776be054c3d8a5375cd56f9329"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/small-cofactor-tail.zh.md",
+    "bytes": 5645,
+    "sha256": "540029a286031b33a91e10f7981143a5ffdb92dc2fb38a485ed0743e7e44cd1b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round3/small_cofactor_experiment.py",
+    "bytes": 1829,
+    "sha256": "488c85111cda0ab6dbd73cd0ed234baad3fee915c8b40d2e63a719bcbf9aab89"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/README.zh.md",
+    "bytes": 5155,
+    "sha256": "16e1bee1c38f17d1e5f387aa264d59fdd3090a1082de42441f3752e6eedf7021"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/local-spectrum-and-rough-projection.zh.md",
+    "bytes": 19226,
+    "sha256": "0cdd7d71eee9b20a1ed0d13b8f5285f91bec7e492ee3db377b05eb70af1661c9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/multiscale-data.json",
+    "bytes": 22252,
+    "sha256": "ef777998e6666fe6271d390b83094313014c20e5734b03068618c0014197a622"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/multiscale-rank-one-and-energy.zh.md",
+    "bytes": 13064,
+    "sha256": "caa78edc6d18df6738b30acfe0b67005b30e43a57ae1ec937c9e1a78cdd77e56"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/multiscale_experiment.py",
+    "bytes": 4825,
+    "sha256": "be9b00951705978194a2b619da7d2f76f730319d633f2815039e35ed7ce96c47"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/rough-spectrum-data.json",
+    "bytes": 10940,
+    "sha256": "3848cb046cdc17cb50bc29ebdd9f3c1b4ae70a5e501a5331bfbfbff3315af61e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/rough-spectrum-experiment.py",
+    "bytes": 4384,
+    "sha256": "46760c911f41a7d697595e7e217bfe3219d635d5e9412a4d7aa4a0de599cf715"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round4/slow-cutoff.zh.md",
+    "bytes": 11730,
+    "sha256": "15c1bbc90cc6ad628d65e9f1f818e6a7cd041f466f63b03ace9183079dea13b0"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round5/moving-reflection-literature-audit.zh.md",
+    "bytes": 19703,
+    "sha256": "bbfbfac42ee3eb3541ce0e77f78de2d003e0884c46ef6c04f16a8c4dd11eb885"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round6/finite-fresnel-certificate.py",
+    "bytes": 4493,
+    "sha256": "9bb4d933e1f313daa259bbc40a36786fab32185cb14657ccdede753b219acaa9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round6/finite-fresnel-certificate.txt",
+    "bytes": 558,
+    "sha256": "cc708975d2b6b4e0cd0df7f6b5dc3afdff4d022c964995797eb64a6fd937983e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round6/finite-fresnel-certificate.zh.md",
+    "bytes": 9876,
+    "sha256": "daba122d4c542ee589fd2ad1ecd96b68a880741eea70484ff437b0f591cc9ced"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round6/moderate-fresnel-certificate.py",
+    "bytes": 7050,
+    "sha256": "ba03c743ae777c08bf7dc6622e3d127c5fb9029e0db6a088a1433244f8889028"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round6/moderate-fresnel-certificate.txt",
+    "bytes": 833,
+    "sha256": "5426dcfca0de7d42febbdaa3302ab9c6f3b06a4994e2b0612d7ed6e2b0195dce"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_alt/round6/moderate-fresnel-certificate.zh.md",
+    "bytes": 11130,
+    "sha256": "8a6e52063f002b0780ab9b601c38ee1596b3214a34458988e582f9b498cbe000"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/01_formula_by_formula_cn.md",
+    "bytes": 8659,
+    "sha256": "257d0e43cfc84e75b06ac7c874c468aead52a120b115206fbec37512c69b7b53"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/02_window_transfer_and_3quarters.md",
+    "bytes": 10192,
+    "sha256": "659b5cea6fa2f6f2d754b85f9ace773d0e6e4e08f9b10a0348a5b00b190fb3bb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/03_window_checks.py",
+    "bytes": 3014,
+    "sha256": "ab314e2c4882fda845d76252d172311380acd2d0884f34ed746d958109a0c89d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/03_window_checks.txt",
+    "bytes": 703,
+    "sha256": "1a9bf6f3bc1ac1da7e3bcf5135531b440cce6c474cd1fcf34fd4d66b2c5bd7e6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/04_unconditional_allzero_control.md",
+    "bytes": 2997,
+    "sha256": "4ab226aaf75909b2a1b4b1dcbbf3b520e49d9dfa2058135130b27921818810ef"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/05_peer_review_unconditional.md",
+    "bytes": 11328,
+    "sha256": "514e26d7a408d594e8ed6f6a9df1e254bffcbacec5215ec737a9838ca7e8358e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/06_endpoint_peer_review.md",
+    "bytes": 13418,
+    "sha256": "e0def74f5ae412f6e745362a983b31b500eed32eb55d2cea568bd25b5e1899bb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/07_radial_grid_independent.py",
+    "bytes": 788,
+    "sha256": "2be8d188639194443b6f1b6ea6c71a0a7c14a08f8f8e1eef53dd755fe8f8acea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/07_radial_grid_independent.txt",
+    "bytes": 171,
+    "sha256": "94f4c57aef4253b9a96670fbda75b398b0a3fc6822b69f9a7452400e7f51c544"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/07_radial_soft_sieve_peer_review.md",
+    "bytes": 8810,
+    "sha256": "982127b43f1f52ff6ceb475c44aad2a2d9a696bb46665f4d99fa9606e97ec03c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/08_complex_soft_sieve_peer_review.md",
+    "bytes": 9333,
+    "sha256": "6b0db8cadadfeaf136be2d2e00a5e61315598fe6507c454cc2bb363d7e590d78"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/09_crt_hahn_euler_peer_review.md",
+    "bytes": 22889,
+    "sha256": "5d3327a80b1cd72ac173da52adedd53a997d3747acfd47fa3db1368d2c0936f5"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/10_cutoff_energy_boundary_peer_review.md",
+    "bytes": 22185,
+    "sha256": "810ed41b38e3e5bc43b73128cc386fd9fbbd26d4ec088e106236d0cab3f06895"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/11_mixed_core_class_peer_review.md",
+    "bytes": 9689,
+    "sha256": "67be35b8b57c077500081680e2d520ab9093752d2c125ddc436724a3da9eb5d8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/12_rough_projection_spectrum_peer_review.md",
+    "bytes": 13534,
+    "sha256": "e80082c5055671ebd52cf982a0e8be8d962cbc17c0460ee0c3bbf7e004c73c00"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/13_full_farey_projection_peer_review.md",
+    "bytes": 8687,
+    "sha256": "60fe96fdf159b46fe19ce099d52e464676bb9ae642ccc2d41f746238b67961cc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/14_odd_power_cone_RR_peer_review.md",
+    "bytes": 14538,
+    "sha256": "6815b7cdfabc473c65aef97eda89a4d8dece01f2a9a95298baf08cbdf09483ca"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/15_publication_value_and_prior_art.zh.md",
+    "bytes": 20512,
+    "sha256": "a7a9a741555338381b24296c071a3095ab7b1729f619d6f42689e3fc999cccd0"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/16_critical_endpoint_leakage_peer_review.md",
+    "bytes": 12454,
+    "sha256": "be5a09634b9a4b18af490e39b4e40f24ac800cace9114b2a0d00a2f52ad0a2f6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/17_li_liu_hardy_peer_review.md",
+    "bytes": 17448,
+    "sha256": "a23631433e32d774d858d212122a920a63d0e49d9e452891bf115faa5d821ebd"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/18_logarithmic_gevrey_endpoint_peer_review.md",
+    "bytes": 11549,
+    "sha256": "96cfeb0b9206704e28545b1706b7ab1cd76555668d57e394ed49e948849a8745"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/19_full_critical_negative_leakage_peer_review.md",
+    "bytes": 14337,
+    "sha256": "642a0ae7d64ca6ade61501316a2369458714a1f60f5d7e62e96b771fd7496b5b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/20A_grh_power_modulus_peer_review.md",
+    "bytes": 5553,
+    "sha256": "87201945a8aec96b69d4b5c1d754e89ef7bbd829e7751386092910d0041b5e03"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/20B_all_b_negative_coefficient_peer_review.md",
+    "bytes": 2114,
+    "sha256": "439fa0372dd093133d4239160a83c2a47834f4c60ed9310eab2b71a417ec5936"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/20C_exact_inverse_warp_peer_review.md",
+    "bytes": 13646,
+    "sha256": "852f3be6494943d7d18d36fbb60d1d86185778ff5cae4f1ccd853ce6f03e9107"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/21_critical_leakage_law_peer_review.md",
+    "bytes": 15136,
+    "sha256": "ae1b80695b94ec9a997bae05ea3884a72d916986b1177999ed38319ce9798ba4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/22A_raw_debias_zero_free_converse_peer_review.md",
+    "bytes": 12477,
+    "sha256": "3e5c2be4c9d3550b793af5485ed1ae98b1fc48d08dd10166196055e1d3e5248c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_audit/22B_moderate_fresnel_certificate_peer_review.md",
+    "bytes": 1988,
+    "sha256": "ea378e8ceae999f4c218c7ea150f0c6e6a38df14b069cf643661c52410d79936"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/BetaQuadrupole.lean",
+    "bytes": 1289,
+    "sha256": "18071f8528c72ef7ef3ef54298f4762377c442c32ec13462f691404b996953db"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/CHECKED.txt",
+    "bytes": 2493,
+    "sha256": "b62d9559a948f6d63a021c8473356f410ac523be4d4443ded9daa533bff248e1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/Hahn-nodes.md",
+    "bytes": 4410,
+    "sha256": "69f3ecb97c8e5e8008edbfd81f44bfb7a094b2697abb0b59e25ebd9c1e5f60cb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/ModeRecurrence.lean",
+    "bytes": 2614,
+    "sha256": "5e330ccafaa187aa1d0268a770533e2f1c46e27f73fad1cffb011e2fbbeafef8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/PhaseObstruction.lean",
+    "bytes": 6629,
+    "sha256": "82d963d1a05528922baba7034be956bfc9155e88fc82c15674cc71105793ebc4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/README.md",
+    "bytes": 3728,
+    "sha256": "88bd55809e1368614446d0992c22ad6fc3698799f37fda7ada257bdb9860ccb9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/ScaleMargin.lean",
+    "bytes": 1836,
+    "sha256": "6153abd37bddc6d5219d8f9f3d9e54b1e4104ea9e66f6dd41e27ea40cf413f3b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/Unsmoothing.lean",
+    "bytes": 3365,
+    "sha256": "8b264a15c043ccedd1c3556764ab83db5838a07b037b095f59a021ffcf1c51aa"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/lakefile.toml",
+    "bytes": 195,
+    "sha256": "9a073cf75b67fb40a1c21e1039b3fcbdff1bf86c368cad54d995a7267f073bd0"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/mode_checks.csv",
+    "bytes": 1359,
+    "sha256": "ed1f52b598b7c93460d256bd96f22b37d37b1cae3e47dbe808f6563b6b1e56aa"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/mode_checks.py",
+    "bytes": 1740,
+    "sha256": "b62026951ebac277867313f78b3ae64e18ca000284471b2bd764f127fecb21e6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round2/CHECKED.txt",
+    "bytes": 1561,
+    "sha256": "da3bc298a42159785ffbc15b9265a1976db050b482aebcccefcf86a31f24d34b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round2/DensityArithmetic.lean",
+    "bytes": 1102,
+    "sha256": "12e3abb6788189fe343ff9c4d4d8e62b13cb814f8071d7329c482710aee6c124"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round2/Noncollinearity.lean",
+    "bytes": 7088,
+    "sha256": "6486382c1d0fbd042a516a3e52e13e273cbe2c86a84609529446e5abb4e274be"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round2/README.md",
+    "bytes": 1662,
+    "sha256": "f77c723926d233d50cb022efbab65a58f3629411dff792255c1d8f9eb5ed5e49"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round3/CHECKED.txt",
+    "bytes": 1451,
+    "sha256": "b8e10580689229d0270442ef95dbea577242eac2f33e3e13dbe520dfd261939c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round3/ExponentialWeights.lean",
+    "bytes": 6939,
+    "sha256": "82b02348c3fc5af30b627e3be76f9fa9e24de38a312cda68874f1909c297ce7f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round3/README.md",
+    "bytes": 1811,
+    "sha256": "ee3bdcfcff0dc8660b6ce63c0e43534646e537fce87b1a1cedc05b6253f06404"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round3/Selector.lean",
+    "bytes": 3620,
+    "sha256": "658912b9f6e803943bb3195009d2b1c45cc303f6ef00c9c8e61f3d832038f9c5"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round4/CHECKED.txt",
+    "bytes": 1662,
+    "sha256": "bb7f8f93514c27efcca9af3c205bd45f9f89ad9dd5c407d4f7daac44432285cc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round4/Motif.lean",
+    "bytes": 4778,
+    "sha256": "6efb9bd84c6549487c381216338f5ae1abb3615b1424c6baa95a34a8655406d9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round4/README.md",
+    "bytes": 2572,
+    "sha256": "6e7ae0b25fcda701b6679cfc675284ca567d69451aefe7a031b166e27a44ad20"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round4/Reflection.lean",
+    "bytes": 3126,
+    "sha256": "9c48b4acf3c4e3e5522e92db24f47357695966cc4a9dcc7624edcea083ea7e71"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round4/lakefile.toml",
+    "bytes": 194,
+    "sha256": "8f787685d679e967f61261963873abc2a39e58f5313bdf26a7a18a8e4ec851d4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round4/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round5/CHECKED.txt",
+    "bytes": 1731,
+    "sha256": "ed18157d6476a9b7378371c5ab0b31204ac929b4a9283b7359159528d80323d9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round5/MidpointExample.lean",
+    "bytes": 3495,
+    "sha256": "5eb507528b0e93f078e925acc12dc5ffe996352a5e5b83d14bf7b47d241dde13"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round5/PhaseRecoveryAlgebra.lean",
+    "bytes": 5095,
+    "sha256": "5e0b82a997ae09c792454f1382ece142f19377e950d8aa0ddc83ac56c4573d0e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round5/README.md",
+    "bytes": 2731,
+    "sha256": "74eacfef53f57bad84dad581d425106920cbf9a5cc0e66deec431f83fc2670d4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round5/lakefile.toml",
+    "bytes": 196,
+    "sha256": "b638972f7fbb62b4f603dc022c8d748d946d1ce0484f442675ae941ec37d8310"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round5/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/CHECKED.txt",
+    "bytes": 1690,
+    "sha256": "b4ba01202329f3cae6dd1e99588e24d7611a5ad9f6cdead2e35bbbc1685d8cc6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/ConvolutionDecomposition.lean",
+    "bytes": 1848,
+    "sha256": "1da7b24a03e393d78c6ae67ba65b726f7ac9372b9f4a9e01f944897155f53af7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/EulerReferences.lean",
+    "bytes": 2643,
+    "sha256": "12587e3e14c7dbdba4845fbe8d11f65a12445061f98b852cfd2043e092706d65"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/OddLags.lean",
+    "bytes": 3554,
+    "sha256": "1b54592b6363cf659d5737dd97e0dcd801d968bb7b20892abbe7378a293454bc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/README.md",
+    "bytes": 2590,
+    "sha256": "fafab19e734b8f62e315cd1473eafdd8f53e574ed8f8ed5b5f739fefab6f8112"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/lakefile.toml",
+    "bytes": 200,
+    "sha256": "cbbaf3b074f129c3b3d1dc6f61b9fa7dbc9ae95d1d6577ba48fca74c9c687113"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round6/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round7/CutoffSigns.lean",
+    "bytes": 4247,
+    "sha256": "0576c23927534b173e96a6f2c214a27507087e0a0ec943722fcde4b277cba6d4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round7/README.md",
+    "bytes": 2041,
+    "sha256": "31b0493a00cbc6fbf680b5f5e82609a86bca8d17a28f490e68744422377ab20a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round7/RECOVERED-CHECK.txt",
+    "bytes": 1146,
+    "sha256": "7186156f9774fb44392099560d794737d411e5e3e1e11e528866dec941fa75ad"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round7/SHA256.txt",
+    "bytes": 83,
+    "sha256": "2d91d821a0c7dab870d0b87b70b3f06a741fa5365f9d0528f5dc628d8f2d9a51"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round7/lakefile.toml",
+    "bytes": 198,
+    "sha256": "a5cd317b4434099afa69eec3e37b05e978105c10cb734456d204383034cc9c3d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round7/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/ConeDistance.lean",
+    "bytes": 7569,
+    "sha256": "e6c92a7791e16c5d97615c6d4fcd754e2f6f692676add0a6a1e8ff065cc8c7f4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/README.md",
+    "bytes": 2845,
+    "sha256": "7c67836dc97e792d8c97fddc374ebcb4bd66b510dc54a805627fd45e51e91b43"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/RECOVERED-CHECK.txt",
+    "bytes": 3057,
+    "sha256": "4d965639eaf30655a65c7bfd3b3cf332de264e5b9b0b8229f3e6ca6b0a6390b5"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/RRNormalization.lean",
+    "bytes": 4649,
+    "sha256": "54854ef2fd69103b953c38ec4d34c6478e520d13c672e7761cb6086efa932708"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/Round7-Recheck-Receipt.txt",
+    "bytes": 1509,
+    "sha256": "648d3526cae5a9b2963b2101c54bebb6b25953a5e2b0068052345eaaa4d281f1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/SHA256.txt",
+    "bytes": 171,
+    "sha256": "60556bdd66d85c8964091648cf8365bd0f433d8f5cf709a82a0cfc5e0b3557a7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/lakefile.toml",
+    "bytes": 188,
+    "sha256": "23452ca3f7ed2025236a18a5d1706a75cee1c68b7472cc6fe4e4d07074663873"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round8/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round9-critical-tail/CHECKED.txt",
+    "bytes": 1016,
+    "sha256": "f72668056c80cd1b5fd942f0431735ad2a1be4213e70be46f62299554425e680"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round9-critical-tail/CriticalTailAlgebra.lean",
+    "bytes": 6099,
+    "sha256": "d98e1d8cd8c10d81e386d97f2e7a38fbb478d9040da8090dca02c46a4a08d043"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round9-critical-tail/README.md",
+    "bytes": 2268,
+    "sha256": "f6e12071c120e4196f114b12e5f97e0c8b7a3f15d027476b0908895438fc8294"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round9-critical-tail/SHA256.txt",
+    "bytes": 91,
+    "sha256": "5acb6dbefa15e9dcc7711aabba74b3f1a575fd993d31fbdb98fb4ff757ce7d1f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round9-critical-tail/lakefile.toml",
+    "bytes": 203,
+    "sha256": "0a2ec7801247a75116d04b88925427ec400d86767cce26d3809e1750e2092890"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_lean/round9-critical-tail/lean-toolchain",
+    "bytes": 25,
+    "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/FINITE_RESULTS.md",
+    "bytes": 5553,
+    "sha256": "9c7b09270351431eedfeb63cb750e628bfb26e59e88840efafcab3966f3af217"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/PLAN.md",
+    "bytes": 2171,
+    "sha256": "8060788cd18bb875efd1ee8c34860c44ac4bdf66a5b5e0c8084205a60d7a4fc9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/README.md",
+    "bytes": 6489,
+    "sha256": "a4335b81223f18879880f0ff7476a5684a70d10ec457f57389ae696228f9e232"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/SHA256SUMS",
+    "bytes": 1501,
+    "sha256": "9fda48216813134f6213b7fe9064919cf564b8ef54511293124091aa797e17e9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/arithmetic_q3.py",
+    "bytes": 2596,
+    "sha256": "d7eb856b0f1e4928f991795ab5e2b725f51b373712bf45e2880cbd6c4dcfedc7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/ball_certificates.py",
+    "bytes": 5141,
+    "sha256": "fddfb196fd22e1b76cd3baf235fda2218b0aa510247530aa62f86f2ce0d6400f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/certified.json",
+    "bytes": 1016,
+    "sha256": "bcf9be1aaf4fd288003583ce96d1197d704797b50a4d0e41ea60f631db57d802"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/certified.log",
+    "bytes": 1016,
+    "sha256": "bcf9be1aaf4fd288003583ce96d1197d704797b50a4d0e41ea60f631db57d802"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/PLAN.md",
+    "bytes": 1247,
+    "sha256": "744ec9ff963bd91ef9a4e99e1987acb149b2e59bd45c6f969898585cd47ded2b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/README.md",
+    "bytes": 5758,
+    "sha256": "9c07389aa75d1f335a02f7ddb2565df36d29a5d9976e66619c09daca81dc9b7d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/SHA256SUMS",
+    "bytes": 456,
+    "sha256": "e1e9c7327ccfb1cd14af5c04171f7160dd45b42e343e4bf00794318ec78cc530"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/cases.csv",
+    "bytes": 17880,
+    "sha256": "274fd3fb0ea3b1861b2a0ba0f0f54b82a214abb5675ac110f3bdc39fbb02e5ec"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/results.json",
+    "bytes": 26681,
+    "sha256": "462b9908ba5deb6e306d2ce328ae9a2dba37f6385c5403b832b980d13e579fb4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/run.log",
+    "bytes": 594,
+    "sha256": "3bdb6e4a4c609a2e64b126ec7fc8dd0bdc4d057718c731033dcfd695c600dd3a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/run.py",
+    "bytes": 10141,
+    "sha256": "a00d628128986d03e33fe296fe41cab2cb367b340f32364ee199926e3838aec9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/cone/summary.csv",
+    "bytes": 4830,
+    "sha256": "bb88f9c8ef2116780909154733e39cec14404f5a04667a7a4ddd0ddd0fb1f26c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/PLAN.md",
+    "bytes": 1256,
+    "sha256": "a91c3ab34106aa057340f3c13c1834f96548ec23fe227fe911d6d4f89ef82daf"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/README.md",
+    "bytes": 7760,
+    "sha256": "9537474831f1a05139b75b02c9bb5fe36eb7c6ed8d3e1c5b34f3a441b7bda921"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/SHA256SUMS",
+    "bytes": 891,
+    "sha256": "fd1bc2cb587009c0f39d71677362e7fcf05dfa0ee21f5de5af2891b032d1b455"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/SMOOTH_TRIPLES.md",
+    "bytes": 4426,
+    "sha256": "a40a39dfa770f47bbcb162fe186543f4da142c8fe6199abf1700eb2bc106db73"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/negative_class_matrix.csv",
+    "bytes": 253336,
+    "sha256": "efd0a3b6e2f9762c38cd020b5bfbc3edbfdd170abd0467f4316f61ec4b0a2f8b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/negative_side_shares.csv",
+    "bytes": 12846,
+    "sha256": "23a457806fca1829022b183693cfcbac51869964e8c983c97d5147628017d441"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/run.log",
+    "bytes": 884,
+    "sha256": "d1f270d0d21664aa16113405445d539158f84300ecc3e8865fe10a15580f45a4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/run.py",
+    "bytes": 11397,
+    "sha256": "cdccb7bd8f00bbe41f5db82b1953fcd074b5d47e579251c8ae1cf04378b8adb0"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/samples.csv",
+    "bytes": 39260,
+    "sha256": "f032aeb2e45411a661ea800e6fc6f0d683a17cb6ec1a25f12b0a3b40cb09a65c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/smooth_structure.csv",
+    "bytes": 11647,
+    "sha256": "71ee4b7941cc00a994426260380c79451a7139ad3b63cb467c6fd58282bc6c65"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/structure.log",
+    "bytes": 238,
+    "sha256": "ac741808cfcd2ce51b8da1e457fe43d1b0c391a04edce2b30ca3bbc86c9fddbd"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/structure.py",
+    "bytes": 2698,
+    "sha256": "bef3dd23e9a784debae88d28bc05de037b3588a9ad30819cefdc95d867e2944c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/summary.csv",
+    "bytes": 3751,
+    "sha256": "c94cb27fcb8d8dc838a8b30297e701f2f65334ab6bd656f19b7c28ddda18b8e1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/doubletail/summary.json",
+    "bytes": 82894,
+    "sha256": "f489daa4b5a401f28172379456c8c47a0661e6e48b4c7c86fe05e9d75b7181a6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/fresnel_box.json",
+    "bytes": 602,
+    "sha256": "b2461cde7dec46798015c6a3555bb62fda9a7541ccbc2f9dbc19e546b17d2f35"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/fresnel_box.py",
+    "bytes": 957,
+    "sha256": "8712d6b3ed1b5c05073bc21d5ddea284c48782a76bb450ecd63bd02f53ac59c3"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/indexed_zeros.csv",
+    "bytes": 117823,
+    "sha256": "447994d26f6d7637e586777d3228bdbfef5ab9844a617a1bb75c9e37ee227163"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/interval_witness.json",
+    "bytes": 415,
+    "sha256": "f008c93f8419fe7fcfcd96931c4eac4b726fd3d51aebc4eedde3dd35f1168395"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/interval_witness.py",
+    "bytes": 2196,
+    "sha256": "2e056d2aa8c2e51dced1168a78caae7d4f1e6a455ccc7f9fe599da7ef4ea16fd"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/local_q3.csv",
+    "bytes": 38693,
+    "sha256": "6182311bfcf7e3de7f6cb06dc5de339ce6ca3a55222c7ee8e95c5380f2d5ed63"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/main.csv",
+    "bytes": 96651,
+    "sha256": "644bc87a41b1f6b4171c8f1b40db54a255fe6375e63dba81a276f78d3d596b37"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/PLAN.md",
+    "bytes": 2008,
+    "sha256": "e81a26b6d207b7053f24e17946ce8bdeaf6b07e53ad67bcb4702b6483ec5c389"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/README.md",
+    "bytes": 7275,
+    "sha256": "aa883f6c2e44b33acfb68a5763a4d882ec038e2044c9ba6ba0e6643f2567f542"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/SHA256SUMS",
+    "bytes": 717,
+    "sha256": "a72bd7853e03511c7ccb7afe21b7ac0d067083a7b44266ed2baba7d5ea13bcf9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/checks.json",
+    "bytes": 443,
+    "sha256": "1be18f777e03ccddee09f68b70c038f24c1558c705fa3df4c53e1e0afc41985c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/compare.py",
+    "bytes": 2235,
+    "sha256": "084608f306103cb4c19491837a4f5380091680960439ea86c489d3488b804c84"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/prime_power_pairs.csv",
+    "bytes": 293689,
+    "sha256": "4b50fa5fd33f1a5fb5334b0cf299e9084ce013579f8c3e6756c70a312424bf09"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/run.log",
+    "bytes": 35867,
+    "sha256": "1b2ab07445f69ca2caa290dd425a9f66c31b76fe95f742d70667ec57abfc2dec"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/run.py",
+    "bytes": 10910,
+    "sha256": "64a78d76a6fc06a1681dd8f7c63b29cad6b81b23abbe38b58e46548afb731716"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/selected_exact_weights.csv",
+    "bytes": 3558,
+    "sha256": "160888e99e70b8096b00f7e91be0b7bfa1650e7c9288af777c375ec9a299a376"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/spectrum.csv",
+    "bytes": 784390,
+    "sha256": "8cb9d0c97c01a0d2683d53b682878bdec59aafa8db3539f3e007c9719a2f65c9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/multimode/summary.json",
+    "bytes": 35866,
+    "sha256": "0fe8723edf8acb69affdb5d5a9c44e258b0278e8499844367662273a9e981583"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/q3_arithmetic.csv",
+    "bytes": 8234,
+    "sha256": "4b854550cac1f1175a661c72300bc86cdf54ed137f12641d0245b83f51272212"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/q3_arithmetic.json",
+    "bytes": 1212,
+    "sha256": "97b0854ab4cb37450f721d5ee97a6782b1ead3fe296700bf38222e8f1d424671"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/q3_certified.csv",
+    "bytes": 3412,
+    "sha256": "334f1f075929ec946b334918164162a77e7a5ab056e3050d62504729ed006f07"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/results.json",
+    "bytes": 6213,
+    "sha256": "d003a649129adfde30e3c832945051e3e8af477b12dd593a117258043cdcccca"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/run.log",
+    "bytes": 6213,
+    "sha256": "d003a649129adfde30e3c832945051e3e8af477b12dd593a117258043cdcccca"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_numeric/run.py",
+    "bytes": 8190,
+    "sha256": "f5fa4cc4780fc91727d3fa04a6657c512975470b0f31485dba0b667411b467ee"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/check-local-spectrum.py",
+    "bytes": 2196,
+    "sha256": "b16d95f3d8b1a8944142baebeef32ff9f368a8b24b188a9bef9886dbadfa836d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/check-mixed-classes.py",
+    "bytes": 3505,
+    "sha256": "c81201a5a97d3ddd0b048b303a67fe0aa53c0bd932ed04165e031e551b7e02b1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/continuous-hahn-orthogonality.md",
+    "bytes": 3030,
+    "sha256": "be45f07197d68899bd8b11a7030e50cb8a895e2c8298f2f9c7186963c6462888"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/cutoff-sign-obstruction.md",
+    "bytes": 1871,
+    "sha256": "6444a91d3ef03791a76b4c07197733913d4d421bccdc177acf0d6eec2ebc5a8d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/full-critical-negative-leakage.md",
+    "bytes": 15054,
+    "sha256": "8f02d875aec3c12a3fff2a43a4fa3c791e4019af0d965cee5c79e7e2d9bfeba7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/gevrey-logarithmic-near-endpoint.md",
+    "bytes": 12279,
+    "sha256": "79b047eac112318d95853be2f6ada56f5af546a642d7864de60002134f7273ca"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/local-spectrum-certificate.json",
+    "bytes": 84,
+    "sha256": "c89b7c7b151d8128d26db27275695b424133979799644d4ef9deee7efbc35362"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/local-valuation-spectrum.md",
+    "bytes": 4386,
+    "sha256": "dd430d751b9eecb7ca44d7ee956b095cb7d4ab70a3b21828690b86065f494cf8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/mixed-class-certificate.json",
+    "bytes": 145,
+    "sha256": "286ea1b674d78d5b2fee5f58bdf96eefa3b796fa34f26bc9a37b2102d1bdb079"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/mixed-core-class-sieve.md",
+    "bytes": 8226,
+    "sha256": "08ed1767f0a2bc82ce1224feb478f82911dff4da75c6d925cd27db6858693dc9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/multimode-noncollinearity.md",
+    "bytes": 2883,
+    "sha256": "460edb7baf5ef23d21e79c68d2dbeb218354a8c6646e2a4e2a4b1c6bd2d8d994"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/rough-predictor-optimality.md",
+    "bytes": 2545,
+    "sha256": "2fa5758c2a788614cd94d2a8d517b0e9e85f9afd63b4dddbe5b6281b17f8c1d5"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/smooth-triple-tail.md",
+    "bytes": 3165,
+    "sha256": "ba475803c67372335b60a0bdc8c61e99e389baba43f7dc8ed355d5b943ce4043"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_overnight/subpower-smooth-elimination.md",
+    "bytes": 4246,
+    "sha256": "551776e4fa0493450a23c4d576abe7ede0d43d60bc73368cc09db0392c3fbf7f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/angular-moment-theorem.md",
+    "bytes": 12381,
+    "sha256": "e7bcd1100628d048cacb7f549037eafc7f8b6e6b6157ac62f769e3859a10b8cc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/angular_cardinal_check.csv",
+    "bytes": 872,
+    "sha256": "d2bd50914b8a6da86981a253428e8c7794d28dc72d05c744c864c2cf0021488a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/angular_cardinal_check.py",
+    "bytes": 3796,
+    "sha256": "6c542452696f8dd81396ea18bf4a6f120eb1ecd0c25d86ab13e6c8d7ff11e1c7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/angular_cardinal_wide.csv",
+    "bytes": 884,
+    "sha256": "62c81367b9c2e232cdd262bcff568b85769ac33b869f46c7625020a99bde7111"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/exact_endpoint_check.csv",
+    "bytes": 1203,
+    "sha256": "76fe1cd78942fbcef9e17a03942fb698c4919f6de9786d9a4ce5bc5aa33b9e6a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/exact_endpoint_check.py",
+    "bytes": 2478,
+    "sha256": "c8176937529e8713d7a39533f7607e779d6fcb47ddd9b62edd13be0622d751c8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/exact_endpoint_finemesh.csv",
+    "bytes": 1214,
+    "sha256": "c83c1b0ccc6b9cf0e60325a947e2823dc2a2912b9c7dfde629636c22fafa430f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/peer-review-3quarters.md",
+    "bytes": 12969,
+    "sha256": "4b3dc03f6ffe115831765997cbe0a9c0ba28360dedccb78e4ef05cc91b97367b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/peer-review-unconditional-transfer.md",
+    "bytes": 4005,
+    "sha256": "b8e2c5a0b1d3dbd095f649b0aa125a6dfc379a38fb39aa5e17ad4a09e58769e8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/actual_hahn_gram.csv",
+    "bytes": 2210,
+    "sha256": "c50903a2303ebec1f55609e2b9135cb1a14cb3544dcfc177711ae698ec0b00fc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/check_discrete_hahn.py",
+    "bytes": 3441,
+    "sha256": "316d18cb00b87748ca8ed676da3acb68f849d374de9e3c323fe927932e703455"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/coherent-negative-ap-obstruction.md",
+    "bytes": 11042,
+    "sha256": "ca0bbfe380db26b950b699bf32e5b037c38e69fd3942bf7b2a1aeb4b37f4bab9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/discrete-hahn-and-phase-counterexample.md",
+    "bytes": 12001,
+    "sha256": "48857c243d43a1861afd81fa5875717a9bbdf576a39034cdc888d7a8d9acd663"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/hahn_negative_quantile.csv",
+    "bytes": 944,
+    "sha256": "315f5ec38f7f21255c52074a8011667e43b0111503a78fab4f96efe8af4b0aed"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/high-radial-minor-mean-square.md",
+    "bytes": 16860,
+    "sha256": "3e7c1ea88ac276a765b2414602ba1269cea1d75053bce7e240d74ac7400e943b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round4/synthetic-ordinate-sequence.md",
+    "bytes": 5940,
+    "sha256": "db2602688c4f1184bb4854b9de2e828727beaf999328deb24d91a07e3885d757"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round5/check_odd_cone_rr.py",
+    "bytes": 4056,
+    "sha256": "79f11a5604d331589fccbf51bacaa6a62567e6c4db087ef4b0f0306c59d8503f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round5/odd-cone-rr-finite-checks.csv",
+    "bytes": 1345,
+    "sha256": "5be8d715f68e24dc3c7cf7c17729b8d36075f6b4555b47d8a91f6a2df3653258"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round5/odd-power-cone-and-rough-rr.md",
+    "bytes": 18847,
+    "sha256": "731074fa925a7c25f47cb368559cc299743ead028c805562aaa7c73e711bd60e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round6/center-compression-checks.csv",
+    "bytes": 1685,
+    "sha256": "f778bf6e317ec11f50d5a6d7afead34ab391b8480456536b0baa2c4b19ecd592"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round6/certify-one-local-norm.json",
+    "bytes": 427,
+    "sha256": "9fe247c0476641d32601dded770788f3d39d79b390290ad25900f7bfdf21828c"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round6/certify_one_local_norm.py",
+    "bytes": 5380,
+    "sha256": "872f45bba293c5f77b1eb0be80c83340783a704a0cfeb8e0ace843df80f90cce"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round6/check_center_compression.py",
+    "bytes": 3972,
+    "sha256": "16f43ca2210a751f22b42f4745f1dd71f106238e76aea16601a5ebe7f20c9e5b"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round6/li-liu-hardy-compression.md",
+    "bytes": 22726,
+    "sha256": "1cfc41231bbf97584d5611a7de39b1757e5eca6b518425e5df32818cc64ac8d1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round6/signed-density-sharpness.csv",
+    "bytes": 513,
+    "sha256": "2629291bffdd235b28790b5328f282dc504e6531035c01a14234df1ef0588188"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round7/check_inverse_chirp.py",
+    "bytes": 2839,
+    "sha256": "7e06d1ad832852ccf18b5ebfeb791942678d5a5cb092fabaae7b2da5638f10a3"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round7/exact-warped-critical-mask.md",
+    "bytes": 32846,
+    "sha256": "b1b048b03cf72fe9e7ac0a69b5c5444dafb1b65c66460b7e7ed1d2e99b2e4479"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round7/inverse-chirp-check.csv",
+    "bytes": 1143,
+    "sha256": "ba317c03dc4da6efe73b872723472b194aa33aa26a0711bdd89ae7cfe451defa"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_phase/round8/raw-critical-debias.md",
+    "bytes": 26288,
+    "sha256": "04d59a05d968c81ba244b731789d31f5e11e099c8032014ce339d9028ad19229"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/DensityExponent.lean",
+    "bytes": 1069,
+    "sha256": "4ce413097b7aeb2f97014594b343393dc44b7d2f5d42856e7d5b808eabc478ec"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/FirstMoment.lean",
+    "bytes": 770,
+    "sha256": "24c0c7ddc785e4d2b40bdf2a6272419e2a142b096a969edd7efcf44e6b76b9a1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/RadialEnvelope.lean",
+    "bytes": 766,
+    "sha256": "f5109f5fc8271ddf7ae64ab442f687d7f90304bbbc00c0c00473dcbead4d7bed"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-complex-stirling.py",
+    "bytes": 1843,
+    "sha256": "df0a3c3127fa50bc6ba3017f9b393a5fcf1d3e0ab58f6b6d2569bb86e25dff23"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-critical-constants.py",
+    "bytes": 2035,
+    "sha256": "c672ee227a1e705824ac4489c7c7e56ac361def680e327dd1a0d8295347ae9e1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-critical-leakage-law.py",
+    "bytes": 3463,
+    "sha256": "0840b11f4e3adf36d79fb174801fb8f9e38f9110e324eaa199858ae34e96ee64"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-endpoint-leakage.py",
+    "bytes": 5303,
+    "sha256": "22b17bebd5dfcc5fa890f55fba7a20840bf7c965f401791e36265ec189efaf8f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-full-critical-tail.py",
+    "bytes": 3848,
+    "sha256": "0e6f82b0347718618c0fc94c145f5991f5abb025c944052daf4c5781c4c5dcb1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-full-farey-projection.py",
+    "bytes": 4054,
+    "sha256": "9d66e6d3a13db04b9f7f87f98f9e00dde631e70064d65f592610cc6c57704166"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-homometric-minor.py",
+    "bytes": 1649,
+    "sha256": "56f54b58cdc6e6a819a74fe713c5d1ae91965cfd3d9c75e55406704e38350250"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-moments-midpoints.py",
+    "bytes": 3271,
+    "sha256": "3ce518e33d030a530dd585a645385826ba85ea2e98a7c417980414473fb3ead4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-probes.py",
+    "bytes": 4774,
+    "sha256": "be43fa8d6c038907e7ee633139d3aacdc21624094f761ed7ea7f4c4a975115f6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-radial-envelope.py",
+    "bytes": 1142,
+    "sha256": "59a97ded0dba34971a33491d7a7dbeaa1d2d0b7952178ecf5a8be05fb392d5fc"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/check-ramanujan-projection.py",
+    "bytes": 2906,
+    "sha256": "ae7bf57d37203f48b1cfcfac9cb577c88be3aa7fc5b67e0abf10c28b626bb39a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/complex-stirling.csv",
+    "bytes": 356,
+    "sha256": "d663143dba5cbc0585e999cc670b49fcd8e83c83d3072c29c153f2097b30e0c8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/critical-constants-check.txt",
+    "bytes": 1179,
+    "sha256": "3b2dd665870ac74f42453f6fcbc08b8a6f2eaa5625b0c350e264e1214d4206d7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/critical-constants-sign-classification.md",
+    "bytes": 14207,
+    "sha256": "13be335dc195f3c1b0b2ba523f25d57d3b2beed5784ec2f716055a966998ef25"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/critical-leakage-law-and-correction.md",
+    "bytes": 22986,
+    "sha256": "0b630e7a485d71d2696661c1e7d9e2ebed70dc5b9cc9504615463ef93795eb59"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/critical-leakage-law-check.txt",
+    "bytes": 1203,
+    "sha256": "31a6fb02facd215c96d5315d1f758bb2fab6b5aeb331a782350dc4b440e41fd8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/curved-farey-mask.md",
+    "bytes": 2635,
+    "sha256": "371012af0bce52b350132e7bd4dc32fe5dfcf5a91910b591d2a8d91ae4669ef1"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/density-lean.log",
+    "bytes": 311,
+    "sha256": "5e34fb0e58eff7c3d9caa018890efcb2142ced44ecb3bba78b42406045c869d7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/endpoint-all-radial.md",
+    "bytes": 6499,
+    "sha256": "fd8d7a76e92fea98f82746bff3736bf689bcac6e0257eedb049294fb47e7ee2f"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/endpoint-leakage-certificate.txt",
+    "bytes": 3167,
+    "sha256": "1458d7849e39ebd9875f7d4fe0e3422fb1a8c2b9adcd234c26953e16a2461c44"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/endpoint-major-arc-leakage.md",
+    "bytes": 19521,
+    "sha256": "24aaa08fa5d8ae4b3095a5013474dd752377efa742cf2bc7b85547512e01bd93"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/endpoint-natural-sectors.md",
+    "bytes": 7925,
+    "sha256": "9fcbee9ed26d57cfea153974b8d9aa13e0a3a2b09726509132786818a6f73c70"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/euler-phase-probes.md",
+    "bytes": 12919,
+    "sha256": "b5c3e5c627d7f878cc5d51e1207ebd70e258ad28f58ad91528521bf46bb53cfb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/first-moment-lean.log",
+    "bytes": 207,
+    "sha256": "65963770468e16d7f3c24d103aaa9c82d66831c9b66e765bb1925def0bfd0148"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/full-angle-low-radial.md",
+    "bytes": 8315,
+    "sha256": "c4cd2ebbfd5d8d5396e802e1e2b1dc9db3da072424a736044e627a7e3c4b5316"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/full-critical-tail-check.txt",
+    "bytes": 2958,
+    "sha256": "59e4e53eda164c50df9c83f6abcc91713392ef90c5df2075e1d3f06271973e62"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/full-farey-projection-certificate.txt",
+    "bytes": 1439,
+    "sha256": "0bd4c9d9a8ce8e0234079dc0fadf6243bce6ac61ec408b76d9b99cb426f233d7"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/full-farey-projection.md",
+    "bytes": 8862,
+    "sha256": "df7a2f825a330f3259f0ce9fa6d1f59f3694dc6dee1fe122d5311f1404db60a4"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/full-window-critical-negative-tail.md",
+    "bytes": 18508,
+    "sha256": "c42df86fd30486f23bc63dce6378c683b56058ee2941d9cc42a3ea020c4f431a"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/homometric-minor-certificate.txt",
+    "bytes": 752,
+    "sha256": "dcfc4c218b0f9c11aa4d0e2076306bcec6bcd2cc87a3b5acb6b34ee18f0cb4cb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/homometric-minor.md",
+    "bytes": 6823,
+    "sha256": "9adcad00018c78aca3a732dc2406f757b491355ac4b1148ce7a5cd3d808b0613"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/logarithmic-farey-endpoint.md",
+    "bytes": 13100,
+    "sha256": "e04d6ad1baa6bcb3091655e964628983da54b53c7c21da74bf73eb930f34d330"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/mixed-frequency-sharp-sector.md",
+    "bytes": 5685,
+    "sha256": "dfe50ff381e8a9777cedc123e09a331be1e6870045a7451ac0f3b945d4f522c5"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/moments-and-midpoints.md",
+    "bytes": 7132,
+    "sha256": "19655aa39d40c5d7469a4ba1b0ddb0d7f4aa8ec5610a8d0d059a491bf36377a8"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/moments-midpoints-certificate.txt",
+    "bytes": 817,
+    "sha256": "380dbb32b17a7bd3726064e4f40614607f8889ee6300808fa214dcbd7a918668"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/narrow-farey-window.md",
+    "bytes": 2412,
+    "sha256": "5dcbdde5671f9ef8ae1ac3cfaf1d8eff079bfad9adbbc59ae4d51e65a85f2ddb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/opposite-sign-minor.md",
+    "bytes": 2785,
+    "sha256": "ec471aeacaf275cff1dd6591bd4e981d9fbe676298053f5b4ce1757ae999dc41"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/parity-arc-reduction.md",
+    "bytes": 5442,
+    "sha256": "7ac4590b38715ab8636a79f5da2f41205689a79c3bc6d98dabb750a2cdabdc98"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/probes-certificate.txt",
+    "bytes": 1804,
+    "sha256": "ef5856b74d9e9bbb1e7372cb7fe1364bf4fea579a5895009a92b455d245f6305"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/radial-envelope-output.txt",
+    "bytes": 367,
+    "sha256": "cb5fc4feb2c55aa45c77be611bbf3d9d53bd9971a31886fbc9b8ec078ac2d7bd"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/radial-lean.log",
+    "bytes": 272,
+    "sha256": "d288b80d0d7c94b6a901ec476db79a6cecf7725d375a2e3126138eb0cffcbc52"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/ramanujan-projection-certificate.txt",
+    "bytes": 1057,
+    "sha256": "a3895ce8601c5676bd444fed4cdad1952ec1f57d223013ee0022a372ccdb20e6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/ramanujan-projection-obstruction.md",
+    "bytes": 6055,
+    "sha256": "83fcdcc899bb97219660e91f8a9d4c4ac80714cef2e70f3c30caddc190d63968"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/two-radii-stability.md",
+    "bytes": 3623,
+    "sha256": "c6569cc47548427ad095ecb06257f8e0346960005a4148d084d2f3c24af9e351"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/unconditional-minor-transfer.md",
+    "bytes": 8764,
+    "sha256": "732efd10d54a56770a71d8c58e0d0aec8df2ed918566f199e283c478ef56dc2d"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/goldbach_unconditional/unconditional-sector.md",
+    "bytes": 11696,
+    "sha256": "991d3b5790b961a9bf9ad26105f881457398c8da84cfaacb472343ca2319e3f6"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/manuscript/Curved-Farey-windows-working-note.tex",
+    "bytes": 88248,
+    "sha256": "34116b1912f45c458c49b7f5590c2aecf4ce18c932bb06946d5d0b50557a0768"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/root_reports/Goldbach-angular-sector-lemma.md",
+    "bytes": 10748,
+    "sha256": "1d64b5e18c4bddd847ff7c87f459a27d27c4a05f1188ecc862551b2beb4bd199"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/root_reports/Goldbach-night-report-zh.md",
+    "bytes": 38717,
+    "sha256": "3aafab5b08652ca4c12bec5f0185ef17f5c61eabd675790000c234fb21f540cb"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/root_reports/Goldbach-phase-audit.md",
+    "bytes": 11929,
+    "sha256": "0587428b4abf429acd429f498f787e1fa63a4e9f6c5a3b5177c9b5ee42fe9a47"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/root_reports/angular_sector_check.py",
+    "bytes": 2276,
+    "sha256": "aaf51d38ee542ff0e720bd7949061b12f9389dd76669c038939f95a13aa0dd4e"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/root_reports/angular_sector_diagnostics.csv",
+    "bytes": 609,
+    "sha256": "220c5fe42112ab53cb075f6ac095b19a4d9049ede082c1a55dc6e84287d539f9"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/Goldbach-overnight-research-2026-12-29/root_reports/phase_check.py",
+    "bytes": 881,
+    "sha256": "9434eaa666d7ed9088d88fe8d574c7735be027a0258354bcb6f093aa4bdb9316"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/README.zh.md",
+    "bytes": 1417,
+    "sha256": "ab2876c1c16b5a66e5535e7f1ad96c5873e925afd3b247424f6ea9bbcb6d4594"
+  },
+  {
+    "path": "research/2026-12-29/00-overnight/SHA256SUMS",
+    "bytes": 761,
+    "sha256": "3198321ff7a5374f23d034f6eef6396e3dda4c756c29bb0b5f624fa58ff46f04"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/First-omitted-rational-shell-zh.md",
+    "bytes": 11336,
+    "sha256": "5ed27f6a87c115ceb106e51bac150158d842b57406a33983c8376fc4ac45977d"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/FirstOmitted.lean",
+    "bytes": 1976,
+    "sha256": "bd05dd8fa4df70c59fd82409609d7c1380475562026e262271be7eaed6595243"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/Log-shell-BV-cross-and-reflection-zh.md",
+    "bytes": 7690,
+    "sha256": "9a9bbec65988342e78ef1b71f1730160200ca50f1bdc7103538837dcfff7df83"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/SHA256SUMS",
+    "bytes": 556,
+    "sha256": "7b564c759b24217f895a27ac7e5020ec3e3168be56ef15354c62ce395a0a1ee7"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/lean_receipt.txt",
+    "bytes": 468,
+    "sha256": "4f9feb3462091bbe6bb54b8646660a86192ea26e5ddc1a83758618bd99764f97"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/rational_shell_check.json",
+    "bytes": 2596,
+    "sha256": "750827b2d7139211a239f8780e468ed145b9bd130424a0757cb4b0ed086fd7b6"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/A/rational_shell_check.py",
+    "bytes": 3517,
+    "sha256": "b4ce6656c20051928f1282b5b94cffc17fee0c1fdc2f91eab07abc935e83dfe4"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint/LocalEuler.lean",
+    "bytes": 1358,
+    "sha256": "39c357d6f96527105871fbe395b3e782d751915e7cc5201f055d4674b687e179"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint/checked.json",
+    "bytes": 1371,
+    "sha256": "9d2b370d30500be2353c780a447c16144d7fbb178e76883a51b89e0507581577"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint/report.zh.md",
+    "bytes": 9722,
+    "sha256": "6f7a555ef291f6435c2725e0264d4f65c5e7cbc8a859b32f57b9b61cb27e9a1f"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint/verify.py",
+    "bytes": 1140,
+    "sha256": "0c5b357de1d33e6395943bb2e1e393082f2fcbfb94c4cf0b918de863ee88606e"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint_addendum/FiniteWitness.lean",
+    "bytes": 1061,
+    "sha256": "716d9cd3f1a20459da8502d70b9799d707462ffd7ae9092f4f76fa80a619ab68"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint_addendum/lean-receipt.txt",
+    "bytes": 292,
+    "sha256": "180e0bff520a16d44db0bdfe08702f67b9344783cb9df785182e10d86e275c87"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint_addendum/signed-addendum.zh.md",
+    "bytes": 3661,
+    "sha256": "4b614271ed5a522c931d1a936edcf8ae9645bd47cb25abc637dc03f381019fa6"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint_addendum/signed-check.json",
+    "bytes": 1499,
+    "sha256": "798d15d92226c4c6cd73cb88b943bd01bed286edce1c90969fa9169e26d652b9"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/B/euler_fingerprint_addendum/signed_check.py",
+    "bytes": 832,
+    "sha256": "8b54da016068ee927463a426743c496826de0967d2ffafea1846e4c9f03c2857"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/C/goldbach_B_product_conductor/Low-product-conductor-zh.md",
+    "bytes": 9479,
+    "sha256": "70a634f7aacdc9ace76503da50ca5124a38800487e63587ae64e3c15a3cd57ca"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/C/goldbach_B_product_conductor/check_gauss.py",
+    "bytes": 3969,
+    "sha256": "a7d59aa1e0faf83b6f9c3c000ce78fa50287d761500d6483e2135764a83bf5b9"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/C/goldbach_B_product_conductor/checked.json",
+    "bytes": 310,
+    "sha256": "1de2c80f78ced694445a34b2427056b8f2bade92e1ce72f1e17218d6bc0f5d0d"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/Goldbach-Parallel-Research-Round1-zh.md",
+    "bytes": 8891,
+    "sha256": "952b60c29ac72d7e1bfb734e9b0b2ebd3c78dfc54eebc304bd457e813524c626"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/SHA256SUMS",
+    "bytes": 3106,
+    "sha256": "fc9e6196749ad878e3634d6a9c16d9cadbfd77d3828a76d54fc4ee29b6116062"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/LocalEulerVerified.lean",
+    "bytes": 1518,
+    "sha256": "2e093d558627febc2718239fe7772a23cbb935132ee780fd417001b2c5ec38dd"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/MidDefect.lean",
+    "bytes": 487,
+    "sha256": "c5f058aaa7f3b61cfe5810e0bd9dfc5d4ced31ccf3b2b71b85da01f35af38f1a"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/Root-BV-Linear-Shell-zh.md",
+    "bytes": 4097,
+    "sha256": "c2ccbc7e9b08a63e70f2e76d46ea50a7b0f5bef080e036d344f62a5b3b34303b"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/local_euler_lean_receipt.txt",
+    "bytes": 282,
+    "sha256": "47c133bac19849c62ad82ad5796a2d270449dde2a92b09e90238a247addbcdcb"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/root_core_compile_receipt.txt",
+    "bytes": 288,
+    "sha256": "31e235e48896f8bbf5a28b807ae0654f761973cb233dc0e0611f69ea16403763"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/root_lean_receipt.txt",
+    "bytes": 122,
+    "sha256": "7406b22501cdead81ab040e7b39bb430e9235692568bf58fef225d429e73f662"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/root_local_minimax_check.json",
+    "bytes": 11569,
+    "sha256": "d0813d26e18667714630d3b92e64fcb34a089ec171dc7d3feb546f8b9bcf8116"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/root_local_minimax_check.py",
+    "bytes": 1029,
+    "sha256": "abbf8f01bb06307fca131d3a813f6ace27d8e50e3dbfdad6abac73b0788edcdd"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/root_mathlib_compile_receipt.txt",
+    "bytes": 514,
+    "sha256": "876cfdcdfc55261f25030bddecadb22acd8c3010fbac24e6e8a44c9b83494dc1"
+  },
+  {
+    "path": "research/2026-12-29/01-shell-and-Euler/root-review/root_recheck_receipt.txt",
+    "bytes": 1122,
+    "sha256": "c88a124834a67529ebb3707f6ac8ede3d1d2413b07d8322ed839851880447afd"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/Goldbach-Signed-Cross-Bad-Spectrum-zh.md",
+    "bytes": 18756,
+    "sha256": "0f9857c76789610d495294dc722e4bf9a9006f49a74180b89ccd6cc000d3d52a"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/README.zh.md",
+    "bytes": 821,
+    "sha256": "5a5536cced3daf16e2d420526cd5c4f569fee5c83ff199b47ac97b9596dca9c1"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/SHA256SUMS",
+    "bytes": 585,
+    "sha256": "236641800095ad7a6b9fd6f64fae650cd915cdc7a38745fbd205d1657797d32d"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/verification/LocalKernelScale.lean",
+    "bytes": 1689,
+    "sha256": "91a83b8de8528039aac298e0af36caaaac60dbdfbb382b6521801c68b01ad57b"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/verification/exact_local_gauss.json",
+    "bytes": 1906,
+    "sha256": "8d11786b2b78e9fef4a68f83763041d3b0e461a9514d64454805fc0c918a2b8f"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/verification/exact_local_gauss.py",
+    "bytes": 5065,
+    "sha256": "fe7bb595368ec502540fd3e134b78aa9e8df1e0eef347dc2139ae9d7c357bf17"
+  },
+  {
+    "path": "research/2026-12-29/02-signed-cross-and-bad-spectrum/verification/lean_receipt.txt",
+    "bytes": 564,
+    "sha256": "63038a925a445c326d81e945fde53068562e33a7eadb0d143510781b58d3876b"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/A-finite-spectrum/geometryA/SHA256SUMS",
+    "bytes": 269,
+    "sha256": "f733f79c48938bebb96c68ce70b19c7c829646cf4d825e19aad43273542ed7ab"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/A-finite-spectrum/geometryA/Sharp-band-finite-geometry-zh.md",
+    "bytes": 15569,
+    "sha256": "52ac8f44f9e8263638f13b0518dc14b43d9d276bcc910ea9a2204979a4c2fe28"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/A-finite-spectrum/geometryA/geometry_check.json",
+    "bytes": 5229,
+    "sha256": "457a1156b58f69d2136a776142f0836d0d19a1e97933737e73afcefc74dbf6b6"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/A-finite-spectrum/geometryA/geometry_check.py",
+    "bytes": 2605,
+    "sha256": "3546e28b960effe4ca7a861366c5eb224785421bde670e5937969f0dff3bcbee"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/B-multiplicative-geometry/goldbach_geometry_B/Multiplicative-geometry-zh.md",
+    "bytes": 11657,
+    "sha256": "adac63f858d6e529bbab8e8f5cd1861bff7d28c9f4b37d07fc449121415544c6"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/B-multiplicative-geometry/goldbach_geometry_B/MultiplicativeGeometry.lean",
+    "bytes": 991,
+    "sha256": "5e84ef67732ad5c94b06c09dff7aaf82ad81e189091bfc46679db17da0dbcafd"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/B-multiplicative-geometry/goldbach_geometry_B/checked.json",
+    "bytes": 4767,
+    "sha256": "fcb9a4a49d49f0249d22946c1a570399c9ee471402943acc8eff8c5834f68d20"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/B-multiplicative-geometry/goldbach_geometry_B/geometry_check.py",
+    "bytes": 2663,
+    "sha256": "83ee646828bbf675b09bd80c172a13d67428d53eacf4a9006ed2e7ddf4133d58"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/Goldbach-Abstract-Geometry-zh.md",
+    "bytes": 9221,
+    "sha256": "8ac9aa5df7658833b7f4205084c92b443d73f2bcc2f7cc2e7222e4a56b69805a"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/README.zh.md",
+    "bytes": 768,
+    "sha256": "3187e0d5b25a58e60f84c5a56772341333c4b1158d47b59b87620895d992c58b"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/SHA256SUMS",
+    "bytes": 1780,
+    "sha256": "dce49ed5f4df833b57ce14b058787d5cf2164f4807b3ce158f62eda0ed4c94e1"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/root-verification/A-recheck.json",
+    "bytes": 5229,
+    "sha256": "457a1156b58f69d2136a776142f0836d0d19a1e97933737e73afcefc74dbf6b6"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/root-verification/B-recheck.json",
+    "bytes": 4767,
+    "sha256": "fcb9a4a49d49f0249d22946c1a570399c9ee471402943acc8eff8c5834f68d20"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/root-verification/GeometryCore.lean",
+    "bytes": 1995,
+    "sha256": "6e73265a5e9bb93afe67c67831bcff07f3c86fdf9e0aa2396f7a48f3ede584cb"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/root-verification/geometry_exact.json",
+    "bytes": 173,
+    "sha256": "f1fa359480939672419dfb124ffdde8fff3b2b61a7628ca261fd249df27d87fb"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/root-verification/geometry_exact.py",
+    "bytes": 840,
+    "sha256": "a2900ff068aec63d73f33ae8baff7c8bb597b6f4ed2045a7dd9588335364fc78"
+  },
+  {
+    "path": "research/2026-12-29/03-abstract-geometry/root-verification/lean_receipt.txt",
+    "bytes": 628,
+    "sha256": "0dabd8bab108715007a229a76e1107e5a53786b48368e8f182c6b97d517379ac"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-B-Masked-Geometry-reviewed/goldbach_B_masked_geometry/Masked-geometry-zh.md",
+    "bytes": 12104,
+    "sha256": "d68a5603fe289c27f78e88996dc7a8cda8e41d7fc5f19e6a1adc20678b26dd9e"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-B-Masked-Geometry-reviewed/goldbach_B_masked_geometry/MaskedGeometry.lean",
+    "bytes": 2319,
+    "sha256": "a3717136693ecea70a913e0deb514a49767511c448031b82c6b345d95a9cb0b9"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-B-Masked-Geometry-reviewed/goldbach_B_masked_geometry/check.py",
+    "bytes": 3190,
+    "sha256": "f4f3859641a82d38844479c8a0a4d6829261c1c61ae24908b01bf4484a469ca3"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-B-Masked-Geometry-reviewed/goldbach_B_masked_geometry/checked.json",
+    "bytes": 14429,
+    "sha256": "2f1c9ca18da8487c2097bcb83d143f53bdce6842379f69a86b7ba2e397566bc4"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-B-Masked-Geometry-reviewed/goldbach_B_masked_geometry/lean-receipt.txt",
+    "bytes": 588,
+    "sha256": "45da86abd9bba9a9fb7b5aecf153b4c0ffe6436273e6696217bfaa0d6ae6939a"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Geometry-Continuation-zh.md",
+    "bytes": 7145,
+    "sha256": "865220494d34b1db994a9f6b3caeff7b0bb24d829a344951bb6527f65f53b5d4"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Sparse-Fourier-Inverse/positive_sparse_A/SHA256SUMS",
+    "bytes": 451,
+    "sha256": "dfb60bcbfcb9733300c831729d25605b25c9446512ef86e2753f13eb26a1d267"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Sparse-Fourier-Inverse/positive_sparse_A/Sparse-Fourier-inverse-zh.md",
+    "bytes": 15726,
+    "sha256": "449358a20aeddf3acbadeabe289dfd8a3eaff8e9ce39f82e30c3b6acef55a875"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Sparse-Fourier-Inverse/positive_sparse_A/SparseFourierFinite.lean",
+    "bytes": 1061,
+    "sha256": "be46cbc99af5416259ceb1d5a9eab800ad5272aba89738a7a94d89e21618e2a4"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Sparse-Fourier-Inverse/positive_sparse_A/lean_receipt.txt",
+    "bytes": 545,
+    "sha256": "06a68acf17c8c3828ddc5dfe5109c6ca222f00d306aa097e4d8d51cf4b7dfdc9"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Sparse-Fourier-Inverse/positive_sparse_A/sparse_inverse_check.json",
+    "bytes": 4392,
+    "sha256": "07ddda48803c95497ed03e4c002d2b40659ab85b7c69d3f4185fe437308fdcb5"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/Goldbach-Sparse-Fourier-Inverse/positive_sparse_A/sparse_inverse_check.py",
+    "bytes": 3638,
+    "sha256": "cc98fa6ae1989d48c93a59ea9133c54c4b0fa32a3e4e1c94b4dd8d08ce771f51"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/SHA256SUMS.txt",
+    "bytes": 659,
+    "sha256": "2a817c9f1a6b8d79b4b1362118a69cd92716c48181ec95882926acba9c9f52e6"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/checked-A-recheck.json",
+    "bytes": 4392,
+    "sha256": "07ddda48803c95497ed03e4c002d2b40659ab85b7c69d3f4185fe437308fdcb5"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/checked-B-recheck.json",
+    "bytes": 14429,
+    "sha256": "2f1c9ca18da8487c2097bcb83d143f53bdce6842379f69a86b7ba2e397566bc4"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/lean-A-recheck.txt",
+    "bytes": 467,
+    "sha256": "6618ea54bf74b09093741dc96241ed8e23cb30fad2f23fd3e64e1af8218074c9"
+  },
+  {
+    "path": "research/2026-12-29/04-sparse-Fourier-and-mask/lean-B-recheck.txt",
+    "bytes": 503,
+    "sha256": "c62b3ae5f61a2ec8fd7c6d7fc5789975125ca5711bceba19db48ed913806a329"
+  }
+]

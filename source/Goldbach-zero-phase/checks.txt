@@ -1,0 +1,26 @@
+test_character_model (test_research.Arithmetic.test_character_model) ... ok
+test_crt (test_research.Arithmetic.test_crt) ... ok
+test_diagonal (test_research.Arithmetic.test_diagonal) ... ok
+test_enclosures (test_research.Arithmetic.test_enclosures) ... ok
+test_middle_third (test_research.Arithmetic.test_middle_third) ... ok
+test_sieves (test_research.Arithmetic.test_sieves) ... ok
+test_slice_and_correlation (test_research.Arithmetic.test_slice_and_correlation) ... ok
+test_arithmetic_transfer (test_research.Spectrum.test_arithmetic_transfer) ... ok
+test_beta_magnitudes (test_research.Spectrum.test_beta_magnitudes) ... ok
+test_cardinal (test_research.Spectrum.test_cardinal) ... ok
+test_complex_inversion_sign (test_research.Spectrum.test_complex_inversion_sign) ... ok
+test_inverse_b (test_research.Spectrum.test_inverse_b) ... ok
+test_ordered_mpmath (test_research.Spectrum.test_ordered_mpmath) ... ok
+test_profile (test_research.Spectrum.test_profile) ... ok
+test_rational_means (test_research.Spectrum.test_rational_means) ... ok
+test_reference_rows (test_research.Spectrum.test_reference_rows) ... ok
+test_zero_table (test_research.Spectrum.test_zero_table) ... ok
+Ran 17 tests in 2.197s
+OK
+checked 1400 stored values, max |Z(t)| = 6.00918e-18
+verified slices.csv rows=20 max_abs_diff=0
+verified phase.csv rows=163 max_abs_diff=0
+verified bands.csv rows=2119 max_abs_diff=0
+verified transfer.csv rows=2119 max_abs_diff=0
+verified rational.csv rows=1467 max_abs_diff=0
+All checks passed.

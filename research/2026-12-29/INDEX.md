@@ -1,0 +1,14 @@
+# 2026-12-29 Research index
+
+所有记录均按时间先后保留；历史记录包含尚未证明、已否定、条件性及已证局部结论，请先读最新的 overview 和 NEXT.md，不应把旧版本的中间命题当作最终结论。
+
+| 轮次 | 内容 | 阅读入口 |
+|---|---|---|
+| 00 | 通宵独立审稿、完整临界窗、反射障碍、逆曲率修复 | [夜间主报告](00-overnight/Goldbach-Research-Report-2026-12-29-zh.md) |
+| 01 | 第一圈小弧、Euler 局部指纹、低乘积导子 | [合并报告](01-shell-and-Euler/Goldbach-Parallel-Research-Round1-zh.md) |
+| 02 | 幂次剥离与危险零点对 | [合并报告](02-signed-cross-and-bad-spectrum/Goldbach-Signed-Cross-Bad-Spectrum-zh.md) |
+| 03 | 抽象几何：Beta 核与零配对锥 | [合并报告](03-abstract-geometry/Goldbach-Abstract-Geometry-zh.md) |
+| 04 | 稀疏 Fourier 逆定理与粗糙反射掩码 | [合并报告](04-sparse-Fourier-and-mask/Goldbach-Geometry-Continuation-zh.md) |
+| 05 | 有界商完整分类与 Chen 真混合分支障碍 | [最新合并报告](05-quotient-and-parity/overview.zh.md) |
+
+原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。

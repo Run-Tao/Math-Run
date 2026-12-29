@@ -1,0 +1,702 @@
+\documentclass[UTF8,12pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[margin=22mm,top=23mm,bottom=22.5mm,headheight=26pt,headsep=8mm,footskip=11.5mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,graphicx,fancyhdr,xcolor}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{Latin Modern Mono}[Scale=.88]
+\usepackage[bookmarksopen=true,unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{12334A}
+\definecolor{body}{HTML}{152F41}
+\definecolor{teal}{HTML}{006F65}
+\definecolor{muted}{HTML}{496575}
+\definecolor{rust}{HTML}{A44725}
+\definecolor{light}{HTML}{EAF4F2}
+\definecolor{lined}{HTML}{B7CED2}
+\hypersetup{linkcolor=teal,urlcolor=teal,pdftitle={二元哥德巴赫的双零点相位和与有理频率},pdfauthor={Goldbach research notes}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\sffamily GOLDBACH\quad / \quad \textcolor{teal}{02}\qquad 解析数论研究笔记}
+\fancyhead[R]{\small\color{muted}\sffamily 双零点公式与固定和相关}
+\fancyfoot[L]{\small\color{muted}\sffamily 2026.12\enspace\enspace / \enspace 公式、条件与可复核计算}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{lined}\leaders\hrule height .45pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus .2pt minus .2pt}
+\setlength{\abovedisplayskip}{6.0pt plus 1pt minus .5pt}
+\setlength{\belowdisplayskip}{6.0pt plus 1pt minus .5pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\jot}{4pt}
+\linespread{1.14}
+\raggedbottom
+\allowdisplaybreaks[0]
+\setlength{\emergencystretch}{2em}
+\newcommand{\topic}[3]{\newpage\pdfbookmark[1]{#2}{#1}\noindent{\color{teal}\sffamily\bfseries\small #1\quad / \quad #3}\par\vspace{1.2mm}{\LARGE\bfseries\color{ink}#2\par}\vspace{1mm}}
+\newcommand{\subt}[1]{\par\vspace{1.6mm}{\large\bfseries\color{teal}#1}\par\nopagebreak}
+\newcommand{\key}[1]{\textcolor{teal}{\bfseries #1}}
+\newcommand{\warn}[1]{\textcolor{rust}{\bfseries #1}}
+\newcommand{\boxnote}[1]{\par\vspace{1.7mm}\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{ink}#1}}\endgroup\par\vspace{.7mm}}
+\newcommand{\refweb}[2]{\href{#1}{\textcolor{teal}{#2}}}
+\newcommand{\smallnote}[1]{\par{\small\color{muted}#1\par}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\e}{\mathrm e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dint}{\,\mathrm d}
+\newcommand{\SF}{\mathfrak S}
+\newcommand{\MM}{\mathfrak M}
+\newcommand{\mm}{\mathfrak m}
+\newcommand{\wh}{\widehat}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\la}{\lambda}
+\newcommand{\ph}{\varphi}
+\newcommand{\ep}{\epsilon}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Li}{\mathcal L}
+\newcommand{\B}{\mathrm B}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\RR}{R(N)}
+\begin{document}
+\color{body}
+\pdfbookmark[1]{主要结论与阅读路径}{cover}
+{\sffamily\bfseries\color{teal} RESEARCH NOTE \quad 02 \qquad 条件推导 \quad / \quad 无条件校勘 \quad / \quad 数值检验\par}
+\vspace{4mm}
+{\fontsize{25}{34}\selectfont\bfseries\color{ink}二元哥德巴赫的双零点相位和\par}
+{\fontsize{17}{24}\selectfont\bfseries\color{teal}有理频率、临界窗宽与固定和熵论证\par}
+\vspace{2mm}
+设 $N$ 为整数，先用有序冯·曼戈尔特卷积 $\RR=\sum_{1\le n<N}\Lambda(n)\Lambda(N-n)$。
+讨论逐点的 $\RR$ 时，关键是区分两件事。双零点相位中已有主项大小的算术结构。要得到强哥德巴赫的充分条件，只须限制扣除这些结构后余项的负尾。
+
+\boxnote{\key{最短检验}\quad 在黎曼假设 RH 下，按第 2 至 4 页定义平滑截断的同号双零点和 $Z_{W_0}$，有
+\[
+ \RR=N+Z_{W_0}(N)+O_{W_0}(\sqrt N\log^2 N),\qquad
+ \lim_{X\to\infty}\frac{\sum_{N\le X,\,6\mid N}Z_{W_0}(N)}
+ {\sum_{N\le X,\,6\mid N}N}=2 .
+\]
+所以即使只问偶数，保留全部符号后也不能要求 $Z_{W_0}=o(N)$。}
+
+\subt{更精细的检验}
+\key{固定有理角}\quad 记 $s=\gamma+\gamma'$ 为两个零点纵坐标之和。对准 $s=\pi N$ 的双侧对称窗口，两个中心各给半权。窗半宽为 $c\sqrt N$ 时，乘以 $(-1)^N/N$ 的结果趋于一个可显式积分的函数。它在 $c$ 小时与 $c$ 同阶，在 $c$ 大时趋于 1。第 5 至 7 页给出逐点证明。
+
+\key{同时处理许多角}\quad 在 Dirichlet GRH 下，对每个 $\ve>0$ 可在 $s/N$ 轴上扣除所有分母 $q\le N^{1/6}$ 的有理角邻域，使
+\[
+ \RR=N\SF(N)+Z_{\mm}(N)+O_\ve(N^{5/6+\ve}).
+\]
+第 8 至 9 页证明这个公式，并给出 $Z_{\mm}$ 与普通圆法小弧系数的比较。上式的误差只来自变换与主弧估计。\warn{对 $Z_{\mm}$ 的逐点负尾控制仍然缺失。}
+
+\subt{对所贴推导的两项修正}
+第 10 至 12 页证明，固定 $p=2$ 时切片能量除以 $N$ 的极限严格小于 $0.393$，原常数 $\log 2$ 过大。第 13 至 14 页给出适用于任意 $N$ 的全除数正交投影恒等式、反例和 $R=N/3$ 的正确权函数。
+
+\smallnote{第 15 至 16 页给出数值实验，第 17 页给出统一估计和加权输入，第 18 页列出依赖和复核方式。文中按 RH 与 Dirichlet GRH 分层陈述。带窗口的公式、误差组合与切片推导由本文给出，未作同行评审或 Lean 核验，也不主张优先权。}
+
+\topic{01}{从拉普拉斯反演到同号零点对}{反演范围与绝对收敛}
+令 $F(z)=\sum_{m\ge1}\Lambda(m)\e^{-mz}$，$\Re z>0$。对任意 $a>0$，一周期反演给出
+\[
+ \RR=\frac1{2\pi\ii}\int_{a-\ii\pi}^{a+\ii\pi}F(z)^2\e^{Nz}\dint z.
+ \tag{1}
+\]
+把显式公式中的 $-\Gamma(\rho)z^{-\rho}$ 两两相乘，再按无穷长的 Bromwich 直线反演单项，会写出
+\[
+ \B(\rho,\rho')N^{\rho+\rho'-1},\qquad
+ \B(\rho,\rho')=\frac{\Gamma(\rho)\Gamma(\rho')}{\Gamma(\rho+\rho')}.
+\]
+这一步换了积分范围。无穷长直线对应的原对象是原子测度 $\sum_m R(m)\delta_m$，逐点代入一个未经正则化的密度展开并无依据。
+
+\subt{先查收敛性}
+在 RH 下记 $\rho=1/2+\ii\gamma,\ \rho'=1/2+\ii\gamma',\ s=\gamma+\gamma'$。所有零点按重数计，两下标有序。Gamma 反射公式给出
+\[
+ |\B(\rho,\rho')|^2=
+ \frac{\pi\sinh(\pi s)}{s\cosh(\pi\gamma)\cosh(\pi\gamma')}.
+ \tag{2}
+\]
+$s=0$ 用连续值。同号且 $|\gamma|,|\gamma'|\asymp T$ 时，模长约为 $\sqrt{2\pi/|s|}$。Riemann--von Mangoldt 计数给出每个正高度块 $[T,2T]$ 内 $\asymp T\log T$ 个零点，故该方块上的绝对值和为 $\asymp T^{3/2}\log^2T$。
+
+两纵坐标都为正时，保留 Stirling 相位尤其重要。由 [5]，
+\[
+ \B(\rho,\rho')N^{\ii s}
+ =\sqrt{\frac{2\pi}{s}}\e^{\ii\Phi}
+ \big(1+O(\gamma^{-1}+{\gamma'}^{-1})\big),\quad
+ \Phi=s\log N+\gamma\log\frac{\gamma}{s}+\gamma'\log\frac{\gamma'}s-\frac\pi4.
+\]
+因此仅研究 $N^{\ii s}$ 的抵消会丢掉另一个快速变化的相位。
+
+反号时由 (2) 有
+\[
+ |\B(\rho,\rho')|\ll
+ \e^{-\pi\min(|\gamma|,|\gamma'|)}(1+|s|)^{-1/2}.
+\]
+先对较小者求和，再按 $|s|$ 的单位区间计数，$|s|\le C N$ 内的反号对共为 $O_C(\sqrt N\log(2N))$。这里包括 $s=0$，不需零点单重性。
+
+\subt{平滑均值与单点的差别}
+对 $\sum_{m<N}R(m)(N-m)^k/\Gamma(k+1)$，双零点项的分母变成 $\Gamma(\rho+\rho'+k+1)$，幂次变成 $N^{\rho+\rho'+k}$。相同的高度块给出随 $T$ 变化的因子 $T^{1/2-k}\log^2T$，绝对收敛阈值为 $k>1/2$。参见 [1,2]。
+
+\boxnote{取 $k=1$ 后，整数中心的二阶差分确实精确取回 $\RR$。[2] 式 (1.5) 的粗界适用于 $k>1$，不能直接代入 $k=1$。即便在未归一化的一阶均值中做到 $O(N)$，差分后仍可能有 $O(N)$ 误差。以下直接构造可取单点的有限频率公式。}
+
+\topic{02}{用对数变量精确装入频率窗}{RH 下的变换引理}
+取 $W\in C_c^\infty(\R)$，约定 $\wh g(\nu)=\int g(t)\e^{\ii\nu t}\dint t$ 及
+\[
+ w(t)=\check W(t)=\frac1{2\pi}\int W(\nu)\e^{-\ii\nu t}\dint\nu,\qquad
+ Z_W(N)=\sum_{\gamma\gamma'>0}\B(\rho,\rho')\,N^{\ii s}W(s/N).
+ \tag{3}
+\]
+实偶窗时 $Z_W$ 等于正纵坐标部分的两倍实部。允许 $W(\nu)=A((\nu-\theta)/\eta)$，其中 $|\theta|\ll1,\ N^{-1+\kappa}\le\eta\le1$，$\kappa>0$ 固定，$A$ 支集和各阶光滑范数一致有界。固定窗取 $\eta=1$。
+
+\subt{把零点和解释成分布}
+对 $[0,\infty)$ 上光滑紧支撑的 $f$，置
+\[
+ D(f)=\sum_\rho\int_0^\infty f(x)x^{\rho-1}\dint x,\qquad
+ B=\dd x-\sum_{m\ge1}\Lambda(m)\delta_m,\quad E=D-B.
+\]
+两次用 $x\partial_x$ 分部积分使级数绝对收敛，$x=0$ 的边界因 $x^{1/2}$ 消失。对支于 $x>1$ 的试验函数，由 $-\zeta'/\zeta$ 的 Mellin 移线，或对冯·曼戈尔特显式公式作分布求导，
+\[
+ E|_{x>1}=-\sum_{j\ge1}x^{-2j-1}\dd x=-\frac{\dd x}{x(x^2-1)}.
+\]
+用光滑分割把 $E$ 写成一个支于 $[0,3]$ 的至多二阶分布和一个可积尾项，避免在 $x=1$ 直接使用右式。
+
+\subt{非线性核}
+取 $\chi\in C_c^\infty((0,\infty))$ 支于 $[1/2,3/2]$，在 $[3/4,5/4]$ 为 1。令
+\[
+ v(t)=N\log(1+t/N),\qquad
+ g(t)=\chi(1+t/N)\frac{N}{N+t}w(v(t))\quad(t>-N)
+ \tag{4}
+\]
+并在别处置零。对 $f_N(x,y)=g(x+y-N)$，先作 Beta 积分，再换 $u=v(t)$，得
+\begin{align*}
+ (D\otimes D)(f_N)
+ &=\sum_{\rho,\rho'}\B(\rho,\rho')\int g(t)(N+t)^{\ii s}\dint t\\
+ &=\sum_{\rho,\rho'}\B(\rho,\rho')N^{\ii s}
+       \int \chi(\e^{u/N})w(u)\e^{\ii su/N}\dint u .
+\end{align*}
+固定 $N$ 时可在两变量分别分部积分以保证交换。$w(u)=\eta\e^{-\ii\theta u}\check A(\eta u)$。删去 $\chi$ 的单项积分误差为 $O_j((N\eta)^{-j}(1+|s|/N)^{-4})$，由 $|u|\gg N$ 的尾部及四次分部积分即得。乘 (2) 后绝对求和代价 $\ll N^{3/2}\log^2(2N)$。任取足够大的 $j$，再删去反号对，结果为 $Z_W(N)+O(\sqrt N\log(2N))$。
+
+\topic{03}{整数取样与一个不能回避的均值}{全窗公式只需 RH}
+由 (4) 对每个固定的 $j,h$ 有 $|g^{(j)}(t)|\ll_{j,h}\eta(1+\eta|t|)^{-h}$。
+于是与 $B$ 卷积的前两阶导数在非负平移下均为 $O(\log(2N))$，这是因为卷积只用 $m\le 3N/2$ 且平移格点上的绝对值和有界。故含一个 $E$ 的交叉项为 $O(\log(2N))$，含两个 $E$ 的项为 $O(1)$。
+
+展开 $B\otimes B$。写 $\psi(N)=\sum_{m\le N}\Lambda(m)$，则
+\[
+ \int(N+t)g(t)\dint t=NW(0)+O(\eta^{-1}),\quad
+ \sum_m\Lambda(m)\int_{m-N}^\infty g(t)\dint t
+ =W(0)\psi(N)+O(\eta^{-1}\log(2N)).
+\]
+第二式将积分换成 $W(0)\one_{m\le N}$，误差由宽度 $1/\eta$ 的快速下降尾部控制。这里 $\int g=W(0)+O_j((N\eta)^{-j})$。合并得
+\[
+ \boxed{\displaystyle
+ Z_W(N)=\sum_m g(m-N)R(m)-(2\psi(N)-N)W(0)
+       +O\big((\sqrt N+\eta^{-1})\log(2N)\big).}
+ \tag{5}
+\]
+
+\subt{构造整数取样窗}
+选非负实偶 $W_0$，支于 $[-\pi-\Delta,\pi+\Delta]$，$0<\Delta<\pi$，且
+$\sum_{j\in\Z}W_0(\nu+2\pi j)=1$。例如把 $[-\pi,\pi]$ 的示性函数与支于 $[-\Delta,\Delta]$ 的光滑偶概率密度卷积。故 $W_0(0)=1$，$w_0(k)=\one_{k=0}$ 对所有整数成立。由 $v(t)=t+O(t^2/N)$ 及快速下降，
+\[
+ |g(t)-w_0(t)|\ll_j N^{-1}(1+|t|)^{-j}.
+\]
+用 $R(m)\ll m\log^2(2m)$ 代入 (5)，再用 RH 下的 $\psi(N)=N+O(\sqrt N\log^2 N)$，得到
+\[
+ \RR=2\psi(N)-N+Z_{W_0}(N)+O(\sqrt N\log N)
+     =N+Z_{W_0}(N)+O(\sqrt N\log^2 N). \tag{6}
+\]
+
+\subt{固定模数的检验}
+固定 $q$。在 $m+n\le X$ 的三角形中对每个既约类对 $(a,-a)\bmod q$ 用等差数列素数定理，两次分部求和给出每对 $X^2/(2\ph(q)^2)+o_q(X^2)$。非既约的素数幂只贡献 $O_q(X\log X)$。故
+\[
+ \sum_{\substack{N\le X\\q\mid N}}R(N)\sim\frac{X^2}{2\ph(q)},\qquad
+ \frac{\sum_{N\le X,\,q\mid N}Z_{W_0}(N)}{\sum_{N\le X,\,q\mid N}N}
+ \longrightarrow\frac q{\ph(q)}-1 . \tag{7}
+\]
+取 $q=6$ 即得首页结论。令固定偶素数阶乘逐个增大，还得 $\limsup_{2\mid N}Z_{W_0}(N)/N=+\infty$。奇数 $N$ 时，$R(N)\ll\log^2N$，故 $Z_{W_0}(N)/N\to-1$。
+
+\topic{04}{有理角附近需要的局部均方}{Dirichlet GRH 的使用位置}
+固定光滑 $V$，在 $[0,2]$ 上为 1，在 $[3,\infty)$ 上为 0。取弧度变量，定义
+\[
+ S(\alpha)=\sum_{n\ge1}\Lambda(n)V(n/N)\e^{\ii n\alpha},\quad
+ T(\beta)=\int_0^\infty V(x/N)\e^{\ii\beta x}\dint x,\quad
+ u_q=\frac{\mu(q)}{\ph(q)} .
+\]
+令 $E_{a,q}(\beta)=S(2\pi a/q+\beta)-u_q T(\beta)$。对 $q\le N$，$0<H\le 1$，写 $\Li=\log(2qN)$。下文使用
+\[
+ \boxed{\displaystyle\sum_{a\bmod q}^{*}\int_{-H}^{H}|E_{a,q}(\beta)|^2\dint\beta
+ \ll q(1+NH)\Li^3.}\tag{8}
+\]
+星号表示既约类。只要所用本原特征满足 GRH 即可。$q=1,2$ 只需 RH。
+
+\subt{先估一个本原特征}
+对本原 $\xi$，在 $S$ 中插入 $\xi(n)$ 得 $S_\xi$。取 $\omega(x)$ 在 $x\le5/4$ 为 0，在 $x\ge7/4$ 为 1，平滑过渡。设 $V_N(u)=V(u)\omega(Nu)$。对试验函数 $\omega(x)V(x/N)\e^{\ii\beta x}$ 用 $-L'/L$ 的显式公式得
+\[
+ S_\xi(\beta)-\one_{\xi=1}T(\beta)=
+ -\sqrt N\sum_{\gamma_\xi}N^{\ii\gamma_\xi}I_{\gamma_\xi}(N\beta)+O(\Li),
+\quad
+ I_\gamma(t)=\int_0^\infty V_N(u)u^{-1/2+\ii\gamma}\e^{\ii tu}\dint u .
+\]
+这可由 Mellin 反演后逐次左移得到。支集远离 1，负整数零点的积分绝对可加；零点 $0$ 至多贡献 $O(\log N)$，补回极点积分的成本为 $O(1)$。移线时对每个固定的试验函数取避开零点的高度，再令左边界趋于负无穷。[3,4]
+
+置 $Y=1+NH$。当 $|\gamma|>10Y,\ |t|\le NH$ 时，$\log u$ 方向的相位导数为 $\gamma+tu$，反复分部积分有 $I_\gamma(t)\ll_j|\gamma|^{-j}$，常数一致。由单位区间零点数 $O(\log(2q(2+|\gamma|)))$ 可舍去此尾部，均方代价 $\ll Y\Li^2$。
+
+余下部分换 $t=N\beta$ 并在整条实轴用 Plancherel。每对纵坐标对应的积分模至多
+\[
+ 2\pi\left|\int |V_N(u)|^2 u^{\ii(\gamma-\gamma')}\frac{\dd u}{u}\right|
+ \ll \min\{\log(2N),|\gamma-\gamma'|^{-1}\}.
+\]
+第二界由 $\log u$ 方向总变差有界得到。每行按距离分单位区间求和为 $O(\Li^2)$，共 $O(Y\Li)$ 行，得到 $O(Y\Li^3)$。
+
+\smallnote{最后对既约剩余类作有限 Fourier 正交。用 $\sum_{r\bmod q}^*\e^{2\pi\ii ar/q}=\mu(q)$。设 $D_r=S_{n\equiv r\pmod q}-T/\ph(q)$，则 $\sum_{a\bmod q}|\sum_r^*\e^{2\pi\ii ar/q}D_r|^2=q\sum_r^*|D_r|^2=(q/\ph(q))\sum_{\xi\bmod q}|S_\xi-\one_{\xi=\xi_0}T|^2$。非本原修正与非既约类均只涉 $p\mid q$ 的幂，逐点 $O(\Li^2)$，可并入 (8)。}
+
+\topic{05}{一个有理角的逐点相位公式}{从加法主弧回到零点纵坐标}
+固定 $\theta=2\pi a/q\ne0$，$(a,q)=1$，固定实偶 $b\in C_c^\infty([-1,1])$，$b(0)=1$。设 $0<\kappa<1/2$ 且
+\[
+ W_\theta(\nu)=b((\nu-\theta)/\eta),\quad
+ N^{-1+\kappa}\le\eta\le N^{-\kappa},\qquad
+ d=\eta+(N\eta)^{-1},\quad M=\min(1,\eta\sqrt N).
+\]
+此处先只取单个中心，$Z_{W_\theta}$ 可为复数。下式在 (8) 的假设下成立。
+\[
+ \boxed{\displaystyle Z_{W_\theta}(N)=Nu_q^2\e^{\ii\theta N}\mathcal F_N(\theta,\eta)
+       +O_{\theta,b,\kappa}(NM N^{-\kappa/4}).}\tag{9}
+\]
+其中令 $x=u/(N\eta)$，则
+\[
+ \mathcal F_N(\theta,\eta)=
+ \int_\R \check b(u)\,\chi(\e^x)\e^x
+     \exp\!\big(\ii\theta N(\e^x-1-x)\big)\dint u . \tag{10}
+\]
+
+\subt{第一步，窄窗仍可使用的端点估计}
+(5) 中 $W_\theta(0)=0$。若 $\eta$ 很小，改在 $v$ 变量对 $\e^{-\ii\theta v}$ 分部积分。由于 $\theta\ne0$ 固定，$t\ge0$ 时 $\int_t^\infty g\ll_j\eta(1+\eta t)^{-j}$，$t<0$ 改用左尾加上可忽略的总积分。因此交叉项为 $O(\log N)$，$\int t g(t)\dint t=O(1)$，后者也可对左右两尾积分得到。故 (5) 的总误差可取 $O(\sqrt N\log N)$。
+
+\subt{第二步，控制非线性核的 Fourier 宽度}
+置 $G(\beta)=\wh g(\theta+\beta)$。在 $g(t)\e^{\ii\theta t}$ 中，振幅为 $\ll_j\eta(1+\eta|t|)^{-j}$，相位导数为 $\theta t/(N+t)$。其 $r$ 阶整体导数的 $L^1$ 范数 $\ll_r d^r$，因为每次作用在振幅上付出 $O(\eta)$，一阶相位付出 $O((N\eta)^{-1})$ 的加权代价，高阶相位用 $N^{-1}\le d^2$。此外，二阶导数检验给出
+\[
+ |G(\beta)|\ll_j(1+|\beta|/d)^{-j},\qquad
+ |G(\beta)|\ll M .
+\]
+后一界使用 $|\theta|N/(N+t)^2\asymp_\theta N^{-1}$ 和振幅总变差 $O(\eta)$。
+
+\subt{第三步，比较两个平方}
+按第 3 页的符号约定，插入 $g(m-N)=\int_\R\wh g(\alpha)\e^{-\ii\alpha(m-N)}\dd\alpha/(2\pi)$，精确得到
+\[
+ \sum_m g(m-N)R(m)=\int_\R\wh g(\alpha)S(-\alpha)^2\e^{\ii\alpha N}\frac{\dd\alpha}{2\pi}.
+\]
+因支集限制，插入 $V$ 无影响。在 $\alpha=\theta+\beta$ 处用 $S(-\alpha)=u_q T(-\beta)+E_{-a,q}(-\beta)$。令 $H=N^{\kappa/4}d\ll N^{-3\kappa/4}$，$|\beta|>H$ 的尾部任意幂次小。用 (8)、$\int|T|^2\ll N$ 及 Cauchy 不等式，将平方换成 $u_q^2T(-\beta)^2$ 的代价 $\ll M N \sqrt H\log^3 N$。主项反演为 $u_q^2\e^{\ii\theta N}\int(N+t)g(t)\e^{\ii\theta t}\dd t$，换元即得 (9)。
+
+\smallnote{具体地，$N H\ge1$，故 $\int_{-H}^H|E_{a,q}|^2\ll_q NH\log^3N$。又因 $H\ll N^{-3\kappa/4}$，有 $M N\sqrt H\log^3 N\ll_\kappa MN^{1-\kappa/4}$ 且 $\sqrt N\log N/(NM)\ll_\kappa N^{-\kappa}\log N$。全程先按加法频率求局部能量，保留主平方中的复相位。}
+
+\topic{06}{为什么临界半宽是根号 N}{固定分母的三种尺度}
+把 (10) 写成 $L=N\eta,\ c=\sqrt N\eta$。对有界的 $u$，
+\[
+ \theta N(\e^{u/L}-1-u/L)
+ =\frac{\theta u^2}{2c^2}+O_\theta\!\left(\frac{|u|^3}{c^2L}\right).
+\]
+频率窗在纵坐标和 $s$ 上的半宽是 $L$。只要 $L$ 大到超过 $\sqrt N$ 一个发散因子，二次相位即趋于零。
+
+\subt{宽窗和临界窗}
+在第 6 页的幂次范围内，若 $c\to\infty$，支配收敛给出 $\mathcal F_N\to b(0)=1$。若 $c\to c_0\in(0,\infty)$，则
+\[
+ \mathcal F_N\longrightarrow \int_\R\check b(u)\e^{\ii\theta u^2/(2c_0^2)}\dint u .
+ \tag{11}
+\]
+于是，对 $\theta=\pi$，取 $W_\pi^{\rm sym}=(W_\pi+W_{-\pi})/2$，$Z_\pi=Z_{W_\pi^{\rm sym}}$。只在这组公式中用 $Z_\pi$ 简记半权实窗。因 $u_2=-1$，RH 已足够。临界尺度 $\eta=c/\sqrt N$ 的结论为
+\[
+ \frac{(-1)^N Z_\pi(N)}{N}\ \longrightarrow\
+ P_b(c)=\frac{c}{\sqrt2\,\pi}\int_{-1}^1 b(y)
+ \cos\!\left(\frac\pi4-\frac{c^2 y^2}{2\pi}\right)\dint y .\tag{12}
+\]
+对 (11) 插入 $\e^{-\delta u^2}$，完成平方后令 $\delta\downarrow0$，即得这个紧支集的实积分。$P_b(c)$ 不必单调，见第 15 页。
+
+\subt{窄窗需相对误差}
+若 $c\to0$，不能对全实轴直接丢掉三次余项。令
+\[
+ r=L\,\sgn(u)\sqrt{2(\e^{u/L}-1-u/L)} .
+\]
+在 $\chi$ 的支集上它是光滑的变量替换，$r\asymp u$ 按绝对值理解，导数有统一正下界，在原点导数为 1。变换后的振幅有一致的 Schwartz 半范数，且在原点为 $\check b(0)$。对精确二次相位用 Fourier 反演和 $|\e^{\ii z}-1|\le |z|$ 得
+\[
+ \mathcal F_N=
+ c\,\e^{\ii\sgn(\theta)\pi/4}\sqrt{2\pi/|\theta|}\,\check b(0)
+ +O_{\theta,b}(c^3).
+\]
+(9) 的误差含 $M=c$，故 $(-1)^N Z_\pi/N=c(\check b(0)+o(1))$。取非负 $b$ 时首项非零。
+
+\boxnote{\key{由此可以直接定位奇偶项。}\quad 若 $N^{1/2+\kappa'}\le L\le N^{1-\kappa'}$，$0<\kappa'<1/4$，则 $Z_\pi(N)=(-1)^NN+o(N)$。这是逐点结论，无须在目标 $N$ 上求平均。}
+
+\topic{07}{同时扣除小分母有理角}{主弧误差的幂次核算}
+现在取 $b$ 非负、偶、支于 $[-1,1]$，在 $[-1/2,1/2]$ 上等于 1，且 $b\le1$。给定 $\ve>0$，令 $0<\sigma<\min(1/12,\ve/3)$，
+\[
+ Q=\lfloor N^{1/6}\rfloor,\qquad \eta=N^{-1/2+\sigma},\qquad
+ P_N(\nu)=\sum_{q\le Q}\sum_{\substack{a\in\Z\\(a,q)=1}}
+ b\!\left(\frac{\nu-2\pi a/q}{\eta}\right).
+\]
+$P_N$ 以 $2\pi$ 为周期，含 $0/1$。不同中心相距至少 $2\pi/Q^2$，故大 $N$ 时支集互不重叠。设 $W_\MM=W_0P_N,\ W_\mm=W_0(1-P_N)$，用 $Z_\MM,Z_\mm$ 表示对应的 (3)。
+
+\subt{对所有窗使用一致的估计}
+对每个与 $W_0$ 支集相交的中心 $\theta$，在 (5) 中取
+$A(z)=W_0(\theta+\eta z)b(z)$。每个剩余类只有 $O(1)$ 个相关的实轴代表。所有 (5) 的误差合计 $\ll Q^2\sqrt N\log N$，且减去的零频项共为 $2\psi(N)-N$。此处直接使用宽窗版 (5)，无需对随 $N$ 变化的 $\theta$ 使用 (9) 的隐常数。
+
+第 6 页导数估计现在统一给出 $|G(\beta)|\ll_j(1+|\beta|/\eta)^{-j}$，因为 $d\ll\eta$。由 (8)，平方误差 $E^2$ 对所有中心求和后为
+\[
+ \ll \sum_{q\le Q}qN\eta\log^3 N\ll Q^2N\eta\log^3 N .
+\]
+确切地说，先取 $|\beta|\le\eta$，再对 $|\beta|\asymp2^j\eta$ 求和。$|\beta|>1$ 处快速衰减足够。对交叉项改从 $1/N$ 开始作二进分解，每块宽度为 $H$。由 $|T|\ll\min(N,|\beta|^{-1})$，单个 $q$ 在每块的总代价
+\[
+ \ll |u_q|\, (q/H)^{1/2}(qNH\log^3 N)^{1/2}.
+\]
+中心块 $|\beta|\le1/N$ 同样成立。合计 $\ll_\ve Q^{1+\ve}\sqrt N\log^3 N$，这里亦可用 $q/\ph(q)\ll\log(2q)$。
+
+\subt{相位修正不会改变主项}
+对 $T^2$ 的每项反演仍为 (10)，把 $\check b$ 换成 $\check A$。用 $A-W_0(\theta)b=O(\eta)$ 在每个固定 $C^j$ 范数下成立，代价为 $O(\eta)$。其余部分令 $h=N^{-1}/\eta^2$，对 $\e^x\exp(\ii\theta N(\e^x-1-x))$ 按 $h$ 在 0 处展开，$x=\eta h u$。各正次系数均为无常数项的 $u$ 多项式，积分因 $b^{(j)}(0)=0$ 对 $j>0$ 而消失。故
+\[
+ \mathcal F_N(A)=W_0(\theta)+O_J\big(\eta+(N\eta^2)^{-J}\big). \tag{13}
+\]
+\smallnote{严格的余项可把 $\chi(\e^x)$ 一同纳入 Taylor 定理。写相位为 $\theta h u^2\int_0^1(1-r)\e^{r\eta h u}\dd r$，在截断支集上各阶 $h$ 导数至多按 $|u|$ 多项式增长，可由 $\check b$ 积掉。}
+
+\topic{08}{剩余零点和等于哪一个小弧问题}{Dirichlet GRH 下的归约}
+将 (13) 对同一既约类的所有实轴代表相加，$\sum_jW_0(\theta+2\pi j)=1$。各主项相位一致，因为 $N$ 是整数。定义 Ramanujan 和
+$c_q(N)=\sum_{a\bmod q}^*\e^{2\pi\ii aN/q}$，以及
+\[
+ \SF_Q(N)=\sum_{q\le Q}\frac{\mu^2(q)c_q(N)}{\ph(q)^2}.
+\]
+因 $\sum_{q\le Q}\ph(q)|u_q|^2\ll\log^2(2Q)$，$J$ 可依 $\sigma$ 取大，结合第 8 页各项有
+\[
+ Z_\MM(N)=N\SF_Q(N)-(2\psi(N)-N)
+ + O_\sigma\!\left((Q^2N\eta+Q^2\sqrt N+N\eta)\log^5 N\right). \tag{14}
+\]
+\subt{完整奇异级数}
+对无平方因子的 $q$，$|c_q(N)|\le(q,N)$。用 $\ph(q)\gg_\delta q^{1-\delta/2}$ 得到
+\[
+ |\SF(N)-\SF_Q(N)|\ll_\delta
+ \sum_{d\mid N}d^{-1+\delta}\!\sum_{r>Q/d} r^{-2+\delta}
+ \ll_\delta \tau(N)Q^{-1+\delta},\qquad 0<\delta<1.
+\]
+这里 $\SF=\SF_\infty$。取 $\delta$ 足够小，利用 $\tau(N)=N^{o(1)}$、$Q^2\eta\asymp N^{-1/6+\sigma}$，以 (6) 减去 (14) 即得
+\[
+ \boxed{\displaystyle \RR=N\SF(N)+Z_\mm(N)+O_\ve(N^{5/6+\ve}).} \tag{15}
+\]
+因 $P_N$ 偶，变换积分变量的符号后，对
+$\int_{-\pi}^{\pi}P_N(\alpha)S(\alpha)^2\e^{-\ii N\alpha}\dd\alpha/(2\pi)$ 重用第 8 页的平方与交叉估计。主项中把 $b(\beta/\eta)$ 换成 1 并延拓到实轴，每窗代价 $\ll |u_q|^2/\eta$，因为 $\int_{|\beta|>\eta/2}|T|^2\ll1/\eta$。于是
+\[
+ Z_\mm(N)=\int_{-\pi}^{\pi}(1-P_N(\alpha))S(\alpha)^2
+       \e^{-\ii N\alpha}\frac{\dd\alpha}{2\pi}+O_\ve(N^{5/6+\ve}). \tag{16}
+\]
+\subt{还需要多强的负尾控制}
+偶数 $N$ 的 Euler 乘积为
+$\SF(N)=2C_2\prod_{p\mid N,\,p>2}(p-1)/(p-2)$，其中
+$C_2=\prod_{p>2}(1-1/(p-1)^2)>0$。含至少一个高次素数幂的有序表示贡献 $O(\sqrt N\log^2N)$，因高次幂总数 $\ll\sqrt N$。
+
+\boxnote{若对某个固定 $0<\delta<1/6$，取 $0<\ve<\delta$ 构造上述窗，并对一切充分大偶数证明
+$\displaystyle Z_\mm(N)\ge -N\SF(N)+N^{5/6+\delta}$，就能推出充分大偶数的强哥德巴赫结论。更强而简单的目标为 $Z_\mm(N)\ge-(2C_2-\delta)N$。两者均为\warn{尚待证明的充分条件}。}
+
+\smallnote{扣窗没有显著降低绝对值总量。被扣掉的 $s$ 区间总长为 $O(N Q^2\eta)=o(N)$，共 $O(Q^2)$ 段。在 $s\asymp N$ 的固定内部块，每个 $\gamma$ 最多损失 $O((NQ^2\eta+Q^2)\log N)$ 个搭档。故余窗的绝对值和仍为 $\asymp N^{3/2}\log^2 N$。}
+
+
+\topic{09}{伸缩在截断筛上留下什么}{以下三页无须 RH}
+沿用所贴文字的截断参数 $R$，与卷积 $R(N)$ 区分。记 $\log^+ x=\max(0,\log x)$，
+\[
+ \Lambda_R(n)=\sum_{d\mid n}\mu(d)\log^+(R/d),\qquad
+ \Delta_R=\Lambda-\Lambda_R,\qquad
+ F_p(x)=\log^+x-\log^+(x/p).
+\]
+以下 $p$ 是素数且 $p\le R$。按除数是否含 $p$ 配对，\key{对每个} $m\ge1$ 有
+\[
+ \Lambda_R(pm)=\sum_{\substack{d\mid m\\p\nmid d}}\mu(d)F_p(R/d),\qquad
+ 0\le F_p(x)\le\log p .\tag{17}
+\]
+因此 $p\nmid m,\ m>1$ 时 $\Delta_R(pm)=\Delta_R(m)-\Delta_{R/p}(m)$。当 $p\mid m$ 时 $\Delta_R(pm)=\Delta_R(m)$。$m=1$ 时 $\Delta_R(p)=0$。
+
+\subt{反射切片的精确主和}
+令 $p\mid N,\ M=N/p,\ a_d=\one_{p\nmid d}\mu(d)F_p(R/d)$。对 $d,e\le R$，方程 $m\equiv0\bmod d,\ m\equiv M\bmod e$ 可解当且仅当 $(d,e)\mid M$，解在 $1\le m<M$ 上的数目为 $M/[d,e]+O(1)$。于是
+\[
+ \sum_{\substack{1\le n<N\\p\mid n}}\Delta_R(n)\Delta_R(N-n)
+ =M\!\sum_{\substack{d,e\le R\\(d,e)\mid M}}\frac{a_d a_e}{[d,e]}
+ +O_\ve(R^2\log^2p+N^\ve). \tag{18}
+\]
+$\Lambda(pm)$ 只在 $pm=p^j$ 时非零，切片两端合计 $O(\log N)$ 处例外，另一因子以 $\tau(m)\log p$ 或相应的平移上界控制。如此可得 $O_\ve(N^\ve)$。原估计 $O(\log^3N)$ 若要单独成立，还需对另一端给出更细的界。式 (18) 说明直接伸缩只得到一组除数和，无法直接读出互素区的素数对计数。
+
+\subt{切片二阶矩}
+令 $B_p(R)=\sum_{d,e\le R}a_da_e/[d,e]$。因 $n=p^j$ 时 $\Lambda_R(p^j)=\log p$，平方项的修正可精确控制，
+\[
+ \sum_{\substack{n\le N\\p\mid n}}\Delta_R(n)^2
+ =\frac Np B_p(R)+O(R^2\log^2p+\log N\log p).
+ \tag{19}
+\]
+原文把 $B_p(R)$ 写作三个 $Q_{(p)}$ 的差，代数本身成立。各自首项为 $\asymp\log R$，合并后只剩常数量级。三个 $o(\log R)$ 误差不能确定这个常数。尤其在 $r$ 接近 $R/p$ 或 $R$ 时，内层截断尺度有界，固定模数的等价式不能一致套用。
+
+\topic{10}{保留截断差分，求出真正的极限}{固定素数的二阶矩}
+对固定素数 $p$，定义
+\[
+ m(x)=\sum_{k\le x}\frac{\mu(k)}{k},\qquad
+ b_p(x)=\sum_{k\ge1}\frac{\mu(k)}{k}F_p(x/k)
+       =\int_{x/p}^{x}m(y)\frac{\dd y}{y}.
+\]
+设 $m(x)=0$ 于 $x<1$。先在 $\Re z,\Re w>0$ 将二元 Dirichlet 级数分解为
+\begin{align*}
+ \sum_{(de,p)=1}\frac{\mu(d)\mu(e)}{[d,e]d^z e^w}
+ &=\prod_{\ell\ne p}\left(1-\ell^{-1-z}-\ell^{-1-w}+\ell^{-1-z-w}\right)\\
+ &=\frac{\zeta(1+z+w)}{\zeta(1+z)\zeta(1+w)}\,H_p(z,w).
+\end{align*}
+$\ell$ 遍历素数。写 $A=\ell^{-1-z},\ B'=\ell^{-1-w},\ D=\ell^{-1-z-w}$。在 $\ell\ne p$，$H_p$ 的局部因子为
+\[
+ \frac{(1-D)(1-A-B'+D)}{(1-A)(1-B')}
+ =1+\frac{D(A+B')-D^2-AB'}{(1-A)(1-B')}.
+\]
+在 $\ell=p$，因子为 $(1-D)/((1-A)(1-B'))$。写 $H_p=\sum h_p(u,v)u^{-z}v^{-w}$。几何展开给出
+$\sum |h_p(u,v)|(uv)^\theta\ll_\theta1$ 对 $0<\theta<1/4$ 成立，因为通常局部误差为 $O_\theta(\ell^{-2+4\theta})$。比较系数得到精确恒等式
+\[
+ B_p(R)=\sum_{u,v\ge1}h_p(u,v)\sum_{g\ge1}
+       \frac{b_p(R/(gu))b_p(R/(gv))}{g}. \tag{20}
+\]
+
+\subt{两个极限都可用支配控制}
+由 [6]，$b_p(x)$ 连续，在 $x\le1$ 消失，在 $x>1$ 为 $O_p((1+\log x)^{-1})$。对固定 $u,v$，内和是以 $g/R$ 为变量的黎曼和，极限为 $\int b_p(x/u)b_p(x/v)\dd x/x$。为控制 $g/R$ 接近零的部分，将 $R/(gu)$ 分到 $[\e^j,\e^{j+1})$，每组 $\sum 1/g\ll1$，平方和以 $\sum_{j\ge0}(1+j)^{-2}$ 控制。再用 Cauchy 不等式，得外层求和的一致支配。
+
+取 Mellin 变换得 $\int_0^\infty b_p(x)x^{-z}\dd x/x=(1-p^{-z})/(z^2\zeta(1+z))$。先取 $\Re z>0$，再以 $L^2$ 收敛移到虚轴。Plancherel 给出
+\[
+ \boxed{\displaystyle K_p=\lim_{R\to\infty}B_p(R)
+   =\frac1{2\pi}\int_\R H_p(\ii t,-\ii t)
+      \frac{|1-p^{-\ii t}|^2}{t^4|\zeta(1+\ii t)|^2}\dint t .} \tag{21}
+\]
+\smallnote{原点按连续值理解。这里的 $\zeta$ 仅用实部为 1 的边界值。}
+
+\topic{11}{用有理数证书排除原常数}{严格上界与浮点估计分开}
+在 $(\ii t,-\ii t)$ 处，令 $c_\ell=\cos(t\log\ell)$。第 11 页的局部因子化为
+\[
+ H_p(\ii t,-\ii t)=\frac{1-p^{-1}}{|1-p^{-1-\ii t}|^2}
+  \prod_{\ell\ne p}
+  \frac{(1-\ell^{-1})(1+(1-2c_\ell)/\ell)}{1-2c_\ell/\ell+\ell^{-2}} .
+\]
+乘积内分母减分子为 $2(1-c_\ell)/\ell^2\ge0$。故 $0<H_p(\ii t,-\ii t)\le p/(p-1)$。再对 $m$ 用 Mellin--Plancherel，并用 $|1-p^{-\ii t}|\le |t|\log p$，
+\[
+ 0<\frac{K_p}{p}\le\frac{\log^2p}{p-1} I,\qquad
+ I=\int_1^\infty m(x)^2\frac{\dd x}{x}
+  =\frac1{2\pi}\int_\R\frac{\dd t}{|t\zeta(1+\ii t)|^2}. \tag{22}
+\]
+\subt{有限段精确有理运算}
+Ramaré [6, Thm.\ 1.2] 给出 $x\ge687$ 时 $|m(x)|\le1/(12\log x)$。因此
+\[
+ I\le\sum_{n=1}^{686} m(n)^2\log(1+1/n)+\frac1{144\log687}.
+\]
+令 $z=1/(2n+1)$。将 $\log(1+1/n)$ 用
+$2\sum_{j=0}^7 z^{2j+1}/(2j+1)$ 加上 $2z^{17}/(17(1-z^2))$ 从上逼近。每个乘积向上舍入到 $10^{-13}$ 的整数倍。由 \texttt{slices.py} 得到\[\text{有限段}\ \le\frac{2037271822623}{2500000000000},\qquad \log687>6\quad\big((11/4)^6<687\big).\]这给出 $I<0.817$，而 $0.693<\log 2<0.6932$ 由同一算法得到。
+
+\boxnote{只要 $R\to\infty$ 且 $R^2=o(N)$，由 (19) 至 (22)，
+\[
+ \lim_{N\to\infty}\frac1N\sum_{\substack{n\le N\\2\mid n}}\Delta_R(n)^2
+ =\frac{K_2}2\le I\log^22<0.393<\log 2 .
+\]
+这里 $K_2$ 表示 (21) 取 $p=2$，与奇异级数里的孪生素数常数区分。}
+
+\subt{直接对角化作交叉检查}
+用 $B_p(R)=\sum_{r\le R}\ph(r)(\sum_{r\mid d,\ d\le R}a_d/d)^2$，下表为浮点的 $B_p(R)/p$。只有上框的不等式用于否定原常数。
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & $p=2$ & $p=3$ & $p=5$ & $p=11$\\
+\midrule
+$R=1\,000$ &0.129357&0.151287&0.152361&0.123410\\
+$R=500\,000$ &0.129128&0.151047&0.151826&0.122706\\
+$\log p/(p-1)$ &0.693147&0.549306&0.402359&0.239790\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\topic{12}{比熵不等式更强的正交投影}{不要求 N 无平方因子}
+取任意完全乘性 $f:\N\to\{-1,1\}$，记
+\[
+ L_f(M)=M^{-1}\sum_{1\le n<M} f(n)f(M-n),\qquad
+ A(M)=L_f(M)+1/M .
+\]
+在 $\Z/N\Z$ 上均匀取 $m$，定义 $Y(0)=1$，其余 $Y(m)=f(m)f(N-m)$。所有不同的 $p\mid N$ 所对应的剩余类向量彼此独立，因为 $\rad(N)\mid N$。对每个 $e\mid N$，完全乘性和 $f(e)^2=1$ 给出
+\[
+ \E Y=A(N),\qquad \E[Y\mid e\mid m]=A(N/e).
+\]
+在 $M=1$ 的端点 $A(1)=1$，这正解释了原式的小修正。
+
+\subt{全张量的等式}
+令 $U_p=(p\one_{p\mid m}-1)/\sqrt{p-1}$，$U_d=\prod_{p\mid d}U_p$，其中 $d\mid\rad(N)$。各 $U_p$ 独立、中心化且方差为 1。这些 $U_d$ 构成所有只依赖于 $(m,\rad(N))$ 的函数的规范正交基，因为每个素因子贡献两个独立基向量。展开乘积有
+\[
+ \langle Y,U_d\rangle=\frac1{\sqrt{\ph(d)}}\sum_{e\mid d}\mu(d/e)A(N/e).
+\]
+故有
+\[
+ \sum_{d\mid\rad(N)}
+ \frac{|\sum_{e\mid d}\mu(d/e)A(N/e)|^2}{\ph(d)}
+ =\big\|\E[Y\mid (m,\rad(N))]\big\|_2^2\le1 .\tag{23}
+\]
+保留 $d=1$ 和所有素数，就得到
+\[
+ \boxed{\displaystyle\sum_{p\mid N}\frac{|L_f(N/p)-L_f(N)+(p-1)/N|^2}{p-1}
+ \le1-A(N)^2.} \tag{24}
+\]
+原文用 Pinsker 不等式得到的 $2\log2$ 界正确。(24) 在偏置接近 1 时尤其强。
+
+\subt{精确的量词}
+记 $H=\sum_{p\mid N}1/(p-1)$，按 $1/((p-1)H)$ 取随机 $p$。差值 $A(N/p)-A(N)$ 的均方根至多为 $H^{-1/2}$。超出 $K/\sqrt H$ 的权重占比至多为 $1/K^2$。要单凭此式保证占比趋零，应取 $K\to\infty$。素数阶乘上 $H=\log\log\log N+O(1)$，且边界修正一致可忽略。
+
+\smallnote{还有一种无须逐步累加误差的用法。独立地以概率 $t_p$ 把每个 $p\mid N$ 放入随机平方自由除数 $D$。将 (23) 中的系数作 Möbius 反演，再用 Cauchy，得
+$|\E_D A(N/D)-A(N)|^2\le(1-A(N)^2)\{\prod_{p\mid N}(1+(p-1)t_p^2)-1\}$。这仍然只控制相对变化。}
+
+\topic{13}{固定和的乘性模型与真正残差}{逻辑障碍和边界修正}
+\subt{常数偏置确实可以保留下来}
+将模 3 的非主实特征在 3 上改取 $-1$ 并完全乘性延拓。按 $3$ 进赋值分组，$\sum_{n\le x}f(n)=O(\log(2x))$。若 $3\nmid M$，两数都非 3 的倍数的项占 $1/3+O(1/M)$，乘积为 1。另两类由上述部分和控制。因此
+\[
+ L_f(M)=\tfrac13+O(\log M/M)\ (3\nmid M),\qquad
+ L_f(N)=-\tfrac59+O(\log N/N)\ (3\parallel N).
+\]
+更一般地，取 $q\equiv3\bmod4$ 的素数，将 Legendre 符号在 $q$ 上任取 $\pm1$ 后完全乘性延拓。若 $q\mid N$，每个 $q\nmid m$ 的乘积都为 $-1$，故
+$A_{f_q}(N)\le-1+2/q$。这排除了仅靠完全乘性与 (23) 给出统一远离 $-1$ 的界。这里允许 $f_q$ 随 $q$ 改变，不能据此断言固定的刘维尔函数有此行为。
+
+\subt{基数、权重和已有研究}
+取 $K$ 个不同 $M_j\in[X,2X]$，在 Fourier 系数中保留 $X/M_j$，令 $S_f(\alpha)=\sum_{n\le2X}f(n)\e^{\ii n\alpha}$。Parseval 与 Cauchy 给出
+\[
+ \left|\frac1K\sum_jL_f(M_j)\right|
+ \le\frac{\big(\int_{-\pi}^{\pi}|S_f|^4\dd\alpha/(2\pi)\big)^{1/2}}{X\sqrt K}
+ \ll\frac{\|S_f\|_\infty}{\sqrt{KX}} .
+\]
+即便输入 $X^{3/4+\ve}$，这个上界也需 $K/X^{1/2+2\ve}\to\infty$ 才自行趋零。一般有 $\omega(N)\le(1+o(1))\log N/\log\log N$，不能把 $\pi(\log N)$ 当成精确上界。素数阶乘的除数个数为 $N^{o(1)}$，在 $X\ge N^c$、$c>0$ 固定时远远不够。另一个量词修正是 $\sum_{n\le N^\delta}1/n\,/\,\sum_{n\le N}1/n=\delta+O(1/\log N)$，$0\le\delta\le1$。因此 $N^{o(1)}$ 以下质量趋零，而固定比例的内部区间也只有 $O(1/\log N)$ 质量。
+
+\subt{截断至三分之一时究竟剩下什么}
+对 $n>1$，完整除数恒等式给出
+$\Delta_R(n)=\sum_{k\mid n,\, k<n/R}\mu(n/k)\log(Rk/n)$。
+当 $R=N/3$，若 $2N/3<n<N$ 且 $n$ 偶，仍有 $k=2$ 项。相乘后对 $N\ge6$ 恰得
+\begin{align*}
+ \sum_{1\le n<N}\Delta_R(n)\Delta_R(N-n)
+ &=-2\log R\,\Delta_R(N-1)\\
+ &\quad+\sum_{N/3<n<2N/3}\mu(n)\mu(N-n)
+       \log\frac{3n}N\log\frac{3(N-n)}N .
+ \tag{25}
+\end{align*}
+\smallnote{对 $f=\lambda,\mu$，Li 等人的 2026 年稿件 [8] 报告了 Dirichlet GRH 下无权反射和的一致对数节省。仅凭无权全区间结论不能删掉 (25) 的权函数。第 17 页列出一个充分的加权输入。}
+
+\topic{14}{数值复核与奇偶窗口}{两个独立的计算方向}
+\subt{逐个整数检验公式 (6)}
+取 $\Delta=\pi/4$。$W_0$ 在 $[0,\pi-\Delta]$ 上为 1，在 $[\pi+\Delta,\infty)$ 上为 0，中间取 $h((|\nu|-\pi+\Delta)/(2\Delta))$ 并偶延拓。这里
+$h(x)=(1+\exp(1/(1-x)-1/x))^{-1}$ 于 $0<x<1$，两侧平滑接到 1 和 0。
+\begin{center}
+\includegraphics[width=.97\linewidth]{tmp/pdfs/targets.pdf}
+\end{center}
+\smallnote{图 1\quad 实心点为直接计数 $R(N)/N$，空心圆为 $1+Z_{W_0}(N)/N$。图示 37 个连续整数。$N=420$ 时两者为 $3.797708$ 与 $3.838323$，同一窗中按零点对取模的总和除以 $N$ 为 $130.626043$。}
+
+\subt{检验临界形状 (12)}
+取 $b(y)=h(2|y|-1)$，$\chi(r)=b(2(r-1))$，$\eta=c/\sqrt N$。对 $300\le N\le462$ 的 163 个整数分别计算 $(-1)^NZ_\pi/N$，并独立从算术侧算 (5) 中的加权卷积。
+\begin{center}
+\includegraphics[width=.97\linewidth]{tmp/pdfs/profile.pdf}
+\end{center}
+\smallnote{图 2\quad 左图折线为 13 个参数处的极限函数，实心点为零点侧均值。右图为零点侧与有限算术侧的均方根差。$c=5$ 时，三项依次为 $1.294787$、$1.205403$ 和 $0.001949$。}
+
+写 $v_m=N\log(m/N)$，$w_m=\eta\,\chi(m/N)\check b(\eta v_m)\cos(\pi(v_m-m+N))/m$。带奇偶号的算术侧恰为 $\sum_m w_mR(m)-2\sum_{m\ {\rm odd}}w_mR(m)$。当 $c=5$，两部分的样本均值为 $1.279291$ 和 $0.075728$，差为 $1.203563$。奇数 $m$ 的非零贡献恰有一个加数是 2 的幂。这解释了有限样本与极限差距的重要部分。
+
+\topic{15}{用非对称窗口核对相位的方向}{单中心与零主项的对照实验}
+只检验 $\theta=\pi$ 有一个缺点。整数 $N$ 上 $\e^{\ii\pi N}=\e^{-\ii\pi N}$，即使把 (9) 的指数符号写反，也看不到差别。因此另取正频率中心 $\theta=2\pi/q$，令
+\[
+ \eta=5\sqrt{\frac{\theta}{\pi N}},\qquad
+ D_q(N)=\frac{\e^{-\ii\theta N}}{N}\,Z_{W_\theta}(N),\qquad
+ P=\int_\R\check b(u)\e^{\ii\pi u^2/50}\dint u .
+\]
+窗宽按 $\sqrt\theta$ 调整，(11) 的二次相位系数便与 $q$ 无关。在第 5 页的假设下，对每个固定 $q$，有
+$D_q(N)\to(\mu(q)/\ph(q))^2P$。沿用第 15 页的 $b$，数值积分给出 $P\approx1.294787+0.097056\ii$。
+
+\subt{直接用整数卷积检查}
+在相同的 $N$ 上定义 $v_m=N\log(m/N)$，从 (5) 算出第二条数据序列
+\[
+ A_q(N)=\sum_{m\ge1}\frac{\eta}{m}\chi(m/N)\check b(\eta v_m)
+       \e^{-\ii\theta(v_m+N)}R(m).
+\]
+下表中均值取遍 $300\le N\le462$。最后一列为 $\big(\frac1{163}\sum_N|D_q(N)-A_q(N)|^2\big)^{1/2}$，衡量两个有限计算的差异。理论列为渐近极限的实部。
+\begin{center}
+\small\renewcommand{\arraystretch}{1.07}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$q$ & $u_q^2$ & $\Re D_{\rm av}$ & $\Im D_{\rm av}$ & 理论实部 & 均方根差\\
+\midrule
+ 2&1       & 1.205403 & 0.089785 &1.294787&0.002134\\
+ 3&1/4     & 0.291646 & 0.024263 &0.323697&0.001738\\
+ 4&0       & 0.000543 &$-0.001908$ &0        &0.001698\\
+ 5&1/16    & 0.074686 & 0.010663 &0.080924&0.002385\\
+ 6&1/4     & 0.276455 & 0.019851 &0.323697&0.003248\\
+ 7&1/36    & 0.034461 & 0.003293 &0.035966&0.001917\\
+ 8&0       &$-0.000508$ &$-0.004009$ &0     &0.001740\\
+ 9&0       &$-0.003733$ & 0.003310 &0     &0.001923\\
+10&1/16    & 0.062346 & 0.000108 &0.080924&0.003215\\
+\bottomrule
+\end{tabular}
+\end{center}
+\smallnote{记 $D_{\rm av}$ 为 $D_q$ 的样本均值。这里每个 $q$ 单独测试，有限样本中的各窗可以重叠。第 8 页同时求和的窗口另有不相交的要求。}
+
+\subt{直接检测符号错误}
+取 $N=301$、$q=3$，将整数核与截断的 $\Lambda$ 补零到长度 $2\,048$。令 $\alpha_j=2\pi j/2\,048$，$G_j=\sum_k g(k)\e^{\ii k\alpha_j}$，$S_j=\sum_{n\le451}\Lambda(n)\e^{\ii n\alpha_j}$。无循环混叠，故
+\[
+ \frac1{2\,048}\sum_j G_j S_{-j}^2 \e^{\ii N\alpha_j}=\sum_k g(k)R(N+k).
+\]
+\texttt{test\_complex\_inversion\_sign} 检验这一式，误差除以 $N$ 小于 $10^{-11}$。若保持 $G_j$ 不动，同时改用 $S_j^2$ 和 $\e^{-\ii N\alpha_j}$，归一化误差超过 $0.1$。这个检查只涉及有限和，与 GRH 无关。
+
+\topic{16}{两项可以继续使用的推论}{统一性、加权扭转与检验边界}
+\subt{当切片素数也随 N 增长}
+固定 $B>1/2$，取 $R=N^{1/2}(\log N)^{-B}$。第 11 页的论证可加强到
+\[
+ \frac1N\sum_{\substack{n\le N\\p\mid n}}\Delta_R(n)^2
+   =\frac{K_p+o(1)}{p}\quad(2\le p\le\log N),\qquad
+ K_p=\frac{p}{p-1}\log p+O(1).
+ \tag{26}
+\]
+第一式的 $o(1)$ 对此范围一致。为核对这一点，由 (19)，先有 $pR^2\log^2p/N=o(1)$。在 (20) 中，$\|b_p\|_\infty\ll\log p$，$b_p(\e^t)$ 的 Lipschitz 常数为 $O(1)$，因为其几乎处处导数为 $m(\e^t)-m(\e^t/p)$。而 $x\ge p^2$ 时，由 [6] 并调整小范围常数，
+$|b_p(x)|\ll\log p/\log x$。
+
+因此 (20) 的离散内和及极限积分的绝对值均为 $O((1+\log p)^3)$，把 $u$ 或 $v>R^{1/4}$ 的外层尾部去掉只损失 $O_\theta(R^{-\theta/4}(1+\log p)^3)$。对于其余的 $u,v$，$g\le R^{1/4}$ 时两自变量均至少 $R^{1/2}$，这段和及对应积分均为 $O((\log p)^2/\log R)$。对 $g>R^{1/4}$，按单位区间用上述 Lipschitz 界比较 $g^{-1}b_p(R/(gu))b_p(R/(gv))$ 与其积分，误差共 $O(R^{-1/4}(1+\log p)^2)$。这就给出一致性。
+
+第二式令 $J_p(t)=H_p(\ii t,-\ii t)/|t\zeta(1+\ii t)|^2$。在原点附近，$J_p(t)=p/(p-1)+O(t^2)$ 一致成立，因为通常局部因子的误差和受 $t^2\sum_\ell(\log\ell)^2/\ell^2$ 控制，且 $(\log p)^2/p$ 有界。远离原点时用 (22) 控制 $\int J_p(t)t^{-2}\dd t$。于是 (21) 可将 $J_p(t)$ 换成 $J_p(0)$，总代价 $O(1)$。由
+$\int_\R |1-p^{-\ii t}|^2\dd t/(2\pi t^2)=\log p$
+得到结论。\key{原式在 $p\to\infty$ 时给出正确首项。固定 $p$ 时应使用 (21)。}
+
+\subt{怎样把无权 Möbius 结果用于 (25)}
+令 $F(y)=\log(3u)\log(3(1-u))$，其中 $y=\log(u(1-u))$ 且 $1/3\le u\le2/3$。对称性使 $F$ 单值，在右端也光滑。左端以下补零，右端作光滑紧支撑延拓。所得函数连续、分段光滑且一阶导数有界变差，故 $\wh F\in L^1$。因此一个充分条件是对每个固定 $t\in\R$ 有
+\[
+ \frac1N\sum_{1\le n<N}\mu(n)\mu(N-n)
+       \left(\frac{n(N-n)}{N^2}\right)^{\ii t}=o(1).
+ \tag{27}
+\]
+由 Fourier 反演和支配收敛即可得 (25) 为 $o(N)$，端点项只有 $O(\log N)$。无权估计只给出 $t=0$。即使证明 (27)，仍需在 $R=N/3$ 控制与 $\Lambda_R$ 有关的其余卷积。这里 $R^2\asymp N^2$，第 10 页的简单同余计数已无法给出小于主项的总误差。
+
+\topic{17}{文献、依赖与复核}{外部输入与本文推导的分界}
+下列标题可点击。式 (3) 至 (27) 按正文给出的路线推导。文献用于核对已有均值公式、单变量显式公式、零点计数与研究背景。各处条件按实际使用列出。
+
+\subt{解析工具}
+{\small
+[1]\quad A. Languasco and A. Zaccagnini.
+\refweb{https://arxiv.org/pdf/1206.0251}{A Cesàro average of Goldbach numbers}，2012 年预印本，Theorem 1 及其后关于双和绝对收敛的说明。均值的归一化与本文第 2 页相差 $N^k$。
+
+[2]\quad J. Brüdern, J. Kaczorowski and A. Perelli.
+\refweb{https://arxiv.org/pdf/1712.00737}{Explicit formulae for averages of Goldbach representations}，2017 年预印本，式 (1.4) 至 (1.6)。包括对 [1] 更正和收敛范围的说明。
+
+[3]\quad H. A. Helfgott.
+\refweb{https://arxiv.org/pdf/1305.2897}{Major arcs for Goldbach's problem}，2014 年修订版，§4.1。本处取远离 1 的紧支撑函数，保留平凡零点的直接积分界。另见
+\refweb{https://mathworld.wolfram.com/ExplicitFormula.html}{冯·曼戈尔特显式公式}。
+
+[4]\quad M. A. Bennett, G. Martin, K. O'Bryant and A. Rechnitzer.
+\refweb{https://arxiv.org/pdf/2005.02989}{Counting zeros of Dirichlet $L$-functions}，2020 年预印本，Theorem 1.1。这里只用单位高度区间的上界。$\zeta$ 的计数见
+\refweb{https://mathworld.wolfram.com/Riemann-vonMangoldtFormula.html}{Riemann--von Mangoldt 公式}。
+
+[5]\quad NIST Digital Library of Mathematical Functions.
+\refweb{https://dlmf.nist.gov/5.11}{§5.11，Gamma 函数的渐近展开}。数值程序直接用复对数 Gamma 函数，不用首项近似。
+
+[6]\quad O. Ramaré.
+\refweb{https://ramare-olivier.github.io/Maths/mcom2914.pdf}{Explicit estimates on several summatory functions involving the Moebius function}，Math. Comp. 84 (2015), 1359--1387，Theorem 1.2，特别是 $x\ge687$ 的一行。
+}
+\subt{固定和相关的文献边界}
+{\small
+[7]\quad T. Tao.
+\refweb{https://arxiv.org/abs/1509.05422}{The logarithmically averaged Chowla and Elliott conjectures for two-point correlations}。固定仿射形式的对数平均与随 $N$ 改变的反射和有不同的量词。
+
+[8]\quad Y. Li, Y. Liu, Z. Luo and X. Song.
+\refweb{https://hexagonmath.org/pdf/2612.01196v3}{A formal proof of the Corrádi--Kátai conjecture under the generalized Riemann hypothesis}，2026 年 12 月 11 日，§1.2 与附录 A。作者报告上游全整数界 $|S_f(N)|\ll_\ve N/(\log N)^{1-\ve}$，单独发布包则区分全整数 $o(N)$ 与偶数定量界。本文没有重放外部 Lean 工程。主要推导均不依赖 [8]。
+}
+\subt{复核清单}
+{\small 复现时执行 \texttt{python -B -m unittest -v}。运行 \texttt{slices.py} 可检查有理数证书，\texttt{phase.py} 和 \texttt{transfer.py} 分别计算零点侧和算术侧，\texttt{rational.py} 检查单个有理角。前 1,400 个正纵坐标由 \texttt{mpmath} 计算，末项约为 $1871.4160$，覆盖本次所有窗口。17 个测试包括高精度有序双和、独立积分和有限 CRT 投影。零点表与曲线均为浮点诊断，未作区间认证，不能替代渐近证明。}
+
+\end{document}
