@@ -1,0 +1,23 @@
+# F22. An explicit specified-target non-dominant block of true ranks 3–6
+
+For every sufficiently large even $N$, at least $N\mathfrak S(N)/(40000\log^2N)$ actual distinct primes $n$ have squarefree $P=N-n\ge N/\log^4N$, $(P,N)=1$, and simultaneously
+$$N^{.4400}<r\le N^{.4401}\quad(r\text{ prime},\ r\mid P),\qquad N^{.017}<p\le N^{.499}\quad\text{for every }p\mid P,\qquad 3\le\Omega(P)\le6.$$
+In contrast to F17–F19, a dominant factor above $\sqrt P$ cannot enter this block: $P\ge N/L^4$ implies $N^{.499}<\sqrt P$ eventually. Unlike F20, this proof works at the explicit roughness exponent $.017$ and imposes a genuine low-rank cutoff. It does not promise a particular parity or nonzero central ramp.
+
+Put $a=.44,b=.4401,g=.017,V=.499$, $T_0=1-b=.5599$, $T_1=1-a=.56$, $X=NS\log(b/a)/(gL)$. The true whole marked sample (no upper cutoff on the other primes or rank yet) has first-prime log mass at least $(.5243-o(1))X$. Indeed, apply the [F16](F16-pointwise-two-macroscopic-rough-prime-markers.md) lower sieve at $s=3.51$: $b+sg=.49977<1/2$ and $e^{-\gamma_E}f(s)=2\log(s-1)/s>.5243$. Nonunits, squares and end intervals are deleted as there.
+
+We upper-bound the **bad** marked mass: at fixed total residual exponent $T=1-x_r\in[T_0,T_1]$, either at least one residual prime has exponent $>V$ or the number $h$ of residual factors is at least six. Apply the unconditional compact angular cap **4** directly to this positive *union*, on each of the finitely many ranks $h\le1/g$. Only **after** the true bad sample has been majorized by the angular bad set do we take the complement *inside that deterministic angular measure*. In particular we never subtract an upper bound for the true good sample from an upper bound for the whole true sample.
+
+Write $B_h^{g,V}(T)=(1/h!)(1_{[g,V]}(v)/v)^{*h}(T)$ as in [F18 §2](F18-pointwise-richert-buchstab-ranks-three-to-five.md). The bad angular density after the $r$ coordinate has been marked is exactly
+$$ \frac{\omega(T/g)}{g}-\sum_{h=1}^5 B_h^{g,V}(T). \tag{1}$$
+The full residual density is continuous here since $T$ ranges near $.56$, away from its possible empty-cofactor atom at zero. The $h=1$ residual consisting of *one* large prime is included in (1)'s full density and not in its subtraction, since $T>V$; it is not lost. As usual actual exponent boundaries can be upper thickened after the radial deletion; the resulting fixed-rank upper integrals tend back to the displayed ones. Averaging (1) against the normalized harmonic $r$ band and converting to units $X$ gives a cost at most the supremum over $T$ of four times $g$ times (1).
+
+For a uniform lower on the five subtracted densities, put $I_0(t)=1_{t\ge0}$ and $I_h(t)=\int_0^t B_h^{g,V}(z)dz$ with zero on the negative axis. The exact bounded interval recursion of F18 is
+$$ tB_h^{g,V}(t)= I_{h-1}(t-g)-I_{h-1}(t-V). $$
+Use the two-sided, outward-rounded cumulative tables from F18 on a grid of size $M=100000$ and denominator $Q=10^{16}$. Concretely the upper cell increment at $j/M$ uses the nonnegative part of $I_{\rm up}(j/M-g)-I_{\rm lo}((j-1)/M-V)$ divided by $j-1$ rounding up; for the lower switch endpoints and upper/lower tables, divide by $j$ rounding down. Below the minimum total $hg$ the integrals vanish. For *every* $T\in[T_0,T_1]$ a lower bound now uses $I_{\rm lo}(T_0-g)-I_{\rm up}(T_1-V)$, positive part, divided by $T_1$. The five certified lower numerators over $Q$ are
+$$0,\ 37521713315367539,\ 87193581818373619,\ 81796606586023428,\ 47841593280453401.$$
+The normalization is a density, so numbers larger than $Q$ are expected.
+
+On $T/g\ge32$ F16's factorial convergence bound gives $\omega(T/g)\le e^{-\gamma_E}+2/32!<.562$. The [complete integer checker](verify-f22-smooth-small-rank.mjs) independently verifies the constant: $\gamma_E\ge H_{1000}-\log1001$; $\log1001\le10\log2-23/1024$; arctanh and exponential series give $e^{-\gamma_E}<.56199$. The checker also lower bounds $\log(2.51)$ and performs all table rounding with arbitrary precision integers. Subtracting the resulting true bad upper from the true sieve lower gives at least
+$$\left(\frac{59037660014823}{10^{16}}-o(1)\right)X>.004X$$
+eventually. The remaining $h$ lies in $[2,5]$, since $h=1$ cannot have residual size $T>V$ at the limiting exponents, and is physically impossible for large $N$ on $P\ge N/L^4$. There are at most two choices of $r$, so division by $2L$ gives at least $.004NS\log(b/a)/(.034L^2)$ distinct primes. The elementary $\log(b/a)\ge(b-a)/b=1/4401$ implies the advertised $1/40000$. No improved dispersion factor smaller than 4 was needed.
