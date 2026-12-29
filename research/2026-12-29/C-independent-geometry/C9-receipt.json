@@ -1,0 +1,63 @@
+{
+  "fiberSplits": 9245,
+  "primeMinoritySums": 1267,
+  "rootBijections": 11256,
+  "dilationPrimeCases": 1407,
+  "restrictedWeightSwaps": 6,
+  "samples": [
+    {
+      "N": 958,
+      "totalCells": 425,
+      "witnesses": 31,
+      "primeRoots": 9,
+      "semiprimeRoots": 22,
+      "nonemptyCompositeFibres": 11,
+      "distinctDilationPrimes": 4
+    },
+    {
+      "N": 1458,
+      "totalCells": 756,
+      "witnesses": 118,
+      "primeRoots": 64,
+      "semiprimeRoots": 54,
+      "nonemptyCompositeFibres": 37,
+      "distinctDilationPrimes": 8
+    },
+    {
+      "N": 2352,
+      "totalCells": 1225,
+      "witnesses": 155,
+      "primeRoots": 83,
+      "semiprimeRoots": 72,
+      "nonemptyCompositeFibres": 59,
+      "distinctDilationPrimes": 9
+    },
+    {
+      "N": 4500,
+      "totalCells": 1470,
+      "witnesses": 316,
+      "primeRoots": 153,
+      "semiprimeRoots": 163,
+      "nonemptyCompositeFibres": 105,
+      "distinctDilationPrimes": 13
+    },
+    {
+      "N": 8832,
+      "totalCells": 2048,
+      "witnesses": 427,
+      "primeRoots": 187,
+      "semiprimeRoots": 240,
+      "nonemptyCompositeFibres": 155,
+      "distinctDilationPrimes": 17
+    },
+    {
+      "N": 16002,
+      "totalCells": 3321,
+      "witnesses": 1234,
+      "primeRoots": 518,
+      "semiprimeRoots": 716,
+      "nonemptyCompositeFibres": 487,
+      "distinctDilationPrimes": 26
+    }
+  ]
+}
