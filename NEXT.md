@@ -1,4 +1,7 @@
-# 当前最小研究缺口｜2026-12-29 21:45
+# 当前最小研究缺口｜2026-12-29 21:47
+
+## F17：真实递推缩阶（无条件，每个充分大偶N）
+- [F17 完整证明](research/2026-12-29/F-independent-audit/F17-rank-recursion-two-prime-marker-ranks-three-to-six.md), pin a3f4aef6aaf3f64232af9c2708111dd736dc2122，全文主审+独立V8精确验算通过。保留F16所有真算术条件及≥NS/(1000L²) distinct prime n，P=N−n 有超.530 双标记，**3≤Ω(P)≤6**，原为3..30。真 D9 cap4 及角密度递推 uJ'_h(u)=J_{h−1}(u−1)，u=28.2处 h≥5 tail≤1.123；13段真实BV水平≤N^.499，gross5017973/59400000，net570893/59400000>.008。不是固定三因子层或Goldbach。递推控实际因子阶数，不是N−2至N的封闭归纳。
 
 ## F16 逐个N真实超平方根双标记正下界；F15 局部稀薄例外；递推缩阶
 - **F16** [无条件真 polynomial rough 双标记](research/2026-12-29/F-independent-audit/F16-pointwise-two-macroscopic-rough-prime-markers.md), pin 6e6e13c6d5c6f039daf9829000f529c092cc5b31；主审全文通过，独立 V8、E Node exact checker 回执 margin12407/600000、2664有限样本、最小个数0诚实。每个充分大偶 N，至少 NS/(1000 L²) distinct true primes n，P=N−n squarefree unit、全部因子>N^(1/60)，含 r∈(N^.190,N^.192] 与 q≠r、N^.530<rq≤N^(59/60)、非空余因子；3≤ω(P)≤30。BV two-marker≤.499 + s4 sieve + true D9 cap4 of middle/composite atom, Buchstab positive rank recursion. 不要求亚幂dust，不证固定三因子层。目标可通过 H_h(u) cumulative angle recurrence u H'_h(u)=H_{h−1}(u−1) 尝试缩阶（F17未审）。用户问递推：精确因子 ramp F_t(ph)=F_t(h)−F_{t−log p}(h)；按 N 直接递推未封闭。
