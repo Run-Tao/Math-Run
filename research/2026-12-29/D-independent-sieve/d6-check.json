@@ -1,0 +1,13 @@
+{
+  "cutoff": 3,
+  "maxInput": 64,
+  "DFTlength": 256,
+  "exactPairChecks": 63,
+  "maxDFTAbsoluteError": 7.888218578941165e-14,
+  "minorModes": 156,
+  "minorCoefficientL2": 278.0895605698584,
+  "minorFrequencyL2": 278.0895605698585,
+  "BesselUpper": 2614.2350365659786,
+  "localEulerChecks": 792,
+  "populationEstimate": null
+}
