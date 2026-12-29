@@ -1,4 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 18:19
+# 当前最小研究缺口｜2026-12-29 18:22
+
+## B26 完成（完整真锐导子残差，仅余物理少标记整数，独立主审通过）
+
+[全导子 marked 与 Cramér 消去](research/2026-12-29/26-full-marked-residual/B26/B26-full-marked-and-cramer-residual-GRH-zh.md)，pin 516f8df7a8cdde6166f1432330a53839266ca243。GRH + B20/B23，固定 K0 足够大，**Eα(N)=−Σ_{n unit, varpi(P)<K0}Λ(n)μ(P)[K_L(P)+K_H(P)]+O_A(NL^-A)**，P=N−n；不限制导子 ω(r)，整真实 low/high 锐核。K_L=S(N)(Σ_{r≤R} f_r−1)；K_H=Σ_{R<r≤K}f_r(P)J_{r,N}(P)/b(r)，exact f_r/b(r)=Σ_{dq=r} μ(d)1_{d|P}/φ(q)，J=Σ_{e≤E_H,e⊥rN} μ(e)/φ(e) log(P/(r e α))_+，E_H=N^o≪f。Marked d=d_a d_h、q⊥d_a碰撞成本均值 f^-1 polylog、e⊥d_a 自动，真半整数 r-window Mellin 与连续 ramp Fourier BV 分离所有 q,e,a,h；cofactor τ(P)L^C cap、坏 square/外端/非单位修正用 divisor moments，B20 arbitrary log compare。**全 Cramér 与 exact 少标记 Cramér 分别 signed negligible**：exact occupied bands finite inclusion-exclusion+偶数 Bonferroni depth O(logL)，u≤N^o 和 #u=N^o，weighted τ(P) error ≤NL^C(2H_band)^{m+1}/(m+1)!，l=[d,u] 后 μ(P)μ(d)=μ(l)μ(d)μ(j) on gcd(j,l)=1；normalized chars mod e0 l N GRH 给总 N^.895+o；e0 tail在加总u前用smooth part Rankin+τ moments。由此全部 marked 真 Λ signed negligible，并非仅 Cramér difference，也不声称全部 E 小。主审独立重跑 12263 exact local、1009 actual high ramp、501166 marked split、6511 lcm，均通过。未新增 Lean。
+
+**真正剩余**变成少标记 physical P 的真实 kernel（包括 prime、semiprime、粗糙复合），而非 fixed/增长导子层逐层控制。B27 检查真素数 P 的有利贡献、semiprime、dominant-prime 多因子和 exact p_min pair，一侧核算不能靠无权少标记密度。A24 正攻显式增长反射截断 D=L^(1/10000)，仅严格分离 W；候选 Bonferroni integer unmarked O(X L^-1/320)，tracking D^14 L^-1/320，尚待归档复核。Goldbach 未证。
 
 ## B25 完成（全低导子几何，独立主审通过）
 
