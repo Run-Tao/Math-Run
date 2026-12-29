@@ -1,0 +1,7 @@
+{
+  "checks": 4180,
+  "crtSampleSites": 46200,
+  "jointSievePeriods": 20,
+  "reducedMobiusProgressions": 3760,
+  "scope": "finite arithmetic only, not the GRH/Cramér comparison"
+}
