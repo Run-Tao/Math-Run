@@ -1,0 +1,29 @@
+{
+  "finite": [
+    {
+      "X": 10000,
+      "numb": 5000,
+      "pointChecks": 28770,
+      "M_ratio": 0.9945440419524327,
+      "WM_ratio": 5.188093934554769,
+      "PP_ratio": 1.2507002616884626,
+      "M_above_Chen": 2891,
+      "WM_above_4_5S": 4500,
+      "C2_truncation": 0.6601648612434912
+    },
+    {
+      "X": 30000,
+      "numb": 15000,
+      "pointChecks": 72322,
+      "M_ratio": 0.986528986636251,
+      "WM_ratio": 5.240812129832594,
+      "PP_ratio": 1.2265109225430495,
+      "M_above_Chen": 7886,
+      "WM_above_4_5S": 14203,
+      "C2_truncation": 0.660162735009927
+    }
+  ],
+  "expected_M": 1.0986122886681098,
+  "expected_W": 5.847075692748614,
+  "receipt": "Host V8 independent executed finite checks (integer SPF and double logarithmic normalization); file node re-run initiated separately."
+}

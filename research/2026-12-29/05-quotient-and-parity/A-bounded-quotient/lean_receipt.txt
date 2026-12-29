@@ -1,0 +1,10 @@
+Previously checked before the cloud reset; source recovered verbatim, not a fresh post-reset compile.
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'CouplingQuotientFinite.initial_collision_span' does not depend on any axioms
+'CouplingQuotientFinite.second_collision_span' does not depend on any axioms
+'CouplingQuotientFinite.final_collision_span' does not depend on any axioms
+'CouplingQuotientFinite.activation_witness' does not depend on any axioms
+'CouplingQuotientFinite.difference_orders' depends on axioms: [propext]
+'CouplingQuotientFinite.all_K2_minors' does not depend on any axioms
+'CouplingQuotientFinite.sharp_K2_minor' does not depend on any axioms
+

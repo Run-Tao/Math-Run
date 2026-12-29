@@ -1,0 +1,634 @@
+{
+  "c100": {
+    "n": 100,
+    "frequencies": [
+      0,
+      1,
+      51,
+      4,
+      29
+    ],
+    "steps": [
+      {
+        "modulus_before": 100,
+        "modulus_after": 50,
+        "rank": 1,
+        "quotient_order": 2,
+        "saturation_index": 2,
+        "activations": [
+          {
+            "R": [
+              -2,
+              2,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 1,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          }
+        ]
+      },
+      {
+        "modulus_before": 50,
+        "modulus_after": 25,
+        "rank": 2,
+        "quotient_order": 4,
+        "saturation_index": 4,
+        "activations": [
+          {
+            "R": [
+              0,
+              0,
+              -2,
+              2
+            ],
+            "image": 50,
+            "rank": 2,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          }
+        ]
+      },
+      {
+        "modulus_before": 25,
+        "modulus_after": 25,
+        "rank": 2,
+        "quotient_order": 4,
+        "saturation_index": 4,
+        "activations": []
+      }
+    ]
+  },
+  "c100_conjugate": {
+    "n": 100,
+    "frequencies": [
+      0,
+      1,
+      51,
+      99,
+      49,
+      4,
+      29,
+      96,
+      71
+    ],
+    "steps": [
+      {
+        "modulus_before": 100,
+        "modulus_after": 50,
+        "rank": 5,
+        "quotient_order": 2,
+        "saturation_index": 2,
+        "activations": [
+          {
+            "R": [
+              -2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 1,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          },
+          {
+            "R": [
+              -1,
+              1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 2,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "image": 0,
+            "rank": 3,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "image": 0,
+            "rank": 4,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 5,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          }
+        ]
+      },
+      {
+        "modulus_before": 50,
+        "modulus_after": 25,
+        "rank": 6,
+        "quotient_order": 4,
+        "saturation_index": 4,
+        "activations": [
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              -2,
+              2,
+              0,
+              0
+            ],
+            "image": 50,
+            "rank": 6,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          }
+        ]
+      },
+      {
+        "modulus_before": 25,
+        "modulus_after": 25,
+        "rank": 6,
+        "quotient_order": 4,
+        "saturation_index": 4,
+        "activations": []
+      }
+    ]
+  },
+  "cascade3": {
+    "n": 808,
+    "frequencies": [
+      0,
+      1,
+      405,
+      807,
+      403,
+      5,
+      207,
+      803,
+      601,
+      25,
+      126,
+      783,
+      682
+    ],
+    "steps": [
+      {
+        "modulus_before": 808,
+        "modulus_after": 404,
+        "rank": 7,
+        "quotient_order": 2,
+        "saturation_index": 2,
+        "activations": [
+          {
+            "R": [
+              -2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 1,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          },
+          {
+            "R": [
+              -1,
+              1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 2,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "image": 0,
+            "rank": 3,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "image": 0,
+            "rank": 4,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 5,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 6,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          },
+          {
+            "R": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 0,
+            "rank": 7,
+            "quotient_index": 1,
+            "saturation_index_ratio": 1
+          }
+        ]
+      },
+      {
+        "modulus_before": 404,
+        "modulus_after": 202,
+        "rank": 8,
+        "quotient_order": 4,
+        "saturation_index": 4,
+        "activations": [
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              -2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "image": 404,
+            "rank": 8,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          }
+        ]
+      },
+      {
+        "modulus_before": 202,
+        "modulus_after": 101,
+        "rank": 9,
+        "quotient_order": 8,
+        "saturation_index": 8,
+        "activations": [
+          {
+            "R": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -2,
+              2,
+              0,
+              0
+            ],
+            "image": 202,
+            "rank": 9,
+            "quotient_index": 2,
+            "saturation_index_ratio": 2
+          }
+        ]
+      },
+      {
+        "modulus_before": 101,
+        "modulus_after": 101,
+        "rank": 9,
+        "quotient_order": 8,
+        "saturation_index": 8,
+        "activations": []
+      }
+    ]
+  },
+  "determinant_checks": [
+    {
+      "K": 1,
+      "rows": 4,
+      "exhaustive": true,
+      "test": [
+        {
+          "rank": 1,
+          "tests": 4,
+          "max_abs_det": 2,
+          "sharp_witness": 2
+        }
+      ]
+    },
+    {
+      "K": 2,
+      "rows": 18,
+      "exhaustive": true,
+      "test": [
+        {
+          "rank": 1,
+          "tests": 36,
+          "max_abs_det": 2,
+          "sharp_witness": 2
+        },
+        {
+          "rank": 2,
+          "tests": 153,
+          "max_abs_det": 4,
+          "sharp_witness": 4
+        }
+      ]
+    },
+    {
+      "K": 3,
+      "rows": 54,
+      "exhaustive": true,
+      "test": [
+        {
+          "rank": 1,
+          "tests": 162,
+          "max_abs_det": 2,
+          "sharp_witness": 2
+        },
+        {
+          "rank": 2,
+          "tests": 4293,
+          "max_abs_det": 4,
+          "sharp_witness": 4
+        },
+        {
+          "rank": 3,
+          "tests": 24804,
+          "max_abs_det": 8,
+          "sharp_witness": 8
+        }
+      ]
+    },
+    {
+      "K": 4,
+      "rows": 130,
+      "exhaustive": false,
+      "test": [
+        {
+          "rank": 1,
+          "tests": 3000,
+          "max_abs_det": 2,
+          "sharp_witness": 2
+        },
+        {
+          "rank": 2,
+          "tests": 3000,
+          "max_abs_det": 4,
+          "sharp_witness": 4
+        },
+        {
+          "rank": 3,
+          "tests": 3000,
+          "max_abs_det": 8,
+          "sharp_witness": 8
+        },
+        {
+          "rank": 4,
+          "tests": 3000,
+          "max_abs_det": 16,
+          "sharp_witness": 16
+        }
+      ]
+    },
+    {
+      "K": 5,
+      "rows": 270,
+      "exhaustive": false,
+      "test": [
+        {
+          "rank": 1,
+          "tests": 3000,
+          "max_abs_det": 2,
+          "sharp_witness": 2
+        },
+        {
+          "rank": 2,
+          "tests": 3000,
+          "max_abs_det": 4,
+          "sharp_witness": 4
+        },
+        {
+          "rank": 3,
+          "tests": 3000,
+          "max_abs_det": 8,
+          "sharp_witness": 8
+        },
+        {
+          "rank": 4,
+          "tests": 3000,
+          "max_abs_det": 16,
+          "sharp_witness": 16
+        },
+        {
+          "rank": 5,
+          "tests": 3000,
+          "max_abs_det": 32,
+          "sharp_witness": 32
+        }
+      ]
+    }
+  ],
+  "tight_examples": [
+    {
+      "K": 2,
+      "collision_rows": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "saturation_index": 4,
+      "quotient_order": 4
+    },
+    {
+      "K": 3,
+      "collision_rows": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "saturation_index": 8,
+      "quotient_order": 8
+    },
+    {
+      "K": 4,
+      "collision_rows": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "saturation_index": 16,
+      "quotient_order": 16
+    }
+  ]
+}
