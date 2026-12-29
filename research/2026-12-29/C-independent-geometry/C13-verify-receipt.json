@@ -1,0 +1,6 @@
+{
+  "checks": 3973,
+  "integerLocalPolynomials": 25,
+  "actualFiniteTargetVectors": 374,
+  "scope": "finite exact algebra only; no asymptotic or GRH input is numerically proved"
+}
