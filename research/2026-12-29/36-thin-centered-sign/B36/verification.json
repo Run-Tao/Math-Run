@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "favorable_exact_center": 240,
+  "unfavorable_exact_center": 240,
+  "small_spline_complement": 240,
+  "engine": "V8 exact integer subset-sum tests",
+  "lean_run": false
+}
