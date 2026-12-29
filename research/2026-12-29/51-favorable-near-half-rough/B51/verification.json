@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exact_centered_odd_rough_sign": 1920,
+  "exact_second_marker_inequalities": 100,
+  "lean_run": false
+}
