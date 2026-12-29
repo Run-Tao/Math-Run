@@ -1,0 +1,7 @@
+{
+  "checks": 5712,
+  "trueFactorShapes": 124,
+  "cells": 124,
+  "rampIdentities": 372,
+  "scope": "finite uniqueness, exact rank, modeled-vs-literal presieve indicator and actual dust-ramp identities; no test of analytic comparison"
+}
