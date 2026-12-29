@@ -1,0 +1,8 @@
+{
+  "integerPartitionsChecked": 462,
+  "orderedSelectionLeaves": 124066,
+  "uniformStickStates": 11110,
+  "exactHalfAverages": 1111,
+  "bonferroniLevelsChecked": 55,
+  "arithmeticTheoremDependsOnC17B48": true
+}
