@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "execution": "V8, archived script rerun; same results as original run",
+  "result": {
+    "mod": 1334025,
+    "countOrdinary": "554400",
+    "countSF": "424555",
+    "checks": {
+      "ordinaryGram": 256,
+      "squarefreeGram": 256,
+      "centeredGram": 256,
+      "means": 16
+    },
+    "errCount": 0,
+    "firstErrors": [],
+    "coefficientExpansionChecks": 201,
+    "maxF": 8.881784197001252e-16,
+    "maxG": 2.220446049250313e-15,
+    "maxChange": 1.7763568394002505e-15
+  },
+  "lean": "not run; no formalization claim",
+  "scope": "Finite exact CRT algebra and finite numerical divisor/centered basis expansion; not a proof of the BV asymptotic theorem."
+}
