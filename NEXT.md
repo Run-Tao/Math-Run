@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:37
+# 当前最小研究缺口｜2026-12-29 17:39
 
-## 第十八轮完成（最新，17:37）
+## 第十九轮完成（最新，17:39）
+
+[第十九轮主审](research/2026-12-29/19-even-modulus/overview.zh.md)。A19 真偶数 N all-odd composite family，short units n,j<N/2 exact projection。A18 LP−1 无条件同S常数，rough primes>N^a且p|N损o(1)，generic common coeff；A17 GRH reciprocal 普通均方≥c log N Πp/(p+1)−o≫logN/loglogN，允许χ-dependent coefficients（不许随t），imprimitive Euler factors诚实控制。不能删低导子假装all odd；非joint ratio error界。B19 **B18扩至原全 M,N′≥X^1/6**，较短坐标做规范root，detν两行primitive根分布误差 AB X^-1/600+o；交换行 η=Dν/v,ρ=η−ν/(ABst)，goodness 与边界同复杂度，稀疏角色 |E|≤X^1/20 margin X^−.0275。全原Type II幂区、ν-unit宏观正负、GRH，未复原Type I/全部筛。B20正在审 reflected amplified prime-vs-Cramer central，P=N−n unit限制进入γ(h)，大筛 TypeI与rough kernel统一，log n Abel，待审。A20 joint numerator-weighted projected ratio 正向攻。无新Lean。
+
+## 第十八轮完成（17:37）
 
 [第十八轮主审](research/2026-12-29/18-coefficient-energy/overview.zh.md)。A18 无条件 odd prime modulus 真实 ordinary LP−1 coefficient energy lower，公共系数length q^a,a<1；flat-top convolution exact bandlimit, Σ_{j≤q^b}|A(j)−δ_{j1}|²j^-2σ，rough n只有小因子1，优化c1得S/(1+S)，S有限prime-product simplex；a≤.5显式>3/64。A17普通均方也升级≳logq。非joint ratio signed lower bound。B18 **原 amplified Theorem28 的平衡 unit 宏观正负ν GRH版本**：|Σ_h γ(h)Σ_a ξ(a)Σ_{mk+ν=ah}α_mβ_k|≪X L^-D任意D；Cauchy、非互素、normalized determinant primitivity、t=0、σ与ordered harmonic draw均严格组装 B16/B17。γ任意整数符号，ν=-N 可。未完成整个筛归约；prime m无band mark，不能直接推Goldbach。B19较短坐标规范交换行升级全部 M,N′≥X^1/6，待主审；B20检查 Type I 反射 amplified comparison，单位支撑进入γ(h)避免巨大radν分类；A19 composite N all odd 扩展与 joint ratios 真实估计。无新Lean。
 
