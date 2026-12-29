@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:22
+# 当前最小研究缺口｜2026-12-29 17:32
 
-## 第十六轮完成（最新，17:22）
+## 第十七轮完成（最新，17:32）
+
+[第十七轮主审](research/2026-12-29/17-reciprocal-mollifier/overview.zh.md)。A17 真GRH reciprocal near σ=.5+1/logq，q prime, a<a′<b<1 任意长度q^a的t-independent（可随χ）多项式 M，带限w内±C loglogq weighted mean-square≥(3/π²)(e^−2a′−e^−2b)logq+o(1)（odd exact diag/primitive小误差）；卷积权可推普通平均同阶（待A18文字）。不否定joint ratios。指数截断充分长度exp(K(logq)²loglogq)，粗非最优；短AFE纯对角方案受阻。B17 **GRH 下 balanced unit-restricted 宏观主弧**：φ pullback n-lifts exact congruence ν|U−V，r小分母 quotient phase，q=n r，d=gcd(U,q)|r, Q=q/d≥n，归一化 Parseval 角色均方 X^-1 log^-D；typical B police ordinary orthog，rare band高矩≤X^1/8，GRH smooth sparse Gram + rough μ 任意log节约/d（非幂节约）。总体 Qmaj≪XY log^-D，无 ν 或 q^6 损失。B16+B17 后继续严审 balanced unit Thm28 全组装、全不平衡范围与真实 sieve 归约。仍非证明 Goldbach。
+
+## 第十六轮完成（17:22）
 
 [第十六轮主审](research/2026-12-29/16-antidiagonal-ratios/overview.zh.md)。A16 仅需固定 |w|=.01 的反方向 (u,v)=(w,−w) direct/reflected untwisted ratios 圆周 L¹ **绝对**误差 φ*(q)o(1)，η∼1/logq、doublelog heights。实际纯二阶独立另一 Mellin 变量，积分只 O(N^-1/2 polylog)，模型轴恒Δ；z保持不变，Mellin-zero 消奇，Cauchy无需log²。固定半径是新的未证一致性，不能假称原RC逻辑弱化；自然 q^|Rew| 加权 o(1) 不足的功能方程兼容/轴零解析误差模型已构造，非真实L反例。B16 **平衡单位 restricted minor-arc 图的全有号 trace/pairing** 已用 detν unit slope 格扩图和全Schatten压缩解决，扩root两行primitive主密度φ(ν)/ν（非ρν），误差AB X^-1/200+o；全路径格分布传递到原 model Theorem24；同格宽窗消Oν邻窗。comparison 配对绝对粗界恢复 O(1)。主审独立全ν短路径 Bonferroni 计数也通过，不能替代全迹。仍缺完整 major arc、真实归约、Type I、unbalanced及真正点态。第17轮 A攻实际ratio family截断及负矩，B攻macro major arc：lift提取ν整除，modνr归一化角色平均、稀有band高矩、GRH稀疏角色Gram。未新Lean。
 
