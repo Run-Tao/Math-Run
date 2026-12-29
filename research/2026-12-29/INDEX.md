@@ -15,6 +15,7 @@
 | 08 | 统一有限谱约束、真实局部 Gram、首次双AI交叉审稿 | [合并报告](08-uniform-spectral-and-gram/overview.zh.md) |
 | 09 | 高缩放高度反例、近平方根导子与 Dickman 过渡层 | [合并报告](09-high-frequency-and-transition/overview.zh.md) |
 | 10 | 非零慢拍频逆定理、真实奇偶 Fourier 窗口 | [合并报告](10-resonance-and-bilinear/overview.zh.md) |
-| 11 | 真实移动 R2 窄簇界、第二次外部交叉审稿 | [最新合并报告](11-moving-window/overview.zh.md) |
+| 11 | 真实移动 R2 窄簇界、第二次外部交叉审稿 | [合并报告](11-moving-window/overview.zh.md) |
+| 12 | 高频相位格秩、真实有号子层任意对数均方 | [最新合并报告](12-relation-rank/overview.zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
