@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "exact_exponent_checks": 2,
+  "small_min_upper": -0.026,
+  "large_min_upper": -0.0445,
+  "lean_run": false
+}
