@@ -1,0 +1,20 @@
+{
+  "finite": {
+    "ok": true,
+    "checks": {
+      "integral": 3,
+      "amplitudes": 2316,
+      "projectors": 432,
+      "nontrivialOffdiag": 144,
+      "principalStress": 72
+    },
+    "nonzeroOrdinaryDiagonals": 144,
+    "scope": "exact finite algebra and toy mean repair; no analytic GRH, hierarchy, or Goldbach formal verification"
+  },
+  "lean": {
+    "command": "lean --stdin < AuditF1.lean",
+    "version": "4.19.0 (6caaee842e94)",
+    "exit": 0,
+    "stdout": "'GoldbachAuditF.cancel_unit' depends on axioms: [propext]\n'GoldbachAuditF.same_prime_difference' depends on axioms: [propext, Quot.sound]\n'GoldbachAuditF.same_prime_sum_impossible' depends on axioms: [propext, Quot.sound]\n'GoldbachAuditF.repair_moment' does not depend on any axioms\n"
+  }
+}
