@@ -1,0 +1,13 @@
+{
+  "compiler": "Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94",
+  "source_sha256": "48493a37332eabd60f18354e9ac82dbaa78bae5425cf4bc8d13a3a17c96a9cea",
+  "exit_code": 0,
+  "method": "lean --stdin; exact source includes three #print axioms directives",
+  "kernel_checks": [
+    "GoldbachC.finitePaleyZygmund",
+    "GoldbachC.two_leaf_incidence",
+    "GoldbachC.parity_criterion"
+  ],
+  "stdout": "'GoldbachC.finitePaleyZygmund' depends on axioms: [propext, Quot.sound]\n'GoldbachC.two_leaf_incidence' depends on axioms: [propext, Quot.sound]\n'GoldbachC.parity_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "limits": "Finite incidence, concentration and sign lemmas only. No analytic input, asymptotic prime theorem or strong Goldbach proof is formalized."
+}
