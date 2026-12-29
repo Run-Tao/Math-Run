@@ -1,4 +1,12 @@
-# 当前最小研究缺口｜2026-12-29 21:11
+# 当前最小研究缺口｜2026-12-29 21:23
+
+## D13 核心中心预算无条件；D10 有限阶截断；F12 确定性几何障碍
+- **D13** [无条件中心一阶矩及有限层归约](research/2026-12-29/D-independent-sieve/D13-unconditional-centered-rough-budget.zh.md), pin 9f621cd23d23cb1cf9ba10cb21541e02bae375fa。主代理全文及 B 代理独立复审均通过。对任意固定 σ∈(0,1), y=exp(L^σ)，所有偶 N→∞，unit rough squarefree 支撑真实 `GΛ/2+Σ_{even k≥2}T_k^r=NS+o(NS)`。纯 rough 一阶矩 fixed θ<.5 使用 ordinary BV [d,v] 和零点自由区ζ，非空 rough divisor Euler 常数取消；D11对真实变量 s(r)=θL/r 做有严格角模的物理盒上筛，先 N→∞ 再 θ↑.5。原 B29 的中心预算由 D7/D10/F2 双向支持误差匹配恢复，**中心预算本身无条件**，不使早期谱假设均无条件。D10 K=240 absolute tail <.001 NS; 充分条件仅剩 Σ_even,2≤k<240 T_k^r ≤(1−.001−η)NS。若无限无真双素 N，则某固定 even k≤162 沿无穷子序列偏离模型常数>.0054；有限有理界独立复验 .492147<.5。仍缺逐个N的真实带符号低阶约束；充分大阈值亦需有效化才能与有限枚举接上。不宣称证明猜想或优先权；类似中心截断已有未认证预印本 [Wakid](https://hexagonmath.org/2612.04274v2)，本稿独立 rough 全区间及有限阶截断。
+- **D11** [真实全阶角阈值 Hölder](research/2026-12-29/D-independent-sieve/D11-all-order-threshold-holder.zh.md), pin7037be671498dea1ac880aafff3f38f5a74e9f64，双重审稿通过：全 k、紧阈值 s,t 下 rough true L¹ 位移 ≤C NS|s−t|^{1/16}+O_A(NL^-A)，无条件；物理 H=o(L) 安全。
+- **F12** [三因子换两因子几何障碍](research/2026-12-29/F-independent-audit/F12-three-to-two-no-prime-angular-trade.md), pin88112e267af369dafc3723eff0ab4d8fcbda9f1a。全文主审通过；balanced triple max≤.476，将三坐标分别配余量为 semiprime，删除 k3 mass .5，替换 prime atom。所有 short covariance s+t≤.524、合法 marker/mixed moments 全保留，0≤density≤4，signed center budget=1，完全无prime。实际首端素数支持上的有界重权版本几乎处处保留固定有限测试而消去双素，不是原Λ，不称所有N。独立 .48 较弱版本 rational mass certificate，F12 .476 agent1712-cell精确证书、E10复验中。区分该模型需新 macroscopic pair/marker 超过预算或更细真实精度；不是猜想反例。
+- **F10** [精确正角能谱](research/2026-12-29/F-independent-audit/F10-DF-exact-centered-energy-spectrum.md), pin7a8efce5873318f0738a85635d911d8c2a308a12，全文已审与独立有限求和，e4=.03440030285768；even k≥6 total=.02245251658；D9 amplitude upper .0898101/u。
+- **E9** [F8谱递推 Lean](research/2026-12-29/E-formal-verification/F8SpectralPolynomialPositivity.lean), pin4d1e5d286621b03d0740aedf43e30cb340713373，实际编译通过，13条新公开定理，总201（有限代数，非解析渐近）。D9证书3358679 boxes独立 Python与D10 TailBudget独立 Lean均成功。
+- D6/D7固定阶真几乎处处、C15实际粗秩 profile、A41–42真算术投影稀释均主审通过；D12真协方差联合上界案尚待全文审。B50,C16新稿待主审。
 
 ## D9/D10 无条件真实算术高阶截断；F7/F8 角空间等距；B48 真奇偶平衡（GRH）
 - **D9** [全因子阶实际角能量上筛](research/2026-12-29/D-independent-sieve/D9-all-orders-real-angular-energy.zh.md), pin 6453d97be48cd9a1f569217a776fd17971a11070；主审全文通过。对固定 σ∈(0,1), rough unit squarefree P=N−n、y=exp(L^σ)，任意阶子集与均匀阈值有限线性组合，真 Λ 加权角平方和/L ≤ (4+o)NS×连续角能量 + O_A(NL^-A)。无条件双组 BV、Landau–Page 例外剔除、Selberg 上筛；并非等式。
