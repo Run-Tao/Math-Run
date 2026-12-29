@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:52
+# 当前最小研究缺口｜2026-12-29 17:59
 
-## 第二十轮完成（最新，17:52）
+## 第二十一轮完成（最新，17:59）
+
+[第二十一轮主审](research/2026-12-29/21-reflected-mobius/overview.zh.md)。A21 actual reflected compact ratios 用高阶 Abel numerator ψ=e^{−(d/Y)^M}, Y=N^{1+ε}, move s,t right + Γ shift−A 控任意power误差，精确 finite centered sum μ(r)μ(k)d^-1-w e^-1+w ψ(d)ψ(e)W(r/(Xe),k/(Xd))[1_{dr≡ek}−1/φ]/X；全部真等式 d=ga,e=gb,r=bℓ,k=aℓ 的 weighted squarefree density 由 Mellin zero 消至 O(N^-0.45)；小 lcm centered block 幂小。剩余 nonzero ar−bk=jN + centered principal，真实长同余取消未证。B21 **点态 Lμ(N)=ΣΛ(n)μ(N−n)=o(N)** GRH，marked exact via B20, fewmark BV+Bonferroni, signed Cramer GRH µ exact AP，PNT outer；B6主项现 N𝔖(1−o(1))，充分 Eα≥−(1−η)N𝔖仍待证。B22 实际B10尖层 M0,M1≪N L^-1−γ ⇒E_sub=o(N/L)，P_N(-1)/P_N(1)=o(1/ℓ)。B23 [完整证明](research/2026-12-29/23-all-prime-conductors/B23/B23-all-prime-conductors-GRH-zh.md) 已独立复核 **全部素数原始导子 E_prime=o(N𝔖(N))** 于任意偶N GRH：polylog endpoints扩B20、Lμ定量，真实low prime f_r=C_R−A_R additive marker 经marked拆分和ω²/少mark控制、Cramer直接；high prime BT绝对≤NS(1+H)/L。剩余复合squarefree conductors，B24攻固定ω(r)=k 与可能增长尾；A22长同余极端dyadic block删减及临界域实际取消。无新Lean。
+
+## 第二十轮完成（17:52）
 
 [第二十轮主审](research/2026-12-29/20-joint-ratio-projection/overview.zh.md)。A20 **actual all-nonprincipal direct joint-ratios integrated compact theorem** GRH，X≤N，w fixed .01，joint a_w=μ∗n^-w，positive congruence整数对角−principal；D_w(p^k)=2−p^w−p^-w，Mellin-zero消logX，显式A_N ∫Vdiag−(X/φ)C_N Ṽ；prime q 的 GWX direct 两项显式模型在同test误差 O(q^−1/5)，Γ sum -> absolute difference MB，difference支持<1与ζ pole residue扣principal。未证actual reflected ratio或 inverse-weighted noncompact test，parity sum真m+n=N。B20 **GRH 中心真实反射 amplified prime-Cramér**：Σ Λ−Λw(n)F(N−n)≪N L^-A任意A, unit支撑F中γ(h)指示、TypeI统一P变量大型rad(N)拆分消失，rough Vaughan T3 B19真实负反射、Mellin interval、log n Abel、roughD/E(PN)及小 conductor model local product。仍需卸mark。B21已进一步证明实际逐N的 Lμ(N)=o(N)（[完整稿](research/2026-12-29/21-reflected-mobius/B21/B21-reflected-mobius-correlation-GRH-zh.md)），B6主项 N𝔖(N)(1−o(1))；完整 Eα 下界仍未证。B22 [完整稿](research/2026-12-29/22-balanced-prime-conductor/B22/B22-actual-B10-layer-GRH-zh.md) 已得 actual B10 prime r marker 层 M0,M1≪N L^-1−γ，E_sub=o(N/L)，不是全E。A21 actual reflected joint numerator多项式平滑+finite long-congruence reduction待严审；B23 正攻所有prime conductor 子和与 polylog endpoints。没有新增Lean。
 
