@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "pointwise_le_one_small": 1286,
+  "semiprime_negative_identity": 1716,
+  "positive_two_small_examples": 2958,
+  "near_square_cap": "<.07221",
+  "r0": ">1.01",
+  "r1": ">1.004",
+  "finite_checks_only": true,
+  "lean_run": false
+}
