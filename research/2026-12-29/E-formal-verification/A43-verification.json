@@ -1,0 +1,31 @@
+{
+  "source": "A43ActiveCofactorBudget.lean",
+  "source_commit": "94c2d6f768e90da137c3a7cb4a42a367e17c233f",
+  "source_blob": "92588e93a993cdf47d8ad74df4680313068e66c4",
+  "source_sha256": "b37f525e900fdd820ca301174d3aee65f65ef9c781d6f79457f02bdd2c02fe03",
+  "source_load": "committed UTF-8 source matches compiler stdin including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < A43ActiveCofactorBudget.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "public_theorem_declarations": [
+    "activeSelectedDivisors",
+    "allMarkerActiveIdentity",
+    "singleMarkerComposite",
+    "singleMarkerPrime",
+    "cofactorPointBudget",
+    "cofactorWeightedBudget",
+    "markedParitySeparation"
+  ],
+  "public_new_theorem_count": 7,
+  "private_helper_count_excluded": 14,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std",
+    "Lean"
+  ],
+  "scope": "Finite indexed signed-divisor algebra. Enumerates actual subsets by explicit Boolean masks with repeated coordinate values retained as distinct factor slots; covers marker mask predicate; proves weighted active-divisor sum identity for all marker choices and thresholds, including cancellation signs (-1)^r, and finite weighted all-marker summation exchange for arbitrary signed integer weights. Complement reflection/affine helpers reused privately from E1 and not counted publicly. Separate prime cofactor exception and composite parity identity, exact pointwise and arbitrary finite weighted packet identity T_mark+2U=Gsemi+2Ueven without sign assumptions on Ueven. F12 single marker signed-cofactor parity separation yields exact difference -2g when both unmarked factor exponents exceed threshold. All integer scaling applies to finite rational coordinates and weights. No squarefree integer prime-factorization bridge, real logarithms, D9/D11 modulus, ordinary BV, actual conditional cofactor main term, or Goldbach theorem is formally proved."
+}
