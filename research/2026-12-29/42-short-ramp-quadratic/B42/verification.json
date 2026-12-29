@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "exact_joint_local_selberg_with_conditioning": 1728,
+  "exact_local_h": 5,
+  "engine": "V8 exact BigInt rational using integer test log weights",
+  "lean_run": false
+}
