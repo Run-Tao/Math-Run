@@ -1,0 +1,40 @@
+{
+  "source": "F12ThreeToTwoTrade.lean",
+  "source_commit": "d7d09cefc4db21d31cd56d8e3f9e25277380706a",
+  "source_blob": "32cfb22fe5498e6bfbbb15cc6b4256a928552cac",
+  "source_sha256": "6821afd17bd3830e81f34c9e2028afaeb95cb3f8a8d4e5cc56c4ee06c48713d1",
+  "source_load": "committed UTF-8 source matches compiler stdin including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < F12ThreeToTwoTrade.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "public_theorem_declarations": [
+    "shortRampForms",
+    "crossActivationZero",
+    "mixedProductTrade",
+    "covarianceTrade",
+    "markedResponse",
+    "markedMixedProduct",
+    "complementaryMarkerExcluded",
+    "entireShortPathTrade",
+    "shortPathFunctionalTrade",
+    "midpointTrade",
+    "shortDivisorObservationTrade",
+    "lowUnionSingleton",
+    "lowUnionObservationTrade",
+    "halfCellDenominatorMonotone",
+    "rationalCellDenominator",
+    "rationalCellLogRatio"
+  ],
+  "public_new_theorem_count": 16,
+  "private_helper_count_excluded": 5,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std",
+    "Lean"
+  ],
+  "scope": "Unconditional exact integer geometry under x+y+z=L, each 0<=x_i<=cap, 2cap<=L, D=L-cap; arbitrary finite rationals covered by common-denominator scaling. Derives short response directly from genuine alternating ramp; cross activation zero for different factors at distinct threshold positions; arbitrary-length mixed product trade including empty/singleton, exact full covariance triangle, marked response and product equality for any eligible marker, complementary factor exclusion, a fixed path permutation simultaneously over entire short interval 2s<=D, any functional of finite short-trajectory samples, exact midpoint via 2c=L. Also arbitrary signed short divisor functional from actual subset evaluation; distinct-index short-union singleton theorem and collapsed singleton/empty transaction (not full tuple-of-subsets enumeration); rational Darboux cell right-endpoint denominator and log-argument comparison. Independently executed F12 pinned JS checker 38062da9b7399b3bf14b7911db12f42efcf741d0 blob e96e9ae19c2b7a1ac3a11d5aad8f81c6f74e6198 exit0: numerator 503003161073409081 over 10^18, 1712 cells, 167685 pairs, 156989 marked, 2181 mixed, 262 center, 262 paths, 8714 divisor observations. Analytic real log, complete Darboux integration, angular measure pushforward, actual prime almost-all transfer, B47/B48 estimates and Goldbach not Lean-formalized."
+}
