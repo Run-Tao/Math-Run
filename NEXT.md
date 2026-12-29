@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:39
+# 当前最小研究缺口｜2026-12-29 17:52
 
-## 第十九轮完成（最新，17:39）
+## 第二十轮完成（最新，17:52）
+
+[第二十轮主审](research/2026-12-29/20-joint-ratio-projection/overview.zh.md)。A20 **actual all-nonprincipal direct joint-ratios integrated compact theorem** GRH，X≤N，w fixed .01，joint a_w=μ∗n^-w，positive congruence整数对角−principal；D_w(p^k)=2−p^w−p^-w，Mellin-zero消logX，显式A_N ∫Vdiag−(X/φ)C_N Ṽ；prime q 的 GWX direct 两项显式模型在同test误差 O(q^−1/5)，Γ sum -> absolute difference MB，difference支持<1与ζ pole residue扣principal。未证actual reflected ratio或 inverse-weighted noncompact test，parity sum真m+n=N。B20 **GRH 中心真实反射 amplified prime-Cramér**：Σ Λ−Λw(n)F(N−n)≪N L^-A任意A, unit支撑F中γ(h)指示、TypeI统一P变量大型rad(N)拆分消失，rough Vaughan T3 B19真实负反射、Mellin interval、log n Abel、roughD/E(PN)及小 conductor model local product。仍需卸mark。B21已进一步证明实际逐N的 Lμ(N)=o(N)（[完整稿](research/2026-12-29/21-reflected-mobius/B21/B21-reflected-mobius-correlation-GRH-zh.md)），B6主项 N𝔖(N)(1−o(1))；完整 Eα 下界仍未证。B22 [完整稿](research/2026-12-29/22-balanced-prime-conductor/B22/B22-actual-B10-layer-GRH-zh.md) 已得 actual B10 prime r marker 层 M0,M1≪N L^-1−γ，E_sub=o(N/L)，不是全E。A21 actual reflected joint numerator多项式平滑+finite long-congruence reduction待严审；B23 正攻所有prime conductor 子和与 polylog endpoints。没有新增Lean。
+
+## 第十九轮完成（17:39）
 
 [第十九轮主审](research/2026-12-29/19-even-modulus/overview.zh.md)。A19 真偶数 N all-odd composite family，short units n,j<N/2 exact projection。A18 LP−1 无条件同S常数，rough primes>N^a且p|N损o(1)，generic common coeff；A17 GRH reciprocal 普通均方≥c log N Πp/(p+1)−o≫logN/loglogN，允许χ-dependent coefficients（不许随t），imprimitive Euler factors诚实控制。不能删低导子假装all odd；非joint ratio error界。B19 **B18扩至原全 M,N′≥X^1/6**，较短坐标做规范root，detν两行primitive根分布误差 AB X^-1/600+o；交换行 η=Dν/v,ρ=η−ν/(ABst)，goodness 与边界同复杂度，稀疏角色 |E|≤X^1/20 margin X^−.0275。全原Type II幂区、ν-unit宏观正负、GRH，未复原Type I/全部筛。B20正在审 reflected amplified prime-vs-Cramer central，P=N−n unit限制进入γ(h)，大筛 TypeI与rough kernel统一，log n Abel，待审。A20 joint numerator-weighted projected ratio 正向攻。无新Lean。
 
