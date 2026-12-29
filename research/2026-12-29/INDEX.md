@@ -44,5 +44,10 @@
 | A28 | 完整实际反射的 Ramanujan 中心乘积卷积、两轴消去 | [独立证明](28-dual-products/A28-centered-ramanujan/DUAL_PRODUCT_CENTERED_CONVOLUTION.md) |
 | A29 | 对偶二阶真素数/高导子幂局域（GRH） | [独立证明](29-prime-pair-localization/A29-gauss-proper-powers/DUAL_TRUE_PRIME_LOCALIZATION.md) |
 | B32 | GRH 真双素数乘积加权上筛与大标记图尺度障碍 | [独立证明](32-large-prime-marker/B32/B32-grh-semiprime-sieve-and-marker-obstruction-zh.md) |
+| A30 | 逆奇偶 gamma 精确相消和原尺度等价 | [独立证明](30-inverse-parity/A30-exact-dilation/INVERSE_PARITY_DUAL_TAUTOLOGY.md) |
+| B33 | 全高阶中心矩与排除任意固定低因子阶后的正量 | [独立证明](33-centered-power-geometry/B33/B33-centered-powers-and-large-factor-positive-GRH-zh.md) |
+| A31 | 实际双尺度方差与临界线酉 Gauss 相位（GRH） | [独立证明](31-scale-variance/A31-unitary-gauss-phase/SCALE_VARIANCE_AND_UNITARY_GAUSS_PHASE.md) |
+| B34 | 完整单小素因子扇区移除，剩余 y-rough（GRH） | [独立证明](34-rough-centered-residual/B34/B34-single-small-prime-elimination-GRH-zh.md) |
+| Lean | 26 个新增实际编译声明，有限与一般整数代数 | [有限源码](34-lean-verification/GoldbachFiniteChecks.lean)；[一般定理](34-lean-verification/GoldbachCenterGeneral.lean) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
