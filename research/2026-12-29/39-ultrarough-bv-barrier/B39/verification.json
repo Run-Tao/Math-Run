@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "arbitrary_residue_signed_gcd_lift": 972820,
+  "aggregate_gcd_identity_numeric": 4500,
+  "ultrarough_model_exact": 4900,
+  "engine": "V8 exact integer CRT/model and numeric harmonic identity checks",
+  "lean_run": false
+}
