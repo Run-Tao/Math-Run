@@ -1,4 +1,8 @@
-# 当前最小研究缺口｜2026-12-29 19:57
+# 当前最小研究缺口｜2026-12-29 19:59
+
+## A34 已完成：所有偶数的实际近物理乘积协方差删除（GRH）
+
+[完整证明](research/2026-12-29/34-all-moduli-near-deletion/A34-ramanujan-conductor-gram/ALL_MODULI_NEAR_SEPARATION_AND_GRAM.md)，pin 2b662214264fe1dc387eb41a7cef6617671301db，主审独立复跑818242。所有 N，direct conductor r|N, R=N/r,P=∏_{p|N,p∤r}p,R0=R/P,T_r=T/R0, exact M=R0v,v∈S_P, G_N=R0τ(χ̄*)χ*(v P^-1)c_P(v), normalized 4/(P T_r φ(N)). Primitive parity projector sum over all d|r μ(r/d)φ(d)(positive+(-1)^e negative)/2 incl d=1,2. Extract ordinary positive z=z' diagonal; for all |z−z′|≤H, small d≤2H row sum O(H/d+1), large d>2H positive offdiag absent, negative only dist(2z,dZ)≤H, dyadic exceptional count O((U/d+1)(H+1)). Schwartz and |c_P|≤P, absolute total near residual ≤R_max τ(N)^2(H+1)L²/φ(N). Fixed H=N^{1−ε}, R_max=N^{ε/16} gives power-small; log version E[R^{1/log L}]≪1 (CRT conductor tails), R*=exp(A(log L)^2), low actual variance O(L^{2−A}) via A31 per-char full Λ norm O(L), A29 proper-power norm nonnegative restriction. H=floor φ(N)/(R*τ(N)^2 L^B)=N^{1−o}, error O(L^{-B0}) for A,B>B0+4. Uniform diagonal ∑c_P(v)^2/v=P, log moment=P logP; E log(N/r)=Σlogp/(p−1); same explicit baseline and parity gap as A33. **实际未经平均的近对区域全部删除**，包括跨块边缘，非仅 phase mean；未知 far covariance in (34.11), (34.19)。H并非N/log^B和占整个 T_r~N² 的相对比例很小。A35 尚须控制真实 far covariance 双尺度差、不靠 auxiliary phase。无新 Lean，不宣称 Goldbach。
 
 ## B39 已完成：更强的无素数模型障碍（GRH）
 
