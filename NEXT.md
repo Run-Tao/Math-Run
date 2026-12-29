@@ -1,4 +1,8 @@
-# 当前最小研究缺口｜2026-12-29 20:07
+# 当前最小研究缺口｜2026-12-29 20:11
+
+## A35 已完成：实际小导子全协方差删除、物理窗与异素数移位（GRH）
+
+[完整证明](research/2026-12-29/35-far-centered-localization/A35-shifted-prime-products/CENTERED_FAR_SHIFTED_PRIME_LOCALIZATION.md)，pin ce85e46878ae0e850b9f19c3bcc97df1bb61514c，主审实际独立复跑7,239,190。A34 retain r, R≤e^{Aℓ²}. Exact principal centering ∑_{d|r}μ(r/d)=0, all support unit; full even S0 Schwartz ∫F0=0 via Fourier g(0)=0, GRH prime weighted sums all nonprincipal ≤√(P Y) L^C uniform even Y/v<1, ∑|c_P(v)|v^-1/2=∏(√p+2)≤√P L^C. Thus D*=floor φ(N)/(τ(N)² L^B) all small-d **whole centered Gram** removed O(L^-B0), not individual raw positive/negative. Real near/diag reallocation explicit, H≪D*, retained centered principal correction must keep after truncated annulus. s=1/ℓ absolute smooth Euler moment gives tail v>V*=exp((A+D_v)ℓ²) log-small, annulus L^-K≤z/Y≤L^K actual true prime GRH and squared norm Cauchy, diagonal also small. d>D*≫v,w implies same external prime l=l′ impossible in far congruences except z=z′, centered same-base contribution power-small. Result (35.16) finite actual double-scale difference (logλ)∫f²+F_N+O(L^-B0), **distinct external primes** v l±w l′=kd, slopes N^o, d=N^{1−o}, large negative k=N^{1±o}; positive small k real. Continuous radial G_e(h)−G_e(λh) linear |h| cosine, quadratic sine; no unproved arithmetic distribution substitution. Need actual far lower F_N≥−(logλ)∫f²−o(1), also inverse parity unresolved. A36 seeks true weighted shifted-prime estimate/precise barrier, not phase averaging.
 
 ## B40 已完成：实际多中心素数删集谱界＋共同 prime-support 重权（GRH）
 
