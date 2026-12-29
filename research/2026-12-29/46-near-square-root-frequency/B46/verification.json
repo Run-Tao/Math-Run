@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "exact_parameter_checks": 300,
+  "eta_grid": "1/1000..100/1000",
+  "note": "Symbolic proof handles all fixed η in (0,.1), not only grid.",
+  "lean_run": false
+}
