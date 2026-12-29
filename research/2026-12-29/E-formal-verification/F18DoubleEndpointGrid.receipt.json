@@ -1,0 +1,52 @@
+{
+  "source": "F18DoubleEndpointGrid.lean",
+  "source_sha256": "80c9c48db31e939f355f07c25a9e58bebaff2e25a8f34647a65081b3cc26a3e5",
+  "source_commit": "da8379cf2215054ce5adfc59a6e653d3d40a0f88",
+  "source_blob": "a31de79fe5116fbf3bde6c9e2cbabed3caa355cd",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "(1795061729135693,\n  [2032967032967033, 2747252748157, 31797657828098, 266743474148278, 1009368375500405, 137356530749888],\n  213957946922448)\n",
+  "command": "lean --stdin < F18DoubleEndpointGrid.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "clipped_difference_lower",
+    "clipped_difference_upper",
+    "double_grid_boundary",
+    "double_grid_cell",
+    "double_grid_mono_step",
+    "double_grid_envelope",
+    "density_endpoint_cap",
+    "pinned_net_certificate",
+    "dedup_constant"
+  ],
+  "private_helpers_excluded": [
+    "ceil_cover",
+    "delayed_lower",
+    "delayed_upper",
+    "row_boundary",
+    "lower_increment",
+    "upper_increment",
+    "delayed_mono"
+  ],
+  "scope": [
+    "Arbitrary finite integer common-denominator cumulative truth table with zero negative delay, base/wall/monotonicity and both one-sided cell product hypotheses: simultaneously inductively proven lower and upper rounded envelopes at EVERY rank and cell, with correct crossed delayed endpoints and clipped numerator subtraction.",
+    "Both directed bound directions and grid row monotonicity; uniform density endpoint cap using true cumulative monotonicity but without assuming their difference is monotone.",
+    "Exact pinned net arithmetic >.016 and distinct-count cross multiplication; independent Lean Nat/Frac array #eval regenerates full F18 penalty, six bad rank upper numerators and net without external I/O, matching separate independently executed JS."
+  ],
+  "external_checker": {
+    "pin": "50e65a31",
+    "blob_sha": "fec4b48a1f88560bf87e8b3754fa69997d73bcf8",
+    "execution_exit": 0,
+    "stdout": "{\"grid\":20000,\"scale\":\"10000000000000000\",\"parameters\":{\"r\":\"[.270,.272]\",\"gamma\":\".037\",\"sigma\":\".235\",\"rq\":\">.530\",\"H\":7},\"penalty_upper\":\"1795061729135693\",\"bad_upper_by_other_rank\":[\"2032967032967033\",\"2747252748157\",\"31797657828098\",\"266743474148278\",\"1009368375500405\",\"137356530749888\"],\"net_lower\":\"213957946922448\",\"net_denominator\":\"10000000000000000\",\"true_total_rank_range\":[3,5]}\n"
+  },
+  "limitations": "The true continuous Buchstab density recursion and corresponding integral cell product inequalities, number-theoretic applications, BV, and prime upper/lower sieves are not formalized. Efficient runtime array evaluator is a numerical exact integer cross-check, not a theorem equating array code to abstract grid, and #eval result is excluded from declaration count.",
+  "public_declarations": 9
+}
