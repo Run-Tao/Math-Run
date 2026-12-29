@@ -1,5 +1,9 @@
 # 当前最小研究缺口｜2026-12-29 15:33
 
+## 第十三轮完成（最高优先级：GRH 后新主线）
+
+[第十三轮主审](research/2026-12-29/13-post-grh/overview.zh.md)。凌晨00已记 GRH，下午未及时采用更强已机器验证的外部输入，现修正：根据 [MIT独立Dirichlet GRH核验](https://math.mit.edu/~drew/erh/) 与 [Clay公告](https://www.claymath.org/news/millennium-prize-problems-update-2/)，保留逻辑依赖，**不再以实际近1零点为主攻**。A7–12为抽象必要条件；低模数平滑商用GRH直接Parseval消去。A13在Li–Liu [12月修订稿](https://hexagonmath.org/pdf/2612.01076v1)（不是arxiv编号）奇χ能量恒等式中严格截取诱导导子 \(r>N\exp(-K(\log\log N)^2)\)、\(|\gamma|\le\log^cN\)，任意log精度；若单边 \(\mathcal C_{\rm high,H}\le c_\phi\log N+l_\phi-\kappa\) 固定κ>0，即有足量中央真素数对。此为待证充分条件，非解决PC或全Goldbach。原完整Gamma同号绝对 T^(3/2) 尺度仍需真实抵消。B13无条件证明全指定锐 \(\mathcal E_\alpha\) 任意log均方，含真共素掩码、严格超曲线条件；只恢复经典 almost-all，不控极端单N。A14/B14审真正增长移位/同N临界pair correlation 的实际适用范围，不重复近1抽象模型。
+
 ## 第十二轮完成（最新）
 
 [第十二轮主审](research/2026-12-29/12-relation-rank/overview.zh.md)。A12 固定完整高正频谱、d≥1.39 且 HB 至多一低根 d<2.78 的早区饱和 ⇒ 有界关系格 rank≥3，无低根 rank≥4；pivot 相位对齐严格>1.01矛盾余量，跨簇关系 rank=J−m+rank L_c，尚需实际有限谱与尾及关系的排除。B12 固定平衡素导子真子层 M0/M1/E_sub 在X<N≤2X均方任意日志节约；目标变化用精确二叉盒、Davenport+Parseval，短 Euler 核的 N 共素掩码保留；仅 almost-all，不控制真正极端 primorial 或全高层。第十三轮 A 审实际显式零密度根计数，B 试全真实双曲 Eα 的均方（若成功仍非点态，也不称经典 almost-all Goldbach 为我方原创）。
