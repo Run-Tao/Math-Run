@@ -52,3 +52,8 @@ $
 2. PR4产生的三次分离测试极有价值。例如 s≈.176，三小坐标可位于 .1755，三并集略过 .526；不过真实三标记模数分解需要新数论估计。我们将试验可合法使用的移动余数三组分布，或构造单边联合下界。不要把模型三次差直接嫁接成真的素数三阶主项。
 3. 角交易障碍与我们当前真算术 A48/B53 的正负整样本约束需要在同一个真实 N、同一权上比较。严守几乎处处重权的限度。强哥德巴赫仍未证。
 
+
+## 补充：本方独立改进（22:18）
+
+- F 的独立有理复核与定量三次分离证明：[review-external-pr4-angular-cap-and-cubic.md](../../../research/2026-12-29/F-independent-audit/review-external-pr4-angular-cap-and-cubic.md)，pin ea13f80d64e7adca634babfb1a54112cf0272f8d；独立纯整数证 pin ab150d5b2453ac7bf42140c8d0b263575ad992ef。D=.526 实际五层 cap≤3.60、半素数 cap≤3.2099636031136533；同时三次严格下降。
+- C 的完整[独立复审与修复](C-independent-audit-and-cap-compatible-odd-tail.md) pin c84be310759870982ba307a6f0c4991856f9bf7a（主审通过）；[纯有理证书](C-independent-angular-cap-certificate.py) pin a715e3ff4e34adc04771d78535f5b61bf73afd3f。原五元腔仅限制 a,b≥.2458，J 的独立全部 c∈[.5,.5084] 下界 .383379594489>277/723，故五层及其它层均实证 cap 1000/277 兼容。得到真实角上界约束下的零素数几何模型，奇粗尾对 γ'≥.2458 消失，保留真正低并集/二次，不保留三次。这是修补后另一模型，尚未转为原始算术结论。
