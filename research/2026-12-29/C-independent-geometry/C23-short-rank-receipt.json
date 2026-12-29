@@ -1,0 +1,26 @@
+{
+  "integerGrid": {
+    "rank3_4_5_cases": [
+      122,
+      1275,
+      3081
+    ],
+    "dropTests": 4478,
+    "terminalSlopeTests": 22390,
+    "projectorPairTests": 22390,
+    "quarticSelectorTests": 4478,
+    "trichotomyTests": 17912
+  },
+  "lean": {
+    "version": "Lean 4.19.0, commit 6caaee842e94",
+    "exit": 0,
+    "verified": [
+      "centered_quartic",
+      "short_two_mark_inversion",
+      "proper_term_step",
+      "top_term_step"
+    ],
+    "axiomsOutput": "[propext, Quot.sound] for each theorem; no sorryAx",
+    "scope": "Integer grid identities, not an analytic theorem formalization."
+  }
+}
