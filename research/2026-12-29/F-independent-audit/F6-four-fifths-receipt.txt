@@ -1,0 +1,28 @@
+Full Node CLI exact execution; exit_status=0. Also cross-checked against an independent uniform-partition term count DP and a direct full-polynomial Python backend at small M.
+{
+  "six": {
+    "M": 448,
+    "k": 6,
+    "ct": 219492069,
+    "pt": 127105297,
+    "denominator": "10000000000000000000000",
+    "positiveNumerator": "906903522460178013775",
+    "negativeNumerator": "406873731988418568686",
+    "positiveDisplay": 0.0906903522460178,
+    "negativeDisplay": 0.04068737319884186
+  },
+  "eight": {
+    "M": 200,
+    "k": 8,
+    "ct": 87914929,
+    "pt": 32337421,
+    "denominator": "10000000000000000000000",
+    "positiveNumerator": "115285967901603188869",
+    "negativeNumerator": "174929626319002086207",
+    "positiveDisplay": 0.011528596790160318,
+    "negativeDisplay": 0.017492962631900207
+  },
+  "twiceNumerator": "16018543996780043515110",
+  "twiceDenominator": "20000000000000000000000",
+  "result": "PASS >4/5, NOT >1"
+}
