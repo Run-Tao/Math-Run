@@ -1,0 +1,524 @@
+{
+  "check1_routeA_extremal_and_revisions": {
+    "wallis_verified_L_1_to_50": true,
+    "wallis_max_ratio": 0.9975278537109212,
+    "exact_BigInt_Z_m": {
+      "1": 3,
+      "2": 65,
+      "3": 1827,
+      "4": 54273,
+      "5": 1658723,
+      "6": 51637313,
+      "7": 1628478659,
+      "8": 51853213697,
+      "9": 1663370583363,
+      "10": 53673595970625
+    },
+    "exact_BigInt_overlap_eq_Zm_all_m_1_to_10": true,
+    "revised_discrete_const_eps_lt_160": 153.4677195716464,
+    "conformal_map_max_mod_err": 6.661338147750939e-16,
+    "conformal_map_max_re": -1.1102230246251558e-16,
+    "thm14_explicit_const_lt_35": 34.6515673519374,
+    "slepian_sandwich_T": [
+      {
+        "K": 4,
+        "L": 2,
+        "Z_m": 3,
+        "thm14_universal_lb": 3.003801175801982e-06,
+        "slepian_exact_lambda_min": 0.04984184192144686,
+        "chebyshev_upper_1_over_2Zm": 0.16666666666666666,
+        "ratio_slepian_to_base_minus_K": 1.6931554184921886
+      },
+      {
+        "K": 8,
+        "L": 4,
+        "Z_m": 65,
+        "thm14_universal_lb": 1.1052956342092975e-08,
+        "slepian_exact_lambda_min": 0.002331431111982009,
+        "chebyshev_upper_1_over_2Zm": 0.007692307692307693,
+        "ratio_slepian_to_base_minus_K": 2.6904694829214635
+      },
+      {
+        "K": 12,
+        "L": 6,
+        "Z_m": 1827,
+        "thm14_universal_lb": 9.640552767803708e-11,
+        "slepian_exact_lambda_min": 8.652819819872991e-05,
+        "chebyshev_upper_1_over_2Zm": 0.0002736726874657909,
+        "ratio_slepian_to_base_minus_K": 3.392078423579368
+      },
+      {
+        "K": 16,
+        "L": 8,
+        "Z_m": 54273,
+        "thm14_universal_lb": 1.1972448702220907e-12,
+        "slepian_exact_lambda_min": 2.975872389797031e-06,
+        "chebyshev_upper_1_over_2Zm": 9.212684023363366e-06,
+        "ratio_slepian_to_base_minus_K": 3.9630109237039255
+      },
+      {
+        "K": 20,
+        "L": 10,
+        "Z_m": 1658723,
+        "thm14_universal_lb": 1.8044722370140602e-14,
+        "slepian_exact_lambda_min": 9.85897315520641e-08,
+        "chebyshev_upper_1_over_2Zm": 3.014367076359344e-07,
+        "ratio_slepian_to_base_minus_K": 4.460108161323956
+      },
+      {
+        "K": 24,
+        "L": 12,
+        "Z_m": 51637313,
+        "thm14_universal_lb": 3.0739990223958153e-16,
+        "slepian_exact_lambda_min": 3.1929104061926943e-09,
+        "chebyshev_upper_1_over_2Zm": 9.682920565599531e-09,
+        "ratio_slepian_to_base_minus_K": 4.906854501309447
+      }
+    ]
+  },
+  "check2_thm22_exact_fraction_certificates": {
+    "method": "100% pure Python Fraction/BigInt (zero floats); analytic (V-t)/(t*(theta-t)) split + exact polynomial alternating bounds on I(a), J2(b)",
+    "certificates": [
+      {
+        "theta": "27/50",
+        "s_3theta": "81/50",
+        "U": "11/100",
+        "V": "1/2",
+        "N_tail_bins": 100,
+        "T1_certified_lo": "5.092684807180",
+        "T2_certified_hi": "5.033793980476",
+        "J_certified_lo": "0.058890826704",
+        "strictly_positive_proved": true
+      },
+      {
+        "theta": "537/1000",
+        "s_3theta": "1611/1000",
+        "U": "11/100",
+        "V": "1/2",
+        "N_tail_bins": 200,
+        "T1_certified_lo": "5.091858798323",
+        "T2_certified_hi": "5.084894203723",
+        "J_certified_lo": "0.006964594600",
+        "strictly_positive_proved": true
+      },
+      {
+        "theta": "2683/5000",
+        "s_3theta": "8049/5000",
+        "U": "11/100",
+        "V": "1/2",
+        "N_tail_bins": 400,
+        "T1_certified_lo": "5.091743873192",
+        "T2_certified_hi": "5.091498173324",
+        "J_certified_lo": "0.000245699868",
+        "strictly_positive_proved": true
+      }
+    ]
+  },
+  "check3_thm23_fixed_delta_two_sided": {
+    "dickman_sieve_identity_points_checked": 71,
+    "all_BigInt_intervals_overlap": true,
+    "max_certified_interval_width": "0.002136416706",
+    "super_exponential_tail_bounds": [
+      {
+        "s": 4,
+        "F_over_eg_hi": "0.573653945439",
+        "f_over_eg_lo": "0.549222820258",
+        "exact_F_minus_f_over_eg_hi": "0.024431125178"
+      },
+      {
+        "s": 5,
+        "F_over_eg_hi": "0.562492890637",
+        "f_over_eg_lo": "0.560395635049",
+        "exact_F_minus_f_over_eg_hi": "0.002097255583"
+      },
+      {
+        "s": 6,
+        "F_over_eg_hi": "0.561579436951",
+        "f_over_eg_lo": "0.561327713026",
+        "exact_F_minus_f_over_eg_hi": "0.000251723920"
+      },
+      {
+        "s": 7,
+        "F_over_eg_hi": "0.561524940350",
+        "f_over_eg_lo": "0.561385803157",
+        "exact_F_minus_f_over_eg_hi": "0.000139090718"
+      },
+      {
+        "s": 8,
+        "F_over_eg_hi": "0.561523387054",
+        "f_over_eg_lo": "0.561389643074",
+        "exact_F_minus_f_over_eg_hi": "0.000121704379"
+      },
+      {
+        "s": 9,
+        "F_over_eg_hi": "0.561524000221",
+        "f_over_eg_lo": "0.561390467441",
+        "exact_F_minus_f_over_eg_hi": "0.000108181670"
+      }
+    ]
+  },
+  "check4_thm24_strict_2wf_exact_fraction_certificates": {
+    "certificates": [
+      {
+        "regime": "raw_zeroT2_joint_H2wf_thsw_1/2",
+        "theta": "601/1000",
+        "U": "67/250",
+        "V": "none",
+        "theta_sw_axiom": "1/2",
+        "T1_certified_lo": "0.722397023479",
+        "T2_certified_hi": "0.000000000000",
+        "T3_certified_hi": "0.713030312873",
+        "J_certified_lo": "0.009366710606",
+        "strictly_positive_proved": true
+      },
+      {
+        "regime": "raw_zeroT2_joint_H2wf_thsw_5969/10000",
+        "theta": "117/200",
+        "U": "63/250",
+        "V": "none",
+        "theta_sw_axiom": "5969/10000",
+        "T1_certified_lo": "0.951725395465",
+        "T2_certified_hi": "0.000000000000",
+        "T3_certified_hi": "0.940170865747",
+        "J_certified_lo": "0.011554529718",
+        "strictly_positive_proved": true
+      },
+      {
+        "regime": "strict_2wf_pure_zero_unsigned_tail_thsw_1/2",
+        "theta": "119/200",
+        "U": "21/100",
+        "V": "59/200",
+        "theta_sw_axiom": "1/2",
+        "T1_certified_lo": "2.036677834110",
+        "T2_certified_hi": "0.990468378579",
+        "T3_certified_hi": "1.022180654303",
+        "J_certified_lo": "0.024028801229",
+        "strictly_positive_proved": true
+      }
+    ]
+  },
+  "check5_prop33_sound_complete_k_certified_lp": {
+    "dot_counterexample_M24_S889": {
+      "true_lower_bound": "3/256",
+      "true_lower_bound_dec": "0.011718750000",
+      "certified_upper_Q8": "0.013140463989",
+      "strictly_sound": true
+    },
+    "sound_complete_k_lp_results": [
+      {
+        "M": 16,
+        "U": "1/8",
+        "regime": "Joint_NoSwitch_0.56",
+        "theta": "14/25",
+        "max_k_included": 7,
+        "num_composite_boxes": 41,
+        "counts_by_k": {
+          "3": 22,
+          "5": 17,
+          "7": 2
+        },
+        "singles_J_certified_lo": "-0.533751511988",
+        "all_order_J_certified_lo": "-0.533751511988",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 0,
+        "active_odd_higher_le_count": 0
+      },
+      {
+        "M": 16,
+        "U": "1/8",
+        "regime": "Joint_NoSwitch_0.54",
+        "theta": "27/50",
+        "max_k_included": 7,
+        "num_composite_boxes": 41,
+        "counts_by_k": {
+          "3": 22,
+          "5": 17,
+          "7": 2
+        },
+        "singles_J_certified_lo": "-1.012215887540",
+        "all_order_J_certified_lo": "-1.012215887540",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 0,
+        "active_odd_higher_le_count": 0
+      },
+      {
+        "M": 16,
+        "U": "1/8",
+        "regime": "Joint_BVsw_0.54",
+        "theta": "27/50",
+        "max_k_included": 7,
+        "num_composite_boxes": 41,
+        "counts_by_k": {
+          "3": 22,
+          "5": 17,
+          "7": 2
+        },
+        "singles_J_certified_lo": "-0.413934669492",
+        "all_order_J_certified_lo": "-0.413934669492",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 0,
+        "active_odd_higher_le_count": 0
+      },
+      {
+        "M": 16,
+        "U": "1/8",
+        "regime": "Joint_BVsw_0.50",
+        "theta": "1/2",
+        "max_k_included": 7,
+        "num_composite_boxes": 41,
+        "counts_by_k": {
+          "3": 22,
+          "5": 17,
+          "7": 2
+        },
+        "singles_J_certified_lo": "-1.335307030384",
+        "all_order_J_certified_lo": "-1.335307030384",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 0,
+        "active_odd_higher_le_count": 0
+      },
+      {
+        "M": 20,
+        "U": "1/10",
+        "regime": "Joint_NoSwitch_0.56",
+        "theta": "14/25",
+        "max_k_included": 9,
+        "num_composite_boxes": 125,
+        "counts_by_k": {
+          "3": 40,
+          "5": 64,
+          "7": 19,
+          "9": 2
+        },
+        "singles_J_certified_lo": "-0.276530108245",
+        "all_order_J_certified_lo": "-0.167872229232",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 2,
+        "active_odd_higher_le_count": 1
+      },
+      {
+        "M": 20,
+        "U": "1/10",
+        "regime": "Joint_NoSwitch_0.54",
+        "theta": "27/50",
+        "max_k_included": 9,
+        "num_composite_boxes": 125,
+        "counts_by_k": {
+          "3": 40,
+          "5": 64,
+          "7": 19,
+          "9": 2
+        },
+        "singles_J_certified_lo": "-0.796149456904",
+        "all_order_J_certified_lo": "-0.734334760314",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 1,
+        "active_odd_higher_le_count": 1
+      },
+      {
+        "M": 20,
+        "U": "1/10",
+        "regime": "Joint_BVsw_0.54",
+        "theta": "27/50",
+        "max_k_included": 9,
+        "num_composite_boxes": 125,
+        "counts_by_k": {
+          "3": 40,
+          "5": 64,
+          "7": 19,
+          "9": 2
+        },
+        "singles_J_certified_lo": "-0.181527095111",
+        "all_order_J_certified_lo": "-0.181527095111",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 0,
+        "active_odd_higher_le_count": 0
+      },
+      {
+        "M": 20,
+        "U": "1/10",
+        "regime": "Joint_BVsw_0.50",
+        "theta": "1/2",
+        "max_k_included": 9,
+        "num_composite_boxes": 125,
+        "counts_by_k": {
+          "3": 40,
+          "5": 64,
+          "7": 19,
+          "9": 2
+        },
+        "singles_J_certified_lo": "-1.038246069762",
+        "all_order_J_certified_lo": "-1.038246069762",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 0,
+        "active_odd_higher_le_count": 0
+      },
+      {
+        "M": 24,
+        "U": "1/12",
+        "regime": "Joint_NoSwitch_0.56",
+        "theta": "14/25",
+        "max_k_included": 11,
+        "num_composite_boxes": 342,
+        "counts_by_k": {
+          "3": 63,
+          "5": 171,
+          "7": 87,
+          "9": 19,
+          "11": 2
+        },
+        "singles_J_certified_lo": "-0.483051875948",
+        "all_order_J_certified_lo": "0.050825783808",
+        "all_order_positive_proved": true,
+        "active_even_higher_ge_count": 6,
+        "active_odd_higher_le_count": 5,
+        "certified_positive_higher_order_duals_ge": [
+          {
+            "I": [
+              3,
+              3
+            ],
+            "dual": "0.538461538"
+          },
+          {
+            "I": [
+              3,
+              4
+            ],
+            "dual": "0.461538462"
+          },
+          {
+            "I": [
+              3,
+              5
+            ],
+            "dual": "0.384615385"
+          },
+          {
+            "I": [
+              3,
+              6
+            ],
+            "dual": "0.139053254"
+          },
+          {
+            "I": [
+              4,
+              4
+            ],
+            "dual": "0.157790927"
+          },
+          {
+            "I": [
+              4,
+              5
+            ],
+            "dual": "0.005917160"
+          }
+        ],
+        "certified_positive_higher_order_duals_le": [
+          {
+            "I": [
+              3,
+              3,
+              3
+            ],
+            "dual": "0.301775148"
+          },
+          {
+            "I": [
+              3,
+              3,
+              4
+            ],
+            "dual": "0.232741617"
+          },
+          {
+            "I": [
+              3,
+              3,
+              5
+            ],
+            "dual": "0.181459566"
+          },
+          {
+            "I": [
+              3,
+              4,
+              4
+            ],
+            "dual": "0.076923077"
+          },
+          {
+            "I": [
+              4,
+              4,
+              4
+            ],
+            "dual": "0.002958580"
+          }
+        ]
+      },
+      {
+        "M": 24,
+        "U": "1/12",
+        "regime": "Joint_NoSwitch_0.54",
+        "theta": "27/50",
+        "max_k_included": 11,
+        "num_composite_boxes": 342,
+        "counts_by_k": {
+          "3": 63,
+          "5": 171,
+          "7": 87,
+          "9": 19,
+          "11": 2
+        },
+        "singles_J_certified_lo": "-0.970156880667",
+        "all_order_J_certified_lo": "-0.465873168490",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 3,
+        "active_odd_higher_le_count": 3
+      },
+      {
+        "M": 24,
+        "U": "1/12",
+        "regime": "Joint_BVsw_0.54",
+        "theta": "27/50",
+        "max_k_included": 11,
+        "num_composite_boxes": 342,
+        "counts_by_k": {
+          "3": 63,
+          "5": 171,
+          "7": 87,
+          "9": 19,
+          "11": 2
+        },
+        "singles_J_certified_lo": "-0.190753084980",
+        "all_order_J_certified_lo": "-0.081618411671",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 4,
+        "active_odd_higher_le_count": 3
+      },
+      {
+        "M": 24,
+        "U": "1/12",
+        "regime": "Joint_BVsw_0.50",
+        "theta": "1/2",
+        "max_k_included": 11,
+        "num_composite_boxes": 342,
+        "counts_by_k": {
+          "3": 63,
+          "5": 171,
+          "7": 87,
+          "9": 19,
+          "11": 2
+        },
+        "singles_J_certified_lo": "-0.904505004528",
+        "all_order_J_certified_lo": "-0.899871815827",
+        "all_order_positive_proved": false,
+        "active_even_higher_ge_count": 2,
+        "active_odd_higher_le_count": 0
+      }
+    ]
+  }
+}
