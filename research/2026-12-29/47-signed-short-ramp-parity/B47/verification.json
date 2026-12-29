@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "exact_rational_parameter_checks": 50,
+  "note": "Symbolic proof supports all 0<epsilon<1/2 (with trivial larger epsilon adjustment); grid is finite arithmetic only.",
+  "lean_run": false
+}
