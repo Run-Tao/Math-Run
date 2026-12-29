@@ -1,4 +1,11 @@
-# 当前最小研究缺口｜2026-12-29 18:34
+# 当前最小研究缺口｜2026-12-29 18:43
+
+## B29 完成（完整真实核 exact center，独立主审通过）
+
+[完整证明](research/2026-12-29/29-exact-center-ramp/B29/B29-exact-center-weighted-ramp-GRH-zh.md)，pin46eaa61e64991c615256cea1b2bd9dd0f5d682ba。GRH via B26。**Eα=−Σ_{unmarked,unit P} Λ(N−P)μ(P) R_mid(P)+o(NS)**，R_mid(P)=Σ_{d|P}μ(d)(.5logP−logd)_+。这是实际 prime-weighted 总和的严格中心归约，不是逐 P 等式。全真未替换 r 核 incl r1: expand r=dq,e coprime dqN, v=qe squarefree, ramp nonzero⇒dq≤K automatic，Σ_{e|v} μ(e)=δ_{v1} 给精确 pure Gα(P)=Σ_{d|P,d⊥N}μ(d)log(P/(dα))_+；r1 正是 T_N(P/α)≈S(N)，非单位修正和B9真low替换误差已合理消去。直接 B6 代数同样 Eα=−ΣΛµ(Gα−T_N)−logα Uα；严格 k<P/α step 经过 μ(P)Σ_{k|P,k<P/α}μ(k)=−µ²(P)Σ_{d|P,d≤α}μ(d)（P>1），无log短BV最大前缀统一，实际Euler a_p=(p−1)/(p²−p−1) 分解ζ^-1 H 等使Uα任意log小。
+核心 **两 α_i=√N/L^Di** 固定充分大不同 Di，同 bands/K0,w，B6 arbitrary interval I 的 Eαi(I) 相差 O_A(NL^-A)；B26 identical unmarked subset、uniform pure ramp。Gα=R_mid+Δ_i S_mid+epsilon_i，Δ_i=Diℓ+.5log(P/N)，S_mid=Σ_{d≤√P}μ(d)，epsilon_i仅 d log距中心≤O(ℓ)；B28 双筛整个近窗 weighted error O(NL^-δ)。两α差 得 uniform prefix weighted S_mid≪NS L^-η/ℓ；Abel Δ_i variation O(ℓ) 得中心归约。于是 **奇数 ω≥3 全严格归零；ω=4 uniform favorable；ω=1 +.5 GΛ；ω=2 unfavorable Q_mid=Σ_{P=pq,p<q}Λ(N−P)logp（与B27Q仅o(NS)差）；只有 even ω≥6 的正中心 ramp 需负项预算**。定义 V_even=Σ_{unmarked,P even ω≥6}Λ(N−P)(R_mid(P))_+。B6/B21推出 **.5 GΛ(N)≥NS−Q_mid−V_even−o(NS)**。若 Q_mid+V_even≤(1−η)NS 固定η>0即足够；未证此预算。不能把先前按原kernel删掉的 B28 sector 随意逐个从中心式中删，因中心移位只在全共同unmarked加权域证。主审 re-run 453 pure kernel、453strict、453center、305µ cancellations+odd/k4 checks pass；无新增Lean。
+
+B30 现研究直接 pure Gα 标记/GRH Cramér推广任何固定 θ∈(0,.5)，α=N^θ，避免重新展开 primitive conductor。若成，利用 complement 获全 θ 的物理短 ramp 约束；但可能存在 parity-biased Cramer model A(P)=Λ_w(N−P)[1+μ(P)1_unmarked]（无真 prime P, marked 完全相同, global Lμ small）满足甚至全几何 moment family，仍需严格检验 unsigned unmarked Cramer short ramp main NS，不能将模型冒认为实际Λ反例。A26 正研究双 Mellin 零点 detector（V0=(1−u−v)^2fg,V=−D_rad V0/2,W=−(D_rad+1)V preserves W(u,1−u)=fg and zeros at s+t=0,1）和 det N modular lattice Poisson dual radial ray derivative，一致 very short frequency deletion候选，待独立主审。Goldbach 未证。
 
 ## A25/B28 完成（新的实际几何消去，独立主审通过）
 
