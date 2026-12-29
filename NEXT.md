@@ -1,4 +1,8 @@
-# 当前最小研究缺口｜2026-12-29 19:59
+# 当前最小研究缺口｜2026-12-29 20:07
+
+## B40 已完成：实际多中心素数删集谱界＋共同 prime-support 重权（GRH）
+
+[完整证明](research/2026-12-29/40-cross-center-true-prime-spectral/B40/B40-cross-center-prime-supported-spectral-obstruction-GRH-zh.md)，pin dfe43c7f5fdc8268294fbf903b824669c949b219，主审独立复验1408+4+16+106。固定有限个 N_i≈X，中央共同 I，分 H=X^.75 短块 J，D=union true pairs 首端 n，S=true prime survivors。对任意ρ>0，选 fixed α tiny, Q=X^α, vector all primitive χ conductor≤Q. Actual full prime weighted Gram=(1+o)|J| I；D-Gram≤ρ|J| I：用 p∈(X^α,X^β], p⊥N_i 的 even Bonferroni，sieve primes 与 χ moduli disjoint，χχ′η principal iff χ=χ′,η principal，GRH PNT error aggregate X^(.5+2α+mβ+o)≪|J|，main ≤ρ/r。故删除所有指定中心真 pair primes 后 common survivor Gram正定，c=G_S^-1 d_D exact character moments on each block，g real by conjugacy，weighted L² error≤ρ M_J/(1−ρ−o), negative mass≤¼ L²；Q polynomial **仅 signed**，Q=L^c,c<.5 则 pointwise correction o(1)、真非负。共同重权支持 actual prime survivors, 所有 Ni 无 prime counterparts；任意 interval AP difference aggregate O(QH)=o(X log^-A)，但不等于原Λ或 sqrtN level BV，不证明指定Ni exception/nonempty D，不 uniform growing centers。B41寻找真正 L1 positive cone criterion/原Λ信息。 
 
 ## A34 已完成：所有偶数的实际近物理乘积协方差删除（GRH）
 
