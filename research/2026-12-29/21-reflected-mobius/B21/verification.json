@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "amplifier": 70000,
+  "exactMarked": 9207,
+  "exceptions": 5793,
+  "bonferroni": 482,
+  "unit": 3656
+}
