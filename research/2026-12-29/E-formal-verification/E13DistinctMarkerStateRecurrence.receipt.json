@@ -1,0 +1,59 @@
+{
+  "source": "E13DistinctMarkerStateRecurrence.lean",
+  "source_sha256": "410634b099f7c6e868f5b5a5496b039c0463eb984f50a8d35c5366c81bc9fdc4",
+  "source_commit": "78fcd2f65186df43c1ce3d43233c8e9c5dda4274",
+  "source_blob": "40bbc1b5094b7ddd80bebd200c12000e71407ead",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < E13DistinctMarkerStateRecurrence.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "distinct_joint_update",
+    "two_marked_advances_commute",
+    "append_marked_states",
+    "advance_through_list",
+    "online_fold_exact",
+    "marked_state_permutation",
+    "distinct_pair_count",
+    "distinct_pair_weight",
+    "marked_recurrence_exact",
+    "singleton_cross_zero"
+  ],
+  "private_helpers_excluded": [
+    "add_neg_eq_sub",
+    "neg_add",
+    "neg_scale",
+    "mix_zero",
+    "mix_add",
+    "mix_sub",
+    "mix_scale",
+    "mix_commute",
+    "alternating_square",
+    "isum_append",
+    "isum_map",
+    "isum_left_scale",
+    "features_cons",
+    "add_assoc",
+    "zero_add",
+    "sum_append",
+    "eval_include",
+    "sum_include"
+  ],
+  "scope": [
+    "Arbitrary finite labeled factors, arbitrary integer threshold kernel, arbitrary two marker-weight coordinates. Four-state update (ordinary, first R marker, second Q marker, distinct jointly marked RQ) includes no same-index self product.",
+    "Entire state operators commute, composition across arbitrary lists, forward fold equals recursive run, all list permutations preserve the full state.",
+    "Explicit list of both orders of distinct indexed factor pairs: length k(k-1), exact weighted cross moment; all four state values equal actual indexed Boolean subset-sum evaluation.",
+    "Singleton mixed state is zero even if both marker weights positive."
+  ],
+  "limitations": "Finite algebra on common-denominator integer coordinates and values (applies to rational surrogates). No asymptotic sieve, no sign of actual prime-weighted aggregate, no cross-N recurrence or Goldbach proof.",
+  "public_declarations": 10
+}
