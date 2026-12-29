@@ -1,0 +1,10 @@
+{
+  "certificate": {
+    "meshDenominator": 600,
+    "boxCount": 709373,
+    "integerLowerNumerator": 21016930041166,
+    "denominator": 100000000000000,
+    "certifiedGreaterThan": "0.21016"
+  },
+  "exactFourFactorIdentityCases": 1820
+}
