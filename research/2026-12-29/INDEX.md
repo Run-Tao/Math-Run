@@ -79,5 +79,14 @@
 | D4 | 指定允许类的真 Chen 质量及二次特征谱间隙 | [独立证明](D-independent-sieve/D4-residue-minorisation-and-sign-gap.zh.md) |
 | F3 | 无条件真实绝对 ramp 第 j 最小因子 log-gap 削减 | [独立证明](F-independent-audit/F3-first-to-later-factor-gaps.md) |
 | E | A36/B42/B43–44 的新增实际 Lean 编译 | [A36](E-formal-verification/A36LocalResidueFactors.lean)；[B42](E-formal-verification/B42FiniteCovarianceAndSelberg.lean)；[B43/B44](E-formal-verification/B43B44CenteredFourier.lean) |
+| A40 | 全部偶目标的 primitive FE 真尺度抽取（不定号） | [已审](40-all-even-primitive-extraction/A40-direct-primitive-FE/ALL_EVEN_PRIMITIVE_FE_TARGET_EXTRACTION.md) |
+| A41–42 | 真 rough 奇偶通道与整个多模数谱字典投影稀释（GRH） | [A41](41-individual-phase-gram/A41-rough-parity-projection/INDIVIDUAL_PHASE_GRAM_AND_TRUE_ROUGH_PARITY_PROJECTION.md)；[A42](42-polynomial-congruence-dictionary/A42-multi-modulus-composite-projection/POLYNOMIAL_CONGRUENCE_DICTIONARY_AND_TRUE_COMPOSITE_PROJECTION.md) |
+| B44–48 | 频率 wedge、短 ramp、近平方根频带与真实粗糙余因子公平奇偶（B48 GRH） | [B44](44-fourier-order-wedge/B44/B44-true-infrared-order-frequency-wedge-zh.md)；[B45](45-signed-divisor-frequency-tail/B45/B45-signed-high-tail-double-divisor-sieve-zh.md)；[B46](46-near-square-root-frequency/B46/B46-reparameterized-center-and-near-sqrt-log-frequency-GRH-zh.md)；[B47](47-signed-short-ramp-parity/B47/B47-true-signed-short-ramp-parity-GRH-zh.md)；[B48有限回执](48-rough-parity-half-main/B48/verification.json) |
+| C15 | 真 rough 固定多项式秩分布，无条件几乎处处（非逐个N） | [已审](C-independent-geometry/C15-almost-all-individual-rough-rank-law.md) |
+| D6–7 | 真半素数与每固定因子阶几乎处处主常数 | [D6](D-independent-sieve/D6-semiprime-budget-almost-all.zh.md)；[D7](D-independent-sieve/D7-fixed-layers-and-favorable-four.zh.md) |
+| D9–11 | 无条件实际全阶上筛、逐个N高阶绝对截断、真实阈值 Hölder | [D9](D-independent-sieve/D9-all-orders-real-angular-energy.zh.md)；[D10](D-independent-sieve/D10-uniform-absolute-factor-order-tail.zh.md)；[D11](D-independent-sieve/D11-all-order-threshold-holder.zh.md) |
+| F5,F7–8,F10 | 有号角系数、桥核 H¹ 等距、精确中心能谱（连续模型，非真实素数等式） | [F5](F-independent-audit/F5-signed-coefficients-and-three-quarter-obstruction.md)；[F7](F-independent-audit/F7-angular-bridge-isometry.md)；[F8](F-independent-audit/F8-order-resolved-sobolev-spectrum.md)；[F10](F-independent-audit/F10-DF-exact-centered-energy-spectrum.md) |
+| E8 | F7 有限系数恒等式，实际Lean 4.19（非积分形式化） | [E8](E-formal-verification/F7MixedCycleCoefficientIsometry.lean) |
+
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
