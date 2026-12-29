@@ -1,0 +1,40 @@
+{
+  "source": "C23GeneralShiftInverse.lean",
+  "source_sha256": "55a625a77101d0a62cfcbc01f5377d2a47ffe04d2b5738a87ce9ddd150ac8706",
+  "source_commit": "76ef1025d74e81bb1938dc1e49bb4f8d9d529959",
+  "source_blob": "f8d9896f02618b7c4522f24b75c8beeaf2908f31",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < C23GeneralShiftInverse.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "short_first_order_expansion",
+    "short_first_order_inverse",
+    "finite_geometric_telescoping",
+    "one_inverse_exact",
+    "finite_multishift_inverse",
+    "finite_inverse_uniform"
+  ],
+  "private_helpers_excluded": [
+    "delta_supported",
+    "no_shift",
+    "shift_sum_congr",
+    "inverse_one_local",
+    "inverse_list_local"
+  ],
+  "scope": [
+    "Arbitrary finite nonnegative indexed shifts; arbitrary integer kernel vanishing at nonpositive arguments. If all second shifts including self shifts exceed t, forward mixed difference expands through first-order only and exact inverse recovers cofactor via full mixed ramp and its SINGLE shifts.",
+    "Finite geometric inverse telescopes at arbitrary threshold; with n*a≥T for EVERY marker, successive n-term inverses recover original cofactor kernel throughout entire window t≤T. No enumeration of small rank required."
+  ],
+  "limitations": "Extends C23's existing two-marker formal identity without recounting same theorem. Pure finite algebra; not a statement of asymptotic prime-weighted observables or Goldbach.",
+  "public_declarations": 6
+}
