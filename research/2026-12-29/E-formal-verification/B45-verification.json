@@ -1,0 +1,30 @@
+{
+  "source": "B45DyadicSignedTail.lean",
+  "source_commit": "818051452215e8e920c84540c793566a2dbbd38e",
+  "source_blob": "aa1ea739e3e5b45cb9e5546942d1602f73dfde93",
+  "source_sha256": "16d2d98f2b3c16fa9d60cf83f72cfb042bdd0ff9c898014a0946bab8513a4aad",
+  "source_load": "committed UTF-8 exactly matches compiled stdin including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < B45DyadicSignedTail.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "public_theorem_declarations": [
+    "signedTailAssembly",
+    "dyadicCoverage",
+    "concreteDyadicTail",
+    "packetDyadicTail",
+    "rationalCoefficientTail",
+    "b45ExponentCertificate"
+  ],
+  "public_new_theorem_count": 6,
+  "private_helper_count_excluded": 25,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std",
+    "Lean"
+  ],
+  "scope": "Full finite dyadic assembly, not merely isolated arithmetic checks. Given arbitrary finite lists of signed kernel entries, nonnegative integer weights and distances, Delta>0, h<=Delta<=C and L=4C, assume per entry |u|<=Delta and z|u|<=2Delta^2, cumulative mass B(s)<=A(s+h) for 0<=s<=C, total mass<=AL. Dyadic cuts constructed for any nonnegative integer k with C<=2^k*Delta and proof of complete coverage, disjoint shells and exact sum decomposition. Cost bound (10+6k)A Delta^2, with near constant2, annulus6, far8. Also sum of absolute signed packet sums <= same bound, modeling sum over P before outer summation. Rational mass coefficient A/q version, q>0, after denominator clearing, and exact B45 exponent certificate delta=249/1001 b=77/100 giving exponent -3754/100100<-.03. Arbitrary finite rational data can be common-denominator-scaled, but existence of a rational common denominator as an abstract Lean type, real integration by parts, cos kernel bounds, true weighted near mass and far count, and analytic prime hypotheses are not formalized."
+}
