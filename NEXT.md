@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:32
+# 当前最小研究缺口｜2026-12-29 17:37
 
-## 第十七轮完成（最新，17:32）
+## 第十八轮完成（最新，17:37）
+
+[第十八轮主审](research/2026-12-29/18-coefficient-energy/overview.zh.md)。A18 无条件 odd prime modulus 真实 ordinary LP−1 coefficient energy lower，公共系数length q^a,a<1；flat-top convolution exact bandlimit, Σ_{j≤q^b}|A(j)−δ_{j1}|²j^-2σ，rough n只有小因子1，优化c1得S/(1+S)，S有限prime-product simplex；a≤.5显式>3/64。A17普通均方也升级≳logq。非joint ratio signed lower bound。B18 **原 amplified Theorem28 的平衡 unit 宏观正负ν GRH版本**：|Σ_h γ(h)Σ_a ξ(a)Σ_{mk+ν=ah}α_mβ_k|≪X L^-D任意D；Cauchy、非互素、normalized determinant primitivity、t=0、σ与ordered harmonic draw均严格组装 B16/B17。γ任意整数符号，ν=-N 可。未完成整个筛归约；prime m无band mark，不能直接推Goldbach。B19较短坐标规范交换行升级全部 M,N′≥X^1/6，待主审；B20检查 Type I 反射 amplified comparison，单位支撑进入γ(h)避免巨大radν分类；A19 composite N all odd 扩展与 joint ratios 真实估计。无新Lean。
+
+## 第十七轮完成（17:32）
 
 [第十七轮主审](research/2026-12-29/17-reciprocal-mollifier/overview.zh.md)。A17 真GRH reciprocal near σ=.5+1/logq，q prime, a<a′<b<1 任意长度q^a的t-independent（可随χ）多项式 M，带限w内±C loglogq weighted mean-square≥(3/π²)(e^−2a′−e^−2b)logq+o(1)（odd exact diag/primitive小误差）；卷积权可推普通平均同阶（待A18文字）。不否定joint ratios。指数截断充分长度exp(K(logq)²loglogq)，粗非最优；短AFE纯对角方案受阻。B17 **GRH 下 balanced unit-restricted 宏观主弧**：φ pullback n-lifts exact congruence ν|U−V，r小分母 quotient phase，q=n r，d=gcd(U,q)|r, Q=q/d≥n，归一化 Parseval 角色均方 X^-1 log^-D；typical B police ordinary orthog，rare band高矩≤X^1/8，GRH smooth sparse Gram + rough μ 任意log节约/d（非幂节约）。总体 Qmaj≪XY log^-D，无 ν 或 q^6 损失。B16+B17 后继续严审 balanced unit Thm28 全组装、全不平衡范围与真实 sieve 归约。仍非证明 Goldbach。
 
