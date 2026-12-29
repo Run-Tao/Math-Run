@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "layercake_rational": 2530,
+  "center_parity_and_full_polynomial": 12000,
+  "finite_difference_nonnegative": 7500,
+  "low_factor_product_bound": 3300,
+  "engine": "V8 BigInt rational/int finite checks",
+  "lean_run": false
+}
