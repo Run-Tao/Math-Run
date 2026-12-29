@@ -1,0 +1,39 @@
+{
+  "ode_step_fine": 0.00025,
+  "signed_buchstab_LW": {
+    "f_lambda_6_18": -2.145796857e-04,
+    "f_lambda_11_49": 1.651990804e-09,
+    "exact_HL_LW_over_H": 1.847075693,
+    "exact_HL_LW_over_CN": 3.694151385,
+    "w1_components_over_H": {"2S0": 0.00000000, "-S1": -0.00000033, "-2S2": -0.00000000, "-S3": 0.57405393, "+S4": 0.46955013, "sum": 1.04360373},
+    "w2_components_over_H": {"2S0": -0.00042916, "-S1": -0.00282723, "-2S2": 0.38279360, "-S3": 0.40308774, "+S4": 0.02088167, "sum": 0.80350662},
+    "total_buchstab_sum_over_H": 1.84711035,
+    "small_threshold_2S0_minus_S1_over_H": -0.00325671,
+    "P_ge_3_terms_over_H": 1.85036706,
+    "discrepancy_vs_exact": 0.000034661
+  },
+  "wu_li_repair_quadrature_in_CN": {
+    "M16": {"S15_orig": 0.054478, "Delta_S15": 0.092898, "S15_full": 0.147376},
+    "M24": {"S15_orig": 0.054701, "Delta_S15": 0.093030, "S15_full": 0.147731},
+    "M32": {"S15_orig": 0.054780, "Delta_S15": 0.093076, "S15_full": 0.147856},
+    "M48": {"S15_orig": 0.054836, "Delta_S15": 0.093108, "S15_full": 0.147945},
+    "Delta_S15_BV_switching_upper": 0.372434,
+    "Delta_S15_Lichtman_switching_upper": 0.311970,
+    "Li_7_8912_minus_BV_Delta_S15": 7.51877,
+    "Li_7_8912_minus_Lichtman_Delta_S15": 7.57923,
+    "RepairB_S9_S10_kept_HL": 1.861684,
+    "RepairB_S9_S10_dropped_HL": 1.255877,
+    "RepairB_S9_S10_dropped_Lichtman_LB": 0.947634,
+    "D_plus_direct_Lichtman_LB": 0.00000133
+  },
+  "odd_parity_step_sieve_phase_diagram": [
+    {"regime": "zero_switching_BV", "theta_1": 0.500000, "sw_mult": 8.000000, "zero_switching": true, "theta_lambda_star": 0.557397, "opt_U": 0.1000, "opt_V": 0.45000, "witness_theta_lambda": 0.5600, "witness_2r_over_H_M2000": 0.046928, "witness_2r_over_H_M500": 0.046936, "quad_diff": 8.00e-06, "T1": 5.612718, "T2": 5.565790, "T3": 0.000000},
+    {"regime": "BV_only_switching", "theta_1": 0.500000, "sw_mult": 8.000000, "zero_switching": false, "theta_lambda_star": 0.520749, "opt_U": 0.1000, "opt_V": 0.38583, "witness_theta_lambda": 0.5250, "witness_2r_over_H_M2000": 0.065218, "witness_2r_over_H_M500": 0.065223, "quad_diff": 4.98e-06, "T1": 5.609579, "T2": 4.893397, "T3": 0.650963},
+    {"regime": "Lichtman_10_17_switching", "theta_1": 0.588235, "sw_mult": 6.800000, "zero_switching": false, "theta_lambda_star": 0.512677, "opt_U": 0.0950, "opt_V": 0.37504, "witness_theta_lambda": 0.5200, "witness_2r_over_H_M2000": 0.104769, "witness_2r_over_H_M500": 0.104774, "quad_diff": 5.51e-06, "T1": 5.907271, "T2": 4.999069, "T3": 0.803433},
+    {"regime": "Lichtman_19101_32000", "theta_1": 0.596906, "sw_mult": 6.701220, "zero_switching": false, "theta_lambda_star": 0.511845, "opt_U": 0.0950, "opt_V": 0.37206, "witness_theta_lambda": 0.5180, "witness_2r_over_H_M2000": 0.087199, "witness_2r_over_H_M500": 0.087205, "quad_diff": 5.44e-06, "T1": 5.907098, "T2": 4.971334, "T3": 0.848565},
+    {"regime": "Pascadi_scale_5_8", "theta_1": 0.625000, "sw_mult": 6.400000, "zero_switching": false, "theta_lambda_star": 0.509162, "opt_U": 0.0950, "opt_V": 0.36908, "witness_theta_lambda": 0.5150, "witness_2r_over_H_M2000": 0.083420, "witness_2r_over_H_M500": 0.083426, "quad_diff": 5.38e-06, "T1": 5.906819, "T2": 4.957043, "T3": 0.866356},
+    {"regime": "Hypothetical_0_75", "theta_1": 0.750000, "sw_mult": 5.333333, "zero_switching": false, "theta_lambda_star": 0.492410, "opt_U": 0.1000, "opt_V": 0.36542, "witness_theta_lambda": 0.5000, "witness_2r_over_H_M2000": 0.090863, "witness_2r_over_H_M500": 0.090867, "quad_diff": 3.73e-06, "T1": 5.604723, "T2": 4.790977, "T3": 0.722883},
+    {"regime": "EH1_switching", "theta_1": 1.000000, "sw_mult": 4.000000, "zero_switching": false, "theta_lambda_star": 0.469599, "opt_U": 0.0900, "opt_V": 0.33333, "witness_theta_lambda": 0.4800, "witness_2r_over_H_M2000": 0.135319, "witness_2r_over_H_M500": 0.135325, "quad_diff": 5.66e-06, "T1": 6.234013, "T2": 4.991088, "T3": 1.107606},
+    {"regime": "EH1_exact_HL_P3", "theta_1": 1.000000, "sw_mult": 2.000000, "zero_switching": false, "theta_lambda_star": 0.430018, "opt_U": 0.0850, "opt_V": 0.33333, "witness_theta_lambda": 0.4400, "witness_2r_over_H_M2000": 0.154118, "witness_2r_over_H_M500": 0.154124, "quad_diff": 6.00e-06, "T1": 6.598187, "T2": 5.855660, "T3": 0.588409}
+  ]
+}
