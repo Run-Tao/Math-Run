@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "rawChecks": 239504,
+  "negativeH": 506,
+  "zeroT": 1656,
+  "primitive": 11716,
+  "endpointChecks": 11716,
+  "drawChecks": 132
+}
