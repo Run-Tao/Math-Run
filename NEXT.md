@@ -1,5 +1,9 @@
 # 当前最小研究缺口｜2026-12-29 15:33
 
+## 第十二轮完成（最新）
+
+[第十二轮主审](research/2026-12-29/12-relation-rank/overview.zh.md)。A12 固定完整高正频谱、d≥1.39 且 HB 至多一低根 d<2.78 的早区饱和 ⇒ 有界关系格 rank≥3，无低根 rank≥4；pivot 相位对齐严格>1.01矛盾余量，跨簇关系 rank=J−m+rank L_c，尚需实际有限谱与尾及关系的排除。B12 固定平衡素导子真子层 M0/M1/E_sub 在X<N≤2X均方任意日志节约；目标变化用精确二叉盒、Davenport+Parseval，短 Euler 核的 N 共素掩码保留；仅 almost-all，不控制真正极端 primorial 或全高层。第十三轮 A 审实际显式零密度根计数，B 试全真实双曲 Eα 的均方（若成功仍非点态，也不称经典 almost-all Goldbach 为我方原创）。
+
 ## 第十一轮完成（最新）
 
 [第十一轮主审](research/2026-12-29/11-moving-window/overview.zh.md)。A11：同一实二次χ、实际 \(|\gamma|\le1\)、\(r\le2X^{1/4}\)，单个正频簇 scaled-width≤35且载频→∞，两移动 R2 + HB 低根数给共轭绝对幅值≤.992+o(1)，无低根≤.619；不可直接推广多簇。PR#2 交叉审稿：Chebyshev指数障碍可修保留；奇权、补对、Φ形式通过，但共同分布假设、实际可分解权族、LP遗漏可行11因子盒及P3中点低估上界均需实质修正。严格 .54 正裕量仅在更强联合 A⁻ 分布假设下。详见 [PR2](https://github.com/Run-Tao/GoldBach/pull/2) 和 reviews/dot/pr2-B/。第十二轮 A 攻实际高频快相位格的秩障碍，B 探索平衡有号项均方/例外集；不将平均推到每个目标。
