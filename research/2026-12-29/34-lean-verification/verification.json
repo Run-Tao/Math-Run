@@ -1,0 +1,15 @@
+{
+  "status": "compiled",
+  "lean_version": "Lean 4.19.0 x86_64-unknown-linux-gnu, commit 6caaee842e94, Release",
+  "source": "GoldbachFiniteChecks.lean",
+  "source_sha256": "5e5abade3c89d4b0f0b94733e542950c8e47eedba84ef7a653237d8d6e140241",
+  "source_commit": "92e8ff6dda093c721bd29f270c606357bf59176d",
+  "command": "lean GoldbachFiniteChecks.lean",
+  "actual_exit_code": 0,
+  "compiler_output_bytes": 0,
+  "theorem_declarations": 14,
+  "general_algebra_declarations": 5,
+  "finite_decide_declarations": 9,
+  "verified_at_utc": "2026-12-29T11:28:03Z",
+  "limitations": "Lean verified this exact algebraic/finite source; no claim of formal verification of GRH, asymptotic estimates, or Goldbach."
+}
