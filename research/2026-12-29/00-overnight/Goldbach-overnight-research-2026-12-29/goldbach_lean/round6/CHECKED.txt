@@ -1,0 +1,25 @@
+UTC 2026-12-28 17:28:41
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean EulerReferences.lean
+'EulerReferences.intensity_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerReferences.half_period_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerReferences.one_reference_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerReferences.two_reference_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerReferences.two_reference_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerReferences.deleted_intensity_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+lake env lean OddLags.lean
+'OddLags.odd_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLags.odd_lags_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLags.trialPrime_spec' depends on axioms: [propext, Quot.sound]
+'OddLags.true_prime_list' does not depend on any axioms
+'OddLags.concrete_prime_lags' depends on axioms: [propext]
+exit 0
+lake env lean ConvolutionDecomposition.lean
+'ReflectionConvolution.conv_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionConvolution.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+1da7b24a03e393d78c6ae67ba65b726f7ac9372b9f4a9e01f944897155f53af7  ConvolutionDecomposition.lean
+12587e3e14c7dbdba4845fbe8d11f65a12445061f98b852cfd2043e092706d65  EulerReferences.lean
+1b54592b6363cf659d5737dd97e0dcd801d968bb7b20892abbe7378a293454bc  OddLags.lean

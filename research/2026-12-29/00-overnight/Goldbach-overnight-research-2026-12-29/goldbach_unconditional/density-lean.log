@@ -1,0 +1,3 @@
+'GoldbachDensityCertificate.ingham_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachDensityCertificate.guth_maynard_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachDensityCertificate.at_crossover' depends on axioms: [propext, Classical.choice, Quot.sound]

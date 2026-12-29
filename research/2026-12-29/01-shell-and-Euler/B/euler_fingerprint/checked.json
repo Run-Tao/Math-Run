@@ -1,0 +1,61 @@
+{
+  "first_k_at_least_2_with_mk_le_half": [
+    {
+      "d": 2,
+      "T": 3,
+      "factorial": 2,
+      "T_over_factorial": 1.5,
+      "max_width_at_crossing": 0.0
+    },
+    {
+      "d": 3,
+      "T": 4,
+      "factorial": 6,
+      "T_over_factorial": 0.6666666666666666,
+      "max_width_at_crossing": 0.0
+    },
+    {
+      "d": 4,
+      "T": 43,
+      "factorial": 24,
+      "T_over_factorial": 1.7916666666666667,
+      "max_width_at_crossing": 7.526505423619623e-48
+    },
+    {
+      "d": 5,
+      "T": 223,
+      "factorial": 120,
+      "T_over_factorial": 1.8583333333333334,
+      "max_width_at_crossing": 3.968521041544892e-47
+    },
+    {
+      "d": 6,
+      "T": 1353,
+      "factorial": 720,
+      "T_over_factorial": 1.8791666666666667,
+      "max_width_at_crossing": 2.4358508461896234e-46
+    },
+    {
+      "d": 7,
+      "T": 9492,
+      "factorial": 5040,
+      "T_over_factorial": 1.8833333333333333,
+      "max_width_at_crossing": 1.7139905532879232e-45
+    },
+    {
+      "d": 8,
+      "T": 75965,
+      "factorial": 40320,
+      "T_over_factorial": 1.8840525793650793,
+      "max_width_at_crossing": 1.3787189480539582e-44
+    },
+    {
+      "d": 9,
+      "T": 683722,
+      "factorial": 362880,
+      "T_over_factorial": 1.8841545414462082,
+      "max_width_at_crossing": 1.242153928281209e-43
+    }
+  ],
+  "predicted_limit": 1.88416938536372
+}

@@ -1,0 +1,113 @@
+{
+  "method": "integer polynomial arithmetic modulo cyclotomic polynomial; no floating comparisons",
+  "local_magnitude_checks": 1276,
+  "CRT_triple_checks": 112,
+  "local_rows": [
+    {
+      "q": 3,
+      "characters": 2,
+      "frequencies": 3,
+      "checks": 6,
+      "zero_cases": 1
+    },
+    {
+      "q": 9,
+      "characters": 6,
+      "frequencies": 9,
+      "checks": 54,
+      "zero_cases": 25
+    },
+    {
+      "q": 27,
+      "characters": 18,
+      "frequencies": 27,
+      "checks": 486,
+      "zero_cases": 241
+    },
+    {
+      "q": 5,
+      "characters": 4,
+      "frequencies": 5,
+      "checks": 20,
+      "zero_cases": 3
+    },
+    {
+      "q": 25,
+      "characters": 20,
+      "frequencies": 25,
+      "checks": 500,
+      "zero_cases": 163
+    },
+    {
+      "q": 7,
+      "characters": 6,
+      "frequencies": 7,
+      "checks": 42,
+      "zero_cases": 5
+    },
+    {
+      "q": 4,
+      "characters": 2,
+      "frequencies": 4,
+      "checks": 8,
+      "zero_cases": 4
+    },
+    {
+      "q": 8,
+      "characters": 4,
+      "frequencies": 8,
+      "checks": 32,
+      "zero_cases": 20
+    },
+    {
+      "q": 16,
+      "characters": 8,
+      "frequencies": 16,
+      "checks": 128,
+      "zero_cases": 84
+    }
+  ],
+  "triple_rows": [
+    {
+      "r": 3,
+      "s": 5,
+      "l": 15,
+      "q": 105,
+      "targets": 22,
+      "cyclotomic_order": 420
+    },
+    {
+      "r": 9,
+      "s": 9,
+      "l": 9,
+      "q": 45,
+      "targets": 22,
+      "cyclotomic_order": 90
+    },
+    {
+      "r": 9,
+      "s": 9,
+      "l": 9,
+      "q": 45,
+      "targets": 22,
+      "cyclotomic_order": 90
+    },
+    {
+      "r": 15,
+      "s": 21,
+      "l": 105,
+      "q": 210,
+      "targets": 24,
+      "cyclotomic_order": 420
+    },
+    {
+      "r": 8,
+      "s": 8,
+      "l": 8,
+      "q": 24,
+      "targets": 22,
+      "cyclotomic_order": 24
+    }
+  ],
+  "all_exact_checks": true
+}

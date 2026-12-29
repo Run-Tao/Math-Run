@@ -1,0 +1,15 @@
+b exact mass, R, d: 1.05 8 840
+  correct shift P_R(2), WRONG-sign shift: 0.43072859875945385 0.3637893824093507
+  full: period mean vs coefficient square sum 0.8563058473977906 0.8563058473977904
+  even: period mean vs paired coefficient square sum 0.9805755917216504 0.9805755917216501
+  weighted dyadic normalized full, prediction 7/3*C_L: 1.9980478184819759 1.998046977261511
+  weighted dyadic normalized even, prediction 7/6*C_e: 1.144012471341305 1.1440048570085917
+  even Fourier gap, index negative, ell: 0.3416992660807491 2 -0.11324818716365424
+b exact mass, R, d: 1.5 8 840
+  correct shift P_R(2), WRONG-sign shift: 0.43553546376364 0.35627262252178254
+  full: period mean vs coefficient square sum 0.704720406221925 0.704720406221925
+  even: period mean vs paired coefficient square sum 0.7746546545166945 0.7746546545166944
+  weighted dyadic normalized full, prediction 7/3*C_L: 1.644348337783719 1.6443476145178249
+  weighted dyadic normalized even, prediction 7/6*C_e: 0.9037704184869085 0.9037637636028101
+  even Fourier gap, index negative, ell: 0.2657237046723142 2 -0.12162445757773283
+Numerical identity checks only for finite Fourier polynomials. Uniform error proof is independent.

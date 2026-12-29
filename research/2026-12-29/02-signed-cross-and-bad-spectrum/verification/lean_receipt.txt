@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'LocalKernelScale.common_factor_gcd' does not depend on any axioms
+'LocalKernelScale.product_conductor' depends on axioms: [propext, Quot.sound]
+'LocalKernelScale.local_prime_power_weight' depends on axioms: [propext, Quot.sound]
+'LocalKernelScale.high_factor_forces_target_gcd' does not depend on any axioms
+'LocalKernelScale.high_factor_forces_small_product' does not depend on any axioms
+exit=0
+91a83b8de8528039aac298e0af36caaaac60dbdfbb382b6521801c68b01ad57b  LocalKernelScale.lean

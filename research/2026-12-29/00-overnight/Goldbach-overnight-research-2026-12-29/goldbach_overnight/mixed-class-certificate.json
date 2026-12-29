@@ -1,0 +1,7 @@
+{
+  "pair_cases": 15564,
+  "degenerate_cases": 12064,
+  "incompatible_cases": 5811,
+  "bonferroni_checks": 67518,
+  "prime_residue_cases": 339
+}

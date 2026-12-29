@@ -1,0 +1,7 @@
+'SparseFourierFinite.f4_values' does not depend on any axioms
+'SparseFourierFinite.f4_mass' does not depend on any axioms
+'SparseFourierFinite.f4_zero_overlap' does not depend on any axioms
+'SparseFourierFinite.power_order4' does not depend on any axioms
+'SparseFourierFinite.high_generator_orders' depends on axioms: [propext]
+'SparseFourierFinite.short_relation_c202' does not depend on any axioms
+'SparseFourierFinite.collision_c202' does not depend on any axioms

@@ -1,0 +1,7 @@
+'MaskedGeometry.orbit_bound' does not depend on any axioms
+'MaskedGeometry.oriented_identity' does not depend on any axioms
+'MaskedGeometry.total_bound' depends on axioms: [propext, Quot.sound]
+'MaskedGeometry.geometric_certificate' depends on axioms: [propext, Quot.sound]
+'MaskedGeometry.total_oriented_identity' depends on axioms: [propext, Quot.sound]
+'MaskedGeometry.distinct_anchors' depends on axioms: [propext, Quot.sound]
+'MaskedGeometry.square_anchor' depends on axioms: [propext, Quot.sound]

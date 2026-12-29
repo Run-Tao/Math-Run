@@ -1,0 +1,20 @@
+B exact= 1.05 W0 cardinal max and Δ= 0.7853981633974483 L_e(0), L_e(pi/2)= 0.41523725447870585 0.7569365205594549
+numerically chosen negative Fourier index, ell: 2 -0.11324818716365424
+d,r,A_d(r),S_d(r),A_d/S_d, A_d/S_d(0), min even r, min ratio, quad-order delta: 2 0 0.8304745089574117 2.0 0.41523725447870585 0.41523725447870585 0 0.41523725447870585 0.0
+d,r,A_d(r),S_d(r),A_d/S_d, A_d/S_d(0), min even r, min ratio, quad-order delta: 6 4 0.4251716527209476 1.5 0.28344776848063175 0.14172388424031587 4 0.28344776848063175 0.0
+d,r,A_d(r),S_d(r),A_d/S_d, A_d/S_d(0), min even r, min ratio, quad-order delta: 30 28 0.2978170733349677 1.40625 0.21178102992708814 0.07941788622265805 28 0.21178102992708814 0.0
+d,r,A_d(r),S_d(r),A_d/S_d, A_d/S_d(0), min even r, min ratio, quad-order delta: 210 208 0.21068276955384352 1.3671875 0.1540993971593827 0.04815606161230709 208 0.1540993971593827 0.0
+d,r,A_d(r),S_d(r),A_d/S_d, A_d/S_d(0), min even r, min ratio, quad-order delta: 2310 2308 0.1553350040817843 1.353515625 0.11476410113978869 0.03227740344556557 2308 0.11476410113978869 2.7755575615628914e-17
+d,r,A_d(r),S_d(r),A_d/S_d, A_d/S_d(0), min even r, min ratio, quad-order delta: 30030 30028 0.10588939720783865 1.3441162109375 0.07877994205127728 0.020310453810094928 30028 0.07877994205127728 0.0
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 13 0.020319018348539372 0.07881316207918301 3.9459781761522206e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 19 0.005138702284224431 0.022511363161693335 3.525394390945652e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 23 -0.00021686910505065715 -0.0009952894725910272 3.3869664636757696e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 31 -0.007870595363294833 -0.03875045734572084 3.1454485029128176e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 61 -0.022871468149172403 -0.1312470126481763 2.4266082811891243e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 127 -0.03517516614774034 -0.233660175578999 1.4227780345765773e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 257 -0.04476402977321549 -0.33896606715125527 5.637786989476368e-07
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 1021 -0.05802591305658739 -0.5448800091382531 3.710999069361787e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 4093 -0.0671339586307029 -0.7548653379379759 7.434714794396502e-05
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 16381 -0.07367737226483875 -0.9653601955549396 0.00011245734035925103
+Large primorial via Fourier truncation: Y, A/S0, A/Sr, two-grid delta: 65521 -0.07860295438952442 -1.176233810035155 0.00015063610688970108
+All Fourier/AP coefficients above are floating numerical checks, not interval certificates or actual zero computations.

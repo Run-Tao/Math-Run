@@ -1,0 +1,20 @@
+UTC 2026-12-28 17:01:22
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean Selector.lean
+'GoldbachSelector.exceptional_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.finite_selector_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.finite_selector_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+lake env lean ExponentialWeights.lean
+'GoldbachSelector.factor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.factor_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.factor_half_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.rank_three_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.rank_two_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.factor_half_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachSelector.rank_two_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+82b02348c3fc5af30b627e3be76f9fa9e24de38a312cda68874f1909c297ce7f  ExponentialWeights.lean
+658912b9f6e803943bb3195009d2b1c45cc303f6ef00c9c8e61f3d832038f9c5  Selector.lean

@@ -1,0 +1,10 @@
+Exact finite Fourier sign fixture (float eval): correct= 1.0  wrong= -0.0
+A: weighted sup on test grid; k=2. Each row uses a different N.
+N=    512, lambda=0.1250000, err=1.3421989, err/lambda=10.737591
+N=   4096, lambda=0.0625000, err=0.5463701, err/lambda=8.741921
+N=  32768, lambda=0.0312500, err=0.2752510, err/lambda=8.808031
+N= 262144, lambda=0.0156250, err=0.1259071, err/lambda=8.058053
+B: nonlinear pullback, direct dt vs independent du quadrature; wrong = dropped Jacobian
+w=7, L=0.962206216-0.153564790i, good-diff=6.67e-12, wrong-diff=0.003006
+w=12, L=0.787121438-0.314987454i, good-diff=1.82e-12, wrong-diff=0.004296
+w=20, L=0.484527713-0.338400160i, good-diff=6.4e-13, wrong-diff=0.000967

@@ -1,0 +1,15 @@
+{
+  "N": 1000000,
+  "M": 2000,
+  "S_lower_scaled": 1760272726512,
+  "S_upper_scaled": 1760448792262,
+  "scale": 1000000000000,
+  "pair_nodes": 3386,
+  "strict_power_atoms": 0,
+  "step_HS_upper": "2062707/250000000",
+  "remainder_upper": "3062426144289/400000000000000",
+  "total_HS_upper_exact": "6362757344289/400000000000000",
+  "c0_lower_exact": "93/5000",
+  "total_HS_upper_display": 0.0159068933607225,
+  "passed": true
+}

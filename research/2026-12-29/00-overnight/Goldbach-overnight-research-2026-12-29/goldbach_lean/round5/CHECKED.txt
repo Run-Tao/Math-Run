@@ -1,0 +1,24 @@
+UTC 2026-12-28 17:23:56
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean MidpointExample.lean
+'MidpointExample.valid_model' does not depend on any axioms
+'MidpointExample.full_mod_grid' does not depend on any axioms
+'MidpointExample.each_residue_moment' depends on axioms: [propext, Quot.sound]
+'MidpointExample.target_pair_counts' does not depend on any axioms
+'MidpointExample.differing_midpoint' does not depend on any axioms
+'MidpointExample.removable_zero_coefficients' does not depend on any axioms
+exit 0
+lake env lean PhaseRecoveryAlgebra.lean
+'MidpointRecovery.midpoint_pair_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.midpoint_real_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.centered_rate_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.centered_phase_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.removable_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.cancel_real_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.extension_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.correlation_pair_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MidpointRecovery.midpoint_is_centered_phase_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+5eb507528b0e93f078e925acc12dc5ffe996352a5e5b83d14bf7b47d241dde13  MidpointExample.lean
+5e0b82a997ae09c792454f1382ece142f19377e950d8aa0ddc83ac56c4573d0e  PhaseRecoveryAlgebra.lean

@@ -1,0 +1,2 @@
+theta 1/2 upper bound 104409/131072 strict gap 14453/393216 pair (2867, 4095)
+theta 577/1000 upper bound 174686567/209715200 strict gap 228299/629145600 pair (3047, 3277)

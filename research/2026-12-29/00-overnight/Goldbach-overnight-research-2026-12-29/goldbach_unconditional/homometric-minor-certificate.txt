@@ -1,0 +1,7 @@
+P,K,H,L,N,Q,D: 1000000007 50000000 12500000 1000000028000000294000001372000002401 12000000420000005880000041160000144056450201658 47847972 1317118181328494192763
+ordered model target counts: 12499999349999975674999723149998658012497599 0
+full major baseline/N: 0.00011718749835937502 rigorous common error/N <= 1.8653949881188252e-21
+global plus minor/N >= 0.0009244790776822923 global minus minor/N <= -0.00011718749835937501
+single positive high-band real plus/N >= 0.00023111976942057308 single positive high-band real minus/N <= -2.9296874589843752e-05
+small motifs identical signed autocorrelations, target=19: [[0, 2, 3, 8, 10, 11, 32, 34, 35], [0, 2, 3, 24, 26, 27, 32, 34, 35]] [2, 0]
+All decisions rational/integer; decimals for display only.

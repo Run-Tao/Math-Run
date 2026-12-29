@@ -1,0 +1,149 @@
+{
+  "scope": "certified finite local repair on (32768,65536] only; not proof of the infinite selection",
+  "N": 65536,
+  "pre_repair_reflection_modulus": 6,
+  "guard_length": 17,
+  "moment_modulus": 3,
+  "moment_degree": 2,
+  "certified_cells_classes": 8,
+  "certified_exact_moment_identities": 24,
+  "selected_singleton_adjustment_nodes": 768,
+  "original_unordered_prime_pairs": 435,
+  "remaining_unordered_prime_pairs": 0,
+  "new_support_equals_old": true,
+  "minimum_and_maximum_factor_outward": [
+    "0.893322880",
+    "1.100679056"
+  ],
+  "log_enclosure": "2*atanh range reduction, 32 terms, rational outward quantization at 96 bits",
+  "rows": [
+    {
+      "cell_left": 32768,
+      "cell_right": 40960,
+      "residue_mod_3": 1,
+      "available_nodes_per_bin": [
+        67,
+        70,
+        66
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "1.000000000",
+        "1.000000000"
+      ],
+      "gram_pivots_certified_lower_bound": "2.906165532"
+    },
+    {
+      "cell_left": 32768,
+      "cell_right": 40960,
+      "residue_mod_3": 2,
+      "available_nodes_per_bin": [
+        53,
+        47,
+        47
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "0.936618154",
+        "1.100679056"
+      ],
+      "gram_pivots_certified_lower_bound": "3.198052094"
+    },
+    {
+      "cell_left": 40960,
+      "cell_right": 49152,
+      "residue_mod_3": 1,
+      "available_nodes_per_bin": [
+        69,
+        56,
+        62
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "1.000000000",
+        "1.000000000"
+      ],
+      "gram_pivots_certified_lower_bound": "2.903259726"
+    },
+    {
+      "cell_left": 40960,
+      "cell_right": 49152,
+      "residue_mod_3": 2,
+      "available_nodes_per_bin": [
+        47,
+        47,
+        48
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "0.893322880",
+        "1.064647561"
+      ],
+      "gram_pivots_certified_lower_bound": "3.241836105"
+    },
+    {
+      "cell_left": 49152,
+      "cell_right": 57344,
+      "residue_mod_3": 1,
+      "available_nodes_per_bin": [
+        61,
+        63,
+        64
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "1.000000000",
+        "1.000000000"
+      ],
+      "gram_pivots_certified_lower_bound": "3.135039314"
+    },
+    {
+      "cell_left": 49152,
+      "cell_right": 57344,
+      "residue_mod_3": 2,
+      "available_nodes_per_bin": [
+        40,
+        50,
+        45
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "0.972599921",
+        "1.070970512"
+      ],
+      "gram_pivots_certified_lower_bound": "3.269800149"
+    },
+    {
+      "cell_left": 57344,
+      "cell_right": 65536,
+      "residue_mod_3": 1,
+      "available_nodes_per_bin": [
+        64,
+        62,
+        58
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "0.948171264",
+        "1.095257831"
+      ],
+      "gram_pivots_certified_lower_bound": "3.027589444"
+    },
+    {
+      "cell_left": 57344,
+      "cell_right": 65536,
+      "residue_mod_3": 2,
+      "available_nodes_per_bin": [
+        51,
+        39,
+        35
+      ],
+      "selected_per_bin": 32,
+      "adjusted_weight_over_logp_enclosure": [
+        "0.985069083",
+        "1.010712110"
+      ],
+      "gram_pivots_certified_lower_bound": "3.776283357"
+    }
+  ]
+}

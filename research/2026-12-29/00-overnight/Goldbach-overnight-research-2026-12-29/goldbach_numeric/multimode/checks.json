@@ -1,0 +1,14 @@
+{
+  "angular_cardinal_wide.csv": {
+    "rows": 10,
+    "max_Z0_abs_difference": 1.0174971976084635e-11,
+    "max_H0_abs_difference": 8.526512829121202e-14
+  },
+  "angular_cardinal_check.csv": {
+    "rows": 10,
+    "max_Z0_abs_difference": 9.833911462919787e-12,
+    "max_H0_abs_difference": 1.7053025658242404e-13
+  },
+  "max_60digit_pair_reconstruction_error": 1.0148488135150974e-13,
+  "max_quadrature_norm_change": 1.6418177500692652e-10
+}

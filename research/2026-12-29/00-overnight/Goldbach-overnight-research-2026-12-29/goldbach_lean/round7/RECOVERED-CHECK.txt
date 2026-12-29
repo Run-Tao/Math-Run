@@ -1,0 +1,17 @@
+根据实际工具运行回执重建的记录（非原始日志）
+本文件记录云端重置前实际观察到的工具返回值；恢复源码尚未重新编译。
+Tool command:
+  lake env lean /workspace/shared/goldbach_lean/round7/CutoffSigns.lean
+Working directory at original execution: installed mathlib4-v4.19.0
+Tool result:
+{"chunk_id":"8ce4fc","wall_time_seconds":0.322503397,"exit_code":0}
+Returned output:
+'CutoffSigns.negpart_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.pospart_on_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.cross_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.scalar_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.signed_mass_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.required_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.rank_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+End of recovered tool result.
+Environment restored later; source reconstructed and not rerun.

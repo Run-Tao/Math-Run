@@ -1,0 +1,11 @@
+Mon Dec 28 22:24:23 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'MomentRepair.corrected_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentRepair.corrected_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentRepair.corrected_same_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentRepair.exact_linear_test' depends on axioms: [propext, Quot.sound]
+'MomentRepair.exact_moment' depends on axioms: [propext, Quot.sound]
+'MomentRepair.exact_moment_family' depends on axioms: [propext, Quot.sound]
+exit=0
+8dca0562b392a97b259b3fca5813c4953aed8b1203aab7824a9983ccb4d18e6d  /workspace/shared/goldbach_moment_repair/MomentRepair.lean

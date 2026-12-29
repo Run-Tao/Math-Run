@@ -1,0 +1,9 @@
+finite large certificate P,J,W,K,H,N: 1000000007 3 12 15624996 3906249 12000000420000005880000041160000144056015826654
+full model target pair counts: 3906248109374945148436917359372265378901448 0
+full signed minor/N >= (plus), <= (minus), E/N <=: 0.0003051756230061846 -2.034504138183742e-05 3.2385313073554053e-22
+positive band Re signed minor/N >= (plus), <= (minus): 7.629390575154615e-05 -5.086260345459355e-06
+small J=3 factor raw moments: [4, 14, 70, 368] [4, 14, 70, 416]
+small full-embedding head mass and target counts: 36 6126 [6, 0]
+explicit differing conditional midpoint moment, d,c_d,m_+(d),m_-(d): 36 3 1584 432
+real-zero example exact: C,M both vanish alpha=pi; removable centered-phase derivative 4.
+all tests passed. Decimal bounds shown for orientation; internal bounds are exact rational numbers.

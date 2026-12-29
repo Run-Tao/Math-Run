@@ -1,0 +1,9 @@
+{
+  "largest_q": 64,
+  "gauss_formula_checks": 54067,
+  "max_gauss_absolute_error": 2.5081274879780166e-14,
+  "largest_quadratic_q": 28,
+  "lambda_input_up_to": 300,
+  "max_quadratic_error_relative_to_energy": 2.164396346314871e-15,
+  "validation": "double precision cross-check; not interval certification"
+}

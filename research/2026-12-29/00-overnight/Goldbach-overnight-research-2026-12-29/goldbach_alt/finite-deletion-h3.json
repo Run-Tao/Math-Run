@@ -1,0 +1,113 @@
+{
+  "max_j": 13,
+  "param_X": 8192,
+  "run_length": 3,
+  "dyadic": [
+    {
+      "Y": 16,
+      "first_missing_even": 16,
+      "run_length": 3,
+      "deleted_distinct_for_block": 3
+    },
+    {
+      "Y": 32,
+      "first_missing_even": 38,
+      "run_length": 3,
+      "deleted_distinct_for_block": 5
+    },
+    {
+      "Y": 64,
+      "first_missing_even": 96,
+      "run_length": 3,
+      "deleted_distinct_for_block": 10
+    },
+    {
+      "Y": 128,
+      "first_missing_even": 134,
+      "run_length": 3,
+      "deleted_distinct_for_block": 14
+    },
+    {
+      "Y": 256,
+      "first_missing_even": 310,
+      "run_length": 3,
+      "deleted_distinct_for_block": 25
+    },
+    {
+      "Y": 512,
+      "first_missing_even": 762,
+      "run_length": 3,
+      "deleted_distinct_for_block": 46
+    },
+    {
+      "Y": 1024,
+      "first_missing_even": 1182,
+      "run_length": 3,
+      "deleted_distinct_for_block": 64
+    },
+    {
+      "Y": 2048,
+      "first_missing_even": 2564,
+      "run_length": 3,
+      "deleted_distinct_for_block": 110
+    },
+    {
+      "Y": 4096,
+      "first_missing_even": 4204,
+      "run_length": 3,
+      "deleted_distinct_for_block": 170
+    },
+    {
+      "Y": 8192,
+      "first_missing_even": 9402,
+      "run_length": 3,
+      "deleted_distinct_for_block": 312
+    }
+  ],
+  "exact_sumset_checks_passed": 30,
+  "deleted_distinct_total": 711,
+  "forms": {
+    "identity": {
+      "train": true,
+      "all_primes": 1028,
+      "retained": 416,
+      "lost": 612
+    },
+    "twins": {
+      "train": true,
+      "all_primes": 177,
+      "retained": 64,
+      "lost": 113
+    },
+    "triplet": {
+      "train": true,
+      "all_primes": 49,
+      "retained": 16,
+      "lost": 33
+    },
+    "sophie": {
+      "train": true,
+      "all_primes": 170,
+      "retained": 37,
+      "lost": 133
+    },
+    "cousins": {
+      "train": false,
+      "all_primes": 173,
+      "retained": 46,
+      "lost": 127
+    },
+    "quadruplets": {
+      "train": false,
+      "all_primes": 11,
+      "retained": 1,
+      "lost": 10
+    },
+    "progression_11n+1": {
+      "train": false,
+      "all_primes": 862,
+      "retained": 791,
+      "lost": 71
+    }
+  }
+}

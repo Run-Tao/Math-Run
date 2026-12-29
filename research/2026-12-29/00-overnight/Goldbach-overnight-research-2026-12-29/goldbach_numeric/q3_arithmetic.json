@@ -1,0 +1,40 @@
+{
+  "all": {
+    "count": 61,
+    "rms_to_arithmetic": 0.0036843546525378267,
+    "max_to_arithmetic": 0.007763154034044234,
+    "rms_to_fresnel": 0.02671882575205881,
+    "max_quad_difference": 1.2975731600306517e-15,
+    "equal_sign_arithmetic": 61,
+    "equal_sign_fresnel": 61
+  },
+  "by_residue": {
+    "0": {
+      "count": 20,
+      "rms_to_arithmetic": 0.004168982051354598,
+      "max_to_arithmetic": 0.007763154034044234,
+      "rms_to_fresnel": 0.032907547672553945,
+      "max_quad_difference": 1.2490009027033011e-15,
+      "equal_sign_arithmetic": 20,
+      "equal_sign_fresnel": 20
+    },
+    "1": {
+      "count": 21,
+      "rms_to_arithmetic": 0.0031826926613610597,
+      "max_to_arithmetic": 0.0052281241982041204,
+      "rms_to_fresnel": 0.026217300269272537,
+      "max_quad_difference": 1.1657341758564144e-15,
+      "equal_sign_arithmetic": 21,
+      "equal_sign_fresnel": 21
+    },
+    "2": {
+      "count": 20,
+      "rms_to_arithmetic": 0.0036586487296928114,
+      "max_to_arithmetic": 0.006752701472771391,
+      "rms_to_fresnel": 0.019307015882420016,
+      "max_quad_difference": 1.2975731600306517e-15,
+      "equal_sign_arithmetic": 20,
+      "equal_sign_fresnel": 20
+    }
+  }
+}

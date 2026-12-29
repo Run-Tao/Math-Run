@@ -1,0 +1,1945 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1.5em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\e}{\varepsilon}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\llog}{\log(2X)}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\dist}{dist}
+\title{\textbf{Curvature leakage at the critical Farey scale}\\
+\large Raw curvature obstructions and an inverse-chirped spectral repair}
+\author{Private working manuscript for independent review}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study a finite same-sign double sum over actual zeta zeros, weighted
+by a radial Farey mask in the total ordinate. The logarithmic-to-additive
+coordinate change causes curvature on a hole of critical width
+\(\eta=N^{-1/2}\). For \(Q=\lfloor N^{1/4}\rfloor\), the complete
+uncorrected statistic has an explicit Fresnel--Ramanujan leakage law:
+after dividing by \(N\), it is approximated in mean square by a shifted
+singular-series convolution, with arbitrary logarithmic savings.
+We compute its strictly positive leading mean-square constant at order
+\(X^3\). The normalized negative tail is unbounded, and every fixed
+negative threshold is crossed on a set of positive lower density.
+A logarithmic setback using fixed Gevrey profiles restores the
+\(X^{11/4}\) mean-square exponent. More strongly, an explicit inverse
+quadratic Fresnel window recovers \(O(X^{11/4}\log^{11}X)\) at the exact
+critical scale for arbitrary fixed smooth profiles, without changing
+the intended additive Farey mask. The correction is necessarily
+macroscopic. All these conclusions retain the actual real parts of the
+zeros and require no RH. A separate deterministic subtraction theorem
+uses Dirichlet GRH; its converse quantifies a zero-location implication.
+The results concern these spectral statistics, not the Goldbach
+conjecture or its complete exceptional set. Publication priority is not
+asserted.
+\end{abstract}
+
+\section{Introduction and definitions}
+
+Let \(\Lambda\) be the von Mangoldt function and
+\[
+ R(m)=\sum_{\substack{n_1+n_2=m\\ n_1,n_2\ge1}}
+ \Lambda(n_1)\Lambda(n_2).
+\]
+Write \(\rho=\beta+i\gamma\) for nontrivial zeros of \(\zeta\), with multiplicities.
+For the Fourier transform and its inverse use
+\[
+ \widehat g(\alpha)=\int_{\R} g(t)e^{i\alpha t}\,dt,\qquad
+ \check W(u)=\frac1{2\pi}\int_{\R} W(\nu)e^{-i\nu u}\,d\nu.
+\]
+Let \(B_0\) be a fixed real, even, smooth, compactly supported function.
+For a high-radial band we additionally assume \(B_0=0\) near zero.
+One may take \(B_0=W_0 f\), where \(W_0\) is the original cardinal window
+and \(f\) is a fixed radial cutoff. The arguments below do not require
+cardinality except when explicitly describing that original window.
+
+Take a fixed smooth even \(b\), supported on \([-1,1]\), equal to one on
+\([-1/2,1/2]\), and \(0\le b\le1\). For \(Q\ge1\), \(\eta>0\), set
+\[
+ P_{Q,\eta}(\nu)=
+ \sum_{\substack{1\le q\le Q\\ a\in\Z,\ (a,q)=1}}
+ b\!\left(\frac{\nu-2\pi a/q}{\eta}\right),\qquad
+ W_N(\nu)=B_0(\nu)(1-P_{Q_N,\eta_N}(\nu)).
+\]
+Here \(0/1\) is included and each rational frequency has its reduced denominator.
+Assume throughout that the holes are disjoint, in particular \(Q_N^2\eta_N\)
+is bounded with a sufficiently small fixed bound in a dyadic range.
+Define
+\[
+ Z(N)=\sum_{\gamma_1\gamma_2>0}
+ N^{\rho_1+\rho_2-1}
+ \frac{\Gamma(\rho_1)\Gamma(\rho_2)}{\Gamma(\rho_1+\rho_2)}
+ W_N\!\left(\frac{\gamma_1+\gamma_2}{N}\right).
+ \tag{1}
+\]
+On the support, each same-sign ordinate is \(O(N)\), so (1) is finite.
+The sum is real by conjugation; write \(Z^-(N)=\max(0,-Z(N))\). All zeros retain their actual \(\beta\).
+
+Take \(\chi\in C_c^\infty((1/2,3/2))\) equal to one near one, and set
+\[
+ g_{N,W}(t)=\chi(1+t/N)\frac{N}{N+t}
+       \check W\!\left(N\log(1+t/N)\right).
+ \tag{2}
+\]
+The curvature in (2) is of size \(r=(N\eta^2)^{-1}\) at each narrow hole.
+This is negligible in a power-separated window, but it need not be
+negligible at the critical width \(N^{-1/2}\).
+
+\begin{remark}[Prior art and scope]
+Weighted Goldbach explicit formulae, including Cesàro averages with
+double-zero sums \cite{LZ,CGZ} and complete Dirichlet-zero contributions
+to smooth major arcs, are established methods; see in particular
+Pintz \cite{Pintz} and Bhowmik--Grimmelt \cite{BG}, Section 7.
+Goldbach mean-term converses to zero-location hypotheses
+are well established \cite{BR, BHMS}; the value distributions
+of oscillatory secondary terms in summatory Goldbach functions
+have also been studied by Matsumoto--Suzuki \cite{MS}.
+The rational-frequency/profinite leakage profile here is
+different from a value distribution of those logarithmic
+zero-frequency secondary terms.
+The ordinary exceptional-set estimates of Goldbach are not the same as
+the estimates for the band (1) considered here. A separate
+Hardy-space formulation by Li--Liu \cite{LL} works with a different
+multiplicative-character projection. Our candidate contribution is the
+comparison of the logarithmically backed-off and exact critical
+\emph{curved additive} Farey windows, including the progression leakage
+calculation. This draft does not assert that the literature search is
+exhaustive.
+\end{remark}
+
+\section{A physical transfer with actual real parts}
+
+We record the transfer estimate used below. Its detailed component proofs
+and an independent review are also included in the accompanying
+research files.
+
+\begin{proposition}[True-beta physical transfer]\label{transfer}
+Suppose \(N^{-1/2}\le\eta_N\le1\), \(Q_N^2\eta_N\le c_*<\pi\) for a fixed constant, and the Farey separation hypotheses above hold. For fixed smooth \(B_0,b,\chi\),
+\[
+ Z(N)=\sum_{m\ge1} R(m)g_{N,W_N}(m-N)
+ +O_{\e}\big((1+Q_N^2+\eta_N^{-1})\log^2(2N)
+               +N^{77/130+\e}\big).
+ \tag{3}
+\]
+No RH or Dirichlet GRH assumption is required. The estimate is uniform
+over these parameters, with constants depending on the fixed profiles.
+\end{proposition}
+
+\begin{proof}
+The details of the analytic transfer are collected in Appendix~\ref{appendix}
+to make explicit which input is required by each part of the critical-scale
+argument. In particular (3) is a statement about the physical kernel (2);
+one must not replace its periodic Fourier transform by \(W_N\) at
+\(N\eta_N^2\asymp1\).
+\end{proof}
+
+For \(X\le N\le2X\) choose a fixed smooth \(V=1\) on \([0,3]\), supported in
+\([0,4]\), and let
+\[
+ S_X(\alpha)=\sum_{n\ge1}\Lambda(n)V(n/X)e^{in\alpha}.
+\]
+The cutoff in (2) makes the following identity exact:
+\begin{align}
+ \sum_m R(m)g_{N,W_N}(m-N)
+ &=\frac1{2\pi}\int_{-\pi}^{\pi}
+      G_N(-\alpha)S_X(\alpha)^2e^{-iN\alpha}\,d\alpha,\notag\\
+ G_N(\alpha)&=\sum_{k\in\Z}\widehat g_{N,W_N}(\alpha+2\pi k).
+ \tag{4}
+\end{align}
+Indeed \(m\le 3N/2\le3X\), so \(V\) does not change any summand.
+The minus sign in (4) follows from the stated Fourier convention.
+
+\section{Logarithmic approach to the critical scale}
+
+For \(s>1\) let \(G^s\) denote the Gevrey class with derivative bounds
+\(C^{j+1}(j!)^s\) on fixed compact supports. Smooth compact plateau
+cutoffs of this class exist: if \(a=(s-1)^{-1}\), the function
+\(\exp(-t^{-a})\) on \(t>0\), extended by zero, is \(G^s\).
+A Cauchy circle of radius \(c_a t\) bounds its \(j\)-th derivative by
+\(C^j j!t^{-j}\exp(-c_a't^{-a})\); maximizing in \(t\) gives
+\(C^{j+1}(j!)^s\). Products and the integral of a compact positive bump
+then give a smooth step and a plateau cutoff.
+
+\begin{theorem}[Logarithmic setback]\label{upper}
+Fix \(s>1\) and \(M>s/2\), with \(B_0,b\) of class \(G^s\).
+Set, for large \(N\),
+\[
+ Q_N=\left\lfloor\frac{N^{1/4}}{(\log N)^M}\right\rfloor,\qquad
+ \eta_N=\frac{(\log N)^{2M}}{\sqrt N}.
+ \tag{5}
+\]
+Then
+\[
+ \boxed{\ \sum_{X\le N\le2X}|Z(N)|^2
+       \ll_{M,s,B_0,b,\chi} X^{11/4}(\log X)^{M+12}.\ }
+ \tag{6}
+\]
+In particular, for each fixed \(c_1>0\),
+\(\#\{X\le N\le2X: |Z(N)|\ge c_1 X\}
+\ll_{c_1} X^{3/4}(\log X)^{M+12}\).
+For an arbitrarily chosen fixed \(M>1/2\), one can choose a fixed
+\(1<s<2M\). No conclusion at \(M=1/2\) is made.
+\end{theorem}
+
+\subsection{Core cancellation to all logarithmic orders}
+
+Put \(Q_\pm=\min/\max Q_N\), \(\eta_\pm=\min/\max\eta_N\) on \([X,2X]\).
+For large \(X\), \(Q_+^2\eta_+\le2\), so all holes in the range remain
+periodically separated by a fixed multiple of \(\eta_+\). Let \(U\)
+be the complement of the \(\eta_-/2\)-neighborhoods of all centers
+of denominators at most \(Q_-\). For \(\alpha\notin U\), \(W_N\) and all
+its derivatives vanish at every representative \(\alpha+2\pi k\).
+
+\begin{lemma}[Core estimate]\label{core}
+With (5), for every fixed \(A>0\),
+\[
+ \sup_{\alpha\notin U}|G_N(\alpha)|\ll_A X^{-A},\qquad X\le N\le2X.
+ \tag{7}
+\]
+\end{lemma}
+
+\begin{proof}
+Decompose \(W_N\) into \(B_0\) and all the narrow holes. One hole is
+\[
+ W_\theta(\nu)=A_{\theta,\eta}((\nu-\theta)/\eta),\qquad
+ A_{\theta,\eta}(z)=B_0(\theta+\eta z)b(z).
+\]
+The centers \(\theta\) are restricted to a fixed bounded interval.
+The profiles \(A\) obey uniform Gevrey-\(s\) bounds. Repeated Fourier
+integration by parts, optimizing the derivative order at a constant
+multiple of \(|u|^{1/s}\), gives
+\[
+ |\check A_{\theta,\eta}(u)|\ll \exp(-c|u|^{1/s}).
+ \tag{8}
+\]
+This follows directly by bounding \(C^j(j!)^s/|u|^j\) with the
+optimizing integer \(j\).
+
+Write \(e=(N\eta)^{-1}=r\eta\), \(r=(N\eta^2)^{-1}\),
+\(\zeta=(\alpha-\theta)/\eta\). In (2) make the exact change
+\(u=\eta N\log(1+t/N)\); the Jacobian cancels. It gives
+\[
+ \widehat g_\theta(\alpha)=
+ \int_{\R}\check A(u)e^{i\zeta u}
+      \chi(\exp(eu))\,\exp\!\left(\frac{i\alpha}{\eta}R_e(u)\right)\,du,
+ \quad R_e(u)=\frac{\exp(eu)-1}{e}-u.                 \tag{9}
+\]
+Choose any fixed \(p\) such that \(s<p<2M\) and set \(U_0=(\log X)^p\).
+On \(|u|\le U_0\) the actual cutoff is one for large \(X\).
+
+Fix a bounded real range of \(\alpha\). Regard the last exponential
+in (9) as an analytic function of the complex variable \(r\),
+with \(\eta\) fixed. In the disk
+\(|r|\le c_2/(1+|u|)^2\), one has \(|e u|\le c_2\) and
+\(|R_e(u)|\ll |e|u^2\). Hence its magnitude is bounded by a fixed
+constant and its coefficient of \(r^j\) is at most
+\(C[C(1+|u|)^2]^j\) by Cauchy's estimate. Since
+\[
+ rU_0^2\ll(\log X)^{2p-4M},
+\]
+the integrated remainder through order
+\(J-1\), \(J=\lceil K_A\log X/\log\log X\rceil\), is \(O_A(X^{-A})\)
+by taking a sufficiently large fixed \(K_A\).
+
+The omitted integral \(|u|>U_0\) is superpolynomially small by (8);
+the phase at real parameters has modulus one. The Taylor-coefficient
+integrals may also be extended to the entire real line: for all \(j<J\)
+their absolute integrands are bounded by
+\[
+ C^{j+1}(1+|u|)^{2j}\exp(-c|u|^{1/s}).
+\]
+On \(|u|\ge U_0\), the exponential dominates the polynomial uniformly
+in \(j<J\), since \(J\log U_0=O_A(\log X)\) and
+\(U_0^{1/s}=(\log X)^{p/s}\) with \(p/s>1\). The ratio
+\(\log(1+u)/u^{1/s}\) is decreasing for sufficiently large \(u\).
+All \(J\) omitted tails are again \(O_A(X^{-A})\).
+
+The zeroth coefficient is \(W_\theta(\alpha)\). In every positive
+order \(j\), expanding \(R_e\) and the exponential shows that the
+integrated terms are fixed linear combinations of
+\[
+ e^j(\alpha/\eta)^k A^{(j+k)}(\zeta)
+       = N^{-j}\alpha^k W_\theta^{(j+k)}(\alpha),
+ \qquad 1\le k\le j,
+ \tag{10}
+\]
+with constants independent of the center and profile.
+The identity holds for the full \(A=B_0(\theta+\eta z)b(z)\), not
+merely the value \(B_0(\theta)b(z)\). The base window is handled by
+the same argument with scale \(1\) and center \(0\).
+Consequently the finite Taylor polynomial, after summing all windows
+with their signs, is exactly the same differential operator applied to
+\(W_N\). Every term vanishes at the core representatives.
+
+There are \(O(Q_+^2+1)\) windows. Take the accuracy of each expansion
+larger than the required final accuracy plus two before summation.
+Only finitely many aliases are in any fixed bounded interval.
+For the remaining aliases, a fixed-order Schwartz envelope of each
+narrow-hole transform is
+\(O_L((1+|\alpha-\theta|/\eta)^{-L})\), uniformly when \(r\le1\)
+(see Lemma~\ref{envelope}). Their far-alias sum is \(O_A(X^{-A})\)
+on choosing fixed \(L\) large. For the scale-one base one instead uses
+the fixed-order Taylor expansion of the real change of variables
+in (2); its remainder is
+\(O_{J,L}(N^{-J}(1+|\alpha|)^{-L})\), by fixed-order Schwartz
+seminorms and integration by parts. All its polynomial coefficients
+are compactly supported derivatives of \(B_0\), hence zero at far
+aliases. This completes (7).
+\end{proof}
+
+\subsection{Exact symbols with variable parameters}
+
+Let \(w=N/X\in[1,2]\), \(v=\eta/\eta_-\in[1,C_1]\) be free variables.
+The \(q\) prefix will also be free. In all estimates below the coefficient
+index is independent of the parameters \(w,v,Q\).
+
+\begin{lemma}[Envelope lemma]\label{envelope}
+For each narrow-hole physical transform and all \(i,j\in\{0,1\}\),
+\[
+ |\partial_w^i\partial_v^j\widehat g_\theta(\alpha)|
+ \ll_L(1+|\alpha-\theta|/\eta_-)^{-L}
+ \tag{11}
+\]
+uniformly in the parameter rectangle. The sum of the absolute
+periodized envelopes over all rational centers \(q\le Q_+\) is
+bounded independently of \(X\). The base symbol and its parameter
+derivatives also have a uniformly bounded periodization.
+\end{lemma}
+
+\begin{proof}
+In the exact real variable \(z=\eta t\), after removing the carrier,
+the integrand is
+\[
+ H(z)=\frac{\chi(1+ez)}{1+ez}\check A(v_e(z))
+       \exp\!\left(\frac{i\theta(z-v_e(z))}{\eta}\right),
+ \quad v_e(z)=z\int_0^1(1+\tau ez)^{-1}\,d\tau.
+\]
+On the support of the cutoff \(v_e(z)\asymp z\); its fixed derivatives
+in \(e,z\) grow at most polynomially. Each free \(w,v\) derivative
+of \(e=(wX\eta)^{-1}\) brings a factor \(O(e)\); differentiating
+the phase costs only polynomial factors times \(e/\eta=r\le1\),
+because \(z-v_e(z)=O(e z^2)\). The profile and its fixed
+parameter derivatives have uniform Schwartz transforms.
+Thus \(H\) and the indicated mixed parameter derivatives have
+uniform Schwartz seminorms in \(z\). When differentiating the Fourier
+symbol in \(v\), \(\partial_v\zeta=-\zeta/v\); multiplication by
+\(\zeta\) and differentiation of a Schwartz transform preserve its
+seminorms. This proves (11). Periodic separation of all rational
+centers by \(\gg\eta_-\) gives summable envelopes, including the
+bounded number of real representatives per center. The base is the
+same argument at fixed scale one.
+\end{proof}
+
+On \(U\), Dirichlet approximation with denominator ceiling
+\(C/\eta_-\), for a sufficiently large fixed \(C\), produces
+\(Q_-<q\ll1/\eta_-\) and
+\(|\alpha/(2\pi)-a/q|\le q^{-2}\); otherwise \(\alpha\) would be inside
+one removed core. Vaughan's standard estimate \cite{MV} therefore gives
+\[
+ \sup_U |S_X|\ll X^{7/8}(\log X)^{M/2+4},\qquad
+ E_X:=\int_U|S_X|^4\ll X^{11/4}(\log X)^{M+10},
+ \tag{12}
+\]
+where the second inequality uses Parseval and
+\(\sum_{n\le4X}\Lambda(n)^2\ll X\log^2 X\).
+
+For fixed free \(w,v\), let \(H_q\) be the sum of the periodized physical
+hole symbols of denominator \(q\), with the appropriate reflected
+Fourier sign in (4). Multiplying by \(1_U S_X^2\), call their Fourier
+coefficients at integer \(m\) \(c_q(m)\).
+Decompose any prefix of \(q=1,\ldots,Q_+\) into \(O(\log X)\) dyadic
+blocks. Cauchy followed by Parseval bounds the prefix maximum square
+sum by \(O(\log X)\) times the sum of block energies.
+At each dyadic level the blocks partition the denominators; even
+though the \emph{physical symbols overlap}, Lemma~\ref{envelope} gives
+\[
+ \sum_{J\text{ in level}}\left|\sum_{q\in J}H_q(\alpha)\right|^2
+     \le\left(\sum_{q\le Q_+}|H_q(\alpha)|\right)^2\ll1.
+\]
+The maximum is thus \(O((\log X)^2 E_X)\).
+The same proof applies to the base and to each of the individual and
+mixed first parameter derivatives. Applying the two-variable
+fundamental theorem of calculus on the fixed \(w,v\) rectangle,
+taking supremum over the integer prefix within each integral,
+and applying Minkowski in \(\ell^2(m)\) proves the same bound for the
+supremum over \(Q,w,v\).
+
+Finally evaluate \(m=N,w=N/X,v=\eta_N/\eta_-,Q=Q_N\). This step comes
+\emph{after} the maximal Parseval estimate. On the omitted cores,
+Lemma~\ref{core} costs \(O_A(X^{-A}\int|S_X|^2)\) pointwise. Inserting
+(12) and the error in (3) proves Theorem~\ref{upper}.
+
+\section{The precise critical scale: Fresnel leakage}
+
+We next use arbitrary fixed smooth profiles; no Gevrey assumption is
+needed. Take the raw critical values \(Q_N=\lfloor N^{1/4}\rfloor\),
+\(\eta_N=N^{-1/2}\). For real \(\theta\), set
+\[
+ K_{\theta}(0)=\int_\R\check b(u)\exp(i\theta u^2/2)\,du.
+ \tag{13}
+\]
+Thus \(K_0(0)=b(0)=1\), and if \(\theta\ne0\), inserting a Gaussian
+damping and then passing to the limit gives
+\[
+ K_\theta(0)=
+ \frac{e^{i\,\operatorname{sgn}(\theta)\pi/4}}{\sqrt{2\pi|\theta|}}
+ \int_{-1}^1 b(z)\exp(-iz^2/(2\theta))\,dz,\qquad
+ |K_\theta(0)|\le\frac{\|b\|_1}{\sqrt{2\pi|\theta|}} .
+ \tag{14}
+\]
+These formulas have the stated Fourier convention.
+
+\begin{theorem}[Exact progression leakage]\label{leak}
+For any fixed positive integer \(d\), any residue \(r_0\bmod d\),
+and fixed real \(h\in C_c^\infty((1,2))\), at the raw critical scales,
+\[
+ \lim_{X\to\infty}\frac1{X^2}
+       \sum_{\substack{N\equiv r_0\pmod d}} h(N/X)Z(N)
+ =
+ \frac{\int_0^\infty th(t)\,dt}{d}
+ \sum_{k\in\Z}
+ B_0(\theta_k)(1-K_{\theta_k}(0))e^{i\theta_k r_0}
+ \frac{\mu(q_k)^2}{\varphi(q_k)^2},                 \tag{15}
+\]
+where \(\theta_k=2\pi k/d\) and \(q_k\) is the reduced denominator of
+\(k/d\). In particular the sum is over the actual real representatives
+within the fixed support of \(B_0\), not just one representative
+modulo \(2\pi\).
+\end{theorem}
+
+\begin{proof}
+At the critical parameters (3) still applies and its total error
+in the mean is \(o(X^2)\). Exchange the finite sums over \(N\) and
+\(m\). The support of (2) restricts \(m\asymp X\).
+Put \(t=m-N\); the inner sum is over \(t\equiv m-r_0\pmod d\).
+A narrow-hole term, including \(h((m-t)/X)\), has the form
+\(e^{-i\theta t}A_{m,\theta}(t)\). Its exact logarithmic coordinate is
+\[
+ u=(m-t)\log\frac{m}{m-t}
+   =t-\frac{t^2}{2m}+O(t^3/m^2).
+\]
+On writing \(t=z\sqrt X\), the carrier-free amplitude is uniformly
+Schwartz on the \(z\) scale: for every fixed \(j,L\),
+\[
+ |\partial_t^j A_{m,\theta}(t)|
+       \ll_{j,L}X^{-(j+1)/2}(1+|t|/\sqrt X)^{-L}.
+ \tag{16}
+\]
+Indeed write \(w=(m-t)/X\), \(z=t/\sqrt X\) on the support of
+\(h\chi\); here \(w\in[1,2]\) and \(m/N\in[1/2,3/2]\). Then
+\begin{align*}
+ \eta_Nu&=\frac{z}{\sqrt w}
+       \int_0^1\frac{dv}{1+vz/(\sqrt X w)},\\
+ t-u&=\frac{z^2}{w}
+       \int_0^1\frac{v\,dv}{1+vz/(\sqrt X w)}.
+\end{align*}
+All fixed scaled derivatives are polynomially bounded on this support,
+and the compensated phase is \(\theta(t-u)\); the hole transform
+is a uniformly Schwartz function of \(\eta_Nu\asymp z\).
+Derivatives of \(h\) and the prefactor have the same uniform
+scaled bounds.
+
+If \(\theta\notin(2\pi/d)\Z\) and has reduced denominator \(q\le Q_+\),
+the geometric progression denominator satisfies
+\(|1-e^{-id\theta}|\gg_d1/q\). On the full grid, \(j\) repeated
+summations by parts using (16) bound the hole by
+\(O_{d,j}((q/\sqrt X)^j)\). There are \(O(Q_+^2)\) holes, so fixed
+\(j\ge4\) makes their total \(o(1)\).
+
+We must also retain the actual \(N\)-varying prefix. For a hole of
+denominator \(q\), inclusion \(q\le\lfloor N^{1/4}\rfloor\) is
+equivalent to \(N\ge q^4\). Fix \(0<\epsilon_0<1/4\).
+Within the effective \(t\)-range \(|t|\le X^{1/2+\epsilon_0}\),
+at most one \(q^4\) can be crossed, because consecutive values in the
+relevant range are separated by \(\gg X^{3/4}\).
+Truncating all other full or empty holes there costs \(o(1)\) after
+summation, by (16) with arbitrarily large fixed \(L\).
+For the one possible partially included denominator, one summation
+by parts including the boundary term gives \(O_d(X^{-1/2}/|1-e^{-id\theta}|)\)
+per nonresonant center. Summing these over the denominator gives
+\(O_d(X^{-1/2}q\log(2q))=o(1)\). This uses the reciprocal distance
+sum of the \(q\)-grid from the fixed \(d\)-grid, excluding exact
+coincidences. Exact coincidences have bounded reduced denominator
+dividing \(d\), and thus cannot be the large jumping denominator.
+This handles the varying prefix, not a frozen approximation to it.
+
+For a resonant real representative \(\theta=2\pi k/d\), its denominator
+is fixed and the carrier on the grid is \(e^{-i\theta(m-r_0)}\).
+On the scale \(t=z\sqrt m\), its hole amplitude tends in the dominated
+Riemann sum to
+\[
+ \frac{h(m/X)B_0(\theta)}{d}e^{-i\theta(m-r_0)}
+ \int_\R \check b(z)e^{i\theta z^2/2}\,dz.
+\]
+The coefficient \(1/d\) is the grid spacing factor; the positive
+chirp sign follows from \(u=t-t^2/(2m)+\cdots\) and the negative
+carrier. Convergence is uniform for \(m/X\) in a fixed positive compact
+interval, using (16) to control the tails and fixed intervals for the
+Riemann approximation. The scale-one base in (2) tends to the
+period-\(d\) Poisson sum, contributing
+\[
+ \frac{h(m/X)}d\sum_{\theta=2\pi k/d}B_0(\theta)e^{-i\theta(m-r_0)}.
+\]
+Subtracting the holes gives the inner sum equal to
+\[
+ \frac{h(m/X)}d\sum_k B_0(\theta_k)
+         (1-K_{\theta_k}(0))e^{-i\theta_k(m-r_0)}+o(1)
+\]
+uniformly for \(m\asymp X\). Since
+\(\sum_{m\ll X}R(m)\ll X^2\), the error after summation is \(o(X^2)\).
+
+For each fixed rational \(\theta=2\pi k/d\), the prime number theorem
+in fixed reduced residue classes implies
+\[
+ \sum_m R(m)h(m/X)e^{-i\theta m}
+ =X^2\frac{\mu(q)^2}{\varphi(q)^2}\int th(t)\,dt+o(X^2).
+\]
+For clarity, the measure \(X^{-1}\sum_n\Lambda(n)e^{-i\theta n}
+\delta_{n/X}\) converges weakly on compact intervals in \([0,\infty)\) to
+\((\mu(q)/\varphi(q))\,dt\), with uniformly bounded total variation. The behavior near zero is
+controlled by the elementary bound \(\psi(\delta X)/X\ll\delta\);
+for a fixed denominator, noncoprime prime powers have total
+weight \(O_q(\log X)\).
+Its twofold product, paired with \(h(s+t)\), proves the formula.
+The scaled integral of \(h(s+t)\) is \(\int th(t)\,dt\).
+This proves (15).
+\end{proof}
+
+\begin{corollary}[A genuine critical negative band]\label{negative}
+There is a permissible fixed nonnegative even high-radial \(B_0\)
+and plateau \(b\), both selectable in any fixed \(G^s\), \(s>1\), so that at the exact critical scales
+\[
+ \sum_{\substack{X\le N\le2X\\N\equiv2\pmod6}}
+      |Z(N)^-|^2\gg X^3 .
+ \tag{17}
+\]
+In particular Theorem~\ref{upper} cannot be extended uniformly over
+these windows to \(Q=N^{1/4},\eta=N^{-1/2}\) with the same power of \(X\).
+\end{corollary}
+
+\begin{proof}
+Choose \(b\) of mass at most \(3/2\) with the required plateau.
+Choose \(B_0\ge0\), even, supported in small neighborhoods of
+\(\pm2\pi/3\) with \(B_0(2\pi/3)>0\). In the original nonnegative cardinal setting, a positive real representative exists in this residue class. For the usual window supported in \([-\pi-\Delta,\pi+\Delta]\), \(0<\Delta<\pi\), the representatives up to reflection lie at \(2\pi/3\) and \(4\pi/3\); if the first is zero, the second is positive. More generally a positive alias has magnitude at least \(2\pi/3\), giving the same leakage bound. Choose the support to avoid the other fixed \(d=6\) grid points. For either choice \(\theta_0\),
+\(q=3\), \(\cos(2\theta_0)=-1/2\). Equation (14) gives
+\[
+ |K_{\theta_0}(0)|\le\frac{3\sqrt3}{4\pi}<\frac12.
+\]
+Hence \(\operatorname{Re}[(1-K_{\theta_0}(0))e^{2i\theta_0}]<0\).
+The two opposite representatives are conjugate. Equation (15) with
+\(h\ge0\), \(h\not\equiv0\), now gives a negative limit, so
+\(\sum h(N/X)Z(N)\le-cX^2\) on the progression for large \(X\).
+Cauchy applied to the negative part and \(\sum h(N/X)^2=O(X)\)
+proves (17).
+\end{proof}
+
+For comparison, a band at \(\pm\pi\) with positive weight gives a
+positive leakage of order \(X^2\) on even integers, since \(q=2\) and
+\(1-\operatorname{Re}K_\pi(0)>0\).
+If \(B_0=W_0\) is the original nonnegative cardinal window supported
+so that \(W_0(\pi)=W_0(-\pi)=1/2\), the same \(d=2\) argument gives
+positive leakage for the full critical mask; the zero representative
+has \(K_0(0)=1\) and cancels. In contrast, the negative result (17)
+is for the particular high-radial subwindow, not for the full mask.
+
+
+\section{Amplification: the full critical window can have arbitrarily negative normalized tails}
+
+The preceding negative subband is not the end of the obstruction. The
+fixed-progression formula also permits an arithmetic amplification for
+the complete nonnegative cardinal window. No growing modulus is
+necessary for the following statement.
+
+\begin{theorem}[Full-window lower-tail obstruction]\label{fullnegative}
+Let \(B_0=W_0\ge0\) be real, even and smooth with
+\(\supp W_0\subset(-2\pi,2\pi)\) and
+\(\sum_k W_0(\alpha+2\pi k)=1\).
+Let \(b\) be any of the nonnegative plateaus in Section 1; no
+small-mass restriction beyond \(0\le b\le1\) is required. For the full raw critical statistic (1) with
+\(Q_N=\lfloor N^{1/4}\rfloor\), \(\eta_N=N^{-1/2}\),
+\[
+ \boxed{\ \liminf_{\substack{N\to\infty\\2\mid N}}
+                  \frac{Z(N)}{N\mathfrak S(N)}=-\infty.\ }
+ \tag{22}
+\]
+Here \(\mathfrak S(N)\) is the usual binary Goldbach singular series.
+This is an unconditional obstruction to extending a lower-tail bound
+to the full raw critical mask, and not an assertion about a
+logarithmically backed-off or corrected mask.
+\end{theorem}
+\begin{proof}
+Define the smooth periodic leakage multiplier
+\[
+ L(\alpha)=\sum_{k\in\Z}W_0(\alpha+2\pi k)
+                    (1-K_{\alpha+2\pi k}(0)).
+\]
+By (13)--(14), cardinality and the support restriction, \(L(0)=0\),
+\(L(-\alpha)=\overline{L(\alpha)}\). Its Fourier coefficients
+\(\ell_j\) in \(L(\alpha)=\sum_j\ell_j e^{ij\alpha}\) are real and
+absolutely summable. Every derivative of \(K_\theta(0)\) is justified
+by the Schwartz integrand in (13).
+
+Let \(B=\int b\le2\) and \(L_e(\alpha)=(L(\alpha)+L(\alpha+\pi))/2\).
+At \(\pi\), cardinality and evenness give \(W_0(\pm\pi)=1/2\).
+The exact Fresnel identity (14) at \(\pi\) yields
+\[
+ \operatorname{Re}K_\pi(0)=\frac1{\sqrt2\pi}
+ \int b(z)\cos\left(\frac{\pi}{4}-\frac{z^2}{2\pi}\right)dz
+ \ge\frac{B}{2\pi},
+\]
+because \(|z|\le1\), \(b\ge0\), and the cosine is at least
+\(1/\sqrt2\). Thus
+\[
+ L_e(0)=\frac{1-\operatorname{Re}K_\pi(0)}{2}\le\frac12-\frac{B}{4\pi},
+ \qquad
+ L_e(\pi/2)=\operatorname{Re}L(\pi/2)\ge1-\frac{B}{\pi},
+\]
+where (14) and nonnegative cardinality give the second bound.
+The gap is at least \(\frac12-\frac{3B}{4\pi}\ge\frac12-\frac{3}{2\pi}>0\).
+But
+\(L_e(\pi/2)-L_e(0)=-2\sum_{j\equiv2\bmod4}\ell_j\).
+There exists a nonzero even \(j_0\equiv2\bmod4\) with
+\(\ell_{j_0}<0\).
+
+For an even squarefree integer \(D\) define the finite singular factor
+\[
+ S_D(t)=\sum_{q\mid D}\frac{\mu(q)^2}{\varphi(q)^2}c_q(t)
+       =\prod_{p\mid D}\left(1+\frac{c_p(t)}{(p-1)^2}\right),
+\]
+where \(c_q\) is the Ramanujan sum. Its local factors are
+\(p/(p-1)\) if \(p\mid t\), and \(p(p-2)/(p-1)^2\) otherwise.
+Consequently \(0\le S_D(t)\le S_D(0)\).
+
+Theorem~\ref{leak}, summing aliases into \(L\), gives for fixed \(D,r\)
+a progression leakage limit \(I_h A_D(r)/D\), with
+\(I_h=\int th(t)\,dt\) and
+\[
+ A_D(r)=\sum_{q\mid D}\frac{\mu(q)^2}{\varphi(q)^2}
+              \sum_{(a,q)=1}L(2\pi a/q)e^{2\pi iar/q}
+       =\sum_j\ell_j S_D(r+j).
+ \tag{23}
+\]
+The full-window version follows from the same T1 proof, including
+the zero carrier; at that carrier \(K_0(0)=1\).
+Let \(D_Y=2\prod_{3\le p\le Y}p\), \(r_Y\equiv-j_0\pmod{D_Y}\).
+For each fixed \(j\ne j_0\),
+\[
+ S_{D_Y}(r_Y+j)/S_{D_Y}(0)\longrightarrow0
+\]
+by the parity factor for odd \(j-j_0\), or by the product of
+\((p-2)/(p-1)\) over odd primes not dividing the fixed nonzero
+difference. The ratio at \(j=j_0\) is one. Dominated convergence
+using \(\ell\in\ell^1\) now gives
+\(A_{D_Y}(r_Y)/S_{D_Y}(0)\to\ell_{j_0}<0\).
+But \(S_{D_Y}(0)\to\infty\) while
+\(S_{D_Y}(r_Y)=S_{D_Y}(j_0)\) stays bounded above, because
+\(j_0\ne0\). It is strictly positive since \(j_0\) is even. Hence
+\[
+       A_{D_Y}(r_Y)/S_{D_Y}(r_Y)\longrightarrow-\infty.
+ \tag{24}
+\]
+
+We compare (23) to the actual singular-series progression mean.
+For fixed \(D,r\),
+\[
+ X^{-2}\sum_{N\equiv r\bmod D}h(N/X)N\mathfrak S(N)
+       \longrightarrow\frac{I_h}{D}S_D(r).            \tag{25}
+\]
+To justify the infinite Ramanujan expansion in (25), for squarefree
+\(q\) use \(|c_q(N)|\le(q,N)\) and
+\[
+ \frac1X\sum_{N\le2X}(q,N)
+ \le 2\sum_{e\mid q}\frac{\varphi(e)}e\le2\tau(q).
+\]
+The resulting dominating series
+\(\sum_q\mu^2(q)\tau(q)/\varphi(q)^2
+=\prod_p(1+2/(p-1)^2)\) is convergent. The mean of \(c_q\) on a fixed
+progression is \(c_q(r)\) if \(q\mid D\) and zero otherwise, by a
+mean-zero local factor at any additional prime. Smooth Riemann
+summation proves (25).
+
+For any given fixed \(C>0\), use (24) to choose a sufficiently large
+but thereafter fixed \(D,r\) with \(A_D(r)<-C S_D(r)\).
+Combining (23) and (25), for \(h\ge0\) and \(h\not\equiv0\), the
+weighted average of \(Z(N)+CN\mathfrak S(N)\) in this progression
+is strictly negative for all sufficiently large \(X\).
+Thus some even integer in each such large interval violates the
+bound with that fixed \(C\). This proves (22).
+\end{proof}
+
+\begin{remark}
+The order of choices matters: the proof uses a fixed progression
+for each prescribed negative factor. Equation (22) does not
+assert a pointwise asymptotic or, by itself, a uniform result in a
+growing progression modulus. Nor does it show that the usual
+arithmetic small arc, the originally submitted smaller Farey
+parameters, or Goldbach itself has such a negative tail. Rather,
+it proves that the uncorrected critical spectral mask cannot be
+substituted for those objects in a lower-tail argument.
+\end{remark}
+
+
+\begin{theorem}[Quantitative amplification]\label{quantitative}
+Under the hypotheses of Theorem~\ref{fullnegative}, for some fixed
+\(c>0\) and every sufficiently large \(X\), there exists an even
+\(N\in[X,2X]\) with
+\[
+ \frac{Z(N)}{N\mathfrak S(N)}\le -c\log\log\log X.
+ \tag{26}
+\]
+If Dirichlet GRH is assumed, the right side can be strengthened to
+\(-c'\log\log X\). The first conclusion is unconditional.
+\end{theorem}
+\begin{proof}
+We give the uniformity details, since a growing primorial cannot be
+inserted into a fixed-modulus limiting formula without justification.
+For even squarefree \(d\le(\log X)^A\), fixed \(A\), the progression
+formula (23) and the singular-series mean (25) hold with normalized
+errors \(O_{A,B}((\log X)^{-B})\) for any fixed \(B\).
+
+Indeed, in the proof of Theorem~\ref{leak}, after extracting
+\(e^{-i\theta t}\) the smooth amplitude has derivative bound
+\[
+ |\partial_t^j H_{m,\theta}(t)|\ll_{j,L}
+ X^{-(j+1)/2}(1+|t|/\sqrt X)^{-L}.
+\]
+On a step-\(d\) grid, integrating derivatives over the difference
+intervals shows that the \(j\)-fold finite difference has
+\(\ell^1\) norm \(O_j(d^j X^{-j/2})\). At nonresonant reduced
+\(\theta=2\pi a/q\) the carrier denominator is
+\(|1-e^{-id\theta}|\gg 1/q\); the full hole contribution is
+\(O_j((dq/\sqrt X)^j)\). There are \(O(\sqrt X)\) holes. With
+fixed large \(j\), they are power-small. For the single possibly
+truncated denominator at a \(q^4\) crossing, one Abel summation
+has boundary and variation \(O(X^{-1/2})\), independent of \(d\).
+With \(g=(d,q)\), the map \(a\mapsto da\bmod q\) has multiplicity
+at most \(g\); on dropping resonances its reciprocal sine sum is
+\(O(g(q/g)\log(2q))\). The crossing costs
+\(O(X^{-1/4}\log X)\) in total. For a resonant representative,
+\[
+ \left|\sum_{t\equiv m-r\ (d)}H(t)-d^{-1}\int H\right|
+ \le \int |H'|\ll X^{-1/2}.
+\]
+Uniformly for bounded \(\theta\), the scaled integral differs
+from the limiting Fresnel integral by \(O(X^{-1/2})\):
+restrict \(|t|/\sqrt X\le X^{1/16}\), expand the curved argument
+and phase, bound the differences by \(X^{-1/2}\) times an
+integrable polynomial--Schwartz envelope, and estimate the remaining
+tails to arbitrary power accuracy. There are \(O(d)\) resonant
+representatives, all with \(q\mid d<Q_N\). The fixed-scale base
+has \(O(X^{-1})\) error by the same Taylor comparison.
+The total inner-grid error is thus power-small, uniformly in the
+logarithmic modulus; the transfer error in Proposition~\ref{transfer}
+remains power-small in the normalized progression average.
+
+For the remaining arithmetic convolution, Siegel--Walfisz gives,
+uniformly in \(q\le d\) and \(0\le t\le 3X\),
+\[
+ \sum_{n\le t}\Lambda(n)e^{-i\theta n}
+ = t\frac{\mu(q)}{\varphi(q)}+O_{A,B}(X(\log X)^{-B}).
+\]
+Here small endpoints use the elementary Chebyshev bound, and
+noncoprime terms have weight \(O(\log q\log(2X))\).
+Two Stieltjes summations against \(h((n+n')/X)\), whose variation
+is controlled after scaling, yield the desired convolution average
+with error \(O_{A,B}(X^2(\log X)^{-B})\).
+The \(O(d)\) resonances are accompanied by the factor \(1/d\).
+
+For the actual singular series, truncate the absolutely dominated
+Ramanujan expansion at \(Q_*=(\log X)^K\). Its normalized tail
+is \(O_\epsilon(Q_*^{-1+\epsilon})\) by the bound preceding (25).
+For \(q\le Q_*\) with \(q\nmid d\), discrete Abel summation
+against \(Nh(N/X)\) gives \(O_h(Xq)\) per reduced carrier.
+After the coefficients and sum, the error is
+\(O_h(X\sum_{q\le Q_*}q/\varphi(q))\).
+For \(q\mid d\), the weighted progression has error \(O_h(X)\)
+in the Riemann sum. Taking \(K\) arbitrarily large proves the
+claimed uniform singular-series mean.
+
+Now fix any \(\epsilon>0\) and set \(Y=c_\epsilon\log\log X\), \(d=D_Y\), \(r=r_Y\), with sufficiently small fixed \(c_\epsilon>0\).
+Chebyshev's prime sum bound gives \(d\le(\log X)^\epsilon\). Mertens' theorem and (24) give
+\(A_d(r)\le-c_1\log Y\), while \(0<S_d(r)\ll1\).
+In particular the sum of the two progression averages for
+\(Z(N)+cN\mathfrak S(N)\log Y\) is strictly negative, for sufficiently
+small fixed \(c>0\). All errors are \(o(1/d)\) even after the
+factor \(\log Y\). This proves (26).
+
+For the conditional strengthening fix \(0<\kappa<1/4\).
+The geometric estimates above are uniform for \(d\le X^\kappa\):
+the complete nonresonant holes give
+\(O_j(X^{1/2+j(\kappa-1/4)})\), the crossing
+\(O(X^{-1/4}\log X)\), and the resonances
+\(O(d X^{-1/2})\). Each is \(O(X^{-\kappa-\epsilon_0})\) for
+some \(\epsilon_0>0\) and sufficiently large fixed \(j\).
+Under Dirichlet GRH, the character explicit formula and
+multiplicative-character Parseval
+\(\sum_{\chi\bmod q}|\tau_q(\chi)|^2=\varphi(q)^2\)
+give a uniform additive prime-sum error
+\(O(\sqrt{Xq}\log^2 X)\): expand the reduced carrier on the units
+modulo \(q\), and use Cauchy--Schwarz on the character errors.
+As before the nonunit prime powers are negligible.
+The two-variable arithmetic convolution error is
+\(O(X^{3/2+\kappa/2}\log^2 X)=o(X^{2-\kappa})\)
+with a power saving. For the singular series take
+\(Q_*=X^{\kappa+\epsilon_1}\), with \(\epsilon_1>0\) small enough
+that the tail \(Q_*^{-1+\epsilon_2}=o(X^{-\kappa})\) and the
+nonresonant normalized error
+\(X^{-1}Q_*^{1+\epsilon_2}=o(X^{-\kappa})\) for small
+\(\epsilon_2>0\). The divisor terms satisfy the same Riemann
+bound. Choose \(Y=c_2\log X\) for small enough \(c_2>0\)
+that \(d\le X^\kappa\). Repeating the preceding amplification
+now yields \(-c'\log\log X\).
+\end{proof}
+
+\begin{corollary}[Density and necessary energy of a repair]\label{repair}
+For any fixed \(\epsilon>0\), at least
+\[
+ \gg_\epsilon \frac{X\log\log\log X}{(\log X)^{1+\epsilon}}
+ \tag{27}
+\]
+even integers in every sufficiently large \([X,2X]\) satisfy
+(26), possibly with a smaller fixed \(c>0\). In addition, suppose
+a proposed real corrected statistic \(Z_\sharp(N)\) satisfies
+\(\sum_{X\le N\le2X}|Z_\sharp(N)|^2\ll X^{3-\delta}(\log X)^C\)
+for some fixed \(\delta>0,C\). Then its correction
+\(D(N)=Z_\sharp(N)-Z(N)\) satisfies
+\[
+ D(N)\ge c_3 N\mathfrak S(N)\log\log\log X
+\]
+on at least the same order (27) of even integers, and
+\[
+ \sum_{X\le N\le2X}|D(N)|^2
+ \gg_\epsilon \frac{X^3(\log\log\log X)^2}{(\log X)^\epsilon}.
+ \tag{28}
+\]
+These statements are unconditional given the indicated mean-square
+bound, and do not assume a particular construction of the repair.
+\end{corollary}
+\begin{proof}
+At the raw critical scale \(r=(N\eta_N^2)^{-1}=1\), the exact
+physical symbol of each hole has the envelope (11).
+Farey separation and the base envelope bound its full periodization
+uniformly. Proposition~\ref{transfer}, (4), Parseval and
+\(\sum_{n\le4X}\Lambda(n)^2\le\log(4X)\sum_{n\le4X}\Lambda(n)\ll X\log X\)
+therefore imply the unconditional pointwise bound
+\[
+ |Z(N)|\ll X\log X\qquad(X\le N\le2X).
+\]
+Use the primorial \(d\le(\log X)^\epsilon\) chosen in
+Theorem~\ref{quantitative}, and write \(L_X=\log\log\log X\).
+For small enough fixed \(c>0\), the weighted mean of
+\(Z(N)+cL_XN\mathfrak S(N)\) on its progression is
+at most \(-c_4X^2 L_X/d\).
+Each increment at a negative point has absolute value at most
+\(|Z(N)|\), after multiplication by the bounded positive test
+weight up to a fixed constant. This proves (27).
+The singular series for even \(N\) is bounded below by a
+positive absolute constant; Markov applied to \(Z_\sharp\) at
+threshold proportional to \(X L_X\) gives at most
+\(O(X^{1-\delta}(\log X)^C/L_X^2)\) exceptional integers.
+Removing these proves the correction count.
+
+Finally by Cauchy--Schwarz the corrected weighted progression
+sum has magnitude
+\(O(\sqrt{X/d}\,X^{(3-\delta)/2}(\log X)^{C/2})=o(X^2 L_X/d)\).
+Subtract the raw weighted mean, whose negative magnitude is
+\(\gg X^2 L_X/d\). A second Cauchy--Schwarz, using the
+\(O(X/d)\) terms of the progression, gives (28).
+\end{proof}
+
+
+
+\section{The raw leakage profile on almost all integers}
+
+The progression result can be sharpened to a global rational-frequency
+expansion in mean square. In this section use the full nonnegative
+cardinal window; define the smooth periodic \(L\) and its real
+Fourier coefficients \(\ell_j\) as in (23).
+For \(R\ge1\), let
+\[
+ P_R(n)=\sum_{q\le R}\frac{\mu(q)^2}{\varphi(q)^2}
+         \sum_{(a,q)=1}L(2\pi a/q)e^{2\pi ian/q},
+ \tag{33}
+\]
+summing a reduced residue system. For nonpositive arguments set
+\(\mathfrak S(n)=0\) by convention.
+
+\begin{theorem}[Leakage expansion and exact mean square]\label{physicalexp}
+For any fixed \(A>0\), one can take \(R=(\log X)^B\) with a
+sufficiently large fixed \(B=B(A)\) such that
+\begin{align}
+ \sum_{X\le N\le2X}|Z(N)-(N-1)P_R(N)|^2
+       &\ll_A X^3(\log X)^{-A},\tag{34}\\
+ \sum_{X\le N\le2X}\left|Z(N)/N-
+       \sum_{|j|\le X^{1/10}}\ell_j\mathfrak S(N+j)\right|^2
+       &\ll_A X(\log X)^{-A}.\tag{35}
+\end{align}
+Define
+\[
+ C_L=\sum_q\frac{\mu(q)^2}{\varphi(q)^4}
+                   \sum_{(a,q)=1}|L(2\pi a/q)|^2.
+\]
+Then \(0<C_L<\infty\) and
+\[
+ \sum_{X\le N\le2X}|Z(N)|^2\sim\frac73 C_L X^3. \tag{36}
+\]
+For even-only sums the corresponding constant is
+\(\frac76\sum_{\xi\bmod 1/2}|a(\xi)+a(\xi+1/2)|^2\), where
+\(\xi\) ranges over rational classes and
+\(a(\xi)=\mu(q)^2 L(2\pi\xi)/\varphi(q)^2\) for its reduced
+denominator \(q\).
+\end{theorem}
+
+\begin{proof}
+Take small-denominator arcs centered at \(\alpha=2\pi a/q\),
+\(q\le R\), of half-width \(H=(\log X)^C/X\).
+For sufficiently large fixed \(C,B\), they are disjoint for large \(X\).
+Here and below the exponents can be increased to achieve prescribed
+logarithmic accuracy. On each such arc, uniformly for
+\(|\beta|\le H\), the exact periodized physical symbol in (4)
+satisfies
+\[
+ G_N(-\alpha-\beta)=L(-\alpha)+O(X^{-1/2}(\log X)^{C'})
+ \tag{37a}
+\]
+for some fixed \(C'\). For its own hole use the scaled real
+variable in Lemma~\ref{envelope}: at \(\beta=0\) its chirp is
+\(e^{i\theta u^2/2}\) after integrating against the inverse
+profile, with error \(O(X^{-1/2})\) by the fixed-order expansion
+and Schwartz envelope; moving by \(\beta\) costs
+\(O(|\beta|/\eta)\). The fixed base is its original value plus
+\(O(X^{-1})\). All other distinct centers are at distance
+\(\gg1/(RQ_N)\), which exceeds \(\eta\) by a positive power
+of \(X\) up to logarithms; their summed Schwartz tails are
+arbitrarily power-small. Sum the bounded number of real aliases.
+This proves (37), including \(\alpha=0\), where \(K_0=1\).
+
+Siegel--Walfisz and ordinary partial summation, with the
+fixed cutoff \(V\) and \(|\beta|\le H\), give
+\[
+ S_X(\alpha+\beta)=\frac{\mu(q)}{\varphi(q)}T_X(\beta)
+       +O_{D,B,C}(X(\log X)^{-D}),\qquad
+ T_X(\beta)=\sum_{n\ge1}V(n/X)e^{in\beta}.
+\]
+Indeed the rational-frequency partial sums have the
+Siegel--Walfisz error at every endpoint, using Chebyshev at
+small endpoints. The added phase multiplies the required
+error by at most \(1+XH\), absorbable by increasing its input
+log savings. The elementary bound
+\(|T_X(\beta)|\ll\min(X,\|\beta/(2\pi)\|^{-1})\)
+follows by discrete Abel summation.
+Consequently extending the \(T_X^2\) integral to the entire
+circle costs \(O(H^{-1})\), summed with weights
+\(\sum_{q\le R}1/\varphi(q)\ll (\log R)^C\).
+The full Fourier coefficient is exactly \(N-1\), since
+\(V=1\) on the needed range of both positive summands.
+Combining with (37) and the Fourier sign in (4) gives
+\((N-1)P_R(N)\) with pointwise error \(O_A(X\log^{-A}X)\)
+on the integrated small-denominator arcs; choose \(C,D\)
+large enough to dominate the indicated polynomial log factors.
+
+On the complementary set \(U_R\), Dirichlet approximation
+with denominator ceiling \(O(1/H)\) (constant chosen
+large enough in terms of the arc normalization) gives
+\(R<q\ll X/(\log X)^C\). Vaughan's estimate hence gives
+\(\sup_{U_R}|S_X|\ll_P X\log^{-P}X\) for any prescribed
+\(P\) after taking \(B,C\) large. The total integral
+\(\int_{U_R}|S_X|^4\ll X^3\log^{-2P+1}X\).
+Although the raw symbol on \(U_R\) depends on \(N\), the
+mixed derivative envelope (11) remains uniform throughout
+the dyadic parameter rectangle, now with
+\((N\eta^2)^{-1}=O(1)\). The same dyadic denominator prefix
+argument and two-parameter fundamental theorem of calculus
+as in the logarithmic setback argument, using the fixed set \(U_R\), bounds the
+square sum of these Fourier coefficients by
+\(O((\log X)^2\int_{U_R}|S_X|^4)\).
+The transfer error in (3) is power-small in this norm,
+so (34) follows.
+
+For (35), Fourier-expand \(L\) in (33), obtaining
+\(P_R(N)=\sum_j\ell_j S_R(N+j)\) for the truncated
+Ramanujan series \(S_R\).
+The long-shift tail is negligible by rapid decay of
+\(\ell_j\) and the elementary bound
+\(|S_R(t)|\le\sum_{q\le R}\mu(q)^2/\varphi(q)\),
+valid for every integer \(t\).
+For positive \(m\le3X\), use the absolute tail
+\(U_R(m)=\sum_{q>R}\mu(q)^2|c_q(m)|/\varphi(q)^2\).
+Its squared normalized mean is \(O_\varepsilon(R^{-2\varepsilon})\)
+for any fixed \(0<\varepsilon<1\). Indeed
+\[
+ \frac1X\sum_{m\le3X}|c_q(m)c_r(m)|
+ \le3\sum_{e\mid q,\ f\mid r}
+             \frac{\varphi(e)\varphi(f)}{\operatorname{lcm}(e,f)}
+\]
+for squarefree \(q,r\), by \(|c_q(m)|\le(q,m)\) and
+expanding both gcds. The double Euler product after multiplying
+the summands by \((qr)^\varepsilon\) and the usual
+\(\mu^2(q)\mu^2(r)/(\varphi(q)^2\varphi(r)^2)\) converges:
+at a prime appearing in one denominator the added factor is
+\(O(p^{-2+\varepsilon})\), and appearing in both it is
+\(O(p^{-3+2\varepsilon})\). Extract \(R^{-2\varepsilon}\).
+Thus Minkowski over \(|j|\le X^{1/10}\) costs only
+\(\sum_j|\ell_j|\), with every shifted argument positive and
+at most \(3X\). Increase \(B\) for any desired accuracy,
+and combine (34) with \((N-1)/N=1+O(1/X)\).
+This proves (35).
+
+Finally the distinct rational frequencies of \(P_R\) have
+separation at least \(R^{-2}\). Abel summation in
+\((N-1)^2 e^{2\pi i(\xi-\xi')N}\) bounds every off-diagonal
+pair by \(O(X^2R^2)\), and the coefficient absolute sum
+has logarithmic growth. Thus the total is \(o(X^3)\).
+The diagonal is \((7/3+o(1))X^3\sum_{q\le R}\sum_a|a(a/q)|^2\).
+Let \(R\to\infty\), using absolute convergence, and apply
+(34) in the square norm. The \(q=2\) term is positive:
+\(L(\pi)=1-\operatorname{Re}K_\pi(0)>0\) by (14) and
+\(\|b\|_1\le2\). This proves (36).
+For even-only summation the same calculation groups
+frequencies differing by \(1/2\) and changes the diagonal
+weight to \(7/6\). The pair \(\xi=0,1/2\) has nonzero
+sum because \(L(0)=0\), \(L(\pi)>0\).
+\end{proof}
+
+\begin{corollary}[Prolific negative tail on a thin progression]\label{prolific}
+For every fixed \(\epsilon>0\), for all sufficiently large \(X\),
+at least \(\gg_\epsilon X/(\log X)^\epsilon\) even integers in
+\([X,2X]\) satisfy (26), with a fixed positive constant
+possibly depending on the windows and \(\epsilon\).
+For each \(C>0\), the set of even \(N\) with
+\(Z(N)/(N\mathfrak S(N))<-C\) has positive lower density.
+\end{corollary}
+\begin{proof}
+Take \(Y=c_\epsilon\log\log X\), \(d=D_Y\), \(r=-j_0\) as
+before. For every \(N\equiv r\pmod d\),
+\(\mathfrak S(N+j_0)\ge S_d(0)(1-o(1))\): the factors
+outside \(d\) are at least
+\(\prod_{p>Y}(1-(p-1)^{-2})\to1\).
+The same comparison gives
+\(\mathfrak S(N)\ge S_d(r)(1-o(1))\).
+The uniform singular-series progression mean used in
+Theorem~\ref{quantitative} holds also for every shifted
+argument \(N+j\), \(|j|\le X^{1/10}\), with the same error:
+on low-denominator nonresonant frequencies the shift is a
+unit phase, and the absolute tail estimate bounds all
+shifted arguments by the summation range \(m\le3X\).
+The argument with a constant weight on the dyadic interval
+uses the same Abel bound, with its two endpoints.
+Thus the mean on the progression of the absolute remaining
+weighted shifts is bounded by
+\[
+ \sum_{j\ne j_0}|\ell_j|S_d(r+j)+o(1)=o(S_d(0))
+\]
+by the dominated convergence argument of (24). By Markov,
+outside \(o(X/d)\) integers, their total magnitude is less
+than \(\tfrac14|\ell_{j_0}|S_d(0)\).
+The singular-series mean and its pointwise lower comparison
+similarly imply \(\mathfrak S(N)\le2S_d(r)\) outside
+\(o(X/d)\) points. The error in (35) is negligible on all
+but \(o(X/d)\) integers by Markov, taking \(A\) sufficiently
+large. The remaining points have normalized negative
+leakage at least \(c\log Y\). This proves the count.
+For any prescribed fixed \(C\), instead take one fixed
+large \(Y\). Arrange the dominated-convergence tail mean
+small enough that Markov excludes less than one quarter
+of the progression, and bound the denominator by
+\(4S_d(r)\) outside at most a quarter by its mean.
+With \(S_d(0)/S_d(r)\) sufficiently large, (35) proves the
+ratio bound on a positive fraction of this fixed progression.
+The dyadic estimate also gives positive lower density.
+\end{proof}
+
+\begin{remark}[Limiting law]
+The finite polynomials \(P_R\) have a periodic value law, which
+is their law on the compact additive group of profinite integers
+with uniform Haar probability measure. Rational-character
+orthogonality and the convergent sum in (36) give a Cauchy
+sequence in Haar \(L^2\), hence a limit \(P\). Ordinary integer
+averages have the same limit law: compare a fixed truncation
+to (34), bound the frequency tails by the same squared
+coefficient sum and vanishing off-diagonal errors, and then
+let the fixed truncation tend to infinity. This proves weak
+convergence by testing bounded Lipschitz functions. Restricting
+to the even Haar subgroup merely pairs the half-shifted
+frequencies as in Theorem~\ref{physicalexp}. The singular
+series itself has the corresponding \(L^2\) limit \(S\).
+For example its finite primorial products \(S_{D_Y}\) converge
+to that limit by rational-character orthogonality, and on the
+even subgroup they are uniformly bounded below by the positive
+infinite product of the smaller local factors. An almost
+everywhere convergent subsequence proves \(S>c_0>0\) almost
+everywhere there. By the same finite truncation and \(L^2\)
+approximation argument the even normalized statistic has
+limiting law \(P/S\), whose support is unbounded below by
+Corollary~\ref{prolific}. This is a rational-character value
+law, not a supposition about independence of zeta ordinates.
+\end{remark}
+
+\section{An inverse-chirped repair at the exact endpoint}
+
+We next construct a different spectral statistic whose physical symbol
+is the intended additive Farey mask, rather than the raw curved image.
+In this section let \(F_N=B_0(1-P_{Q_N,\eta_N})\), with
+\(Q_N=\lfloor N^{1/4}\rfloor\) and \(\eta_N=N^{-1/2}\).
+Define
+\[
+ h_N(t)=\chi(1+t/N)\check F_N(t),\qquad
+ L_N^\sharp(\nu)=\int h_N(t)e^{i\nu N\log(1+t/N)}\,dt.
+ \tag{37}
+\]
+Take real even smooth cutoffs \(a_0,v_0\), with \(a_0(x)=0\) on
+\(|x|\le1/4\), \(a_0(x)=1\) on \(|x|\ge1/3\), and
+\(v_0=1\) on \([-C,C]\) supported in \([-2C,2C]\), where
+\(C\) is a sufficiently large fixed constant. The repaired window is
+\[
+ W_N^\sharp(\nu)=a_0(\nu/\eta_N)v_0(\nu)L_N^\sharp(\nu).
+\]
+Use this instead of \(W_N\) in (1) to define \(Z_\sharp(N)\).
+It is a finite actual-beta same-sign sum, real by conjugation.
+It need not have nonnegative or compact-hole profiles.
+
+\begin{theorem}[Exact additive repair]\label{inverse}
+For fixed real even smooth compactly supported \(B_0\), including the
+full cardinal case, and fixed smooth plateau \(b\) as above,
+\begin{align*}
+ Z_\sharp(N)&=\frac1{2\pi}\int_{-\pi}^{\pi}
+ A(\alpha)(1-P_{Q_N,\eta_N}(\alpha))S_X(\alpha)^2
+ e^{-iN\alpha}\,d\alpha\notag\\
+ &\quad+O_\epsilon(N^{77/130+\epsilon}+\sqrt N\log^2 N),\tag{38}
+\end{align*}
+where \(A=\sum_k B_0(\alpha+2\pi k)\) and \(X\le N\le2X\).
+In particular
+\[
+ \boxed{\sum_{X\le N\le2X}|Z_\sharp(N)|^2
+ \ll X^{11/4}(\log X)^{11}.}\tag{39}
+\]
+No RH/GRH or Gevrey assumption is needed. In the full cardinal case
+\(A=1\). Corollaries~\ref{repair} and \ref{prolific} apply to the difference from the
+raw critical statistic. In fact its square sum is asymptotic
+to \((7/3)C_L X^3\) by (36), (39), and the triangle inequality
+in \(\ell^2\).
+\end{theorem}
+
+\begin{proof}
+Write the additive mask as a base term minus the holes
+\(F_\theta(\alpha)=A_{\theta,N}((\alpha-\theta)/\eta)\),
+with \(A_{\theta,N}(z)=B_0(\theta+\eta z)b(z)\).
+Use \(u=N\log(1+t/N)\), \(z=\eta u\), \(e=(N\eta)^{-1}\),
+\(r_e(z)=(e^{ez}-1)/e\). The exact hole contribution to
+\(L_N^\sharp(\theta+\eta\zeta)\) is the Fourier transform at
+\(\zeta\) of
+\[
+ H_{\theta,e}(z)=e^{ez}\chi(e^{ez})\check A_{\theta,N}(r_e(z))
+       \exp[-i\theta(r_e(z)-z)/\eta].                    \tag{40}
+\]
+The carrier has the opposite quadratic chirp to the raw transform.
+Indeed, \(r_e-z=ez^2\int_0^1(1-s)e^{sez}\,ds\). On cutoff support
+\(|r_e(z)|\asymp|z|\), and \(e/\eta=1\) is bounded. All derivatives
+of the nondecaying factors grow at most polynomially in \(z\);
+the fixed profiles \(\check A\) obey uniform Schwartz bounds.
+Therefore \(H\) and every fixed scaled frequency derivative of its
+Fourier transform have uniform Schwartz seminorms. The fixed base
+uses scale one and center zero.
+
+The high-frequency cutoff removes only superpolynomially small
+terms, including all fixed scaled derivatives. For the holes this
+is their uniform Schwartz decay; for the fixed base expand the
+map at \(1/N=0\) to arbitrary fixed order, obtaining compactly
+supported derivatives of \(B_0\) and a Schwartz remainder.
+For the low cutoff \(|\nu|\le\eta/3\), nonzero hole centers are
+distance \(\gg1/Q_N\), hence their tails are superpolynomially
+small. For the central hole and base, vary \(e\) in (32) from zero
+to its actual value with \(\theta=0\). All derivatives with respect
+to this parameter are uniformly Schwartz: use the integral
+formula for \(r_e\), its differentiated polynomial bounds, and
+the cutoff support. Taylor expansion to order \(J-1\) thus has
+Schwartz remainder \(O_J(e^J)\). Computing its coefficients in
+the original \(t\) variable expands
+\(\log(1+ez)/e\); the order \(j\) coefficient is a fixed sum of
+\(e^j\zeta^r A^{(j+r)}(\zeta)\) for \(1\le r\le j\), i.e.
+\(N^{-j}\nu^r F_\theta^{(j+r)}(\nu)\).
+These differential operators are identical for the base and the
+central hole, with zeroth terms their original frequency
+profiles. On the central plateau their profiles agree identically.
+All Taylor coefficients thus cancel, as do their derivatives.
+Since \(N\eta=\sqrt N\), arbitrary fixed \(J\) makes the
+low-cutoff error arbitrarily small. This argument is essential
+in the full cardinal case: mere boundedness would not suffice.
+
+Apply the distribution \(\mathcal D\otimes\mathcal D\) of the
+Appendix to \(h_N(x+y-N)\). The same absolute two-variable
+integration by parts justifies beta integration. Put
+\(d=\beta_1+\beta_2-1\), \(S=\gamma_1+\gamma_2\). Its radial integral is
+\(\int h_N(t)e^{(d+iS)\log(1+t/N)}dt\). Expanding in \(d\)
+gives
+\[
+ \sum_{k=0}^{J-1}\frac{d^k}{k!(iN)^k}(L_N^\sharp)^{(k)}(S/N)
+ +O_{J,M}((1+Q_N^2)(N\eta)^{-J}(1+|S|/N)^{-M}).
+\]
+The remainder is summable with arbitrarily strong power saving
+by the same crude gamma/zero-count estimate as in (18).
+The preceding cutoff estimates permit multiplication by
+\(a_0v_0\) in each coefficient without differentiating the
+cutoffs in this Taylor formula.
+
+The curvature estimate (20) for compact smooth holes extends
+to the uniform Schwartz tails just proved. In the scaled
+frequency variable decompose each profile \(p(z)\) using a
+smooth compact partition of unity
+\(p(z)=\sum_{\ell\in\Z}\psi(z-\ell)p(z)\).
+For fixed \(\ell\), all centers are shifted by the same amount
+\(\ell\eta\), preserving separation. Each compact translated
+profile has fixed-order seminorms
+\(O_M((1+|\ell|)^{-M})\). The proof of (20) is linear in these
+seminorms, including the distant-shell bounds and discrete
+sampling; sum over \(\ell\) with \(M>2\). On a dyadic radial
+block \(T\), \(h=N\eta/T\gg T^{-1/2}\), as before.
+The low cutoff varies only for \(T\asymp N\eta\); neither
+cutoff causes a derivative loss in the rescaled block.
+Thus the same-sign terms \(k\ge1\) cost
+\[
+ O_\epsilon\left(N^{71/65+\epsilon}(N\eta)^{-1}\right)
+ =O_\epsilon(N^{77/130+\epsilon}).
+\]
+For opposite signs the imposed support
+\(|S|\gg N\eta\) and uniformly bounded scaled derivatives
+permit the identical absolute estimate in the Appendix,
+\(O_\epsilon(N^{71/130+\epsilon})\), including \(k=0\).
+The surviving zeroth same-sign term is exactly \(Z_\sharp(N)\).
+
+On the arithmetic side the distribution decomposition in the
+Appendix gives the same error budget
+\(O((Q_N^2+\eta^{-1})\log^2N)\): the physical kernels are now
+\(\chi(1+t/N)\check F_\theta(t)\), with derivative envelopes
+\(O_M(\eta(1+\eta|t|)^{-M})\). Nonzero carrier half-line
+tails improve by one integration by parts to
+\(O_M((\eta/|\theta|)(1+\eta|t|)^{-M})\); the base and central
+hole cancel their masses as \(F_N(0)=0\).
+The atomic term is
+\(\sum_m R(m)h_N(m-N)\). Insert \(V\) in the two
+summands, then remove \(\chi\) with negligible error:
+on its original support \(m\le3X\), and on the enlarged
+\(V\)-support the omitted tails have \(|t|\gg X\).
+This gives exactly the additive periodization of \(F_N\),
+and proves (30).
+
+To prove (31), write \(Q_-,Q_+,\eta_-,\eta_+\) for their
+dyadic minima and maxima, and use the common safe set \(U\)
+from the logarithmic setback argument. The repaired additive symbol vanishes on all
+the common cores, exactly. By Dirichlet approximation and
+Vaughan,
+\(\sup_U|S_X|\ll X^{7/8}\log^4 X\), and Parseval with
+Chebyshev gives \(\int_U |S_X|^4\ll X^{11/4}\log^9 X\).
+At fixed width, the denominator increments above \(Q_-\)
+have disjoint support in \(U\). Their prefix maxima in
+Fourier coefficient \(\ell^2\) are bounded by two logarithmic
+factors in squared norm, using binary dyadic blocks,
+Cauchy--Schwarz and Parseval as in the logarithmic setback argument.
+The initial additive mask at \(Q_-\) itself is supported in
+\(U\). Differentiate in the relative width
+\(v=\eta/\eta_-\in[1,\sqrt2]\): derivatives of all hole
+profiles are confined to disjoint transition bands in \(U\)
+and uniformly bounded. Apply the same dyadic prefix bound
+to these derivatives and use the fundamental theorem of
+calculus and Minkowski over the fixed-width interval.
+This legitimizes choosing \(Q_N,\eta_N\) separately for each
+coefficient \(N\). The resulting square sum is
+\(O(X^{11/4}\log^{11}X)\); the square of the transfer error
+in (30), summed over \(N\), is smaller. This proves (31).
+\end{proof}
+
+
+\begin{corollary}[A quadratic inverse chirp suffices]\label{quadratic}
+The conclusions of Theorem~\ref{inverse} hold also if the inverse
+window before the two cutoffs is replaced by the explicit formula
+\[
+ L_N^{\rm Fr}(\nu)=B_0(\nu)-
+ \sum_{\theta}\int\check A_{\theta,N}(z)
+ e^{i(\nu-\theta)z/\eta-i\theta z^2/2}\,dz.          \tag{41}
+\]
+Writing \(Z_{\rm Fr}\) for the resulting same-sign statistic,
+\(Z_{\rm Fr}(N)-Z_\sharp(N)=O_\epsilon(N^{77/130+\epsilon})\).
+\end{corollary}
+\begin{proof}
+In (32) interpolate with parameter \(k\in[0,e]\), holding
+\(e/\eta=1\) fixed, by the expression
+\[
+ e^{kz}\chi(e^{kz})\check A_{\theta,N}(r_k(z))
+ \exp\left[-i\theta z^2\int_0^1(1-s)e^{skz}\,ds\right].
+\]
+At \(k=e\) this is exact; at \(k=0\) it is the quadratic
+chirp in (41). Every fixed mixed derivative in \(z\) and
+first derivative in \(k\) has uniform Schwartz seminorm,
+by exactly the integral and cutoff bounds in (32).
+Integrating in \(k\) gives a difference of order
+\(e=N^{-1/2}\) in every such seminorm. The fixed base has
+difference \(O(N^{-1})\) by the scale-one variant.
+The shifted compact partition of unity and R2 argument
+in the previous proof thus bound the sum with this difference
+window by \(O_\epsilon(N^{71/65-1/2+\epsilon})\).
+The low cutoff on (41) is harmless directly:
+the central hole cancels the base on its plateau, and other
+profiles are rapidly decreasing there. This proves the claim.
+\end{proof}
+
+\begin{remark}
+For fixed nonzero carrier \(\theta\) and bounded \(\zeta\),
+the limit of (32) is
+\(\check A\) with the inverse quadratic chirp:
+\[
+ L_{\theta,N}^\sharp(\theta+\eta\zeta)
+ \longrightarrow B_0(\theta)\int\check b(z)
+                    e^{i\zeta z-i\theta z^2/2}\,dz.
+\]
+Thus a raw compact flat hole is not preserved by this repair.
+The new window is exactly designed for the additive kernel;
+the raw and repaired statistics are genuinely different.
+Even under GRH, classical full major-arc extraction at this
+wide scale need not have an \(o(N)\) error. Neither the
+inverse construction nor (31) supplies positivity for every
+even integer in the Goldbach problem.
+\end{remark}
+
+
+\section{A deterministic subtraction and its logical cost}
+
+The raw statistic can also be left unchanged while subtracting
+a counterterm. Let \(0<\delta<1/4\), \(R=\lfloor X^\delta\rfloor\),
+\(H=X^{-1+\delta}\), and let \(\mathcal M_X\) be the disjoint
+circular arcs of radius \(H\) about \(\theta=2\pi a/q\), \(q\le R\).
+Define the actual-prime-data counterterm
+\[
+ B_X(N)=\frac1{2\pi}\sum_\theta L(-\theta)
+       \int_{-H}^H S_X(\theta+\beta)^2e^{-iN(\theta+\beta)}d\beta ,
+\]
+and the deterministic shifted singular-series term
+\[
+ D_0(N)=N\sum_{j\in\Z}\ell_j\mathfrak S(N+j), \tag{42}
+\]
+with \(\mathfrak S(0)=0\) as a convention; at negative nonzero
+arguments extend the singular series evenly. Both conventions
+give the same mean-square estimates by rapid Fourier decay.
+
+\begin{theorem}[Debiasing and a converse]\label{debias}
+Unconditionally,
+\[
+ \sum_{X\le N\le2X}|Z(N)-B_X(N)|^2\ll X^{3-\delta}\log^{11} X.
+ \tag{43}
+\]
+Under Dirichlet GRH, for every fixed \(\kappa>0\),
+\[
+ \sum_{X\le N\le2X}|Z(N)-D_0(N)|^2\ll_\kappa X^{11/4+\kappa}.
+ \tag{44}
+\]
+Conversely, an unconditional assertion of (44), even restricted to
+even \(N\), for one fixed \(0<\kappa<1/4\), implies
+that \(\zeta(s)\) has no zeros for \(\operatorname{Re}s>7/8+\kappa/2\).
+This last sentence is a necessary implication, not an unconditional
+zero-free theorem obtained here.
+\end{theorem}
+
+\begin{proof}
+For (43) repeat the maximal multiplier argument for the
+complementary arcs, with Dirichlet bounds \(R<q\ll H^{-1}\).
+Vaughan gives \(\sup_{\mathcal M_X^c}|S_X|\ll X^{1-\delta/2}\log^4 X\),
+and the mixed-parameter prefix estimate gives the square sum
+\(O(X^{3-\delta}\log^{11}X)\).
+On any major arc the own-hole comparison (37) now has
+error \(O(X^{-1/2+\delta})\), because distinct centers have
+scaled distance \(\gg X^{1/4-\delta}\) and rapidly decreasing
+tails. Consequently replacing the raw symbol by \(L(-\theta)\)
+on the major arcs costs at most
+\(O(X^{1/2+\delta}\log X)\) per coefficient by Parseval
+\(\int |S_X|^2\ll X\log X\), i.e.
+\(O(X^{2+2\delta}\log^2 X)\) in square sum.
+Together with (3) this proves (43).
+
+For (44), under GRH the rational-frequency partial sum at
+modulus \(q\le R\) is
+\(\mu(q)t/\varphi(q)+O(\sqrt{Xq}\log^2 X)\)
+by the character explicit formula and Gauss-weight
+Cauchy--Schwarz already used in Theorem~\ref{quantitative}.
+Adding the smooth oscillatory weight at \(|\beta|\le H\)
+by partial summation costs at most \(1+XH\). Write \(M\)
+on the arcs for the weighted main term
+\(\mu(q)T_X(\beta)/\varphi(q)\), so
+\[
+ \|S_X-M\|_{L^\infty(\mathcal M_X)}
+       \ll X^{1/2+3\delta/2}\log^2 X .
+\]
+Also \(\int_{\mathcal M_X}|M|^2\ll X\log X\) by
+\(\int |T_X|^2\ll X\) and \(\sum_{q\le R}1/\varphi(q)\ll\log(2R)\).
+Using the fixed bounded multiplier \(L(-\theta)\),
+Parseval and
+\[
+ \int_{\mathcal M_X}|S_X^2-M^2|^2
+ \le\|S_X-M\|_\infty^2\int_{\mathcal M_X}(|S_X|+|M|)^2
+ \ll X^{2+3\delta}\log^5 X
+\]
+control the square sum without a crude sum of per-arc suprema.
+Extending each \(T_X^2\) integral to the full circle costs
+\(O(H^{-1}\log X)\) pointwise, and its coefficient is \(N-1\).
+This gives \((N-1)P_R(N)\). The double Euler-product
+absolute tail estimate used in (35), with \(R=X^\delta\)
+and exponent arbitrarily close to one, completes the
+replacement by (42) with square-sum error
+\(O_\epsilon(X^{3-2\delta+\epsilon})\).
+Taking \(\delta\) just below \(1/4\) absorbs the logarithms
+and proves (44).
+
+For the converse, fix a smooth \(h\) supported in \((1,2)\).
+The proof of (15), applied at fixed modulus two but retaining
+the arithmetic convolution instead of using the prime number
+theorem, gives
+\[
+ \sum_{N\text{ even}}h(N/X)Z(N)=\frac{L(\pi)}2
+       \sum_m R(m)h(m/X)+O(\|h\|_{C^K}X^{7/4}\log^C X).
+ \tag{45}
+\]
+Here \(K,C\) are fixed; the geometry errors at the single
+\(q^4\) switch and all other holes are those in the
+progression argument. The zero carrier contributes zero.
+The sign \((-1)^m\) at the parity carrier can be replaced
+by one at error \(O(X\log X)\) against the convolution,
+since odd sums require a power of two and its total von
+Mangoldt weight is \(O(\log X)\).
+The deterministic term has even progression average
+\[
+ \sum_{N\text{ even}}h(N/X)D_0(N)
+ =\frac{L(\pi)}2X^2\int s h(s)ds
+       +O_\epsilon(\|h\|_{C^1}X^{3/2+\epsilon}).
+\]
+Indeed truncate the shifted Ramanujan series at \(q\le\sqrt X\)
+and apply the Abel and absolute tail bounds of (25), with
+the shifted carrier phase of modulus one. Rapid \(\ell_j\)
+decay handles long shifts. The common even mean of the
+integer rational frequencies is \(L(\pi)/2\) since
+\(L(0)=0\).
+Now Cauchy--Schwarz using the hypothetical even (44),
+and the positive \(L(\pi)\), imply
+\[
+ \sum_m R(m)h(m/X)=X^2\int s h(s)ds+
+       O(\|h\|_{C^K}X^{15/8+\kappa/2}).
+ \tag{46}
+\]
+All smaller errors are absorbed with a fixed small \(\epsilon\).
+The finite seminorm dependence here is important.
+Use a fixed nonnegative multiplicative partition of unity
+\(\sum_{j\in\Z}\phi(t/\rho^j)=1\) for \(t>0\), with
+\(1<\rho<2\), \(\phi\in C_c^\infty((1,2))\).
+Apply (46) at scale \(Y_j=\rho^j X\) to
+\(h_j(s)=\phi(s)e^{-\rho^j s}\).
+Its seminorm is
+\(O((1+\rho^j)^K e^{-c\rho^j})\); both geometric tails of
+the summed error converge, and finitely small scales are
+harmless. Summing (46) yields
+\[
+ \left(\sum_{n\ge1}\Lambda(n)e^{-n/X}\right)^2
+       =X^2+O(X^{15/8+\kappa/2}).
+\]
+Taking the positive square root gives
+\(\sum_n\Lambda(n)e^{-nt}=t^{-1}+O(t^{-7/8-\kappa/2})\)
+as \(t\downarrow0\). For \(\operatorname{Re}s>1\),
+\(\Gamma(s)(-\zeta'(s)/\zeta(s))\) is its Mellin transform.
+After subtracting the pole integral \(1/(s-1)\), the error
+and large-\(t\) decay give a holomorphic continuation to
+\(\operatorname{Re}s>7/8+\kappa/2\).
+As \(\Gamma\) is nonzero there, no zeta zero can occur in
+that open half-plane. This proves the asserted implication.
+It is a curved-spectrum version of the known connection
+between average Goldbach errors and zero locations; see
+\cite{BR,BHMS}.
+\end{proof}
+
+
+\begin{remark}[A nonprincipal consequence of the converse]
+The hypothetical even estimate (44) also implies a zero-free
+region with the same boundary for the nonprincipal character
+\(\chi_3\) modulo three. In the fixed-modulus progression
+calculation at \(d=6\), weight the three even residue classes
+by \(e^{-2\pi i r/3}\).
+Writing \(\theta_0=2\pi/3\), the selected frequencies are
+\(\theta_0,\theta_0+\pi\). Their total leakage factor
+\(D=L(\theta_0)+L(\theta_0+\pi)\) is nonzero: all the real
+aliases have absolute value at least \(\pi/3\), and (14)
+gives \(\operatorname{Re} L\ge1-\sqrt6/\pi>0\).
+The Fourier projector introduces \(D/2\) multiplying
+\(\sum_mR(m)e^{-i\theta_0m} h(m/X)\);
+the parity shift at odd \(m\) again costs only \(O(X\log X)\).
+The deterministic term has factor \(D/8\) multiplying
+\(X^2\int th(t)dt\), as both denominators three and six
+have \(\mu^2/\varphi^2=1/4\).
+Cauchy--Schwarz and the same Laplace partition yield
+\[
+ \left(\sum_n\Lambda(n)e^{-2\pi in/3}e^{-nt}\right)^2
+       =\frac1{4t^2}+O(t^{-15/8-\kappa/2}).
+\]
+The ordinary fixed-modulus prime number theorem chooses
+the branch asymptotic to \(-1/(2t)\). Subtract the untwisted
+relation obtained above and use
+\(e^{-2\pi in/3}=-1/2-i\sqrt3\chi_3(n)/2\) on the units
+modulo three, with the prime-power contribution at three
+only logarithmic. Thus the twisted Laplace prime sum is
+\(O(t^{-7/8-\kappa/2})\).
+Mellin transformation gives the claimed zero-free necessary
+condition for \(L(s,\chi_3)\).
+This implication does not establish a new zero-free region;
+it exhibits the logical cost of a particular deterministic
+curved-spectrum bound.
+\end{remark}
+
+\section{A rigorously certified finite leakage example}
+
+The analytic results do not depend on numerical evidence.
+A finite example certifies the sign of the complete progression
+coefficient (23), not of a directly computed zero sum or of a
+Goldbach representation count. To specify the actual smooth
+windows let \(G_\sigma\) be the normalized Gaussian of standard
+deviation \(\sigma\). Multiply \(G_{.06}\) by an even smooth
+cutoff equal to one on \([-.24,.24]\) and zero outside
+\([-.25,.25]\), and renormalize to a probability density
+\(\rho_b\). Likewise multiply \(G_{.6}\) by a smooth cutoff
+equal to one on \([-2.9,2.9]\) and zero outside \([-3,3]\),
+and renormalize to \(\rho_W\).
+Set \(b=1_{[-3/4,3/4]}*\rho_b\) and
+\(W_0=1_{[-\pi,\pi]}*\rho_W\).
+These are admissible, \(\int b=1.5\), and \(W_0\) is cardinal.
+For these windows we obtained the following directed-interval
+certificates:
+\begin{center}
+\begin{tabular}{rrl}
+\toprule
+\(D\)&\(r\)& rigorous enclosure for \(A_D(r)/S_D(0)\)\\
+\midrule
+510510 & 510508 & \([-0.006142,-0.004052]\)\\
+9699690 & 9699688 & \([-0.013470,-0.011380]\)\\
+223092870 & 223092868 & \([-0.019156,-0.017066]\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The computation first evaluates a Gaussian-convolution model
+via a complex-error-function Taylor enclosure. A strip of
+analyticity of width \(0.0027\) and the rigorous bound on its
+periodized leakage multiplier give an exponential Fourier
+tail; the discrete interval Fourier transform uses 16384
+samples and directed 90-digit integer interval arithmetic.
+The certified alias tail is at most \(1/22500\).
+A separate Gaussian tail and Fresnel bound proves a uniform
+perturbation at most \(1/1000\) between model and actual
+compactly supported windows. The normalized progression
+functional has norm at most one on the supremum norm,
+so this perturbation is included in the displayed enclosures.
+The exact local singular factors permit evaluation of the
+complete progression coefficient without enumerating a
+full residue array of size \(D\).
+The accompanying reproducibility bundle gives the rigorous
+enclosure proof, source and actual exit-zero log; a second
+independent run reproduced all intervals bit for bit.
+The enclosures are about the limiting coefficient, not a
+bound on the onset of the asymptotics in (15).
+They complement, rather than replace, the all-window analytic
+negativity theorem.
+
+\section{Robustness in the critical-width constant}
+
+The analytic leakage mechanism is not limited to width constant one.
+Let \(\eta=cN^{-1/2}\), \(Q=\lfloor\lambda N^{1/4}\rfloor\)
+for fixed positive \(c,\lambda\) with \(c\lambda^2<\pi\).
+Use
+\[
+ K_c(\theta)=\int\check b(u)e^{i\theta u^2/(2c^2)}du,
+ \qquad
+ L_c(\alpha)=\sum_k W_0(\alpha+2\pi k)(1-K_c(\alpha+2\pi k)).
+\]
+The transfer and leakage-law proofs continue with constants
+depending on \(c,\lambda\): the rescaled curvature is now
+\(c^{-2}\), hole separation is a fixed multiple of the width,
+and the sole jumping denominator in a short physical range
+is at \(N=(q/\lambda)^4\). For a maximal-prefix argument over
+a common rectangle one may subdivide the dyadic interval
+into a bounded number of multiplicative subintervals to
+retain disjoint ideal holes. The envelope estimates require
+only separation at a fixed multiple of the width. Thus
+Theorem~\ref{physicalexp} and the primorial law apply with
+\(L_c\), as does the inverse repair with the opposite
+quadratic phase \(-\theta z^2/(2c^2)\).
+
+\begin{proposition}[Two-sided leakage and a sign criterion]\label{constants}
+Write \(L_c(\alpha)=\sum_j\ell_{c,j}e^{ij\alpha}\).
+For every \(c>0\) there is a nonzero even \(j\) with
+\(\ell_{c,j}\ne0\). If \(W_0\) is real analytic near
+\(\pm\pi\), both signs occur among these nonzero even
+coefficients, for every \(c>0\).
+The same two-sign conclusion holds for arbitrary admissible
+smooth \(W_0\) whenever \(\operatorname{Im}K_c(\pi)\ne0\),
+in particular for all admissible windows when \(0<c\le\pi/\sqrt2\).
+For each fixed \(b\) the excluded values of \(c\) in the
+last condition are at most discrete.
+
+For the limiting law on even integers, the lower support is
+unbounded if some nonzero even coefficient is negative;
+otherwise its lower endpoint is precisely \(\ell_{c,0}\).
+The upper endpoint has the analogous criterion. In particular
+both relative tails are unbounded with positive lower-density
+crossings in the two-sign cases. The result for every
+nonanalytic window and exceptional width constant asserting
+two signs remains open here.
+\end{proposition}
+
+\begin{proof}
+Drop the subscript \(c\). In a neighborhood of zero the
+cardinal window equals one and all other aliases vanish,
+so \(L(\alpha)=1-K(\alpha)\). This function is flat at zero:
+\(K(0)=1\) and each positive derivative is the corresponding
+even Fourier moment of \(\check b\), zero since \(b\) is constant
+near zero. On either nonzero real half-axis \(K\) is real
+analytic by the compact Fresnel integral and
+\(|K(\theta)|\ll c/\sqrt{|\theta|}\).
+It cannot be identically one on an interval of the positive
+half-axis. In the upper half-plane the integral defining
+\(K\) is holomorphic and smooth on the closed boundary,
+including all derivatives at zero, by dominated convergence.
+Consequently the holomorphic expression \(1-K(z)\) is
+\(O_m(|z|^m)\) near zero on the upper half-plane by Taylor
+integration along a segment.
+
+Let \(E(\alpha)=(L(\alpha)+L(\alpha+\pi))/2\), and
+\[
+ H(\alpha)=\tfrac12(K(\pi+\alpha)+K(-\pi+\alpha)),\quad
+ J(\alpha)=K(\pi+\alpha)-K(-\pi+\alpha),\quad
+ g(\alpha)=W_0(\pi+\alpha)-\tfrac12.
+\]
+These satisfy, near zero,
+\(2E=L+1-H-gJ\), with \(H,J\) analytic and \(g\) real smooth
+odd. The function \(J\) cannot vanish identically near zero:
+that would make \(K(t)=K(t-2\pi)\) for \(0<t<2\pi\) by
+real analytic continuation, and make the flat function
+\(1-K(t)\) analytic near zero, a contradiction.
+If \(E\) were analytic near zero, \(2E-1+H=L-gJ\) would be
+analytic with at least the finite zero order of \(J\) there.
+Hence \(L/J=(2E-1+H)/J+g\) would have real-analytic imaginary
+part. This imaginary part is flat, so it would vanish near
+zero. The holomorphic upper-half-plane quotient \((1-K)/J\)
+extends continuously and flatly to zero, as just proved.
+Schwarz reflection across the real interval would make it
+analytic and flat there, hence identically zero. This is
+impossible. Thus \(E\) is not analytic and is not constant.
+
+If \(W_0\) is real analytic near \(\pm\pi\), then
+\(L(\pi+\alpha)\) is analytic. Suppose all nonzero even
+Fourier coefficients have one sign; change the sign of
+\(E\) if necessary. For \(n\ge1\),
+the moments \(\sum_{j\ne0,\,2\mid j}|\ell_j|j^{2n}\)
+are magnitudes of the corresponding derivative at zero.
+Since \(L\) is flat, these derivatives come only from the
+analytic \(L(\pi+\alpha)\). They are bounded by
+\(C R^{-2n}(2n)!\). Tonelli applied to the cosh series
+implies \(\sum_{j\ne0,\,2\mid j}|\ell_j|e^{r|j|}<\infty\)
+for \(0<r<R\); thus \(E\) is analytic. This is a contradiction.
+
+For arbitrary smooth \(g\), assume \(\operatorname{Im}J(0)\ne0\),
+equivalently \(\operatorname{Im}K(\pi)\ne0\).
+The real-analytic ratio \(R_0=\operatorname{Re}J/\operatorname{Im}J\)
+is odd, by conjugation symmetry.
+The Taylor jets of \(\operatorname{Re}E\) therefore agree with
+those of \(A_0+R_0\operatorname{Im}E\), for a real-analytic
+\(A_0\) obtained by elimination of \(g\).
+Assume again that all nonzero even coefficients have one
+sign, changing the sign of \(E\) and \(A_0\) if needed.
+Put
+\(m_n=\sum_{j\ne0,\,2\mid j}|\ell_j|j^{2n}/(2n)!\).
+For an odd-order Taylor coefficient of \(\operatorname{Im}E\),
+Cauchy--Schwarz bounds the absolute value by
+\(\sqrt2(m_lm_{l+1})^{1/2}\) at order \(2l+1\)
+(using \(\sqrt{(2l)!(2l+2)!}/(2l+1)!\le\sqrt2\)).
+Write \(R_0=\sum_{k\text{ odd}}r_k\alpha^k\).
+Choose \(S\) large enough that
+\(\sqrt2\sum_k|r_k|S^{-k}\le1/4\);
+also bound the Taylor coefficients of \(A_0\) in order
+\(2n\) by \(C_0S^{2n}\).
+Induct \(m_n\le C_1 S^{2n}\) with \(C_1\ge\max(2C_0,m_0)\).
+At step \(n\ge1\) only \(k=1\) uses the current moment.
+Setting \(y=(m_n/(C_1S^{2n}))^{1/2}\), the jet relation and
+prior bounds imply \(y^2\le1/2+(1/4)\max(1,y)\).
+This forces \(y\le1\); thus all moments have the factorial
+growth bound. As before cosh summation makes \(E\) analytic,
+a contradiction. The real-analytic dependence on \(c>0\)
+of \(\operatorname{Im}K_c(\pi)\) is not identically zero:
+as \(c\downarrow0\) the Fresnel expression has positive
+leading imaginary part proportional to \(c\int b\).
+Its zeros are discrete. For \(0<c\le\pi/\sqrt2\) the phase
+\(\pi/4-c^2z^2/(2\pi)\) is nonnegative on the support
+and strictly positive inside the plateau, so the imaginary part
+is strictly positive.
+
+Finally the sign criterion follows from the primorial
+argument for any nonzero even Fourier coefficient with the
+desired sign (no particular residue modulo four is needed).
+If all nonzero even coefficients are nonnegative then every
+term of the limiting normalized even convolution except
+\(\ell_0\) is nonnegative, so the law is supported on
+\([\ell_0,\infty)\). To attain \(\ell_0\) in its support,
+use a fixed primorial progression \(r=0\). The denominator
+is at least \((1-o_Y(1))S_{D_Y}(0)\), whereas the total
+absolute mean of all nonzero shifts on this progression,
+divided by \(S_{D_Y}(0)\), tends to zero as \(Y\to\infty\)
+by dominated convergence and the shifted progression
+means. For each prescribed neighborhood of \(\ell_0\),
+first choose a sufficiently large fixed \(Y\), then use
+(35) and Markov to obtain a positive fraction of its
+progression within that neighborhood. Weak convergence
+of the ratio law implies \(\ell_0\) belongs to its support.
+The reversed inequality proves the upper criterion.
+\end{proof}
+
+\section{Discussion}
+
+Theorems \ref{upper}, \ref{leak}, \ref{fullnegative},
+\ref{quantitative} and \ref{physicalexp} distinguish a logarithmically
+backed-off scale, at which Gevrey-controlled flat cores genuinely
+suppress the physical leakage, from the exact critical scale, at
+which the Fresnel term survives. The integer prefix \(Q_N\) is
+handled exactly in each variable-window proof. This is the candidate contribution
+to a spectral-window analysis of Goldbach, not a proof of the
+underlying conjecture.
+
+Theorem~\ref{inverse} supplies an explicit inverse-chirped physical window with the strong estimate at the exact endpoint. But it changes the statistic, and Corollary~\ref{repair} proves that the needed correction is not small. A pointwise arithmetic major-arc extraction and a signed minor coefficient bound must still be established at a compatible scale.
+The complete critical statistic itself has unbounded negative multiples of the singular-series main term, with the quantitative rates stated above. No band mean-square bound here gives a pointwise estimate controlling every even integer in the original Goldbach reduction.
+These boundaries are essential for interpreting the results.
+
+\appendix
+\section{Details of the true-beta physical transfer}\label{appendix}
+
+Here we outline the full chain underlying Proposition~\ref{transfer};
+the accompanying component proofs give the numerical layer-integration
+and fixed-profile bounds used in this appendix.
+
+For a compactly supported test function smooth up to zero on the
+closed positive half-line define
+\[
+ \D(f)=\sum_\rho\int_0^\infty x^{\rho-1}f(x)\,dx.
+\]
+Integrating twice by parts produces the factor
+\((\rho(\rho+1))^{-1}\), as the endpoint factors \(x^\rho,x^{\rho+1}\)
+vanish at zero for each \(0<\beta<1\). The remaining integral is bounded
+uniformly in \(\beta\), giving the decay \(O((1+|\gamma|)^{-2})\).
+In the tensor product, apply the same argument to the mixed derivative
+\(\partial_x^2\partial_y^2g(x+y-N)\); the two zero sums can then
+be exchanged absolutely.
+For \(s=\gamma_1+\gamma_2\), \(d=\beta_1+\beta_2-1\), beta integration
+followed by the substitution \(u=N\log(1+t/N)\) yields the exact
+kernel in (1), multiplied by
+\[
+ \int_\R \chi(e^{u/N})\check W_N(u)e^{du/N} e^{isu/N}\,du.
+\]
+For every fixed \(J,L\) this equals
+\[
+ \sum_{k=0}^{J-1}\frac{d^k}{k!(iN)^k}W_N^{(k)}(s/N)
+ +O_{J,L}\!\left((1+Q^2)(N\eta)^{-J}(1+|s|/N)^{-L}\right).
+ \tag{18}
+\]
+Indeed a narrow physical profile and each fixed derivative is
+\(O(\eta(1+\eta|u|)^{-B})\), with bounded carrier. Taylor's theorem
+for \(\chi(e^{u/N})e^{du/N}\) near zero, followed by \(L\) integrations
+by parts for the decaying remainder, gives (18). Outside a fixed
+multiple of \(N\), the cutoff exponent is bounded and the polynomial
+bounds and Schwartz tail apply. Constants are uniform over \(|d|<1\).
+With \(K_N=N^{\rho_1+\rho_2-1}\Gamma(\rho_1)\Gamma(\rho_2)/\Gamma(\rho_1+\rho_2)\), the crude kernel estimate
+\[
+ |K_N|\ll N e^{-\pi(|\gamma_1|+|\gamma_2|-|s|)/2}
+ (1+|\gamma_1|)^{1/2}(1+|\gamma_2|)^{1/2}(1+|s|)^{1/2}
+\]
+shows that the residual is absolutely summable with \(L=10\).
+Same-sign unit total-height shells have \(O((1+m)\log^2(2+m))\)
+ordered pairs; for opposite signs sum first in the smaller height
+using its exponential weight. This gives a crude \(O(N^6)\)
+weighted kernel sum. With \(J=30\), \(\eta\ge N^{-1/2}\) and
+\(Q^2\ll N^{1/2}\), the remainder is negligible.
+
+We must estimate the real-part corrections \(k\ge1\) in (18) without
+summing the absolute values of the same-sign main term.
+Use a smooth dyadic partition in the positive total ordinate,
+with relevant blocks \(cN\eta\ll T\ll CN\) because the actual zero
+hole removes the origin. In these blocks each point list has
+\(0<\gamma\ll T\); the negative blocks are treated by conjugation.
+For same positive ordinates of sum \(\asymp T\), write
+\(s=Tz\), \(\sigma=\beta_1+\beta_2\), \(\phi(z)=z-z\log z\), and
+\[
+ a_\rho=e^{\pi\gamma/2}\Gamma(\rho)(N/T)^{\beta-1/2}
+            e^{i\gamma\log(N/T)},\quad
+ D_T(z,\sigma)=\sqrt T\,T^{\sigma-1}
+ \frac{e^{iTz\log T-\pi Tz/2-iT\phi(z)}}{\Gamma(\sigma+iTz)}.
+\]
+There is the exact factorization
+\[
+ K_N=T^{-1/2} a_{\rho_1}a_{\rho_2}e^{iT\phi(z)}
+                   D_T(z,\beta_1+\beta_2).
+ \tag{19}
+\]
+On fixed \(z\)-intervals away from zero, Stirling's formula in a
+complex neighborhood gives uniform bounded derivatives of \(D_T\).
+Multiplication by a smooth compact cutoff in \(\sigma\), equal to one on
+\([0,2]\), and Fourier inversion in that variable separates the
+\(\beta_1,\beta_2\) dependence. Its Fourier coefficients and each fixed
+\(z\)-derivative decay faster than any fixed reciprocal power of the
+transform variable.
+The factor \(d^k\) in (18) has the same separation property.
+
+For completeness, the needed discrete oscillatory Schur estimate is
+\[
+ \left|\sum_{j,k}u_jv_k
+ e^{iT\phi((x_j+y_k)/T)}\psi((x_j+y_k)/T)\right|
+ \ll \sqrt T\,L\|u\|_2\|v\|_2,
+ \tag{20}
+\]
+when each point list has at most \(L\) points in every unit interval,
+and \(\psi\in C_c^\infty\) is supported in a fixed positive compact
+interval with the relevant fixed derivative seminorms bounded.
+The Fourier transform of the continuous kernel is bounded by
+\(C\sqrt T/(1+\xi^2)\) by van der Corput's second derivative estimate
+and integration by parts for large \(\xi\).
+Fourier inversion and Cauchy use the identity
+\(\int(1+\xi^2)^{-1}|\sum_j u_j e^{ix_j\xi}|^2d\xi
+=\pi\sum_{j,k}u_j\bar u_k e^{-|x_j-x_k|}\), whose row sum is \(O(L)\).
+
+The same Fourier bound holds after multiplying the smooth amplitude
+by a disjoint family of smooth holes of width \(h=N\eta/T\),
+with \(h\gg T^{-1/2}\) and separated centers. If \(h\ge1\), only a
+bounded number of uniformly smooth holes can occur. Otherwise near the
+stationary frequency point only \(O(1)\) holes meet its \(O(h)\)
+neighborhood and each costs \(O(\sqrt T)\). In the \(j\)-th distant
+\(h\)-shell, integrating by parts twice in the rescaled variable
+costs \(O(Th(Th^2j)^{-2})\); summing in \(j\) is
+\(O(\sqrt T)\) since \(Th^2\gg1\). For a large Fourier parameter \(\xi\), three integrations by parts
+give a total \(O(T(Th)^{-3}(1+|\xi|)^{-3})\) over \(O(1/h)\) holes,
+which implies the required reciprocal-square bound.
+The profiles of the normalized derivatives \(\eta^k W_N^{(k)}\)
+have the same uniform fixed-order bounds.
+
+In our application \(T\ll N\), \(L\ll\log(2T)\) by the usual
+Riemann--von Mangoldt unit-interval bound. Stirling gives
+\(|a_\rho|\ll N^{\max(\beta-1/2,0)}\). The classical Ingham
+density estimate \cite{Ingham} and the Guth--Maynard estimate
+\cite[Theorem 1.2]{GM} give by layer integration
+\[
+ \sum_{0<\gamma\le C N}N^{2\max(\beta-1/2,0)}
+       \ll_\e N^{71/65+\e}.
+ \tag{21}
+\]
+For example, use the minimum of the density exponents
+\(3(1-\sigma)/(2-\sigma)\) and \(15(1-\sigma)/(3+5\sigma)\);
+the weighted exponent \(2\sigma-1+D(\sigma)\) is at most
+\(71/65\), attained at their crossing \(\sigma=7/10\). To apply the density
+bounds uniformly it suffices to use a fixed finite mesh of width
+\(\ll\varepsilon\) in \(\sigma\); zeros with \(\beta\le1/2\) are covered
+by the ordinary \(O(N\log N)\) count.
+Combining (19)--(21) cancels the prefactor \(T^{-1/2}\).
+Each \(k\ge1\) Taylor correction summed over dyadic \(T\) is therefore
+\(O_\e((N\eta)^{-1}N^{71/65+\e})=O_\e(N^{77/130+\e})\).
+
+For opposite signs the true zero hole enforces
+\(|s|\gg N\eta\gg\sqrt N\) on every derivative main term.
+The smaller height has exponential decay, so its portion above
+\(\log^2 N\) is negligible. In the remaining portion the larger height \(G\asymp |s|\) has remaining
+kernel weight at most a constant times \(N^{\beta_G}/G\)
+times an exponentially summable small-height factor.
+The same density exponents, over dyadic \(G\ge c\sqrt N\),
+give the bound \(O_\e(N^{71/130+\e})\), also for \(k=0\):
+the exponent is at most \(\sigma+\tfrac12(D(\sigma)-1)\), since
+\(D(\sigma)\le1\).
+This proves
+\((\D\otimes\D)(g(x+y-N))=Z(N)+O_\e(N^{77/130+\e})\).
+
+On the arithmetic side the distributional explicit formula writes
+\(\D=dx-\sum_n\Lambda(n)\delta_n+E\), (see Davenport, Chapter 17). For \(x>1\)
+the remaining density is \(-1/[x(x^2-1)]\);
+near \(0,1\) use a compact distribution of order at most two,
+and away from them this is an integrable tail. Each fixed derivative
+of \(g_\theta\) is bounded by
+\(C_L\eta(1+\eta|t|)^{-L}\). Its integral in absolute value is
+\(O(1)\), and uniformly for \(x\ge0\),
+\(\sum_n\Lambda(n)|g_\theta^{(j)}(x+n-N)|\ll\log N\) by
+summing the decaying envelope and using the support restriction.
+The compact-order contribution to \(E\otimes E\) uses at most four
+derivatives; the remaining tails are integrable. Thus all terms
+involving \(E\) cost \(O((1+Q^2)\log N)\).
+For the mixed continuous/atomic terms the leading coefficient is
+\(-(2\psi(N)-N) W_N(0)=0\).
+At a nonzero carrier \(\theta\), the half-line error is improved by
+one integration by parts in \(u=N\log(1+t/N)\) to
+\[
+ O_L\!\left(\frac{\eta}{|\theta|}(1+\eta |t|)^{-L}\right);
+\]
+thus the total weighted lattice error per nonzero carrier is
+\(O(|\theta|^{-1}\log N)\). Summing over the Farey centers costs
+\(O(Q^2\log^2 N)\) since \(\sum_{\theta\ne0}|\theta|^{-1}
+\ll Q^2\log(2Q)\). The zero carrier and the fixed base cost
+\(O(\eta^{-1}\log N)\). For the leading continuous and mixed terms, \(\int g=W_N(0)+O_A(N^{-A})\)
+by the cutoff tail (sum the fixed-profile Schwartz errors with as
+many fixed orders as needed), and integrate the left and right
+half-line tails to bound the continuous first moment \(\int t g\).
+The zero carrier and base use the unenhanced half-line bound.
+The double-atomic term is exactly
+\(\sum_m R(m)g(m-N)\). This completes (3).
+
+\section*{References and verification notes}
+\begin{thebibliography}{99}
+\bibitem{BG} G.~Bhowmik and L.~Grimmelt,
+\emph{The exceptional set of the Goldbach problem},
+\emph{Analysis Mathematica} 52 (2026), 767--808, \href{https://doi.org/10.1007/s10476-026-00191-z}{doi:10.1007/s10476-026-00191-z};
+\href{https://arxiv.org/abs/2607.27282}{arXiv:2607.27282}.
+Especially Section 7 on full Dirichlet-zero major-arc formulae.
+\bibitem{GM} L.~Guth and J.~Maynard,
+\emph{New large value estimates for Dirichlet polynomials},
+Annals of Mathematics 203 (2026), 623--675, \href{https://doi.org/10.4007/annals.2026.203.2.6}{doi:10.4007/annals.2026.203.2.6},
+\href{https://annals.math.princeton.edu/2026/203-2/p06}{journal article};
+\href{https://arxiv.org/abs/2405.20552}{arXiv:2405.20552}.
+\bibitem{Ingham} A.~E.~Ingham, On the estimation of $N(\sigma,T)$,
+Quarterly Journal of Mathematics 11 (1940), 291--292.
+\bibitem{LZ} A.~Languasco and A.~Zaccagnini, A Cesàro average of Goldbach numbers, \href{https://doi.org/10.1515/forum-2012-0100}{doi:10.1515/forum-2012-0100}.
+\bibitem{CGZ} M.~Cantarini, A.~Gambini and A.~Zaccagnini, Laplace convolutions of weighted averages of arithmetical functions, \href{https://arxiv.org/abs/2401.07531v2}{arXiv:2401.07531v2}, Theorem 7 and Remark 9.
+\bibitem{MV} H.~L.~Montgomery and R.~C.~Vaughan,
+\emph{Multiplicative Number Theory I: Classical Theory},
+Cambridge University Press. Standard Vaughan estimate and mean-square
+methods; see also Davenport, \emph{Multiplicative Number Theory}.
+\bibitem{Pintz} J.~Pintz, A new explicit formula in the additive theory
+of primes with applications I. The explicit formula for the Goldbach problem
+and the Generalized Twin Prime Problem, Acta Arithmetica 210 (2023),
+\href{https://doi.org/10.4064/aa220728-31-3}{doi:10.4064/aa220728-31-3}.
+\bibitem{BR} G.~Bhowmik and I.~Z.~Ruzsa, Average Goldbach and the
+Quasi-Riemann Hypothesis, Analysis Mathematica 44 (2018),
+\href{https://arxiv.org/abs/1711.06442}{arXiv:1711.06442}.
+\bibitem{BHMS} G.~Bhowmik, K.~Halupczok, K.~Matsumoto and Y.~Suzuki,
+Goldbach representations in arithmetic progressions and zeros of
+Dirichlet L-functions, Mathematika 65 (2019), 57--97,
+\href{https://arxiv.org/abs/1704.06103}{arXiv:1704.06103}.
+\bibitem{MS} K.~Matsumoto and M.~Suzuki,
+M-functions and screw functions: Applications to Goldbach's problem
+and zeros of the Riemann zeta-function, Journal of Number Theory
+280 (2026), 918--946,
+\href{https://doi.org/10.1016/j.jnt.2025.09.013}{doi:10.1016/j.jnt.2025.09.013}.
+\bibitem{LL} J.~Li and J.~Liu, \emph{A conditional proof of the Goldbach
+conjecture}, preprint, 2026,
+\href{https://hexagonmath.org/2612.01076v1}{Hexagon:2612.01076v1}.
+\end{thebibliography}
+The finite numerical and exact-arithmetic checks and independent audit
+reports are included separately in the research archive. They support
+reproducibility but play no role in the analytic deductions.
+A final literature and line-by-line notation review remains necessary
+before any submission. Nothing in this note claims a proof of the
+strong Goldbach conjecture.
+\end{document}

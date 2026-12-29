@@ -1,0 +1,11 @@
+EXACT N,Q,exponent,dim,primes: 36 3 3 4 4 residual ratio [0.4464226,0.4464227] extra nonprincipal ratio [0.0000309,0.0000310]
+EXACT N,Q,exponent,dim,primes: 72 4 3 6 9 residual ratio [0.3627922,0.3627923] extra nonprincipal ratio [0.0140777,0.0140778]
+EXACT N,Q,exponent,dim,primes: 240 6 3 12 22 residual ratio [0.3913806,0.3913807] extra nonprincipal ratio [0.0136123,0.0136124]
+EXACT N,Q,exponent,dim,primes: 15720 5 6 10 839 residual ratio [0.7065335,0.7065336] extra nonprincipal ratio [0.0000558,0.0000559]
+EXACT N,Q,exponent,dim,primes: 46680 6 6 12 2220 residual ratio [0.6909478,0.6909479] extra nonprincipal ratio [0.0000365,0.0000366]
+EXACT N,Q,exponent,dim,primes: 263760 8 6 22 10813 residual ratio [0.7199287,0.7199288] extra nonprincipal ratio [0.0000087,0.0000088]
+EXACT N,Q,exponent,dim,primes: 534240 9 6 28 20747 residual ratio [0.7346885,0.7346886] extra nonprincipal ratio [0.0000044,0.0000045]
+FLOAT N,Q,dim: 1001 10 32 residual ratio 0.450160173 extra nonprincipal sample ratio 0.012892283 Gram eigen/X range 0.917088 1.063579
+FLOAT N,Q,dim: 16384 25 200 residual ratio 0.518042021 extra nonprincipal sample ratio 0.004379525 Gram eigen/X range 0.964805 1.028338
+FLOAT N,Q,dim: 125000 35 384 residual ratio 0.569388909 extra nonprincipal sample ratio 0.001005702 Gram eigen/X range 0.990937 1.007896
+EXACT intervals use integer residue weights and correctly rounded log p; FLOAT outputs are not certified intervals.

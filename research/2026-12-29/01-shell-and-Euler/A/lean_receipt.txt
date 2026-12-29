@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'FirstOmitted.signed_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstOmitted.single_prime_correction' depends on axioms: [propext]
+'FirstOmitted.coprime_case' depends on axioms: [propext, Quot.sound]
+'FirstOmitted.exceptional_three' depends on axioms: [propext, Quot.sound]
+'FirstOmitted.shell_width_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

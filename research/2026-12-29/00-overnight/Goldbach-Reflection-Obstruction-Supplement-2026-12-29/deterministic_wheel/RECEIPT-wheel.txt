@@ -1,0 +1,7 @@
+Mon Dec 28 22:16:04 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Wheel2310.mass_and_base' depends on axioms: [propext]
+'Wheel2310.no_representation' depends on axioms: [propext]
+'Wheel2310.cancelled_energy' depends on axioms: [propext]
+exit=0
+d7627cbbd8bf3e8a31979e34dcb3ee070b000f66693a28345cde57c46e5a4603  Wheel2310.lean

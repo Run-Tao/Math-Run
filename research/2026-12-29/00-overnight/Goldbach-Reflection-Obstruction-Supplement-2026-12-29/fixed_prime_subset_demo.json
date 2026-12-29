@@ -1,0 +1,53 @@
+[
+  {
+    "L": 8,
+    "N": 4096,
+    "seed": 20261237,
+    "actual_prime_count": 564,
+    "actual_ordered_goldbach_pairs": 106,
+    "surviving_prime_count": 511,
+    "retained_fraction": 0.9060283687943262,
+    "modified_nonzero_prime_weights": 104,
+    "interior_unordered_double_prime_pairs": 51,
+    "constructed_ordered_goldbach_pairs": 0,
+    "fft_4N_grid_max_abs_error": 236.86689267134318,
+    "weighted_total_prime_mass_error": -8.41082207170706,
+    "sum_max_AP_abs_errors_q_le_sqrtN": 2377.3736437426023,
+    "FFT_scale_ratio": 0.6057791940878313,
+    "AP_scale_ratio": 0.19356080608702306
+  },
+  {
+    "L": 16,
+    "N": 65536,
+    "seed": 20261245,
+    "actual_prime_count": 6542,
+    "actual_ordered_goldbach_pairs": 870,
+    "surviving_prime_count": 6106,
+    "retained_fraction": 0.9333537144604097,
+    "modified_nonzero_prime_weights": 871,
+    "interior_unordered_double_prime_pairs": 435,
+    "constructed_ordered_goldbach_pairs": 0,
+    "fft_4N_grid_max_abs_error": 1481.2845180235786,
+    "weighted_total_prime_mass_error": 38.96685852815514,
+    "sum_max_AP_abs_errors_q_le_sqrtN": 30913.765557932886,
+    "FFT_scale_ratio": 0.7221318350709763,
+    "AP_scale_ratio": 0.20434960167378693
+  },
+  {
+    "L": 32,
+    "N": 1048576,
+    "seed": 20261261,
+    "actual_prime_count": 82025,
+    "actual_ordered_goldbach_pairs": 8478,
+    "surviving_prime_count": 77785,
+    "retained_fraction": 0.9483084425480036,
+    "modified_nonzero_prime_weights": 8476,
+    "interior_unordered_double_prime_pairs": 4236,
+    "constructed_ordered_goldbach_pairs": 0,
+    "fft_4N_grid_max_abs_error": 5253.024756062223,
+    "weighted_total_prime_mass_error": -75.28861301466569,
+    "sum_max_AP_abs_errors_q_le_sqrtN": 284376.19037348387,
+    "FFT_scale_ratio": 0.5240285420627222,
+    "AP_scale_ratio": 0.16813576797360352
+  }
+]

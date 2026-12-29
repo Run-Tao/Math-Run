@@ -1,0 +1,24 @@
+{
+  "python_flint_version": "0.9.0",
+  "flint_version": "3.6.0",
+  "precision_bits": 100,
+  "verified_indexed_zeros": 1400,
+  "index_start": 1,
+  "positive_critical_line_checked": true,
+  "agreement_with_every_supplied_decimal_within": "1e-15",
+  "minimum_adjacent_gap_lower": "[0.16150078896503360780662172203 +/- 2.47e-30]",
+  "attained_maximum_radius": "[1.6155879072738754704826173445e-27 +/- 9.72e-57]",
+  "first": "[14.134725141734693790457251984 +/- 4.61e-28]",
+  "last": "[1871.4160430984071453260197764 +/- 1.30e-26]",
+  "main_witness": {
+    "N": 152,
+    "ordered_positive_pairs": 40867,
+    "Z": "[27.400071828618987167374 +/- 3.65e-22]",
+    "minor": "[-16.525275834531366944225 +/- 4.79e-22]",
+    "minor_inner_strip": "[11.32064958689533227577781 +/- 8.17e-24]"
+  },
+  "q3_witnesses": 61,
+  "unique_unordered_pairs_used": 138538,
+  "min_abs_normalized_increment_lower": "[0.010675074695827977122456856287 +/- 2.82e-31]",
+  "max_enclosure_radius": "[9.0382918077689909744533135010e-25 +/- 3.73e-54]"
+}

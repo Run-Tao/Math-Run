@@ -1,0 +1,13 @@
+2026-12-28T19:26:21Z
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean CriticalTailAlgebra.lean
+'CriticalTailAlgebra.fresnel_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTailAlgebra.fresnel_gap_all_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTailAlgebra.exists_neg_of_weighted_sum_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTailAlgebra.negative_residue_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTailAlgebra.normalized_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTailAlgebra.isolated_negative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CriticalTailAlgebra.negative_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+d98e1d8cd8c10d81e386d97f2e7a38fbb478d9040da8090dca02c46a4a08d043  CriticalTailAlgebra.lean

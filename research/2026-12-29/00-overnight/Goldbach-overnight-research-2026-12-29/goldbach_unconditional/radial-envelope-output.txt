@@ -1,0 +1,4 @@
+Scheme q,K,ordered pair count 1024 65536 262144
+theta 1/2 exponent upper bound 13071/16384 0.79779052734375 maximizing upper-bin (717, 1023) strict threshold gap 1747/49152
+theta 4/7 exponent upper bound 23845/28672 0.8316476004464286 maximizing upper-bin (762, 819) strict threshold gap 145/86016
+largest bound on whole theta interval 23845/28672 0.8316476004464286

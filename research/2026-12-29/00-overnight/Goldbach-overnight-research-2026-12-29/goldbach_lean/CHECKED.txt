@@ -1,0 +1,44 @@
+UTC 2026-12-28 16:50:15
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+lake env lean PhaseObstruction.lean
+'GoldbachPhase.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachPhase.binary_pinsker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachPhase.angular_gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachPhase.binary_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachPhase.angular_gap_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachPhase.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachPhase.curvature_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+lake env lean BetaQuadrupole.lean
+'GoldbachPhase.beta_second_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+lake env lean ScaleMargin.lean
+'GoldbachScale.four_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachScale.minimax_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachScale.margin_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+lake env lean Unsmoothing.lean
+'Unsmoothing.second_difference' depends on axioms: [propext, Quot.sound]
+'Unsmoothing.all_nonnegative' depends on axioms: [propext, Quot.sound]
+'Unsmoothing.every_fourth_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unsmoothing.block_triangle_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unsmoothing.sharp_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+18071f8528c72ef7ef3ef54298f4762377c442c32ec13462f691404b996953db  BetaQuadrupole.lean
+82d963d1a05528922baba7034be956bfc9155e88fc82c15674cc71105793ebc4  PhaseObstruction.lean
+6153abd37bddc6d5219d8f9f3d9e54b1e4104ea9e66f6dd41e27ea40cf413f3b  ScaleMargin.lean
+8b264a15c043ccedd1c3556764ab83db5838a07b037b095f59a021ffcf1c51aa  Unsmoothing.lean
+
+UTC 2026-12-28 16:52:39
+lake env lean ModeRecurrence.lean
+'GoldbachModes.phase_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachModes.hahn_phase_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachModes.sqrt_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+5e330ccafaa187aa1d0268a770533e2f1c46e27f73fad1cffb011e2fbbeafef8  ModeRecurrence.lean

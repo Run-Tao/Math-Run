@@ -1,0 +1,16 @@
+finite large certificate P,J,W,K,H,N: 1000000007 3 12 15624996 3906249 12000000420000005880000041160000144056015826654
+full model target pair counts: 3906248109374945148436917359372265378901448 0
+full signed minor/N >= (plus), <= (minus), E/N <=: 0.0003051756230061846 -2.034504138183742e-05 3.2385313073554053e-22
+positive band Re signed minor/N >= (plus), <= (minus): 7.629390575154615e-05 -5.086260345459355e-06
+small J=3 factor raw moments: [4, 14, 70, 368] [4, 14, 70, 416]
+small full-embedding head mass and target counts: 36 6126 [6, 0]
+explicit differing conditional midpoint moment, d,c_d,m_+(d),m_-(d): 36 3 1584 432
+real-zero example exact: C,M both vanish alpha=pi; removable centered-phase derivative 4.
+all tests passed. Decimal bounds shown for orientation; internal bounds are exact rational numbers.
+uniform all-radii L1 power difference <= 4557289.301432607 signed gap >= 3.906248109374945e+42 ratio <= 1.1666666258334107e-36
+finite prime support all positive odd lags recover individual weights exactly: {2: 5, 3: 7, 5: 11, 7: 13, 11: 17, 13: 19, 17: 23, 19: 29, 23: 31, 29: 37}
+true Λ, N=64, alpha=pi/2: determinant interval (-1.0120975197030595, -1.0120975197030595) phase branch mean difference (46.59865873138373, 46.59865873138373)
+actual Λ S=(Re,Im) reconstructed *from powers* (1.9129989595479988, 1.9129989595479988) (-0.7124511604687894, -0.7124511604687894) arithmetic direct (1.9129989595479988, 1.9129989595479988) (-0.7124511604687894, -0.7124511604687894)
+actual prime numeric weights: true support pair identity holds for all odd d<=255, no spurious pairs.
+arithmetic, undamped Lambda even-pair effect at N=20 exactly 2(log 2)^2, as bounded in text.
+Certified intervals use integer fixed point, rational atanh/Taylor, geometric derivative tail. Decimal displays only.

@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'EulerFingerprintFinite.pre_crossing' does not depend on any axioms
+'EulerFingerprintFinite.half_crossing' does not depend on any axioms
+'EulerFingerprintFinite.signed_witness' does not depend on any axioms
+exit=0

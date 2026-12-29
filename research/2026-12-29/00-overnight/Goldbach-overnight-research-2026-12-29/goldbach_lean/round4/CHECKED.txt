@@ -1,0 +1,27 @@
+UTC 2026-12-28 17:17:41
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean Motif.lean
+'FourierMotif.all_signed_differences' does not depend on any axioms
+'FourierMotif.valid_sets' does not depend on any axioms
+'FourierMotif.additive_hole' does not depend on any axioms
+'FourierMotif.factor_motifs' does not depend on any axioms
+'FourierMotif.signed_diff_perm' does not depend on any axioms
+'FourierMotif.autocorrelation_equal' depends on axioms: [propext, Quot.sound]
+'FourierMotif.not_same' does not depend on any axioms
+'FourierMotif.not_total_reflection' does not depend on any axioms
+'FourierMotif.repeated_hole' does not depend on any axioms
+'FourierMotif.repeated_valid' does not depend on any axioms
+'FourierMotif.moment_match' does not depend on any axioms
+'FourierMotif.third_moment_diff' does not depend on any axioms
+'FourierMotif.moment_pair_hole' does not depend on any axioms
+exit 0
+lake env lean Reflection.lean
+'FourierMotif.reflection_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierMotif.reflect_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierMotif.reflect_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierMotif.reflected_product_same_intensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierMotif.gram_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+6efb9bd84c6549487c381216338f5ae1abb3615b1424c6baa95a34a8655406d9  Motif.lean
+9c48b4acf3c4e3e5522e92db24f47357695966cc4a9dcc7624edcea083ea7e71  Reflection.lean

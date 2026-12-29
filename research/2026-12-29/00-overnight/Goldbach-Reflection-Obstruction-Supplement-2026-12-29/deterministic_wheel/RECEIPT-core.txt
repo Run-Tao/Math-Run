@@ -1,0 +1,13 @@
+Mon Dec 28 22:13:49 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'ReflectionBarrier.nonnegative_orientation' depends on axioms: [propext, Quot.sound]
+'ReflectionBarrier.reconstruction' depends on axioms: [propext, Quot.sound]
+'ReflectionBarrier.mass_preserved' depends on axioms: [propext]
+'ReflectionBarrier.reflection_odd' depends on axioms: [propext]
+'ReflectionBarrier.no_pair' depends on axioms: [propext]
+'ReflectionBarrier.residual_cancels' depends on axioms: [propext]
+'ReflectionBarrier.mixed_terms_zero' depends on axioms: [propext, Quot.sound]
+'ReflectionBarrier.finite_reflection_barrier' depends on axioms: [propext, Quot.sound]
+'ReflectionBarrier.localTables' does not depend on any axioms
+exit=0
+b99f83672018e95ca328860a7eefd532ae6b962afcf051c34dbf8adbfbf43c65  ReflectionBarrier.lean

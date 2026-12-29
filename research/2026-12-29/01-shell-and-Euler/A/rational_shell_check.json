@@ -1,0 +1,103 @@
+[
+  {
+    "X": 256,
+    "probes": 6,
+    "energy_norm": 0.08666684038113402,
+    "positive_mass_norm": 0.23135049681526632,
+    "negative_mass_norm": 0.3008428458685083,
+    "min_J": -45.887809841871864,
+    "max_J": 131.0998183940937,
+    "ramanujan_identity_max_abs": 3.1566580767343127e-12,
+    "sum_probe_S2_norm": 0.016944255203360153,
+    "sum_even_F_abs_norm": 0.016866662281473394,
+    "circle_grid_crosscheck": [
+      [
+        8192,
+        4.867811043141046e-08
+      ],
+      [
+        16384,
+        5.35240189947217e-08
+      ]
+    ]
+  },
+  {
+    "X": 512,
+    "probes": 0,
+    "energy_norm": 0.07033250178869664,
+    "positive_mass_norm": 0.2645049619875648,
+    "negative_mass_norm": 0.2767079851562831,
+    "min_J": -119.37715317153703,
+    "max_J": 218.64060007998813,
+    "ramanujan_identity_max_abs": 0.0,
+    "sum_probe_S2_norm": 0.0,
+    "sum_even_F_abs_norm": 0.0,
+    "circle_grid_crosscheck": [
+      [
+        16384,
+        1.4455500974008828e-07
+      ],
+      [
+        32768,
+        1.4542266768557965e-07
+      ]
+    ]
+  },
+  {
+    "X": 1024,
+    "probes": 10,
+    "energy_norm": 0.05530622891058596,
+    "positive_mass_norm": 0.2687015944533924,
+    "negative_mass_norm": 0.26081678743327247,
+    "min_J": -246.24237758723746,
+    "max_J": 385.0619003275049,
+    "ramanujan_identity_max_abs": 2.8545773197335112e-11,
+    "sum_probe_S2_norm": 0.009808010429756774,
+    "sum_even_F_abs_norm": 0.009719918128139987,
+    "circle_grid_crosscheck": [
+      [
+        32768,
+        2.0074887929766305e-07
+      ],
+      [
+        65536,
+        2.007488548727565e-07
+      ]
+    ]
+  },
+  {
+    "X": 2048,
+    "probes": 22,
+    "energy_norm": 0.04445056732405502,
+    "positive_mass_norm": 0.2859765963911196,
+    "negative_mass_norm": 0.2836173934733037,
+    "min_J": -438.578436754578,
+    "max_J": 484.4079962103124,
+    "ramanujan_identity_max_abs": 9.128076573595964e-11,
+    "sum_probe_S2_norm": 0.015891717397364738,
+    "sum_even_F_abs_norm": 0.015882699011255722,
+    "circle_grid_crosscheck": [
+      [
+        65536,
+        2.1865373411866784e-07
+      ],
+      [
+        131072,
+        2.186538264892235e-07
+      ]
+    ]
+  },
+  {
+    "X": 4096,
+    "probes": 20,
+    "energy_norm": 0.04838308922643795,
+    "positive_mass_norm": 0.3461439180139606,
+    "negative_mass_norm": 0.34491272715538057,
+    "min_J": -869.3657803573988,
+    "max_J": 1302.0493098613929,
+    "ramanujan_identity_max_abs": 5.215904708921301e-10,
+    "sum_probe_S2_norm": 0.017143437614942234,
+    "sum_even_F_abs_norm": 0.017136964914929113,
+    "circle_grid_crosscheck": []
+  }
+]

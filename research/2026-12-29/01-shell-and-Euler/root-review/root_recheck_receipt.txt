@@ -1,0 +1,10 @@
+2026-12-29 root independent rechecks
+A: FirstOmitted.lean independently compiled (exit 0), all 5 #print axioms only standard propext/Classical.choice/Quot.sound or subsets.
+A: independent OPENBLAS_NUM_THREADS=1 python rational_shell_check.py; 5 X rows all min/max/energy reproduced exactly at printed precision.
+B: independent python verify.py output byte-for-byte matches checked.json, cmp exit 0.
+B: independent python signed_check.py output byte-for-byte matches signed-check.json, cmp exit 0.
+B: independent FiniteWitness.lean exit 0, 3 no-axiom finite facts.
+Root: 84 exact rational examples of general t extremal family checked; 2 additional exact finite Lean facts compiled exit 0.
+Root: 3 original LocalEuler Mathlib draft statements, minimal official imports, actually compiled exit 0. Exact source and execution receipts included.
+Analytic infinite theorems remain hand proofs.
+C: independent check_gauss.py reproduced 54,067 finite Gauss formula checks, max absolute error 2.5081274879780166e−14; q≤28 true Λ comparison max relative energy error 2.164396346314871e−15. This is float, not exact interval.

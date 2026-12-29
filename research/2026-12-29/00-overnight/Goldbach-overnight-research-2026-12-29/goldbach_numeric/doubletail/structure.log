@@ -1,0 +1,12 @@
+16384 32 quarter_sqrt
+16384 128 sqrt
+16384 256 two_sqrt
+16384 134 power_505
+131072 90 quarter_sqrt
+131072 362 sqrt
+131072 724 two_sqrt
+131072 384 power_505
+524288 181 quarter_sqrt
+524288 724 sqrt
+524288 1448 two_sqrt
+524288 773 power_505

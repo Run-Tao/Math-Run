@@ -1,0 +1,24 @@
+b mass numerical: 1.5000000000000289 (exact by symmetric transition: 3/2)
+theta/pi, K Fresnel, proven magnitude bound: 1.0 (0.24589269240472558+0.23114329832113112j) 0.3376186185589148
+  finite central transform N, value, abs-error 256 (0.2458742324420915+0.23117606448392258j) 3.760839859032087e-05
+  finite central transform N, value, abs-error 4096 (0.24589166998821604+0.23114527098362492j) 2.2218759716548874e-06
+  finite central transform N, value, abs-error 65536 (0.24589441219522817+0.23114233480902785j) 1.971302854953809e-06
+  finite central transform N, value, abs-error 1048576 (0.24589151149129665+0.2311439191722271j) 1.3341711322060255e-06
+theta/pi, K Fresnel, proven magnitude bound: 0.6666666666666666 (0.3053321660716972+0.27825941342285304j) 0.41349667156634407
+  finite central transform N, value, abs-error 256 (0.30533372632487354+0.278311636306462j) 5.2246186103950536e-05
+  finite central transform N, value, abs-error 4096 (0.3053308254069722+0.27826335346870945j) 4.1618917880584175e-06
+  finite central transform N, value, abs-error 65536 (0.30533208035877313+0.27825966149610315j) 2.6246341226125347e-07
+  finite central transform N, value, abs-error 1048576 (0.30533217401199464+0.2782594193376311j) 9.901157637655023e-09
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 4096 6144 2 0 1.0 0.3770543896945285 0.3770536537977242 0.0
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 4096 6144 6 2 0.6666666666666666 -0.09830110273566128 -0.09805227297163044 0.0
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 16384 24577 2 0 1.0 -0.37704746872740813 -0.3770536537985776 3.4732990022989796e-07
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 16384 24577 6 2 0.6666666666666666 -0.017757141369848035 -0.017725699350058605 1.2552351997922873e-06
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 55680 83521 2 0 1.0 -0.37653402538196196 -0.37705365379885997 2.7799737531419844e-06
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 55680 83521 6 2 0.6666666666666666 -0.016111855890434557 -0.01772569935205624 1.4097944461798073e-06
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 186560 279841 2 0 1.0 -0.37726082818620965 -0.3770536538059088 0.00012341290083384138
+AP full moving Q: X,m,d,r,theta/pi, value, expected limit, tail variation: 186560 279841 6 2 0.6666666666666666 -0.01693920588288554 -0.017725699354680612 1.2414978934331689e-05
+actual Lambda physical proxy: X,d,r,theta/pi, mean/X^2, limiting mean: 256 2 0 1.0 0.49147179399158836 0.4241853605223419
+actual Lambda physical proxy: X,d,r,theta/pi, mean/X^2, limiting mean: 256 6 2 0.6666666666666666 -0.027842069466995373 -0.027577201773304638
+actual Lambda physical proxy: X,d,r,theta/pi, mean/X^2, limiting mean: 512 2 0 1.0 0.3770131887647693 0.4241853605223419
+actual Lambda physical proxy: X,d,r,theta/pi, mean/X^2, limiting mean: 512 6 2 0.6666666666666666 -0.02567109378056079 -0.027577201773304638
+Quadrature/floating checks only. Actual Lambda uses true prime powers; no zeros sampled.

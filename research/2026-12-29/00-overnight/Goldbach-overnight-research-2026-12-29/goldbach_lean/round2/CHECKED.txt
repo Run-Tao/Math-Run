@@ -1,0 +1,21 @@
+UTC 2026-12-28 16:56:35
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean Noncollinearity.lean
+'GoldbachCertificates.det_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.det_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.det_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.interval_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.product_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachCertificates.both_intervals_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+lake env lean DensityArithmetic.lean
+/workspace/shared/goldbach_lean/round2/DensityArithmetic.lean:11:31: warning: unused variable `hl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'DensityArithmetic.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DensityArithmetic.exponent_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+12e3abb6788189fe343ff9c4d4d8e62b13cb814f8071d7329c482710aee6c124  DensityArithmetic.lean
+6486382c1d0fbd042a516a3e52e13e273cbe2c86a84609529446e5abb4e274be  Noncollinearity.lean

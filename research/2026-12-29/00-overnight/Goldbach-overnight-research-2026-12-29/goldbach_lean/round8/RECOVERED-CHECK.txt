@@ -1,0 +1,31 @@
+根据本轮实际工具运行回执重建的记录（不是原始标准输出日志）
+
+安装版本：Lean 4.19.0，mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b。
+实际运行 lake env lean ConeDistance.lean，后增加 finite_cone_attained 并再次实跑。
+最后实跑回执 chunk_id=435f24，exit_code=0（该次工具随后尝试查看工作区时断线，已先返回编译成功的完整 Lean 输出）。
+'ConeDistance.ray_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.ray_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.pair_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.nonnegative_pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.min_square_le_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.finite_ordered_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.finite_cone_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.finite_positive_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.positive_part_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeDistance.finite_cone_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+另一份 lake env lean RRNormalization.lean 的实际回执 chunk_id=3a79df，exit_code=0。
+/workspace/shared/goldbach_lean/round8/RRNormalization.lean:71:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RRNormalization.mean_times_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.mean_residual_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.ordinary_cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.reflected_cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.exact_G_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.odd_lag_error_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.reflected_G_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RRNormalization.finite_odd_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+本归档在工具断线并重建云端以后制作。源文件按此前已实际编译的生成命令和补丁重建。RRNormalization.lean 保留编译时的小型 linter 警告对应写法，故没有将编译后尚未重跑的 cosmetic 改动混入此恢复版本。此恢复环境未重装/重新运行 Lean；SHA256.txt 是当前恢复文件的哈希，不是丢失的原始编译文件哈希。需要正式重建原始日志时依 README 重新编译。

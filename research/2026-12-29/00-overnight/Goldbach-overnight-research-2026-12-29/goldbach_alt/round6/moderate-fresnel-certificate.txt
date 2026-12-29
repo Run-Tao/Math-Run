@@ -1,0 +1,18 @@
+sample 0
+sample 1024
+sample 2048
+sample 3072
+sample 4096
+sample 5120
+sample 6144
+sample 7168
+sample 8192
+ell_2 discrete: [-0.136830050526150271,-0.136830050526149143]
+certified spectral alias-tail: 1/22500
+uniform window perturbation: 1/1000
+Y= 17 D= 510510 r= 510508 aliased model coefficient [-0.005097382431911313,-0.005097382423857991] TRUE full coefficient interval [-0.006141826876355758,-0.004052937979413547]
+Y= 19 D= 9699690 r= 9699688 aliased model coefficient [-0.012425366556371234,-0.012425366548741766] TRUE full coefficient interval [-0.013469811000815679,-0.011380922104297321]
+Y= 23 D= 223092870 r= 223092868 aliased model coefficient [-0.018111270965874038,-0.018111270958576302] TRUE full coefficient interval [-0.019155715410318483,-0.017066826514131858]
+RIGOROUS CERTIFICATE PASSED for Y=17,19,23.
+Exit code 0.
+

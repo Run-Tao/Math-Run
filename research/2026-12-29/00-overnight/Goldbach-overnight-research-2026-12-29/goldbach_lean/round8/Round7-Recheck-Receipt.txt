@@ -1,0 +1,20 @@
+第七轮已恢复文件的复编实际回执（因随后再次断线，归档时从工具回执重录）
+
+对应此前已经持久保存的 Goldbach-Lean-Round7-Recovered.zip。
+本轮重新安装同一 Lean 4.19.0 与 mathlib 提交 c44e0c8ee63ca166450922a373c7409c5d26b00b 后，真实重跑 CutoffSigns.lean，exit_code=0，回执 chunk_id=b79d10。重录实际输出：
+
+UTC 2026-12-28 18:25:03
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+lake env lean CutoffSigns.lean
+'CutoffSigns.negpart_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.pospart_on_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.cross_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.scalar_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.signed_mass_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.required_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutoffSigns.rank_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+0576c23927534b173e96a6f2c214a27507087e0a0ec943722fcde4b277cba6d4  CutoffSigns.lean
+
+此哈希与第七轮已持久保存的恢复源码 SHA-256 一致，因此第七轮该文件确已复编验证成功。独立日志文件本身由于后来云端再次重置丢失；本页不是伪造的原始日志。

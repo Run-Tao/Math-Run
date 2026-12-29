@@ -1,0 +1,93 @@
+{
+  "N": 2310,
+  "odd_squarefree_P": 1155,
+  "primes": [
+    3,
+    5,
+    7,
+    11
+  ],
+  "support": 480,
+  "oriented_support": 240,
+  "mass_q": 480,
+  "mass_f": 480,
+  "conv_at_target": {
+    "q*q": 480,
+    "q*E": 0,
+    "E*E": -480,
+    "f*f": 0
+  },
+  "exact_matching_divisor_moduli": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10,
+    11,
+    14,
+    15,
+    21,
+    22,
+    30,
+    33,
+    35,
+    42,
+    55,
+    66,
+    70,
+    77,
+    105,
+    110,
+    154,
+    165,
+    210,
+    231,
+    330,
+    385,
+    462,
+    770
+  ],
+  "exact_residue_classes_tested": 3447,
+  "integer_autocorrelations_tested": 2310,
+  "exact_counts_DFT_norm_squared": {
+    "0": 1350,
+    "1155": 960
+  },
+  "grid_max_abs_exact": "sqrt(1155)",
+  "grid_max_abs_float": 33.98529093593286,
+  "continuous_uniform_bound": "sqrt(1155) * (3 + log(2310))",
+  "continuous_uniform_upper_float": 365.1720463849,
+  "large_conductor_character_moments": {
+    "f": 480,
+    "q": 0
+  },
+  "all_small_moduli_periodic_lift": {
+    "target": 27720,
+    "moduli": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "all_residues_tested": 66,
+    "mass": 5760,
+    "baseline_target": 5760,
+    "oriented_target": 0,
+    "cyclic_Fourier_max_exact": "12 sqrt(1155)"
+  },
+  "numerical_fft_max_squared_discrepancy": 1.8189894035458565e-12,
+  "optional_oversampled_grid": {
+    "points": 73920,
+    "k": 71952,
+    "maximum_abs_numerical": 63.53691799737368
+  }
+}

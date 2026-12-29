@@ -1,0 +1,594 @@
+{
+  "exact_cases": 84,
+  "all_checks": true,
+  "rows": [
+    {
+      "d": 1,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 1,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "15/64",
+      "positive_at_one": true
+    },
+    {
+      "d": 1,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "7/16",
+      "positive_at_one": true
+    },
+    {
+      "d": 1,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "3/4",
+      "positive_at_one": true
+    },
+    {
+      "d": 1,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "15/16",
+      "positive_at_one": true
+    },
+    {
+      "d": 1,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1",
+      "positive_at_one": true
+    },
+    {
+      "d": 2,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 2,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "23/1024",
+      "positive_at_one": true
+    },
+    {
+      "d": 2,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "11/128",
+      "positive_at_one": true
+    },
+    {
+      "d": 2,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "5/16",
+      "positive_at_one": true
+    },
+    {
+      "d": 2,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "81/128",
+      "positive_at_one": true
+    },
+    {
+      "d": 2,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1",
+      "positive_at_one": true
+    },
+    {
+      "d": 3,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 3,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "31/24576",
+      "positive_at_one": true
+    },
+    {
+      "d": 3,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "5/512",
+      "positive_at_one": true
+    },
+    {
+      "d": 3,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "7/96",
+      "positive_at_one": true
+    },
+    {
+      "d": 3,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "117/512",
+      "positive_at_one": true
+    },
+    {
+      "d": 3,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/2",
+      "positive_at_one": true
+    },
+    {
+      "d": 4,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 4,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "13/262144",
+      "positive_at_one": true
+    },
+    {
+      "d": 4,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "19/24576",
+      "positive_at_one": true
+    },
+    {
+      "d": 4,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "3/256",
+      "positive_at_one": true
+    },
+    {
+      "d": 4,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "459/8192",
+      "positive_at_one": true
+    },
+    {
+      "d": 4,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/6",
+      "positive_at_one": true
+    },
+    {
+      "d": 5,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 5,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "47/31457280",
+      "positive_at_one": true
+    },
+    {
+      "d": 5,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "23/491520",
+      "positive_at_one": true
+    },
+    {
+      "d": 5,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "11/7680",
+      "positive_at_one": true
+    },
+    {
+      "d": 5,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "1701/163840",
+      "positive_at_one": true
+    },
+    {
+      "d": 5,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/24",
+      "positive_at_one": true
+    },
+    {
+      "d": 6,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 6,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "11/301989888",
+      "positive_at_one": true
+    },
+    {
+      "d": 6,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "3/1310720",
+      "positive_at_one": true
+    },
+    {
+      "d": 6,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "13/92160",
+      "positive_at_one": true
+    },
+    {
+      "d": 6,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "405/262144",
+      "positive_at_one": true
+    },
+    {
+      "d": 6,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/120",
+      "positive_at_one": true
+    },
+    {
+      "d": 7,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 7,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "1/1342177280",
+      "positive_at_one": true
+    },
+    {
+      "d": 7,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "31/330301440",
+      "positive_at_one": true
+    },
+    {
+      "d": 7,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "1/86016",
+      "positive_at_one": true
+    },
+    {
+      "d": 7,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "7047/36700160",
+      "positive_at_one": true
+    },
+    {
+      "d": 7,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/720",
+      "positive_at_one": true
+    },
+    {
+      "d": 8,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 8,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "71/5411658792960",
+      "positive_at_one": true
+    },
+    {
+      "d": 8,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "1/301989888",
+      "positive_at_one": true
+    },
+    {
+      "d": 8,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "17/20643840",
+      "positive_at_one": true
+    },
+    {
+      "d": 8,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "24057/1174405120",
+      "positive_at_one": true
+    },
+    {
+      "d": 8,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/5040",
+      "positive_at_one": true
+    },
+    {
+      "d": 9,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 9,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "79/389639433093120",
+      "positive_at_one": true
+    },
+    {
+      "d": 9,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "13/126835752960",
+      "positive_at_one": true
+    },
+    {
+      "d": 9,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "19/371589120",
+      "positive_at_one": true
+    },
+    {
+      "d": 9,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "8991/4697620480",
+      "positive_at_one": true
+    },
+    {
+      "d": 9,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/40320",
+      "positive_at_one": true
+    },
+    {
+      "d": 10,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 10,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "29/10390384882483200",
+      "positive_at_one": true
+    },
+    {
+      "d": 10,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "43/15220290355200",
+      "positive_at_one": true
+    },
+    {
+      "d": 10,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "1/353894400",
+      "positive_at_one": true
+    },
+    {
+      "d": 10,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "29889/187904819200",
+      "positive_at_one": true
+    },
+    {
+      "d": 10,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/362880",
+      "positive_at_one": true
+    },
+    {
+      "d": 11,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 11,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "19/548612321795112960",
+      "positive_at_one": true
+    },
+    {
+      "d": 11,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "47/669692775628800",
+      "positive_at_one": true
+    },
+    {
+      "d": 11,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "23/163499212800",
+      "positive_at_one": true
+    },
+    {
+      "d": 11,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "19683/1653562408960",
+      "positive_at_one": true
+    },
+    {
+      "d": 11,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/3628800",
+      "positive_at_one": true
+    },
+    {
+      "d": 12,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 12,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "103/263333914461654220800",
+      "positive_at_one": true
+    },
+    {
+      "d": 12,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "17/10715084410060800",
+      "positive_at_one": true
+    },
+    {
+      "d": 12,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "1/156959244288",
+      "positive_at_one": true
+    },
+    {
+      "d": 12,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "15309/18897856102400",
+      "positive_at_one": true
+    },
+    {
+      "d": 12,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/39916800",
+      "positive_at_one": true
+    },
+    {
+      "d": 13,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 13,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "37/9128909034670679654400",
+      "positive_at_one": true
+    },
+    {
+      "d": 13,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "1/30391875781263360",
+      "positive_at_one": true
+    },
+    {
+      "d": 13,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "1/3778648473600",
+      "positive_at_one": true
+    },
+    {
+      "d": 13,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "347733/6878819621273600",
+      "positive_at_one": true
+    },
+    {
+      "d": 13,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/479001600",
+      "positive_at_one": true
+    },
+    {
+      "d": 14,
+      "t": "0",
+      "first_trace": "1",
+      "last_defect": "0",
+      "positive_at_one": false
+    },
+    {
+      "d": 14,
+      "t": "1/8",
+      "first_trace": "7/8",
+      "last_defect": "17/438187633664192623411200",
+      "positive_at_one": true
+    },
+    {
+      "d": 14,
+      "t": "1/4",
+      "first_trace": "3/4",
+      "last_defect": "59/93606977406291148800",
+      "positive_at_one": true
+    },
+    {
+      "d": 14,
+      "t": "1/2",
+      "first_trace": "1/2",
+      "last_defect": "29/2856658246041600",
+      "positive_at_one": true
+    },
+    {
+      "d": 14,
+      "t": "3/4",
+      "first_trace": "1/4",
+      "last_defect": "1121931/385213898791321600",
+      "positive_at_one": true
+    },
+    {
+      "d": 14,
+      "t": "1",
+      "first_trace": "0",
+      "last_defect": "1/6227020800",
+      "positive_at_one": true
+    }
+  ]
+}

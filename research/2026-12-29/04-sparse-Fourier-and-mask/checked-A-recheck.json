@@ -1,0 +1,245 @@
+{
+  "c4": {
+    "f": [
+      "2",
+      "2",
+      "0",
+      "0"
+    ],
+    "g": [
+      "0",
+      "0",
+      "2",
+      "2"
+    ],
+    "overlap": "0",
+    "coeffs": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "1/2",
+        "-1/2"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "collision": {
+      "n": 4,
+      "freq": [
+        0,
+        1,
+        3
+      ],
+      "rank": 2,
+      "minor": 4,
+      "indep_rows": [
+        [
+          -2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "witness": {
+        "word": [
+          0,
+          1
+        ],
+        "image": 3,
+        "order": 4,
+        "length": 1
+      }
+    }
+  },
+  "large_order_positive": {
+    "n": 257,
+    "amplitude": "1/2",
+    "overlap": "7/8",
+    "nonzero_product_coeffs": {
+      "0": "7/8",
+      "2": "-1/16",
+      "255": "-1/16"
+    },
+    "collision": {
+      "n": 257,
+      "freq": [
+        0,
+        1,
+        256
+      ],
+      "rank": 1,
+      "minor": 1,
+      "indep_rows": [
+        [
+          1,
+          1
+        ]
+      ],
+      "witness": null
+    }
+  },
+  "lattice_tests": [
+    {
+      "n": 202,
+      "freq": [
+        0,
+        1,
+        102
+      ],
+      "rank": 1,
+      "minor": 2,
+      "indep_rows": [
+        [
+          -2,
+          2
+        ]
+      ],
+      "witness": {
+        "word": [
+          -1,
+          1
+        ],
+        "image": 101,
+        "order": 2,
+        "length": 2
+      }
+    },
+    {
+      "n": 257,
+      "freq": [
+        0,
+        1,
+        2
+      ],
+      "rank": 1,
+      "minor": 2,
+      "indep_rows": [
+        [
+          2,
+          -1
+        ]
+      ],
+      "witness": null
+    }
+  ],
+  "polynomial_sampling": [
+    {
+      "n": 202,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 4,
+      "tail_l2_float": 1.9437102752516537,
+      "spectrum_norm_float": 3.4013786582561023
+    },
+    {
+      "n": 202,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 8,
+      "tail_l2_float": 0.8383505361240389,
+      "spectrum_norm_float": 3.4013786582561023
+    },
+    {
+      "n": 202,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 12,
+      "tail_l2_float": 0.23589547429614433,
+      "spectrum_norm_float": 3.4013786582561023
+    },
+    {
+      "n": 202,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 24,
+      "tail_l2_float": 0.00021351766076978902,
+      "spectrum_norm_float": 3.4013786582561023
+    },
+    {
+      "n": 422,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 4,
+      "tail_l2_float": 1.943710275251654,
+      "spectrum_norm_float": 3.401378658256103
+    },
+    {
+      "n": 422,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 8,
+      "tail_l2_float": 0.8383505361240392,
+      "spectrum_norm_float": 3.401378658256103
+    },
+    {
+      "n": 422,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 12,
+      "tail_l2_float": 0.23589547429614435,
+      "spectrum_norm_float": 3.401378658256103
+    },
+    {
+      "n": 422,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 24,
+      "tail_l2_float": 0.0002135176607697699,
+      "spectrum_norm_float": 3.401378658256103
+    },
+    {
+      "n": 1006,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 4,
+      "tail_l2_float": 1.9437102752516535,
+      "spectrum_norm_float": 3.401378658256102
+    },
+    {
+      "n": 1006,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 8,
+      "tail_l2_float": 0.838350536124039,
+      "spectrum_norm_float": 3.401378658256102
+    },
+    {
+      "n": 1006,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 12,
+      "tail_l2_float": 0.23589547429614444,
+      "spectrum_norm_float": 3.401378658256102
+    },
+    {
+      "n": 1006,
+      "s": 12,
+      "overlap_exact": "0",
+      "mean_exact": "1",
+      "kept_harmonics": 24,
+      "tail_l2_float": 0.00021351766076971735,
+      "spectrum_norm_float": 3.401378658256102
+    }
+  ]
+}

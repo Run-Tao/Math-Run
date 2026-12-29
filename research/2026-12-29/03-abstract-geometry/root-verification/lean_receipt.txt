@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'GeometryCore.triangle_linear' depends on axioms: [propext, Quot.sound]
+'GeometryCore.triangle_square' depends on axioms: [propext, Quot.sound]
+'GeometryCore.triangle_lower' depends on axioms: [propext, Quot.sound]
+'GeometryCore.complex_structure_flip' depends on axioms: [propext, Quot.sound]
+'GeometryCore.int_square_nonnegative' depends on axioms: [propext, Quot.sound]
+'GeometryCore.zero_coordinate_face_distance' depends on axioms: [propext, Quot.sound]
+exit=0
+6e73265a5e9bb93afe67c67831bcff07f3c86fdf9e0aa2396f7a48f3ede584cb  GeometryCore.lean

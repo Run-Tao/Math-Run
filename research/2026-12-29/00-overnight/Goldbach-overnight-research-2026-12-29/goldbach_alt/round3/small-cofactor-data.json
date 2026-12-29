@@ -1,0 +1,594 @@
+[
+  {
+    "N": 10000,
+    "B": 104,
+    "large_prime_lower": 104,
+    "results": {
+      "0": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 2,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.07525749891599529,
+          "harmonic_per_epsilon": 0.7525749891599528
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 3,
+          "pair_candidates": 193,
+          "normalized_negative_positive": 0.09908005764427533,
+          "per_epsilon": 0.6605337176285022,
+          "harmonic_cofactor_weight": 0.13489765575595308,
+          "harmonic_per_epsilon": 0.8993177050396872
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 6,
+          "pair_candidates": 193,
+          "normalized_negative_positive": 0.09908005764427533,
+          "per_epsilon": 0.4954002882213766,
+          "harmonic_cofactor_weight": 0.2162120304849519,
+          "harmonic_per_epsilon": 1.0810601524247594
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 10,
+          "pair_candidates": 315,
+          "normalized_negative_positive": 0.1818026569753381,
+          "per_epsilon": 0.7272106279013524,
+          "harmonic_cofactor_weight": 0.290118875827864,
+          "harmonic_per_epsilon": 1.160475503311456
+        }
+      ],
+      "0.125": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 2,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.07490462560156884,
+          "harmonic_per_epsilon": 0.7490462560156883
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 3,
+          "pair_candidates": 193,
+          "normalized_negative_positive": 0.08442370807187329,
+          "per_epsilon": 0.5628247204791552,
+          "harmonic_cofactor_weight": 0.13410236545058696,
+          "harmonic_per_epsilon": 0.8940157696705797
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 6,
+          "pair_candidates": 193,
+          "normalized_negative_positive": 0.08442370807187329,
+          "per_epsilon": 0.4221185403593664,
+          "harmonic_cofactor_weight": 0.2153209230361459,
+          "harmonic_per_epsilon": 1.0766046151807294
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 10,
+          "pair_candidates": 315,
+          "normalized_negative_positive": 0.15546977842296103,
+          "per_epsilon": 0.6218791136918441,
+          "harmonic_cofactor_weight": 0.28893577316745295,
+          "harmonic_per_epsilon": 1.1557430926698118
+        }
+      ],
+      "0.5": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 2,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.07385917011117944,
+          "harmonic_per_epsilon": 0.7385917011117944
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 3,
+          "pair_candidates": 193,
+          "normalized_negative_positive": 0.05259038103372676,
+          "per_epsilon": 0.3506025402248451,
+          "harmonic_cofactor_weight": 0.13175568802065676,
+          "harmonic_per_epsilon": 0.8783712534710452
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 6,
+          "pair_candidates": 193,
+          "normalized_negative_positive": 0.05259038103372676,
+          "per_epsilon": 0.2629519051686338,
+          "harmonic_cofactor_weight": 0.2126549464947312,
+          "harmonic_per_epsilon": 1.063274732473656
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 10,
+          "pair_candidates": 315,
+          "normalized_negative_positive": 0.09790726433660076,
+          "per_epsilon": 0.391629057346403,
+          "harmonic_cofactor_weight": 0.285379744831582,
+          "harmonic_per_epsilon": 1.141518979326328
+        }
+      ]
+    }
+  },
+  {
+    "N": 65536,
+    "B": 270,
+    "large_prime_lower": 270,
+    "results": {
+      "0": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 622,
+          "normalized_negative_positive": 0.0793179182394627,
+          "per_epsilon": 0.7931791823946269,
+          "harmonic_cofactor_weight": 0.11203007814753613,
+          "harmonic_per_epsilon": 1.1203007814753612
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 5,
+          "pair_candidates": 882,
+          "normalized_negative_positive": 0.12798760634598713,
+          "per_epsilon": 0.8532507089732476,
+          "harmonic_cofactor_weight": 0.17956020463015115,
+          "harmonic_per_epsilon": 1.1970680308676744
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 9,
+          "pair_candidates": 1271,
+          "normalized_negative_positive": 0.19380495625865973,
+          "per_epsilon": 0.9690247812932986,
+          "harmonic_cofactor_weight": 0.24093851111742992,
+          "harmonic_per_epsilon": 1.2046925555871495
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 16,
+          "pair_candidates": 1661,
+          "normalized_negative_positive": 0.25089753094818673,
+          "per_epsilon": 1.003590123792747,
+          "harmonic_cofactor_weight": 0.28964558226589787,
+          "harmonic_per_epsilon": 1.1585823290635915
+        }
+      ],
+      "0.125": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 622,
+          "normalized_negative_positive": 0.06732148666000766,
+          "per_epsilon": 0.6732148666000766,
+          "harmonic_cofactor_weight": 0.11148118029157386,
+          "harmonic_per_epsilon": 1.1148118029157386
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 5,
+          "pair_candidates": 882,
+          "normalized_negative_positive": 0.10873806766469425,
+          "per_epsilon": 0.7249204510979617,
+          "harmonic_cofactor_weight": 0.17856247258250213,
+          "harmonic_per_epsilon": 1.1904164838833475
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 9,
+          "pair_candidates": 1271,
+          "normalized_negative_positive": 0.1650225872703825,
+          "per_epsilon": 0.8251129363519124,
+          "harmonic_cofactor_weight": 0.23984281799302243,
+          "harmonic_per_epsilon": 1.199214089965112
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 16,
+          "pair_candidates": 1661,
+          "normalized_negative_positive": 0.21418102130117198,
+          "per_epsilon": 0.8567240852046879,
+          "harmonic_cofactor_weight": 0.28887160274057405,
+          "harmonic_per_epsilon": 1.1554864109622962
+        }
+      ],
+      "0.5": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 622,
+          "normalized_negative_positive": 0.04145214043990023,
+          "per_epsilon": 0.4145214043990023,
+          "harmonic_cofactor_weight": 0.10985699800850987,
+          "harmonic_per_epsilon": 1.0985699800850985
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 5,
+          "pair_candidates": 882,
+          "normalized_negative_positive": 0.06715485017097596,
+          "per_epsilon": 0.44769900113983974,
+          "harmonic_cofactor_weight": 0.17561890896745883,
+          "harmonic_per_epsilon": 1.1707927264497255
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 9,
+          "pair_candidates": 1271,
+          "normalized_negative_positive": 0.10260304385986718,
+          "per_epsilon": 0.5130152192993359,
+          "harmonic_cofactor_weight": 0.23659410052699223,
+          "harmonic_per_epsilon": 1.182970502634961
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 16,
+          "pair_candidates": 1661,
+          "normalized_negative_positive": 0.13419895925569095,
+          "per_epsilon": 0.5367958370227638,
+          "harmonic_cofactor_weight": 0.28650702139179623,
+          "harmonic_per_epsilon": 1.146028085567185
+        }
+      ]
+    }
+  },
+  {
+    "N": 262144,
+    "B": 544,
+    "large_prime_lower": 544,
+    "results": {
+      "0": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 1946,
+          "normalized_negative_positive": 0.07070314589427332,
+          "per_epsilon": 0.7070314589427331,
+          "harmonic_cofactor_weight": 0.09958229168669878,
+          "harmonic_per_epsilon": 0.9958229168669878
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 6,
+          "pair_candidates": 2745,
+          "normalized_negative_positive": 0.1131555813227066,
+          "per_epsilon": 0.7543705421513773,
+          "harmonic_cofactor_weight": 0.1596090707823566,
+          "harmonic_per_epsilon": 1.0640604718823774
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 12,
+          "pair_candidates": 4326,
+          "normalized_negative_positive": 0.2001954074376065,
+          "per_epsilon": 1.0009770371880324,
+          "harmonic_cofactor_weight": 0.23338662998570048,
+          "harmonic_per_epsilon": 1.1669331499285023
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 22,
+          "pair_candidates": 5922,
+          "normalized_negative_positive": 0.25837480305103633,
+          "per_epsilon": 1.0334992122041453,
+          "harmonic_cofactor_weight": 0.28476620648897777,
+          "harmonic_per_epsilon": 1.139064825955911
+        }
+      ],
+      "0.125": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 1946,
+          "normalized_negative_positive": 0.05987619678248487,
+          "per_epsilon": 0.5987619678248487,
+          "harmonic_cofactor_weight": 0.09914842853294409,
+          "harmonic_per_epsilon": 0.9914842853294409
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 6,
+          "pair_candidates": 2745,
+          "normalized_negative_positive": 0.09592004577815087,
+          "per_epsilon": 0.6394669718543392,
+          "harmonic_cofactor_weight": 0.15912338364716805,
+          "harmonic_per_epsilon": 1.060822557647787
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 12,
+          "pair_candidates": 4326,
+          "normalized_negative_positive": 0.1701139669399146,
+          "per_epsilon": 0.8505698346995729,
+          "harmonic_cofactor_weight": 0.2326644863455337,
+          "harmonic_per_epsilon": 1.1633224317276685
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 22,
+          "pair_candidates": 5922,
+          "normalized_negative_positive": 0.2202735230439049,
+          "per_epsilon": 0.8810940921756196,
+          "harmonic_cofactor_weight": 0.2842479696798728,
+          "harmonic_per_epsilon": 1.1369918787194913
+        }
+      ],
+      "0.5": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 1946,
+          "normalized_negative_positive": 0.03662627716351179,
+          "per_epsilon": 0.3662627716351179,
+          "harmonic_cofactor_weight": 0.09786267319873937,
+          "harmonic_per_epsilon": 0.9786267319873937
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 6,
+          "pair_candidates": 2745,
+          "normalized_negative_positive": 0.058844883358922656,
+          "per_epsilon": 0.3922992223928177,
+          "harmonic_cofactor_weight": 0.15766917240481093,
+          "harmonic_per_epsilon": 1.051127816032073
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 12,
+          "pair_candidates": 4326,
+          "normalized_negative_positive": 0.10512974047222169,
+          "per_epsilon": 0.5256487023611084,
+          "harmonic_cofactor_weight": 0.23050056604833963,
+          "harmonic_per_epsilon": 1.152502830241698
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 22,
+          "pair_candidates": 5922,
+          "normalized_negative_positive": 0.13749008981400093,
+          "per_epsilon": 0.5499603592560037,
+          "harmonic_cofactor_weight": 0.28263276128638776,
+          "harmonic_per_epsilon": 1.130531045145551
+        }
+      ]
+    }
+  },
+  {
+    "N": 1000000,
+    "B": 1071,
+    "large_prime_lower": 1071,
+    "results": {
+      "0": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 7826,
+          "normalized_negative_positive": 0.06246003576754332,
+          "per_epsilon": 0.6246003576754331,
+          "harmonic_cofactor_weight": 0.08993177050396874,
+          "harmonic_per_epsilon": 0.8993177050396873
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 7,
+          "pair_candidates": 10013,
+          "normalized_negative_positive": 0.0933789981529295,
+          "per_epsilon": 0.6225266543528634,
+          "harmonic_cofactor_weight": 0.1676162992125862,
+          "harmonic_per_epsilon": 1.1174419947505747
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 15,
+          "pair_candidates": 15334,
+          "normalized_negative_positive": 0.16017147023880823,
+          "per_epsilon": 0.8008573511940411,
+          "harmonic_cofactor_weight": 0.22624056408658585,
+          "harmonic_per_epsilon": 1.1312028204329292
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 31,
+          "pair_candidates": 21158,
+          "normalized_negative_positive": 0.24059235061595416,
+          "per_epsilon": 0.9623694024638166,
+          "harmonic_cofactor_weight": 0.29471826184640976,
+          "harmonic_per_epsilon": 1.178873047385639
+        }
+      ],
+      "0.125": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 7826,
+          "normalized_negative_positive": 0.05280021840480381,
+          "per_epsilon": 0.5280021840480381,
+          "harmonic_cofactor_weight": 0.08957781900074852,
+          "harmonic_per_epsilon": 0.8957781900074852
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 7,
+          "pair_candidates": 10013,
+          "normalized_negative_positive": 0.07903336423964383,
+          "per_epsilon": 0.5268890949309589,
+          "harmonic_cofactor_weight": 0.1670147241473366,
+          "harmonic_per_epsilon": 1.1134314943155774
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 15,
+          "pair_candidates": 15334,
+          "normalized_negative_positive": 0.13590403764232467,
+          "per_epsilon": 0.6795201882116233,
+          "harmonic_cofactor_weight": 0.22576190875347033,
+          "harmonic_per_epsilon": 1.1288095437673515
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 31,
+          "pair_candidates": 21158,
+          "normalized_negative_positive": 0.20471826794473966,
+          "per_epsilon": 0.8188730717789586,
+          "harmonic_cofactor_weight": 0.29405939363710326,
+          "harmonic_per_epsilon": 1.176237574548413
+        }
+      ],
+      "0.5": [
+        {
+          "epsilon": 0.05,
+          "cofactor_limit": 1,
+          "pair_candidates": 0,
+          "normalized_negative_positive": 0.0,
+          "per_epsilon": 0.0,
+          "harmonic_cofactor_weight": 0.0,
+          "harmonic_per_epsilon": 0.0
+        },
+        {
+          "epsilon": 0.1,
+          "cofactor_limit": 3,
+          "pair_candidates": 7826,
+          "normalized_negative_positive": 0.03212557866876977,
+          "per_epsilon": 0.32125578668769766,
+          "harmonic_cofactor_weight": 0.08852764044843366,
+          "harmonic_per_epsilon": 0.8852764044843365
+        },
+        {
+          "epsilon": 0.15,
+          "cofactor_limit": 7,
+          "pair_candidates": 10013,
+          "normalized_negative_positive": 0.048264304567836674,
+          "per_epsilon": 0.3217620304522445,
+          "harmonic_cofactor_weight": 0.16522631468732019,
+          "harmonic_per_epsilon": 1.1015087645821346
+        },
+        {
+          "epsilon": 0.2,
+          "cofactor_limit": 15,
+          "pair_candidates": 15334,
+          "normalized_negative_positive": 0.0836250186346234,
+          "per_epsilon": 0.418125093173117,
+          "harmonic_cofactor_weight": 0.22430305935500416,
+          "harmonic_per_epsilon": 1.1215152967750208
+        },
+        {
+          "epsilon": 0.25,
+          "cofactor_limit": 31,
+          "pair_candidates": 21158,
+          "normalized_negative_positive": 0.12705372714754506,
+          "per_epsilon": 0.5082149085901803,
+          "harmonic_cofactor_weight": 0.2920658278115105,
+          "harmonic_per_epsilon": 1.168263311246042
+        }
+      ]
+    }
+  }
+]

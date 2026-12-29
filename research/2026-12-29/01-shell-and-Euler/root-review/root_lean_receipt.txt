@@ -1,0 +1,2 @@
+'MidDefect.middle_first_three' does not depend on any axioms
+'MidDefect.middle_last_defect' does not depend on any axioms

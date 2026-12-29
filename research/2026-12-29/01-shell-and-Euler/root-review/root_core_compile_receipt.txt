@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'MidDefect.middle_first_three' does not depend on any axioms
+'MidDefect.middle_last_defect' does not depend on any axioms
+c5f058aaa7f3b61cfe5810e0bd9dfc5d4ced31ccf3b2b71b85da01f35af38f1a  MidDefect.lean
+exit=0

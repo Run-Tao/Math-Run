@@ -1,0 +1,74 @@
+{
+  "scope": "integer supports exact; AP and optional FFT diagnostics floating-point",
+  "seed": 20261229,
+  "stages": [
+    {
+      "L": 2,
+      "N": 16,
+      "truth_prime_count": 6,
+      "retained_prime_count": 4,
+      "deleted_prime_count": 2,
+      "doubled_prime_count": 2,
+      "guard_primes_deleted": 0,
+      "interior_double_prime_orbits": 2,
+      "changed_positions_total": 4,
+      "original_unordered_Goldbach_pairs": 2,
+      "sample_original_pairs": [
+        [
+          3,
+          13
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "remaining_unordered_pairs": 0
+    },
+    {
+      "L": 16,
+      "N": 65536,
+      "truth_prime_count": 6542,
+      "retained_prime_count": 6104,
+      "deleted_prime_count": 438,
+      "doubled_prime_count": 437,
+      "guard_primes_deleted": 1,
+      "interior_double_prime_orbits": 435,
+      "changed_positions_total": 875,
+      "original_unordered_Goldbach_pairs": 435,
+      "sample_original_pairs": [
+        [
+          17,
+          65519
+        ],
+        [
+          89,
+          65447
+        ],
+        [
+          113,
+          65423
+        ]
+      ],
+      "remaining_unordered_pairs": 0
+    }
+  ],
+  "AP_float": {
+    "q_upto": 256,
+    "all_prefixes_and_classes": true,
+    "sum_of_max_abs_discrepancies": 32320.715077940666,
+    "largest_single_abs_q_a_t": [
+      539.992746731198,
+      3,
+      2,
+      39239
+    ]
+  },
+  "FFT_float": {
+    "N_endpoint": 65536,
+    "grid_q": 1048576,
+    "max_abs": 1177.0568083228347,
+    "argmax_frequency_numerator": 245675,
+    "normalizing_sqrt_NlogN_loglogN": 2051.266051548589
+  }
+}

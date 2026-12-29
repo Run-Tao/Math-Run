@@ -1,0 +1,15 @@
+Mon Dec 28 22:21:57 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+/workspace/shared/goldbach_reflection_block/ReflectionBlock.lean:38:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ReflectionBlock.opposite_test' depends on axioms: [propext, Quot.sound]
+'ReflectionBlock.no_reflected_products' depends on axioms: [propext]
+'ReflectionBlock.nonnegative_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionBlock.norm_of_signed_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionBlock.selected_chords_le_variation_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionBlock.selected_chords_le_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionBlock.total_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionBlock.deterministic_variation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+feb9cf3fe884bc1dda6f5d7e89544c871a2368d69df9d1258ac4d652cecff4ee  /workspace/shared/goldbach_reflection_block/ReflectionBlock.lean
