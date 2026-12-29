@@ -1,0 +1,49 @@
+{
+  "source": "research/2026-12-29/E-formal-verification/B38B36SignedRamps.lean",
+  "source_commit": "1ce996db8d1404db74d77650d7cc51c0a1973569",
+  "source_blob": "a38e60136edd35585cb190471ecd0f5d25d74370",
+  "source_sha256": "9bed37f0dadfac2ebf69c2f27adb9da69834e27f751f17f0b9fbcf319d6eb468",
+  "compiler": "Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release",
+  "compiler_release": "https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst",
+  "compiler_archive_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < B38B36SignedRamps.lean",
+  "exit_code": 0,
+  "stdout_bytes": 0,
+  "stderr_bytes": 0,
+  "source_matches_roundtrip": true,
+  "theorem_declarations": 23,
+  "theorems": [
+    "tailNonneg",
+    "headNonneg",
+    "zeroBelow",
+    "upperAffine",
+    "affineTwo",
+    "affineClass",
+    "forgetLarge",
+    "b38ExactCofactor",
+    "evalAppend",
+    "evalChoose",
+    "enumerateDifference",
+    "b38SignedSubsetSum",
+    "sgParity",
+    "reflection",
+    "deltaSub",
+    "mirrorRamp",
+    "lowerEdge",
+    "reflectedEdges",
+    "Fcons",
+    "upperZero",
+    "complementaryEdge",
+    "b36ThreeLargeNegative",
+    "b36FourLargePositive"
+  ],
+  "contains_sorry": false,
+  "primary_conclusions": [
+    "B38 exact signed-subset sum for any finite list of nonnegative integer coordinates, including threshold equality: zero small factors returns t, one returns that coordinate, at least two returns 0.",
+    "B36 off-center complement reflection and the two whole centered sectors: three external coordinates yield -2t for odd small-list length at least 3, four yield +2t for even small-list length at least 2, under the stated separation hypotheses."
+  ],
+  "limits": [
+    "23 is the count of named declarations in this module, including elementary support, parity and enumeration helpers, not 23 independent number-theoretic results.",
+    "Coordinates are integers. No real logarithm, mathematical prime sieve, analytic asymptotic, GRH or Goldbach theorem is claimed to be formalized here."
+  ]
+}
