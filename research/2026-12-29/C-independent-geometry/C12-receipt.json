@@ -1,0 +1,189 @@
+{
+  "lcmMoments": 30,
+  "deletedFactorDecompositions": 4560,
+  "holderBounds": 4560,
+  "localLikelihoods": 9,
+  "eulerSix": 576,
+  "examples": [
+    {
+      "nPrimes": 3,
+      "T": 5,
+      "sixthNumerator": "245310",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 7,
+      "sixthNumerator": "1261910",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 9,
+      "sixthNumerator": "4848373",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 11,
+      "sixthNumerator": "14765901",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 13,
+      "sixthNumerator": "39207821",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 15,
+      "sixthNumerator": "91717621",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 17,
+      "sixthNumerator": "193693172",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 19,
+      "sixthNumerator": "376959668",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 21,
+      "sixthNumerator": "686721588",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 3,
+      "T": 23,
+      "sixthNumerator": "1184879732",
+      "denominator": "30"
+    },
+    {
+      "nPrimes": 4,
+      "T": 5,
+      "sixthNumerator": "1717170",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 7,
+      "sixthNumerator": "8833370",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 9,
+      "sixthNumerator": "33938611",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 11,
+      "sixthNumerator": "96851703",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 13,
+      "sixthNumerator": "243330191",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 15,
+      "sixthNumerator": "558331279",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 17,
+      "sixthNumerator": "1170176122",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 19,
+      "sixthNumerator": "2269762233",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 21,
+      "sixthNumerator": "4128330321",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 4,
+      "T": 23,
+      "sixthNumerator": "7117279121",
+      "denominator": "210"
+    },
+    {
+      "nPrimes": 5,
+      "T": 5,
+      "sixthNumerator": "18888870",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 7,
+      "sixthNumerator": "97167070",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 9,
+      "sixthNumerator": "373324721",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 11,
+      "sixthNumerator": "1065368733",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 13,
+      "sixthNumerator": "2582572977",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 15,
+      "sixthNumerator": "5728493921",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 17,
+      "sixthNumerator": "11846536884",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 19,
+      "sixthNumerator": "22841924259",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 21,
+      "sixthNumerator": "41427299300",
+      "denominator": "2310"
+    },
+    {
+      "nPrimes": 5,
+      "T": 23,
+      "sixthNumerator": "71316493050",
+      "denominator": "2310"
+    }
+  ]
+}
