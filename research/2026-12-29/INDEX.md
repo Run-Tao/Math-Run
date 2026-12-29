@@ -60,5 +60,6 @@
 | A34 | 全偶数临界方差及实际长近物理对消除（GRH） | [独立证明](34-all-moduli-near-deletion/A34-ramanujan-conductor-gram/ALL_MODULI_NEAR_SEPARATION_AND_GRAM.md) |
 | B40 | 真素数支撑跨有限中心删集谱界、共同重权障碍（GRH） | [独立证明](40-cross-center-true-prime-spectral/B40/B40-cross-center-prime-supported-spectral-obstruction-GRH-zh.md) |
 | A35 | 小导子全协方差、极端尺度与同外部素数删除（GRH） | [独立证明](35-far-centered-localization/A35-shifted-prime-products/CENTERED_FAR_SHIFTED_PRIME_LOCALIZATION.md) |
+| B41 | 跨有限中心真正素数支撑的非负 polynomial-Q 共同模型（GRH） | [独立证明](41-positive-polynomial-marker-model/B41/B41-nonnegative-common-prime-support-model-GRH-zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
