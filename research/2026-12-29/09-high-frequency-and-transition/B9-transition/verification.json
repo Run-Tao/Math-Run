@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "execution": "V8 archived script rerun; all numerical values identical to the two original finite runs",
+  "result": {
+    "convolutionAndDickman": {
+      "exactConvolutionChecks": 9000,
+      "exactConvolutionErrors": 0,
+      "logConvolutionChecks": 81,
+      "maxSError": 3.885780586188048e-16,
+      "maxTError": 3.4638958368304884e-14,
+      "finiteDickmanRows": [
+        {
+          "y": 20,
+          "u": 1.5,
+          "x": 89,
+          "S": 0.6543271988064836,
+          "T_over_log_y": 1.4156656760970125,
+          "rho": 0.5945348803177615,
+          "rhoIntegral": 1.3918023413099205
+        },
+        {
+          "y": 20,
+          "u": 2,
+          "x": 400,
+          "S": 0.3864810457448388,
+          "T_over_log_y": 1.675097769950573,
+          "rho": 0.30685280381505586,
+          "rhoIntegral": 1.6137056388800524
+        },
+        {
+          "y": 20,
+          "u": 2.5,
+          "x": 1788,
+          "S": 0.19127244640961313,
+          "T_over_log_y": 1.8147614199270055,
+          "rho": 0.13031953962233572,
+          "rhoIntegral": 1.7176012380023788
+        },
+        {
+          "y": 50,
+          "u": 1.5,
+          "x": 353,
+          "S": 0.617889226644147,
+          "T_over_log_y": 1.3991468831833114,
+          "rho": 0.5945348803177615,
+          "rhoIntegral": 1.3918023413099205
+        },
+        {
+          "y": 50,
+          "u": 2,
+          "x": 2500,
+          "S": 0.33671977167359507,
+          "T_over_log_y": 1.6350514370638691,
+          "rho": 0.30685280381505586,
+          "rhoIntegral": 1.6137056388800524
+        },
+        {
+          "y": 50,
+          "u": 2.5,
+          "x": 17677,
+          "S": 0.15425157165550019,
+          "T_over_log_y": 1.7526848027724686,
+          "rho": 0.13031953962233572,
+          "rhoIntegral": 1.7176012380023788
+        },
+        {
+          "y": 100,
+          "u": 1.5,
+          "x": 1000,
+          "S": 0.6030352843390007,
+          "T_over_log_y": 1.3929152844981436,
+          "rho": 0.5945348803177615,
+          "rhoIntegral": 1.3918023413099205
+        },
+        {
+          "y": 100,
+          "u": 2,
+          "x": 10000,
+          "S": 0.317938223345281,
+          "T_over_log_y": 1.6198220169884838,
+          "rho": 0.30685280381505586,
+          "rhoIntegral": 1.6137056388800524
+        },
+        {
+          "y": 100,
+          "u": 2.5,
+          "x": 100000,
+          "S": 0.14051309367648027,
+          "T_over_log_y": 1.7294070945660602,
+          "rho": 0.13031953962233572,
+          "rhoIntegral": 1.7176012380023788
+        },
+        {
+          "y": 200,
+          "u": 1.5,
+          "x": 2828,
+          "S": 0.611154934245996,
+          "T_over_log_y": 1.398608431753644,
+          "rho": 0.5945348803177615,
+          "rhoIntegral": 1.3918023413099205
+        },
+        {
+          "y": 200,
+          "u": 2,
+          "x": 40000,
+          "S": 0.3257930049225173,
+          "T_over_log_y": 1.6296814386608562,
+          "rho": 0.30685280381505586,
+          "rhoIntegral": 1.6137056388800524
+        },
+        {
+          "y": 200,
+          "u": 2.5,
+          "x": 565685,
+          "S": 0.14381414044054266,
+          "T_over_log_y": 1.741799598881981,
+          "rho": 0.13031953962233572,
+          "rhoIntegral": 1.7176012380023788
+        }
+      ]
+    },
+    "trueLayers": [
+      {
+        "N": 2310,
+        "alpha": 12.015614840697916,
+        "primeConductors": 0,
+        "count": 0,
+        "expectedBaseApprox": 0,
+        "absMass": 0,
+        "signedE": 0,
+        "absMassScaled": 0
+      },
+      {
+        "N": 30030,
+        "alpha": 43.322915414362406,
+        "primeConductors": 6,
+        "count": 1675.4776530836325,
+        "expectedBaseApprox": 1821.299623264299,
+        "absMass": 3857.7155900424136,
+        "signedE": 2950.4423909471307,
+        "absMassScaled": 0.5676705610245562
+      },
+      {
+        "N": 510510,
+        "alpha": 178.6249562631157,
+        "primeConductors": 16,
+        "count": 21413.02917044496,
+        "expectedBaseApprox": 20969.832006164797,
+        "absMass": 51105.37884005847,
+        "signedE": 22157.936532387066,
+        "absMassScaled": 0.5107789811141623
+      }
+    ]
+  },
+  "lean": "not run; no formalization claim",
+  "scope": "Finite exact coefficient convolution, finite logarithmic convolution, finite Dickman-reference comparison and true arithmetic prime-layer check. Does not establish the asymptotic analytic theorems or any net negative remainder."
+}
