@@ -1,0 +1,3 @@
+PASS 2469 exact full permutation/cutoff mixed second moments, M=1..18
+PASS 945 exact Binomial hinge/Beta posterior identities, including both endpoint shapes and thresholds
+PASS 18 exact midpoint second moments; finite validations are not a proof of the limiting theorem
