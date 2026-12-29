@@ -1,4 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 18:08
+# 当前最小研究缺口｜2026-12-29 18:19
+
+## B25 完成（全低导子几何，独立主审通过）
+
+[真实全 low Euler 核与双符号定理](research/2026-12-29/25-full-cutoff-euler/B25/B25-full-cutoff-euler-and-sign-barrier-zh.md)（固定提交 d193749168046861b974b93ccc70931e0cbdb089）。无条件 uniform C_Q(x)=S(Q)^−1[log x+γ+Σ_{p|Q} log p/(p−1)]+O_A(L^-A)，x≥exp(Cℓ²/logℓ)；全域 S C_Q≪log(2x)+ℓ。真实低导子含 r=1 的 F_R(P) 精确足以归为 S(N)F_R=Σ_{d|P,d≤R} μ(d)[log(R/d)+c_N+Σ_{p|d}log p/(p−1)]，在 gcd(P,N)=1 下误差 τ(P)ℓ L^-A+(H+ℓ)D_near(P)。近截断绝对误差 O(N(H+ℓ)(H+1)) 不够。中心子集几何：奇 k≥3 恒0，k2非负，k4非正，但 k6 已双符号（−18 与 +56），通过真六素数乘积 P、N=2P+2 转移至真实全部 low f_r 点态系数，非仅模型。n=P+2 未知为素数，不是 Λ-weighted 反例。主审已独立重跑 3200+7+330+792 及两组64子集核验，全通过，未新增Lean。
+
+后续 B26：取消固定 ω 限制，目标用 B20/B23 把**全部 marked 物理 P 的真实 low/high 导子 prime−Cramér 差**及完整 Cramér signed sum 消去（GRH），并保留 J_{r,N} 与 nonunit 修正；这只归约至 few-mark 物理 P，不能称全 Goldbach。高导子 f_r/b(r) 的局部 d,q 展开系数 μ(d)1_{d|P}/φ(q)，e≤exp(H)，可分离真实正部 log ramp。独立待审 B27：p_min 配对精确短区间、一大素因子 sector 的 affine 消去、prime P 有利项与 semiprime 负项。A23 正审 fixed d,e,j actual reflected 非零长同余；依赖 B19/B20，不自动对增长 d,e 求和。B21主项仍 N𝔖(1−o(1))；Goldbach 未证。
 
 ## 第二十二至二十四轮完成（最新，18:08）
 
