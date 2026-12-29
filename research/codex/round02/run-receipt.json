@@ -1,0 +1,115 @@
+{
+  "base": "ea307d1b82edf53f42ed7091c17fdd6dcb89fdd1",
+  "python": "3.13.9",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "Packing.lean": {
+    "exit": 0,
+    "stdout": [
+      "'GoldbachCodex02.fits_two' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex02.lock_second' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex02.pin_limits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex02.alternative_limits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex02.spare_exponent' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex02.mark_fits' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex02.long_cases' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex02.two_smallest' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex02.energy_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex02.isolate_primes' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "certify.py": {
+    "exit": 0,
+    "stdout": {
+      "units": "10000000000000000",
+      "step": 2,
+      "ode_grid": 200000,
+      "initial_sift_lower": "5.0401000709611008",
+      "initial_sift_upper": "5.0579991827349970",
+      "angular_cap_upper": "3.4393575548262762",
+      "raw_rough_lower": "0.8907708587395986",
+      "buchstab_upper_losses": [
+        "3.4586806581847378",
+        "0.6900082928201039",
+        "0.0006402612166605"
+      ],
+      "partial_lower": {
+        "197900": "2.2641836348551512",
+        "224000": "1.5814194127763630",
+        "249980": "0.8914111199562591",
+        "250000": "0.8907708587395986"
+      },
+      "mu3_upper": "0.1472283786129828",
+      "supply": {
+        "264400": {
+          "mu2_upper": "0.0753889039154768",
+          "lower": "0.1251104262404454"
+        },
+        "268000": {
+          "mu2_upper": "0.0938187552176567",
+          "lower": "0.0617235779299681"
+        },
+        "270000": {
+          "mu2_upper": "0.1039897135240495",
+          "lower": "0.0267420156390530"
+        },
+        "271000": {
+          "mu2_upper": "0.1090573775391543",
+          "lower": "0.0093125071233810"
+        },
+        "271200": {
+          "mu2_upper": "0.1100694987886035",
+          "lower": "0.0058314602576877"
+        },
+        "271300": {
+          "mu2_upper": "0.1105753836567610",
+          "lower": "0.0040915413145179"
+        },
+        "271400": {
+          "mu2_upper": "0.1110811514944168",
+          "lower": "0.0023520248810883"
+        },
+        "271500": {
+          "mu2_upper": "0.1115868024068422",
+          "lower": "0.0006129105953332"
+        },
+        "271600": {
+          "mu2_upper": "0.1120923364991998",
+          "lower": "-0.0011258019044392"
+        }
+      }
+    }
+  },
+  "check.py": {
+    "exit": 0,
+    "stdout": {
+      "pointwise": {
+        "gluing_cases": 7680,
+        "least_prime_35": {
+          "exact": 1,
+          "cell_left": 2
+        }
+      },
+      "harmonic": {
+        "bilinear_cases": 22251,
+        "interval_cases": 711,
+        "max_modulus": 48
+      },
+      "diagnostic_only": {
+        "angular_cap_upper": 3.439301400055567,
+        "raw_rough_lower": 0.890813324709422,
+        "mu3_upper": 0.1472206769578497,
+        "U2715": 0.0006963985855912291
+      },
+      "integer_certificate_verified": true
+    }
+  },
+  "sha256_lf": {
+    "certificate.json": "698a910c41260f70ee33a6c90b648ae5a6a4baa6c22f4e897f53965242c5812e",
+    "certify.py": "ad42bf8c51fe7740938ddc8155c27c4a56b4b3875636c354679f3aefd1b41046",
+    "check.py": "e8061f326b0b1ee344e2f8d4af3a5890f3c9b644e51e4e6895cd97ecb419b865",
+    "dispersion.md": "a8fbba54074cca410afce4107e93832c7382fa89a7ed13f0799841b552a48f80",
+    "energy.md": "54805b0c4044310739bac93c42e4e12777697dda8144e8268a0dd7c816259d57",
+    "Packing.lean": "14faba75559da50e7a8a35230105af18c9d03c199594040c8f989f05d58494da",
+    "README.md": "5ede5eb4962fd058a417df76ca1cb7c434f09587f3309e42ee18a0afc65335f0"
+  }
+}
