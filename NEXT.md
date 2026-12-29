@@ -1,4 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 18:26
+# 当前最小研究缺口｜2026-12-29 18:30
+
+## B27 完成（物理素数、半素数与 dominant-prime，独立主审通过）
+
+[完整证明](research/2026-12-29/27-dominant-and-semiprime/B27/B27-dominant-prime-and-semiprime-GRH-zh.md)，pin1b772cfd87d7e385269f232d600e4d2aa126a24a。GRH via B26：**Eα=(1/2+o(1))GΛ−Q(N)+R_rem+o(N𝔖)**，Q=Σ_{P=pq,p<q,(P,N)=1}Λ(N−pq)(p−2)/(p−1)logp≥0，且无条件 Q≪N𝔖；R_rem 只含 unmarked squarefree ω(P)≥3，排除 dominant P=p_big h,p_big>K,h≤R/x0。真 prime P 的 K_L=.5L+O(H+ℓ)，μ=−1，所以有利半个 Goldbach，high 绝对 o(NS)。semiprime central q>R，G_R=C_N(R)−1_{p≤R}b(p)C_Np(R/p)，B25 真 affine 主项 (p−2)/(p−1)logp，transition O(H+ℓ)、r1 correction 和 high O(H³) 经 uniform growing h 两素数线性式 upper sieve 总 O(NSℓ/L) 消。Q 的 HL heuristic 常数 log2，**不是**已证。Dominant h 的 low ω(h)≥2 additive sums cancel，实际 K_L=−S+tiny，仅 unmarked fewmark count 使其 negligible。High ψ²/φ正 Euler D_Q(x)=φ(Q)/Q[logx+γ+Σ_{p|Q}logp/(p−1)+Σ_{p∤Q}logp/(p(p−1))]+O_A(L^-A)，实际 q interval Abel 斜率，I(P,e)独立d，Σ_{d|h,(d,e)=1}μ(d)φ(d)/d=gcd(e,h)/h ⇒ K_H≪H³τ(h)/h；prime v与N−hv sieve 加和 ∑τ(h)b(h)/h² convergence 得 o(NS)。主审 re-run 2400+6840+4440+1730 精确有限，全部通过。B6/B21 给新的最小充分目标 **Q−R_rem≤(1−η)NS**，等式 (1/2+o)GΛ=NS−Q+R_rem+o(NS)。并未证右侧正，无新Lean。
+
+B28 正攻根本边界消去：在 B26 fewmarks 下，near d∼√N，d和P/d 同时避开禁标 primes；Bonferroni plain integer harmonic sieve 与 n=N−dh prime+h避标的 uniform 2-class Selberg sieve 得 NL^{-2δ+o}×log宽度，low near error 及高 near H³ 可小量。进一步两枚 p1,p2≤f、p1p2≥L^B 的 exact 双 finite difference 令 far low affine cancel、far high gcd(e,p1p2)/(p1p2) 得小比例，near 窗宽 L^κ，若 κ<δ 则双 sieve gain 可压低。均待完整复核。A25 agent发现新的 g-common-factor radial Mellin-zero aggregation（见待审稿），避免全按j累加。
 
 ## B26 完成（完整真锐导子残差，仅余物理少标记整数，独立主审通过）
 
