@@ -41,5 +41,6 @@
 | B30 | 连续 power cutoff 的实际因子几何矩约束（GRH） | [独立证明](30-continuous-factor-geometry/B30/B30-continuous-cutoff-geometry-GRH-zh.md) |
 | A27 | 全真对偶行列式等式的 Euler 聚合消去（GRH） | [独立证明](27-dual-equality/A27-whole-euler/DUAL_EQUALITY_EULER_AGGREGATION.md) |
 | B31 | 无真素数 parity model 满足连续矩条件的严格障碍 | [独立证明](31-parity-model-geometry/B31/B31-parity-model-geometry-barrier-zh.md) |
+| A28 | 完整实际反射的 Ramanujan 中心乘积卷积、两轴消去 | [独立证明](28-dual-products/A28-centered-ramanujan/DUAL_PRODUCT_CENTERED_CONVOLUTION.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
