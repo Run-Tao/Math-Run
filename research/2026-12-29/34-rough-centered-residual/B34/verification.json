@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "empty_coefficient_union": 6372,
+  "rough_union_identity": 101072,
+  "sign_center_identity": 5760,
+  "full_polynomial_prime_factor_bound": 4080,
+  "engine": "V8 BigInt and integers; finite checks only",
+  "lean_run": false
+}
