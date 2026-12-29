@@ -73,5 +73,11 @@
 | D3 | 无条件 Chen/Goldbach 二分支的真素数 AP 网格 | [独立证明](D-independent-sieve/D3-prime-AP-product-grids.zh.md) |
 | F2 | 无条件真实 small-prime sector centered ramp 绝对删除 | [独立证明](F-independent-audit/F2-absolute-small-factor-erasure.md) |
 | E | F2 21 条一般整数声明，梯形窗口和偶奇计数 | [源码](E-formal-verification/F2TrapezoidWindows.lean)；[编译回执](E-formal-verification/F2-verification.json) |
+| A37 | 固定逆算术尺度真实方差差符号（GRH） | [独立证明](37-fixed-inverse-scale-sign/A37-actual-sieve-bound/ACTUAL_FIXED_INVERSE_SCALE_REFLECTED_SIGN.md) |
+| B43 | 真实 centered Fourier 高频尾绝对消除 | [独立证明](43-centered-fourier-frequency/B43/B43-centered-Fourier-true-high-tail-zh.md) |
+| C4 | 真实素数选择性删除的全固定阶 Gowers 范数 | [独立证明](C-independent-geometry/C4-sharp-Gowers-deletion.md) |
+| D4 | 指定允许类的真 Chen 质量及二次特征谱间隙 | [独立证明](D-independent-sieve/D4-residue-minorisation-and-sign-gap.zh.md) |
+| F3 | 无条件真实绝对 ramp 第 j 最小因子 log-gap 削减 | [独立证明](F-independent-audit/F3-first-to-later-factor-gaps.md) |
+| E | A36/B42/B43–44 的新增实际 Lean 编译 | [A36](E-formal-verification/A36LocalResidueFactors.lean)；[B42](E-formal-verification/B42FiniteCovarianceAndSelberg.lean)；[B43/B44](E-formal-verification/B43B44CenteredFourier.lean) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
