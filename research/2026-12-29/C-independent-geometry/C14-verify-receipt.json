@@ -1,0 +1,105 @@
+{
+  "checks": 1417110,
+  "cases": [
+    {
+      "X": 600,
+      "u": 2,
+      "rankCounts": [
+        4579
+      ],
+      "negativeTargets": 300,
+      "targets": 300,
+      "signedToUnsigned": -1
+    },
+    {
+      "X": 600,
+      "u": 3,
+      "rankCounts": [
+        4579,
+        1810
+      ],
+      "negativeTargets": 298,
+      "targets": 300,
+      "signedToUnsigned": -0.433488
+    },
+    {
+      "X": 600,
+      "u": 4,
+      "rankCounts": [
+        4579,
+        2776,
+        5
+      ],
+      "negativeTargets": 264,
+      "targets": 300,
+      "signedToUnsigned": -0.246073
+    },
+    {
+      "X": 2000,
+      "u": 2,
+      "rankCounts": [
+        36095
+      ],
+      "negativeTargets": 1000,
+      "targets": 1000,
+      "signedToUnsigned": -1
+    },
+    {
+      "X": 2000,
+      "u": 3,
+      "rankCounts": [
+        36095,
+        15044
+      ],
+      "negativeTargets": 996,
+      "targets": 1000,
+      "signedToUnsigned": -0.412135
+    },
+    {
+      "X": 2000,
+      "u": 4,
+      "rankCounts": [
+        36095,
+        24492,
+        200
+      ],
+      "negativeTargets": 922,
+      "targets": 1000,
+      "signedToUnsigned": -0.195
+    },
+    {
+      "X": 6500,
+      "u": 2,
+      "rankCounts": [
+        287701
+      ],
+      "negativeTargets": 3250,
+      "targets": 3250,
+      "signedToUnsigned": -1
+    },
+    {
+      "X": 6500,
+      "u": 3,
+      "rankCounts": [
+        287701,
+        129681
+      ],
+      "negativeTargets": 3250,
+      "targets": 3250,
+      "signedToUnsigned": -0.379058
+    },
+    {
+      "X": 6500,
+      "u": 4,
+      "rankCounts": [
+        287701,
+        245451,
+        12489
+      ],
+      "negativeTargets": 2896,
+      "targets": 3250,
+      "signedToUnsigned": -0.100339
+    }
+  ],
+  "scope": "actual finite double-count and factor ranks, not an asymptotic proof"
+}
