@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "local_singular_product_exact": 77,
+  "canonical_factorization_exact": 310,
+  "dominant_finite_difference_bounds": 3400,
+  "centered_parity_identity": 4800,
+  "engine": "V8 BigInt rational/int finite checks",
+  "lean_run": false
+}
