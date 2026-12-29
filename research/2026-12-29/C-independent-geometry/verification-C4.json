@@ -1,0 +1,1 @@
+{"pass":true,"target_absences":11988,"positive_cubes":7896,"mean_lower_tests":54,"wrap_tests":303000,"marker_domination_tests":40702,"local_collision_bounds":936,"scope":"finite identities only; cubes unweighted"}
