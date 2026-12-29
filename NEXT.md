@@ -1,4 +1,12 @@
-# 当前最小研究缺口｜2026-12-29 19:36
+# 当前最小研究缺口｜2026-12-29 19:46
+
+## A32 / B36–37 / Lean 已完成；A33/B38 进行中
+
+- A32 [真实临界分块方差定理](research/2026-12-29/32-high-scale-block-gram/A32-fixed-even-cofactor/FIXED_COFACTOR_BLOCK_GRAM_BASELINE.md)，固定偶 m、N=mq，GRH 下半块相位平均的双尺度差为 (log λ)∫f²+o(1)，显式高尺度方差与奇偶差常数；未平均跨块协方差仍不明。pin bf9f7d3392bee6632871946656b449686ab50448；主审独立复跑 1,477,398 项通过。A33 正在推广至 N 含多项式规模 prime-power exact divisor（m可变），尚未归档。
+- B36 [真实正负 D1 窄扇区](research/2026-12-29/36-thin-centered-sign/B36/B36-real-favorable-and-unfavorable-thin-sectors-GRH-zh.md)，GRH+B20/B23，在原 rough+unmarked 残余有 D1=-2t 的 K odd+3 polynomial prime 扇区和 D1=+2t 的 K even+4 扇区，实际加权渐近分别 6|I|S ΠV_i v²/L² J_q 与3|I|S ΠV_i v²/L² J_1 J_3；非假想签名，比例仍衰减。pin 7401233a54b405ed2560cf6509c5332948c67b79；主审 240+240+240。
+- B37 [真实局部 polynomial-factor ramp](research/2026-12-29/37-localized-factor-geometry/B37/B37-polynomial-factor-localized-moments-GRH-zh.md)，真实 BV 聚合 l=[ud,v,j²] 与 B20；unsigned localized ramp 的精确常数 ΣW_f(u)Π(p−1)/(p(p−2))，有真实 squarefree P 含指定 ordered factor tuple 的数量 ≫N/L^19。signed cofactor Cramér 与 marked actual 扣尽，真实 unmarked μ correlation 未知。pin dc1d9c14a4e466ed81674c5ca44ea4404cbb1cda，主审 13+2006+36720+684。
+- Lean [任意四个有序非负整数坐标的中心 ramp 非正](research/2026-12-29/34-lean-verification/GoldbachCenterFour.lean) 三条新一般定理，实际 Lean 4.19.0 退出0；[编译回执](research/2026-12-29/34-lean-verification/four-verification.json)。同上一份任意奇数个 ≥3 坐标零和；仅整数代数，分析 transfer 未形式化。
+- B38 候选：把无素数的 B31 模型障碍推广到 ordinary maximal BV 所有 reduced residues q≤N^{1/2−δ}，不是实际素数反例；审稿中。仍没有证明强哥德巴赫或宣称论文新颖性已核定。
 
 ## B35 完成（剩余 rough physical P 内 exact even/odd prime factors 的真实下界）
 
