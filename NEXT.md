@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 17:59
+# 当前最小研究缺口｜2026-12-29 18:08
 
-## 第二十一轮完成（最新，17:59）
+## 第二十二至二十四轮完成（最新，18:08）
+
+[最新主审](research/2026-12-29/22-dyadic-reflected/overview.zh.md)。A22 actual reflected crossed dyadic block: GRH固定θ smooth μ及uniform derivatives，再numerator χ Mellin shift与PV取min(D^θ,√r)。normalized exponent B(d,e;u)=u(e−d)−.5[(d−1)_++(e−1)_+]，固定负slack真块可删，fixed complex disk .01 统一D/E>N^1.03幂小；imaginary/scale1/L 删任一>N^{1+ν}。不证整体signed o(1)。B22真B10 M0/M1≪N L^-1−γ ⇒E_sub=o(N/L)。B23 **全部 prime 导子 o(N𝔖)**，uniform polylog endpoints、Lμ log-saving、A_R真实additive marker；高r absolute BT。B24 **任意固定 k=ω(r) 的真实 squarefree 原始导子子和 o_k(N𝔖)**，包括复合，局部 product exact d|P,q、d_a×d_h分解、Perron threshold、fixed highmom + fewmark cap、Cramer µ direct；高r fixed k 最大prime PNT。Growing Ω tail 真实 pointwise coefficient mass ≥L/ℓ^{5/2} at k~ℓ on prime P，不能把 bounded k 相消无限求和（非Λ signed lower）。剩余 genuine many-prime conductor；B25攻全 Euler cutoff/几何新机制，A23攻真实反射长同余非零块。B21主项NS(1−o(1))，只有复合 growing r 尚未掌控；仍未证明Goldbach。无新Lean。
+
+## 第二十一轮完成（17:59）
 
 [第二十一轮主审](research/2026-12-29/21-reflected-mobius/overview.zh.md)。A21 actual reflected compact ratios 用高阶 Abel numerator ψ=e^{−(d/Y)^M}, Y=N^{1+ε}, move s,t right + Γ shift−A 控任意power误差，精确 finite centered sum μ(r)μ(k)d^-1-w e^-1+w ψ(d)ψ(e)W(r/(Xe),k/(Xd))[1_{dr≡ek}−1/φ]/X；全部真等式 d=ga,e=gb,r=bℓ,k=aℓ 的 weighted squarefree density 由 Mellin zero 消至 O(N^-0.45)；小 lcm centered block 幂小。剩余 nonzero ar−bk=jN + centered principal，真实长同余取消未证。B21 **点态 Lμ(N)=ΣΛ(n)μ(N−n)=o(N)** GRH，marked exact via B20, fewmark BV+Bonferroni, signed Cramer GRH µ exact AP，PNT outer；B6主项现 N𝔖(1−o(1))，充分 Eα≥−(1−η)N𝔖仍待证。B22 实际B10尖层 M0,M1≪N L^-1−γ ⇒E_sub=o(N/L)，P_N(-1)/P_N(1)=o(1/ℓ)。B23 [完整证明](research/2026-12-29/23-all-prime-conductors/B23/B23-all-prime-conductors-GRH-zh.md) 已独立复核 **全部素数原始导子 E_prime=o(N𝔖(N))** 于任意偶N GRH：polylog endpoints扩B20、Lμ定量，真实low prime f_r=C_R−A_R additive marker 经marked拆分和ω²/少mark控制、Cramer直接；high prime BT绝对≤NS(1+H)/L。剩余复合squarefree conductors，B24攻固定ω(r)=k 与可能增长尾；A22长同余极端dyadic block删减及临界域实际取消。无新Lean。
 
