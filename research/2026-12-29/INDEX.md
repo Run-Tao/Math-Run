@@ -39,5 +39,7 @@
 | B29 | 真全核精确 pure ramp；双截断加权 exact center | [独立证明](29-exact-center-ramp/B29/B29-exact-center-weighted-ramp-GRH-zh.md) |
 | A26 | 双 Mellin 零点、对偶格整射线删除 | [独立证明](26-dual-radial/A26-short-dual-rays/DUAL_RADIAL_DOUBLE_ZERO.md) |
 | B30 | 连续 power cutoff 的实际因子几何矩约束（GRH） | [独立证明](30-continuous-factor-geometry/B30/B30-continuous-cutoff-geometry-GRH-zh.md) |
+| A27 | 全真对偶行列式等式的 Euler 聚合消去（GRH） | [独立证明](27-dual-equality/A27-whole-euler/DUAL_EQUALITY_EULER_AGGREGATION.md) |
+| B31 | 无真素数 parity model 满足连续矩条件的严格障碍 | [独立证明](31-parity-model-geometry/B31/B31-parity-model-geometry-barrier-zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
