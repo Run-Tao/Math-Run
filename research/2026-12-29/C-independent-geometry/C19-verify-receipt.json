@@ -1,0 +1,10 @@
+{
+  "checks": 399170,
+  "packetCutTests": 133056,
+  "upperCells": 8808241,
+  "upperNumerator": 100976254766,
+  "upperDenominator": 200000000000,
+  "upperMass": 0.50488127383,
+  "oddThresholdAtGammaPoint3": "<1/3200 (model only)",
+  "scope": "integer certified model comparison and chamber integral bound, not arithmetic lower bound"
+}
