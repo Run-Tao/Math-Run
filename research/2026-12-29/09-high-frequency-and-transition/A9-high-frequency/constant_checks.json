@@ -1,0 +1,16 @@
+{
+  "status": "PASS: exact integer/rational sufficient-constant audit",
+  "explicit_m": "2^4096",
+  "sample_range_M": "m^5",
+  "grid_denominator_N": "m^7",
+  "proof_union_failure_upper": "1/m+8/m^9<1",
+  "log_m_lower": "2048",
+  "early_positive_y_bound_squared_upper": "1600/2048<1",
+  "early_negative_y_bound_squared_upper": "25600/m<1",
+  "d_lower_simplified": "1024",
+  "uniform_R_bound_simplified": "1/512+4/m<1/8",
+  "weighted_mass_upper_simplified": "1000/999",
+  "no_explicit_frequency_enumeration": true,
+  "no_Lean_compile": true,
+  "no_actual_L_zeros": true
+}
