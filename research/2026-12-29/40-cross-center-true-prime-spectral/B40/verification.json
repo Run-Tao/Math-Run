@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "distinct_primitive_character_CRT_orthogonality": 1408,
+  "bonferroni_product_bounds": 4,
+  "exact_rational_moment_reweight": 16,
+  "common_prime_supported_survivors": 106,
+  "engine": "V8 exact integer and BigInt rational finite checks (unit weights, not asymptotic Λ)",
+  "lean_run": false
+}
