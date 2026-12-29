@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "marker": 213848,
+  "logMarker": 213848,
+  "split": 27305,
+  "rSquared": 170,
+  "local": 756,
+  "degenerate": 340,
+  "residue": 259,
+  "divisorBound": 213848
+}
