@@ -1,0 +1,64 @@
+{
+  "base": "b9abef6d2c02c4b9be43a48b7ad2fcd0f39bbec5",
+  "pr5_head": "a99ae927099685e6da56c3ea29df6209c7723114",
+  "python": "3.13.9",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256_lf": {
+    "Round10-Physical-Caps-Cubic-Resolution-and-Gamma235-zh.md": "aedd09501022e365e029f1efd11c5f43aa1ef516d2295d3c686a419ebfeebc3c",
+    "Round10PhysicalCapsAndCubic.lean": "0f9af3db3de9fa56a9706d00d27665989668681aa088677903130106843691cc",
+    "certify_round10.py": "83fc67fac3bf8ba8ad11d14689b949185e9368f9b0ad572413acc027d18d2040",
+    "round10_cert_receipt.json": "83b304ba54dc7211d9c6ca6dae3892e042ae51a2bf8ce0a98181a0a159d31740",
+    "PacketGeometry.lean": "816f8b18ed5ce668f2155dcb9a4209b40e1893d5bad82ec42a2cfe9cdca58a3d",
+    "verify.py": "4e63a49963b601b622c485e4f248c8d84b64b4c84c87994c09b7859112dda94e"
+  },
+  "PacketGeometry.lean": {
+    "exit": 0,
+    "stdout": [
+      "'GoldbachCodex01.five_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex01.seven_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex01.seven_pair_region' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex01.gap_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex01.old_pair_misses' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex01.new_pair_inside' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "Round10PhysicalCapsAndCubic.lean": {
+    "exit": 0,
+    "stdout": [
+      "'GoldbachRound10.dot_ab150d5_P2_cubic_defect' does not depend on any axioms",
+      "'GoldbachRound10.Pr_leading_defect_uniformly_negative_1_to_5' does not depend on any axioms",
+      "'GoldbachRound10.P3_cubic_polynomial_coefficients_zero' does not depend on any axioms",
+      "'GoldbachRound10.order_dichotomy_at_Dstar' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachRound10.Q7_sym_containment_and_disjointness' does not depend on any axioms",
+      "'GoldbachRound10.B5_two_chambers_disjoint' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachRound10.B5_3big_pair_condition_equiv' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachRound10.B5_3big_in_half_level' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachRound10.P2_exact_rough_drop_table' does not depend on any axioms",
+      "'GoldbachRound10.frontier_compatibility_thresholds' does not depend on any axioms"
+    ]
+  },
+  "verify.py": {
+    "exit": 0,
+    "certificate_sha256_lf": "012f09355da09fbb654c76254b5b704f61d60ca89edbacf36fe88e83cff29c9e"
+  },
+  "certify_round10.py": {
+    "exit": 0,
+    "output_bytes_lf": 6587,
+    "matches_original_after_lf": true
+  },
+  "research/2026-12-29/C-independent-geometry/verify-c27-three-marker-d20-and-cap-repair.py": {
+    "exit": 0,
+    "stdout": [
+      "marks ('21/200', '183/1000', '223/1000') margins min 349/50000 gain/H lower 2623/62500",
+      "marks ('21/200', '9/50', '11/50') margins min 499/50000 gain/H lower 793/62500",
+      "fiber, pure WF and Maynard support checks passed"
+    ]
+  },
+  "research/2026-12-29/F-independent-audit/verify-f24-asymmetric-triple-dispersion.mjs": {
+    "exit": 0,
+    "stdout": [
+      "{\"margin_units\":\"1/32000000\",\"rows\":[[\"31968\",\"3060640\",\"6880\",\"5491716\"],[\"7168\",\"15840\",\"2998080\",\"6970566\"],[\"7936\",\"3060704\",\"6912\",\"5491762\"],[\"7136\",\"1631840\",\"3806080\",\"8132066\"]],\"max_conductor_units_1e6\":\"526304\",\"relative_angular_gap_lower\":\"1/200000000\"}"
+    ]
+  },
+  "node": "v24.19.0"
+}
