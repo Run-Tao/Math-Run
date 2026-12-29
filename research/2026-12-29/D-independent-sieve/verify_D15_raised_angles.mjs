@@ -1,0 +1,7 @@
+// Independent cert. Integers on output scaled by 10^20. All quantity bounds rounded outward.
+const Q=10n**20n;const ceil=(a,b)=>(a+b-1n)/b; function logIv(a,b){let z=(a-b)*Q/(a+b),zu=ceil((a-b)*Q,a+b);let z2=z*z/Q,zu2=ceil(zu*zu,Q),l=0n,h=0n;for(let k=0n;k<180n;k++){l+=2n*z/(2n*k+1n);h+=ceil(2n*zu,2n*k+1n);z=z*z2/Q;zu=ceil(zu*zu2,Q)}h+=ceil(2n*zu*Q,(Q-zu2)*361n);return [l,h]}
+function cert(u,h){let m=60000n,Q4=0n,F=2n*m*logIv(h-u,u)[0]/h,T=0n;for(let j=u;j<m/3n;j++)T+=ceil(m*logIv(m-2n*j,j)[1],j*(m-j));let C4=ceil(Q*m*(m-4n*u)**3n,144n*u**3n*(m-3n*u));return [F,T,C4,F-ceil(1000n*(T+C4),277n),F-ceil(1000n*T,277n)].map(String)};
+const result={U21:cert(12600n,33060n),U23:cert(13800n,32670n),U237:cert(14220n,32040n),U24:cert(14400n,31770n),U241:cert(14460n,31680n)};
+console.log(result);
+// Golden run (lower R; upper mu3,mu4; lower c1+c2,c1+c2+c4, each times 10^20):
+// {"U21":["175961868082050130453","34125032167816694619","830114208799016056","49770003906542149676","52766806104372532550"],"U23":["114932880520587636477","23216724850035709059","94267560205302963","30777673263399867444","31117989365224065866"],"U237":["84521347441036866142","19987790668326204556","25380762079355951","12271631085782135069","12363258385707607817"],"U24":["70827714323346035924","18690575455960249217","11482216343327455","3311260632719405339","3352712677280154274"],"U241":["66168667526123527821","18269425400534177344","8356301735519508","183896037785272037","214063192065125857"]}
