@@ -1,6 +1,10 @@
-# 当前最小研究缺口｜2026-12-29 19:46
+# 当前最小研究缺口｜2026-12-29 19:50
 
-## A32 / B36–37 / Lean 已完成；A33/B38 进行中
+## A33 已完成：多项式规模 prime-power 因子的统一临界分块方差（GRH）
+
+[完整证明](research/2026-12-29/33-uniform-prime-power-blocks/A33-polynomial-prime-power/UNIFORM_PRIME_POWER_BLOCK_GRAM.md)，pin 3d0f94d20870818c585a8246c2f19f5eaf6c0949。任意偶 N=mQ，Q=p^a∥N≥N^κ，包括 p=2、m=1。留 p^b≥N^{κ/2} 的 primitive strata，低者 A29 幂删；b≥2 Gauss exact lift M=p^{a−b}M_0，M_0 smooth-to-m，T_b=T/p^{a−b}≥N p^b/C，primitive parity mod p^b−mod p^{b−1} 在下级半块正好对角，无主角色修正；b=1 大奇p 用 uniform GRH Selberg L²（log^4(2mY)）及 joint (ω,j) Minkowski Gauss Parseval，主项 ∑c_m(M)/M=0，保留 m growing。权 w_b=φ*(p^b)/φ(Q)，E(a−b)=1/(p−1) 精确；显式删层 O(N^{-κ/2} logN)。因此 D=(logT−∑_{p|N}logp/(p−1))∫f²+2∫log y|F|²+O(N^-c)，单 parity 公式与 A32 相同。双尺度 auxiliary phase mean 正 (log λ)∫f²，仍缺真实 unaveraged 跨块 covariance 单侧估计。主审独立阅读并复跑 2,597,969 项全部通过。下轮 A34 探索 balanced coprime Q 一般 smooth N，组合 primitive projector 与短块边界；未证。
+
+## A32 / B36–37 / Lean 已完成；B38/B39 进行中
 
 - A32 [真实临界分块方差定理](research/2026-12-29/32-high-scale-block-gram/A32-fixed-even-cofactor/FIXED_COFACTOR_BLOCK_GRAM_BASELINE.md)，固定偶 m、N=mq，GRH 下半块相位平均的双尺度差为 (log λ)∫f²+o(1)，显式高尺度方差与奇偶差常数；未平均跨块协方差仍不明。pin bf9f7d3392bee6632871946656b449686ab50448；主审独立复跑 1,477,398 项通过。A33 正在推广至 N 含多项式规模 prime-power exact divisor（m可变），尚未归档。
 - B36 [真实正负 D1 窄扇区](research/2026-12-29/36-thin-centered-sign/B36/B36-real-favorable-and-unfavorable-thin-sectors-GRH-zh.md)，GRH+B20/B23，在原 rough+unmarked 残余有 D1=-2t 的 K odd+3 polynomial prime 扇区和 D1=+2t 的 K even+4 扇区，实际加权渐近分别 6|I|S ΠV_i v²/L² J_q 与3|I|S ΠV_i v²/L² J_1 J_3；非假想签名，比例仍衰减。pin 7401233a54b405ed2560cf6509c5332948c67b79；主审 240+240+240。
