@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "exact_centered_fourier_polynomial": 512,
+  "odd_zero": 256,
+  "exact_exponent_checks": 2,
+  "upper_B": 0.9578169090909091,
+  "strict_remaining_exponent": 0.012183090909090866,
+  "lean_run": false
+}
