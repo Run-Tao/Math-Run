@@ -1,4 +1,14 @@
-# 当前最小研究缺口｜2026-12-29 22:02
+# 当前最小研究缺口｜2026-12-29 22:10
+
+## 真实带号局部约束、几何拐点与复核（仍缺逐N二素数正性）
+- **D17** [全部半素数角域 cap 与联合预算](research/2026-12-29/D-independent-sieve/D17-all-semiprime-angles-and-calibrated-budget.md), pin b658fe84c6b15cfe2fa1be6d75b5f5c13bf8bd5f；root+B审过。固定紧角域全部 k=2 cap 1000/277，双 HB及两长变量 Weil；真 Q+.316969G≤1.810849NS。
+- **D18** [实际负带号余因子分量](research/2026-12-29/D-independent-sieve/D18-actual-negative-signed-cofactor-component.md), pin 08eb1dcb0cbdeb0c4d2860ca9b421ad0e688b120，V8复验。宏观I若真二素数 g_I=o(1)，D16b供给+D17 cap 强制 A43 prime-cofactor marker [.21,.49] 带号贡献≤−.0146409052|I|S；合数补偿尚缺。不是整个带号矩。
+- **A47** [真相邻阶带号组合](research/2026-12-29/47-signed-adjacent-rank-coupling/A47-positive-mixed-cofactor-functional/TRUE_POSITIVE_SIGNED_RANK_COUPLING_AND_COFACTOR_DETECTOR.md), pin 7ad17a7d23ce83a69ebc478e6b23c88cc447828e，主审通过。F19双小标记选定真 rank3/4 样本 H≥.0006L 每项，ΣΛH≥10^-7NS 每N。A47与D18为不同样本，不可直接相加；非选择真矩仍需证明。
+- **F20** [真固定粗糙且无dominant prime](research/2026-12-29/F-independent-audit/F20-pointwise-rough-with-no-dominant-prime.md), pin e5a5a32095fd1c680791b4b51944d2d9e15d547f 主审通过；r=.0500–.0501, γ充分小固定, max prime≤N^.45, 每N正质量；一般θ>.4401。不能定奇偶。
+- **F21** [真近中心非平坦角轨迹](research/2026-12-29/F-independent-audit/F21-near-half-signed-corners-in-smooth-real-samples.md), pin cdf11b15b12f9a9d2b68c61ee94e4aecdfde3f64，主审+独立BigInt净额.0755531161。每N真实r1=(.2400,.2405],r2=(.2560,.2565], 所有因子≤N^.40且>N^γ；标记角域至少.06 cX质量。rd角在(.496,.498)必有正单位斜率跳，互补也非零；一般θ>.5exp(-1/4)≈.3894可在任意固定中心邻域看到两种预定符号（不同样本）。不是中心值非零/下界。
+- **C24** [固定低阶带号 tracer](research/2026-12-29/C-independent-geometry/C24-fixed-low-tracers-and-BV.md), pin c6e7e267b371e8de991e209ee30970a05b911c81；全审通过。F18 big-q样本 H 分类偶 rank4 与奇 rank3/5，原始未选择 r 全平均可由BV证明0，但大q分支不能直接继承。
+- **E15** 实际 Lean4.19 编译通过 C23GeneralShiftInverse 6、C23LowRankTrace 11、C24FixedTracerEndpointCorrection 11，公开有限代数共331条。不包括解析素数估计。
+
 
 ## D16b：无条件真实粗半素数分支指数 .2644
 - [D16b 完整证明](research/2026-12-29/D-independent-sieve/D16b-earlier-buchstab-balanced-02644.md), pin ab4cd048949d110c22630d06b0a6aa93c49da024；root全文+B独立 analytic source/packing 复审通过，E和B独立 exact BigInt rerun .00211425739956386555> .00211。每个充分大偶 N 的真 prime+prime 或 prime+two distinct prime factors≥N^.2644 合计≥(.00211−o)NS/L²。初始粗筛 .139,h=.554, f<4；真实 least-prime Buchstab h=min(b+3a,.4994+a/2,.889−1.5b), 残筛F3且每个最小标记r已独自超过prefix T。普通 BV+合法 moving shift Prop5.2，D15真三阶上筛扣除；不用未经证明的联合奇偶分布、GRH或全体超半模数估计。旧cap4也可证U=.262。尚未排除半素数分支、实际 prime pair 仍未知。
