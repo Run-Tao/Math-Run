@@ -1,0 +1,10 @@
+{
+  "checks": 237846,
+  "local": 207828,
+  "lattice": 5000,
+  "layer": 316,
+  "max_layer_abs_error": 3.694822225952521e-13,
+  "smoothing": 158025,
+  "max_smoothing_abs_error": 0,
+  "scope": "Integer local identities, numerical finite layer-cake and smoothing checks. No analytic theorem proved by computation; no Lean run."
+}

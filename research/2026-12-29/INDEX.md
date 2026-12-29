@@ -10,6 +10,7 @@
 | 03 | 抽象几何：Beta 核与零配对锥 | [合并报告](03-abstract-geometry/Goldbach-Abstract-Geometry-zh.md) |
 | 04 | 稀疏 Fourier 逆定理与粗糙反射掩码 | [合并报告](04-sparse-Fourier-and-mask/Goldbach-Geometry-Continuation-zh.md) |
 | 05 | 有界商完整分类与 Chen 真混合分支障碍 | [合并报告](05-quotient-and-parity/overview.zh.md) |
-| 06 | 物理 Mellin 近零模逆定理与 Huang–Li 锐单侧残差 | [最新合并报告](06-physical-and-hyperbolic/overview.zh.md) |
+| 06 | 物理 Mellin 近零模逆定理与 Huang–Li 锐单侧残差 | [合并报告](06-physical-and-hyperbolic/overview.zh.md) |
+| 07 | 跨尺度真实L函数约束与平滑低导子消元 | [最新合并报告](07-cross-scale-and-smooth/overview.zh.md) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
