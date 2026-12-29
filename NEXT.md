@@ -1,4 +1,13 @@
-# 当前最小研究缺口｜2026-12-29 22:10
+# 当前最小研究缺口｜2026-12-29 22:20
+
+## 新的三阶分离测试和真实全样本正约束
+
+- **PR4** [独立审稿](reviews/dot/pr4/PR4-round09-review-zh.md) pin d08499a9b41646945276698c78f84be5f6fd5848；review 6546169115 已反馈，未合并。固定head ecf4f34eebc2b3d833066d86c4f58dc8eb01ada9 原样Python4903bytes完全一致，Lean4.19 Std exit0。P1精确上限，Pr真union<D卷积，D=.526狭义二次/低并集模型成立。根本错误：P2对 cubic R_s³ 净差−6Σ_{i<j<k}w_iw_jw_k 严格负（s=.21，整个B5同号），故不能保留F12两两阈值乘积族；整模型差>1.98e−6于s=D/2。真实三次算术含超半联合模数，仍未证。T4 r=.25粗计数ΔU c=0..5为−6,−3,−1,0,0,0，原−M错误，应−6M；原第五层密度正测域>4。F和D独立有理检查 D=.526 数值/全部固定层 cap兼容。
+- **D20** [半水平 .24 修补真实 cap 的三高坐标混合模型](research/2026-12-29/D-independent-sieve/D20-half-level-024-cap-compatible-three-high-repair.md) pin481f50bc1c1aa6ae140560a078bea2660613f386，主审+独立 V8 PASS。两源 M_A+3M_B=M_T，h_A≤2.6, h_B=1.3, 2.6J+9(c−.5)≥1.038017820476334；全部固定层 cap1000/277（rank2实际≤3.525729），zero prime及奇粗 γ≥.24、真低并集/二次半水平保留，粗阈差修为−6M_T。仍破坏三阶，不是原算术。C另证 [.2458 cap兼容更简单模型](reviews/dot/pr4/C-independent-audit-and-cap-compatible-odd-tail.md) pin c84be310759870982ba307a6f0c4991856f9bf7a；主审通过。
+- **A48** [无条件整个临界余因子带号混合 detector](research/2026-12-29/48-whole-cofactor-detector/A48-positive-critical-parity-mixture/WHOLE_SAMPLE_CRITICAL_COFACTOR_PARITY_DETECTOR.md), pin d54a09d49a4b2ed6ae10b69ae4ff876238423f46，全文主审通过。真可用阈值全样本 D_t≥.002|I|S H_rH_s；余因子中点精确非负：prime B²/L，semiprime 2logp logq/L，其余0；固定极微小双标记，F19恒正供给及D11 shift，两个真unsigned主项(1−β),(1−2β)，非选择低rank，仍无法拆掉半素数。
+- **B53** [真宏标记H正负补偿](research/2026-12-29/53-semiprime-macroscopic-short-coupling/B53/B53-semiprime-deficit-forced-macro-positive-short-ramp.md), pin dd67196ff09f2145da825acea02219b18bce92c9，主审全证明通过。H=F_.002−F_.004、r=.26-.495, 真BV带标一阶矩0；H+≥.002(.0227−g)_+NS；若g≤.01，真实polyrough bounded rank≥4子集权至少2e−5NS，非μ整体/中心符号。B54新真实多标记正负阶梯稿待审。
+- **E16** [反射双阈值rank detector](research/2026-12-29/E-formal-verification/A48PolynomialRankDetector.lean) pin e2eeb2bbdd5bbac270a698593bdbe56aa943b098 与A47 pin084e23214b8a7c046b8352fe5e8e83ebc582f71a，Lean4.19实编18条新增，共349条公开有限代数声明（PR4外部Lean不计；不是解析素数证明）。
+
 
 ## 真实带号局部约束、几何拐点与复核（仍缺逐N二素数正性）
 - **D17** [全部半素数角域 cap 与联合预算](research/2026-12-29/D-independent-sieve/D17-all-semiprime-angles-and-calibrated-budget.md), pin b658fe84c6b15cfe2fa1be6d75b5f5c13bf8bd5f；root+B审过。固定紧角域全部 k=2 cap 1000/277，双 HB及两长变量 Weil；真 Q+.316969G≤1.810849NS。
