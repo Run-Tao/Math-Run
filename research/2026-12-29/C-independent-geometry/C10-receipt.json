@@ -1,0 +1,39 @@
+{
+  "rampPrefix": 39230,
+  "shortMarkerEquality": 39230,
+  "secantMajorant": 33044,
+  "secantLimit": 15532,
+  "realMarkedNegative": 244,
+  "actualExamples": [
+    {
+      "N": 2002,
+      "valid": 7
+    },
+    {
+      "N": 4112,
+      "valid": 10
+    },
+    {
+      "N": 8888,
+      "valid": 18
+    },
+    {
+      "N": 16384,
+      "valid": 35
+    },
+    {
+      "N": 32768,
+      "valid": 59
+    },
+    {
+      "N": 65536,
+      "valid": 115
+    },
+    {
+      "N": 100002,
+      "valid": 0
+    }
+  ],
+  "balancedSupport": 33044,
+  "triangularSlope": 20
+}
