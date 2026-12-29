@@ -68,5 +68,10 @@
 | D2 | 无条件稀薄 Goldbach 时真实乘法 prime rectangles | [独立证明](D-independent-sieve/D2-true-prime-rectangles.zh.md) |
 | E | 39 个新一般整数代数及同余几何 Lean 声明，实际编译 | [B36/B38](E-formal-verification/B38B36SignedRamps.lean)；[A34/A35](E-formal-verification/A34A35NearGeometry.lean) |
 | F1 | 平衡紧光滑变换删真实移位式稠密主角色修正 | [独立证明](F-independent-audit/F1-balanced-compact-genuine-shifts.md)；[有限 Lean](F-independent-audit/AuditF1.lean) |
+| B42 | 真素数短 ramp 无条件 min 协方差与条件 marker 三角矩 | [独立证明](42-short-ramp-quadratic/B42/B42-unconditional-true-short-ramp-covariance-zh.md) |
+| C3 | 多中心共享真素数星及最近素数距离尾（RH/GRH） | [独立证明](C-independent-geometry/C3-common-prime-stars-and-distance.md) |
+| D3 | 无条件 Chen/Goldbach 二分支的真素数 AP 网格 | [独立证明](D-independent-sieve/D3-prime-AP-product-grids.zh.md) |
+| F2 | 无条件真实 small-prime sector centered ramp 绝对删除 | [独立证明](F-independent-audit/F2-absolute-small-factor-erasure.md) |
+| E | F2 21 条一般整数声明，梯形窗口和偶奇计数 | [源码](E-formal-verification/F2TrapezoidWindows.lean)；[编译回执](E-formal-verification/F2-verification.json) |
 
 原始研究输入 ZIP 置于 source/，历史复现压缩包置于 archives/。各轮目录保存展开的文本、源码、JSON/CSV 和有限验证回执。部分早期内部重复 ZIP 与二进制材料保留于原始档案中；不同轮次的 SHA 清单是对应原始复现包的清单。请以最新审查为准，不宣称哥德巴赫已证。
