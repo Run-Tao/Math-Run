@@ -1,0 +1,6 @@
+{
+  "checks": 16992,
+  "finiteConvolutions": 612,
+  "fourierGrid": 512,
+  "scope": "finite arithmetic/spectral reordering; does not test asymptotic major arcs"
+}
