@@ -209,6 +209,8 @@ Hughes p.35 原窗宽 \(1/(d_0 YM^2)\)，边邻窗 O(|ν|)，宏观 shift 时不
 
 ## 6. 全单位掩码的固定路径备选（非谱主证明）
 
+同一方法另见主审独立 [Bonferroni 归档](../../16-lattice-compression/root-bonferroni.md)（含其整数核验）。
+
 若直接在真实单位 root 做 B15 小模联合分布，不扩图，设固定路径 K_v 个 primitive lattice vertices（含 \(e_1\)），令 \(\mathcal F_p\) 为 \(C/u\bmod p\) 的禁止集，\(s_p=|\mathcal F_p|\le \min(K_v,p)\)。出现 \(s_p=p\) 则真实路径根数精确零。无此局部障碍时
 \[
  \mathfrak P=\prod_{p\mid n}(1-s_p/p)\ \ge
@@ -225,7 +227,7 @@ Hughes p.35 原窗宽 \(1/(d_0 YM^2)\)，边邻窗 O(|ν|)，宏观 shift 时不
 
 ## 7. 未解决处与有限验证
 
-- (2) 对单位图的 raw−comparison 核；原 §8 开头非互素 \(a,b\) 与碰撞估计的若干 O(|ν|) 粗量（特别是 physical t 类支持）需按 exact Fourier congruence 重新评估；本稿只使用 joined graph 和指定 W，不冒认已建立全部 (8.1) 与 (8.12) 后的 sieve 扩展。
+- (2) 对单位图的 raw−comparison 核。原 §8 开头 comparison 粗计数（p.31，(8.1) 前）的 O(|ν|) 可严格消除：\(\mathcal M_\nu\) 在 \(1/|\nu|\) 平移下不变，所以 \(H_\nu(bk'-a\ell';a,b)\ne0\) 必须 \(\nu\mid bk'-a\ell'\)。对于每个 \(k'=mk\)，\(\ell'=rs\) 被限制在模 n 的**唯一**剩余类，因为 band 产品 \(a\) 与 n 互素；cutoff 又给 \(|bk'-a\ell'|\ll nY,\ a\asymp Y\)，即 \(\ell'\) 位于长 O(n) 区间，故只有 O(1) 个可选，反向同理（b⊥n）。无需 (a,b)=1，这也适用于共素数碰撞的 comparison 粗计数。与 \(2\tau(k')\tau(\ell')\le\tau(k')^2+\tau(\ell')^2\) 及 \(\sum_{m\ll X}\tau(m)^2\ll X L^3\) 合用，恢复每 a,b 的比较绝对和 \(\ll (X/Y)L^{2C+3+3A_0}\)，总比较及 bad \((a,b)>1\) 的碰撞计数仍有原 logarithmic 尺度。此仅修复 comparison 的绝对粗界；原 raw 的 common-prime/amplification 异常、正域与负反射的真实端点来源、(8.12) 后的 sieve 扩展仍须核验，不冒认全 (8.1) 移植。
 - 对真实双线性端点，若 \(m,r,k,s\) 都和 ν 互素且 bands ⊥ν，则它们物理位置是单位；原 p.32 对非零 t 的 primitive 论证可局部修：\(\nu\mid t,\ |t/\nu|\ll Y\)，公因子 p>Z（用 k,s rough 及 list primes<Z），又 p⊥ν，故整除 t/ν 不可能。t=0 的原比较独立计数须仍单列（本图即实际 primitive 子集，不将 nonprimitive 端点直接加入实际 F）。
 - 原 §8 最后 p.36 major arcs 的独立取消使用 \(\mathcal M_\nu\) 所对应有理分母 \(q\ll|\nu|L^{A_0}\)；固定 ν 时 q<f、可用小模 \(\mu\) 估计与角色展开。宏观 ν 时这些步骤不能直接使用（q 甚至与 X 同阶），虽通过格子变化比较核仍精确化为 \(\mathcal M_1\)，这不意味着原算术端点独立求和中的 character 分母也变成小模。
 - 原更早 Type I、坐标非单位端点及其他增长位移依赖也未证明。当前真正获得的是 balanced 单位 restricted graph 模块，不是全宏观反射素数–Möbius 定理；对 Goldbach 的点态障碍仍在。
