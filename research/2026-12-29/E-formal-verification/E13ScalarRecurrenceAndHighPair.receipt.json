@@ -1,0 +1,52 @@
+{
+  "source": "E13ScalarRecurrenceAndHighPair.lean",
+  "source_sha256": "72d6cd0d4f3e8f50865e5317e9a67fcd8f1b6278177003e952732f43d47983fc",
+  "source_commit": "e6672bd36dac1c46025fa1fd0d92e41ed973929c",
+  "source_blob": "7b354ebf8788a9ea1e9856112210d95f7ebafbd7",
+  "pinned_source_refetch_exact": true,
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_tar_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "compiler_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "imports": [
+    "Std",
+    "Lean"
+  ],
+  "compiler_exit": 0,
+  "combined_stdout_stderr": "",
+  "command": "lean --stdin < E13ScalarRecurrenceAndHighPair.lean",
+  "custom_axioms": 0,
+  "sorry": 0,
+  "public_names": [
+    "ramp_forward_difference",
+    "slope_backward_difference",
+    "slope_from_mass",
+    "ramp_from_slope",
+    "ramp_double_prefix",
+    "triple_state_update",
+    "high_pair_selector",
+    "high_pair_exact_rank",
+    "finite_high_pair_selector",
+    "high_pair_split_obstruction",
+    "f16_pair_window_not_rank_three"
+  ],
+  "private_helpers_excluded": [
+    "tailNonneg",
+    "headNonneg",
+    "zeroBelow",
+    "upperAffine",
+    "affineTwo",
+    "affineClass",
+    "delta_difference",
+    "pos_step",
+    "step_spike",
+    "delta_vanish_below",
+    "slope_negative_zero"
+  ],
+  "scope": [
+    "Arbitrary integer factor list: ramp forward difference and signed step backward difference, exact finite double prefix reconstruction, triple-state update.",
+    "High-marker pair (>half true total) complementary ramp at HALF total selects precisely nonempty rank-one residual, i.e., full rank three. This is not A43 shifted selected marker test; the high pair shift would be nonpositive.",
+    "Finite weighted sum of actual packet selectors without approximation; same logs/positive residual split obstruction and explicit F16-like geometric example."
+  ],
+  "limitations": "Reused E1 boundary lemmas are private and not counted. Scaled integer log surrogates only; F16 true positive mass could entirely be rank>=4 and no signed lower bound or Goldbach theorem follows. No recurrence across even targets.",
+  "public_declarations": 11
+}
