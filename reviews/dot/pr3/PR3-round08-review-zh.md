@@ -27,3 +27,8 @@
 - 固定 head 原样 Python 3 stdin 实际执行退出0；stdout **14519 字节逐字符等于提交 JSON**。源 blob 44897aef16b68577c9a239055f1c056864ebca35，receipt blob dffe7cd309b123383fe1025aab754b5a1735a94a。Check2 J=.058890826704,.006964594600,.000245699868。Check4 J=.009366710606,.011554529718,.024028801229。Check5 M24 theta=.56 all-order .050825783808 vs singles −.483051875948，342 boxes 至11阶；只能解释为精确可行对偶结果。主审另以 V8 BigInt 有理日志 + 400格定向上舍独立得到 .5366 J≥.000245699868080251。另一路独立更细网格确认两表六个正号（不使用 PR 代码）。不把 Check1 数值特征值或 Check3 有限区间重叠称为精确解析证明。
 - `Round08CertifiedAlgebra.lean` 源 blob99cf19b1dcfbbd9dac66f9cf04aa0df10c9eac68，原样 Lean4.19 stdin 实际退出1，line22 unknown module prefix Mathlib；本地仅有 Std/Lean。九个声明手工符合代数，但导入前失败，不能判定它们逐条编译或失败。建议用明确 ring 因式分解和重写 hr/hcs，避免 nlinarith 自动生成高次乘积假设。保留 UNCOMPILED DRAFT 标签，不安装外部组件。
 - 无合并与原稿修改。建议后续研究用 D13 已双重复核的无条件有限低阶中心预算及 F12 可分离的 true signed cofactor / 两大素因子联合测试来定位真正缺口。联合超半权族仍未证，正对偶本身不是 Goldbach 的证明。
+
+## E. 独立复验补充（同一固定 head）
+- 复分析第二次独立复核：平方根支须取 ζ=0 值 +1 后按唯一外根延拓；最大模第二步可改为闭盘 z^n R(Ψ(1/z))，不依赖额外支割口论证。K=4m+2 时半圆上界常数改为 10(1+sqrt2)^2<59；h 逼近上界及推论常数相应可取 160(1+sqrt2)^2，或仅陈述 K=4m 子列。Fejér–Riesz 为标准非黑箱程度说明。核心两个下界不变。
+- 路线 B 独立精确积分更细网格给严格下界约 .06133695,.00803101,.0007370752；.01125858,.01494258,.02630570，见 D 的独立审稿与证书 `research/2026-12-29/D-independent-sieve/PR3-routeB-independent-audit.zh.md` (6c440e3f822de8a42bb3b461c37194cbbb08e551) 与 verify_pr3_B_independent.mjs (1f0904c700f381e4ce71cfd1f36cdb1ddd52e487)。数值均在实际联合假设下，未证普通/有号分布共同跨半。
+- 独立重建 BigInt ODE 表及 342 列精确行，找到另一组完整可行对偶 J≥.050327941145>0，支持正 LP 证书。为可移植证书建议外稿输出所有修复后的 y_le/y_ge（含 singleton 系数）与 J 的完整有理分子分母，而非仅高阶活跃系数的方向舍入显示；当前执行的内部精确检查本身有效。一般最大 odd k 是不大于 floor((M−1)/(jmin−1)) 的最大奇数；严格相交标识正相对体积，不是闭边界相交。计数 active_ge/le 实为所有 len≥2，通用不得命名为 even/odd，特定正性例中确为相应二/三阶。
