@@ -1,0 +1,38 @@
+{
+  "roots": 8392,
+  "nonunit": 1774,
+  "phases": 6618,
+  "edges": 282688,
+  "slope": 5424,
+  "crt": 187136,
+  "crtNonunit": 45850,
+  "crtShared": 35252,
+  "moments": 12400,
+  "rootedDiagonalCounterexample": {
+    "matrix": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        100,
+        0,
+        -100
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "retained": [
+      0,
+      1
+    ],
+    "root": 0,
+    "full": 4,
+    "compressed": 10001
+  },
+  "status": "pass"
+}
