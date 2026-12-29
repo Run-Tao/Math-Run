@@ -1,0 +1,33 @@
+{
+  "source": "F13SupportAndCoherentDifference.lean",
+  "source_commit": "5fb62065f1677cfebdf4b22f2e652e820c799cba",
+  "source_blob": "3f486831de0765b38befe60f8059bbadcf9e1d53",
+  "source_sha256": "78d9d1ecfa0c7c021948f5871a82c214d77679dbd8d5b967b6bf5daff18af1da",
+  "source_load": "retrieved committed UTF-8 source matches compiler stdin including final newline",
+  "compiler": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "release": "https://github.com/leanprover/lean4/releases/tag/v4.19.0",
+  "release_linux_tar_zst_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "command": "lean --stdin < F13SupportAndCoherentDifference.lean",
+  "compiler_exit": 0,
+  "compiler_combined_stdout_stderr": "",
+  "public_theorem_declarations": [
+    "twoPrimeSupportIff",
+    "twoPrimeNecessaryLevel",
+    "twoPrimeSupportSharp",
+    "singlePrimeSupportIff",
+    "triplyFactorableTwoPrimeSupport",
+    "triplyFactorablePrimeSupport",
+    "chenMarginalRatio",
+    "coherentDifference",
+    "coherentChenLower"
+  ],
+  "public_new_theorem_count": 9,
+  "private_helper_count_excluded": 2,
+  "extra_axioms": false,
+  "placeholders": false,
+  "dependencies": [
+    "Std",
+    "Lean"
+  ],
+  "scope": "Exact finite integer/rationally-scaled geometry. For two factor exponents 0<=x<=y, theta>=x+y, all doubled cuts u in [0,2theta] admit some e from {0,x,y,x+y} iff max(x,y-x)<=theta-x-y; a one-integer-unit uncovered gap is detected at the half-unit cut. Derives 4(x+y)<=3theta and sharp support example x:y=1:2. Single prime cut cover iff twice exponent <= theta. Actual three-bin assignment of two indexed prime factors (including sharing same bin) forces 3(x+y)<=2theta; single prime <=theta/3. Exact Chen-range marginal geometric ratio 3w>=4v for scaled x>=L/8, d=L/25, c=L/2. Pointwise mu-sign relative change D, boost, delete or zero in corresponding factor orders, exact arbitrary finite weighted packet sign lower >=D/8 times supplied Chen record weight. Does not show double/triply well-factorability of coefficient systems, real log inequality (log(4/3)>=1/4 is external), true Chen sample mass, actual prime sieve or all-N lower bound, or Goldbach theorem."
+}
