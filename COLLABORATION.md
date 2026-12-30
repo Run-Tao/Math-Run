@@ -30,6 +30,7 @@ C_3(X)\ll_\varepsilon X^{58/169+\varepsilon},
 | [C3-25：组合指数转移](carmichael/research/2026-12-30/Dot-C3-25-combined-transfer-threshold.md) | 改善指数所需的充分条件 |
 | [C3-27：关键临界盒定位](carmichael/research/2026-12-30/Dot-C3-27-localized-improvement-criterion.md) | 只攻关键局部区域的严格依据 |
 | [C3-28](carmichael/research/2026-12-30/Dot-C3-28-nonaxis-collision-and-nonunit-sector.md) · [C3-29](carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md) | 已证局部节省与仍未覆盖的区域 |
+| [C3-31：小有符号行列式的第三矩局部节省](carmichael/research/2026-12-30/Dot-C3-31-third-moment-small-signed-determinant.md) | 第三矩合作者应先核对已证扇区，再集中攻泛型 CRT 密度 |
 | [正式验证及研究记录](carmichael/research/2026-12-30/) | Lean 源码、build logs 与研究过程 |
 
 ### 目前值得共同攻克的最小问题
