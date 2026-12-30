@@ -60,8 +60,13 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [Combined Lean certificate](carmichael/research/2026-12-30/C3CombinedTransfer.lean) · [build log](carmichael/research/2026-12-30/C3CombinedTransfer-build.txt) | 21 verified combined-transfer statements; analytic hypothesis not formalized |
 | [Critical-neighborhood criterion](carmichael/research/2026-12-30/Dot-C3-27-localized-improvement-criterion.md) · [Lean certificate](carmichael/research/2026-12-30/C3LocalizationEnergy.lean) | 6 additional formalized localization statements; local energy saving would improve global exponent |
 | [Nonaxis sectors](carmichael/research/2026-12-30/Dot-C3-28-nonaxis-collision-and-nonunit-sector.md) · [Small-remainder bound](carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md) | Unconditional local counting gains; generic critical box remains open |
-
 | [Low-height collision pruning](carmichael/research/2026-12-30/Dot-C3-30-projective-height-collision-pruning.md) · [Third-moment sector](carmichael/research/2026-12-30/Dot-C3-31-third-moment-small-signed-determinant.md) · [Close-moduli quadratic pruning](carmichael/research/2026-12-30/Dot-C3-32-close-moduli-quadratic-pruning.md) | New independently checked exceptional-sector savings and a joint-congruence target; generic estimate open |
+
+| [C3-46: factorable h or t](carmichael/research/2026-12-30/Dot-C3-46-factorable-h-or-t-restricted-saving.md) · [C3-48: square-part pruning](carmichael/research/2026-12-30/Dot-C3-48-squarepart-pruning-and-factorability.md) | Unconditional restricted square-sieve savings; joint rough complement remains open |
+| [C3-47: separable adic Fourier axes](carmichael/research/2026-12-30/Dot-C3-47-separable-adic-axis-pruning.md) · [C3-49: inverse-chart conductor pruning](carmichael/research/2026-12-30/Dot-C3-49-inverse-chart-conductor-pruning.md) | New exact congruences and restricted Fourier savings; generic signed correlations remain open |
+| [C3-50: fixed-a energy criterion](carmichael/research/2026-12-30/Dot-C3-50-fixed-a-energy-conditional-transfer.md) | Simpler conditional \(1/3+1/n\) family, with explicit counterexamples to an unrestricted all-box energy hypothesis |
+
+**Current frontier:** The strongest internally reviewed global candidate remains $12/35$. The remaining challenge is a generic strict saving in the critical neighborhood. The new fixed-$a$ discriminant energy criterion (C3-50) gives a simple sufficient conditional route to $1/3+1/n$, while C3-46--49 unconditionally handle restricted factors and frequencies. No improvement for arbitrary $n>105$ is proved.
 
 To reproduce the finite certificates from the repository root:
 
