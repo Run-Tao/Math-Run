@@ -1,0 +1,31 @@
+Independent finite verification of C3-67, C3-72, C3-73
+2026-12-30, Lean 4.19.0 commit 6caaee842e94.
+All files independently recompiled by the coordinating agent, exit 0.
+
+C3FactorableSubdivision.lean: 19 theorem declarations
+SHA256 b69901f74bebd83501bdf8637ba1df701b6e5ff2f8bf26072e5ecf4597bffbd0
+C3FactorableSalberger.lean: 17 theorem declarations
+SHA256 5fb6f18baa581eff865602fa7d873847a6a00931e3d610ae4bca4f7250b2564c
+C3WeightedModuleGain.lean: 8 theorem declarations
+SHA256 74dd5141ea5e387e9f038280cf493358991e016123e36c8252e549c1bcd68fc7
+C3TaylorRecenter.lean: 16 theorem declarations
+SHA256 72f771dc6ee5ae2c16c5d8e2ecfab5c2c2535959b52ae5a511
+C3TaylorOptimized.lean: 13 theorem declarations
+SHA256 6434ee2e622594bc0667aadce7e10370ef682eb1feea398e6b0c406e8260a65f
+Total: 73 new finite theorem declarations.
+
+Independent Python replay (all exit 0):
+c3_factorable_subdivision_check.py
+c3_factorable_salberger_check.py
+c3_weighted_module_gain_check.py
+c3_taylor_recenter_check.py
+c3_taylor_optimized_check.py
+
+Exact selected thresholds:
+C3-67 D200: 61031228/174665519
+C3-72 D1000: 190975769290/394050605161
+C3-73 D1000: 190975769290/381521580477
+C3-73 D10000 w=121/50: 9619053187650850/19112134797518743
+(The latter is a fixed symbolic degree-count certificate, not a constructed numerical determinant.)
+
+The formal files prove finite exponent inequalities. The analytic Taylor bound, lattice geometry, composite determinant valuation, Salberger covering, and full Carmichael counting theorem are not formalized. Standard Lean axioms only appeared in the independently observed selected #print axioms checks; no sorryAx observed.
