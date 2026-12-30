@@ -1,0 +1,137 @@
+{
+  "base": "8a385f217dced121508b5a64fd82cc13fed783c3",
+  "python": "3.13.9",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "FiveCore.lean": {
+    "exit": 0,
+    "stdout": [
+      "'GoldbachCodex07.long_block' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.five' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.six' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.seven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.eight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.nine_more' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.p7m' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex07.long_cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex07.lower_weight' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "certify.py": {
+    "exit": 0,
+    "stdout": {
+      "exponents": {
+        "slacks_in_millionths": [
+          [
+            1,
+            387294,
+            24586,
+            1217
+          ],
+          [
+            2,
+            213294,
+            201347,
+            38746
+          ],
+          [
+            8102,
+            198485,
+            175439,
+            17
+          ],
+          [
+            1,
+            113294,
+            26202,
+            2025
+          ]
+        ],
+        "H7_exponents": [
+          "-121/12000",
+          "-159/4000",
+          "-3/1000"
+        ]
+      },
+      "cells": 225,
+      "first": [
+        249548,
+        249550,
+        274852,
+        274853
+      ],
+      "last": [
+        249996,
+        249998,
+        274404,
+        274808
+      ],
+      "H_upper_rounded_up": "0.00000132646",
+      "M_lower_floor": "2786259/1000000000000",
+      "m5_upper": "3125/413343",
+      "vertices": [
+        "1/3125",
+        "720896/2373046875",
+        "3072/9765625",
+        "385641/1250000000",
+        "45927/156250000"
+      ],
+      "core_upper": "534187656250/2204702977390263",
+      "core_vertices": [
+        "1/3125",
+        "244966997487807/781250000000000000",
+        "3971920070090987/12500000000000000000",
+        "3364707158744057/10546875000000000000",
+        "941855966251409/2966308593750000000"
+      ],
+      "rho9_upper_rounded_up": "0.000000002354",
+      "model_budget_lower_floor": "345673877/1000000000000",
+      "conditional_exclusion_gap_floor": "201471/500000000000"
+    }
+  },
+  "check.py": {
+    "exit": 0,
+    "stdout": {
+      "grid": {
+        "100": {
+          "subset": 20677,
+          "smooth": 117,
+          "five": 19
+        },
+        "160": {
+          "subset": 177515,
+          "smooth": 580,
+          "five": 132
+        },
+        "200": {
+          "subset": 403053,
+          "smooth": 908,
+          "five": 214
+        }
+      },
+      "cube_terms": 2248,
+      "weight_cases": 11025,
+      "omitted_correction_failures": 8400,
+      "long_counterexample": [
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        370
+      ]
+    }
+  },
+  "sha256_lf": {
+    "certificate.json": "99e31a0fa7185b568cb383ce69fde6218adb5933c610aef1a9a5398099f597e2",
+    "certify.py": "12dd4eec9018de3ac59dfab39be503e24bcdc459b5edfccac7847e47523dfbe6",
+    "check.py": "8dc0f5b437f2c113f2d02337e2ed3f603fd48d1e0a0c62e9dcd73d0d95853d00",
+    "FiveCore.lean": "5dfee4d485469e3420ccd784f6584111702f6945b17c42fcbe39b6c5b71caac5",
+    "long.md": "22c8213dc6adec1f963f0d70ea667ba4f07af7f168aef15a57d20b6223ca6052",
+    "moments.md": "4631deff4f74170141f950a3a941bc66bd39f884cd83cf2347653a1676d82047",
+    "public.md": "8fef0a451cd470bd44628f8261fa95d6097af877af93bde2dd4352d6f70ec50e",
+    "README.md": "2b7c289c1e584d6026aa35cf83e47134a8d8cda9a0dc779fefc2cdf4797e543d"
+  }
+}
