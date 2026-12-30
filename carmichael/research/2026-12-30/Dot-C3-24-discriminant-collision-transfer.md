@@ -133,3 +133,14 @@ If \(H\ge C\), the exponent of \(\sqrt{C E_{\rm same\ s}}\) is \(\mu+\alpha+(\ga
 If \(H\le C\), its exponent is \((\alpha+\mu+2\gamma)/2\), whose double is
 \(V_0-[B_1+(\mu-\gamma)]\le1-z\).
 Thus in both cases it is at most \((1-z)/2\le z\). In particular equal-\(s\) collisions alone satisfy the endpoint counting budget. Combining with (4), the genuine difficult cross-energy can be restricted to pairs with both different \(a\) and different \(s\). No estimate of that remaining cross-energy is claimed.
+
+
+**Stronger, simpler same-s bound (separately independently audited).** Fix \(s,D,k\), so \(q=(s^2-D)/4\) is an integer (otherwise there is no candidate). Multiplying \(hQ=(1+ka^2)s+a\) by \(s\) and reducing modulo \(Q=q+as>0\) gives
+\[
+Q\mid kq^2+s^2-q.
+\]
+This right-hand side is strictly positive for all integer \(q\) (including negative \(q\)), because \(k\ge1\) and \(kq^2-q\ge0\). Each positive divisor \(Q\) fixes \(a=(Q-q)/s\) uniquely, and then \(h\) uniquely. The divisor bound gives \(O_\varepsilon(X^\varepsilon)\) candidates for every fixed triple \(s,D,k\). Summing over \(k\) yields the uniform improvement \(w_s(D)\ll_\varepsilon X^\varepsilon K\), hence
+\[
+\boxed{E_{\rm same\ s}\ll_\varepsilon X^\varepsilon M^2C/A.}
+\]
+This meets the same full \(\nu=1\) energy budget as equal-\(a\) collisions, without needing the previous case distinction or primitive assumptions. In particular, pairs with \(|s-s'|\le R\) now contribute at most \(O_\varepsilon(X^\varepsilon(R+1)M^2C/A)\) by the same bounded-fiber argument. The genuinely distinct-\(a\), distinct-\(s\) energy remains unbounded at the desired scale.
