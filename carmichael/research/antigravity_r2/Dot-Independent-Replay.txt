@@ -1,0 +1,12 @@
+Antigravity R2 independent Dot replay (2026-12-30)
+Two files, Lean 4.19.0 commit 6caaee842e94, Windows, read-only execution:
+- AntigravityR2_EnergyGeom.lean: SHA256 1ceafc9701b8476d603f6d3825a456f83fb13a3e04388e92959674bbf409a957; exit 0; 15 theorem declarations.
+- AntigravityR2_MomentsAnalytic.lean: SHA256 664b1f07f96644130dc22a5d2ec3478785c0d9241b9ec4eb04098a18e9c62245; exit 0; 15 theorem declarations.
+Printed axioms matched local build logs; no sorryAx or warnings observed.
+
+Selected exact Python replays, Python 3.13.9 (all exit 0):
+- energy_geom_factorable_a_cert.py: 3D/2D determinant counts and rational thresholds.
+- energy_geom_factorable_a_verify.py: exact rational thresholds, positive and negative Bareiss controls, 16-corner example at fixed parameters; min saving 17/1800 in that example.
+- energy_geom_qvdc_verify.py: 739 exact q-vdC identities, 83 finite injectivity checks, symbolic identities.
+
+These are finite arithmetic and sample determinant checks. They do not formalize Pila, Weil, Hilbert-space determinant proofs, the full factorable-a theorem, or the global counting theorem. See the corrected research report for the pre-deletion margin correction. No external human peer review is implied.
