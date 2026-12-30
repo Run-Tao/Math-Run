@@ -51,4 +51,12 @@ The exceptional-sector bound is \(T^{58+\varepsilon}/D\) (renormalizing \(\varep
 
 For fixed \(a,s\), the two moduli are comparable to \(C\). Each variable interval is shorter than its modulus but longer than \(C^{1/2}\) at the critical box. The *heuristic* uniform-density volume of the relaxed system is \(BHK/(sR)\asymp T^{12}\) per \((a,s)\), or \(T^{57}\) in total. This is below \(T^{58}\); it is not an established asymptotic or upper bound. To obtain a genuine improvement, it would suffice to prove a power-saving upper estimate for the jointly constrained count in a neighborhood of this box (plus handle excluded sectors), not merely separate estimates for each modulus. The generic signed, anchored cross-modulus discrepancy is the unresolved part.
 
+## 4. Exact multi-shift compatibility
+
+Put \(e=h(a+b)-t\) and \(E=hb^2+a-es\). The left-minus-right residual in the general shifted congruence is \(E+e(s+\ell a)\). Consequently each shifted congruence tests the **same integer** \(E\) modulo \(s+\ell a\). In particular, \(E=0\) is equivalent to the full integer equation \(hQ=ts+a\).
+
+For \(d=(a,s)\), writing \(s=ds',a=da'\) shows that \((s'+ia',s'+ja')\mid |i-j|\) for distinct fixed shifts \(i,j\). Three shifts \(\ell=0,1,4\) therefore have least common multiple \(\gg C^3/d^2\). In the critical box, impose the true scale \(|e|\ll ABM/C\asymp T^{49}\); then \(|E|\ll HB^2+|e|C\ll T^{76}\). If \(d\le T^{2+\eta}\) with fixed \(0<\eta<1/2\), the least common multiple is \(\gg T^{77-2\eta}\), exceeding \(|E|\) for sufficiently large \(T\). Hence the three simultaneous shifted congruences recover the integer equation exactly in this domain. Without the thin \(e\) restriction, \(|E|\ll T^{78}\) and four fixed distinct shifts, with least common multiple \(\gg C^4/d^3\), suffice under the same bound on \(d\). These strict exponent comparisons persist in a sufficiently small neighborhood of the critical box.
+
+This exact reconstruction does not imply that the corresponding congruences have independent densities or that they provide additional independent square tests. The count in the joint short intervals still needs a new estimate; recovering the equation also retains the positivity, coprimality, and primality requirements for Carmichael numbers.
+
 **Status:** exact algebra and the exceptional-sector deletion independently reviewed. No numerical heuristic is used as a proof, no stronger global exponent is claimed, and external peer review remains pending.
