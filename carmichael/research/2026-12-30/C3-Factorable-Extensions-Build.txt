@@ -12,7 +12,9 @@ C3TaylorRecenter.lean: 16 theorem declarations
 SHA256 72f771dc6ee5ae2c16c5d8e2ecfab5c2c2535959b52ae5a511
 C3TaylorOptimized.lean: 13 theorem declarations
 SHA256 6434ee2e622594bc0667aadce7e10370ef682eb1feea398e6b0c406e8260a65f
-Total: 73 new finite theorem declarations.
+C3AnalyticArch.lean: 11 theorem declarations
+SHA256 2dc0e49a1c6b56e2374c04ea7af5766a91de7f11c78734e5ce2895b84d1d79d4
+Total: 84 new finite theorem declarations.
 
 Independent Python replay (all exit 0):
 c3_factorable_subdivision_check.py
@@ -20,12 +22,14 @@ c3_factorable_salberger_check.py
 c3_weighted_module_gain_check.py
 c3_taylor_recenter_check.py
 c3_taylor_optimized_check.py
+c3_analytic_arch_check.py
 
 Exact selected thresholds:
 C3-67 D200: 61031228/174665519
 C3-72 D1000: 190975769290/394050605161
 C3-73 D1000: 190975769290/381521580477
 C3-73 D10000 w=121/50: 9619053187650850/19112134797518743
-(The latter is a fixed symbolic degree-count certificate, not a constructed numerical determinant.)
+C3-75 D10000 w=243/100: 38445032145310850/74211050199481351
+(The last two are fixed symbolic degree-count certificates, not constructed numerical determinants.)
 
 The formal files prove finite exponent inequalities. The analytic Taylor bound, lattice geometry, composite determinant valuation, Salberger covering, and full Carmichael counting theorem are not formalized. Standard Lean axioms only appeared in the independently observed selected #print axioms checks; no sorryAx observed.
