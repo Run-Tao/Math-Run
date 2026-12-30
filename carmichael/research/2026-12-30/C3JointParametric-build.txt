@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+8ffdf3c4a364a84c1fb84e39f00f833334a12a6dad366efddebcd2280602a51f  C3JointParametric.lean
+'C3JointParametric.rational_u' depends on axioms: [propext, Quot.sound]
+'C3JointParametric.rational_v' depends on axioms: [propext, Quot.sound]
+'C3JointParametric.u_dominant_iff' depends on axioms: [propext, Quot.sound]
+'C3JointParametric.u_localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3JointParametric.v_localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3JointParametric.u_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3JointParametric.v_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3JointParametric.sensitivity_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compile exit: 0
+
+Independent root compilation: Lean 4.19.0, exit 0; 24 theorem declarations; no sorry/admit or custom axiom declarations. Analytic joint estimate is not formalized.
