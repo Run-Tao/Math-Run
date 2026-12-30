@@ -1,12 +1,14 @@
 # GoldBach 项目进度
 
-最后更新 2026-12-30 08:21（北京时间）。Codex 第 3 轮新增交换筛、有限素因子层的两种符号和按标记计的例外界，待独立审稿。
+最后更新 2026-12-30 08:38（北京时间）。Codex 第 4 轮加入粗糙整数的卷积对数、分组和早段筛的修正，候选门槛 0.27535 待独立复核。
 
 ## 一句话状态
 
-强哥德巴赫猜想仍未证明。当前证明稿分离了有素数或双素因子一侧时另一侧的两种奇偶性，并给出真素数加恰有二或三个大素因子的合数的候选证明。
+强哥德巴赫猜想仍未证明。第四轮给出素数或双素因子余项的共同门槛 0.27535，正余量约 0.000719。
 
 ## 目录地图
+
+- [research/codex/round04](research/codex/round04) 保存第四轮的单侧截断、解析余项、失败版本复算和验证。
 
 - [NEXT.md](NEXT.md) 保留 Dot 的交接索引。它早于主分支最近的 F24、A49 和 C27 程序。
 - [research/codex/round01](research/codex/round01) 保存第一轮角模型推导、证书和回执。
@@ -16,6 +18,8 @@
 
 ## 关键文件
 
+[第四轮主稿](research/codex/round04/README.md) · [粗糙源分解](research/codex/round04/source.md) · [回执](research/codex/round04/run-receipt.json)
+
 [第三轮主稿](research/codex/round03/README.md) · [任意标记子集与例外界](research/codex/round03/marks.md) · [整数证书](research/codex/round03/certificate.json) · [实际回执](research/codex/round03/run-receipt.json)
 
 [第二轮证明稿](research/codex/round02/README.md) · [模数分组](research/codex/round02/dispersion.md) · [平均四次矩](research/codex/round02/energy.md) · [实际回执](research/codex/round02/run-receipt.json)
@@ -24,6 +28,8 @@
 
 ## 已完成
 
+第四轮重算正反两个方向的全部积分，加入四块删除成本。13 条 Lean 引理通过，有限卷积核对到 60000，复现第一版失败数值。
+
 第三轮的 10 组交换下界和 0.179 标记已通过独立浮点复算。Lean 验证 9 条有限代数，实际整数样本验证了交换和标记计数。分析部分依赖上轮起点及早段，无需中段。
 
 第二轮加入反向 Buchstab 扣除与中段换组，得到角上界 3.439358 及门槛 0.2715 的正余量。有限参数和测试已跑，解析证明待审。
@@ -31,6 +37,8 @@
 基准 `b9abef6d`，审查对象 [PR #5](https://github.com/Run-Tao/GoldBach/pull/5) 的 `a99ae927`。复跑原稿 Python 和 Lean、主分支 F24 和 C27。本轮给出两个矩条件的等价刻画、临界值区间和选区修补。原稿与主线索引未改。
 
 ## 下一步
+
+优先检查第四轮 (5) 的首达分解、指定边互素条件、主特征还原的先后次序，再研究能单独分离素数的同权估计。
 
 复核第三轮的任意子集权是否全放在无 Siegel–Walfisz 要求的边上。研究在单素数一侧下，如何获得对相同余项奇偶性的约束。
 
@@ -41,6 +49,8 @@
 3. 考察引入九因子来源后同号论证能否保留。针对推论 D，真实素数仍缺逐偶数的单侧估计。
 
 ## 已知陷阱
+
+- 四块项只能在乘非负点态权前删去。旧版起点直接替换后段给负余量，不能复用浮点差分中算大的旧成本。
 
 - 第三轮的标记例外界需要对任意标记子集都有效。仅有全局相对误差不够。两个符号在混合来源上同时存在也不能直接缩到单素数来源。
 
@@ -59,6 +69,9 @@
 ~~~powershell
 $lean = '.git/lean-4.19.0-windows/bin/lean.exe'
 if (!(Test-Path -LiteralPath $lean)) { $lean = 'lean' }
+python -I -B research/codex/round04/certify.py
+python -I -B research/codex/round04/check.py
+& $lean research/codex/round04/RoughLog.lean
 python -I -B research/codex/round03/certify.py
 python -I -B research/codex/round03/check.py
 & $lean research/codex/round03/Exchange.lean
@@ -89,3 +102,4 @@ python -I -B "$pr/certify_round10.py"
 - 2026-12-29 23:05 · Codex 第 1 轮，分支 `codex/round01-packet-audit`。新增[审稿](reviews/codex/pr5.md)、[研究及验证](research/codex/round01/README.md)。主线及其他代理原稿保持原状。
 - 2026-12-29 23:36 · Codex 第 2 轮，分支 `codex/round02-moving-sieve`。新增[带标记双向筛](research/codex/round02/README.md)、[解析余项](research/codex/round02/dispersion.md)、[平均能量](research/codex/round02/energy.md)与[验证](research/codex/round02/run-receipt.json)。仍待独立审稿。
 - 2026-12-30 08:21 · Codex 第 3 轮，分支 `codex/round03-reflected-signs`。新增[指定层和奇偶性](research/codex/round03/README.md)、[按标记计的例外](research/codex/round03/marks.md)及[验证](research/codex/round03/run-receipt.json)。未改动主线及其他人原稿。
+- 2026-12-30 08:38 · Codex 第 4 轮，分支 `codex/round04-rough-log`。加入粗糙整数的卷积对数、分组和早段筛的修正，候选门槛 0.27535 待独立复核。[研究报告](research/codex/round04/README.md) · [实际回执](research/codex/round04/run-receipt.json)。

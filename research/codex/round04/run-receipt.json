@@ -1,0 +1,137 @@
+{
+  "base": "d4feb5f0b219e6a1fa5a1f3ad9f00c2239413d3f",
+  "python": "3.13.9",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "RoughLog.lean": {
+    "exit": 0,
+    "stdout": [
+      "'GoldbachCodex04.two_bins' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.single_crossing' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.third_or_later' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.lock_c' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex04.lock_b' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.move_mark' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.costs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex04.two_long_alone' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.three_middle_too_short' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.three_and_long' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex04.five_middle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex04.energy_margin' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex04.four_deletion' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "certify.py": {
+    "exit": 0,
+    "stdout": {
+      "units": "10000000000000000",
+      "step": 2,
+      "z": 106500,
+      "begin": 213200,
+      "end": 264000,
+      "initial": "5.2684468255120278",
+      "initial_upper": "5.2753667563387963",
+      "early_gain": "0.0042478700328432",
+      "cap_gain": "0.0042749447102074",
+      "old_cells": "3.3937796455203404",
+      "new_cells": "1.3309030347581116",
+      "four_block_penalty": "0.0001825850604529",
+      "partial": {
+        "213200": "1.8746671799916874",
+        "224000": "1.5886790691552691",
+        "240000": "1.1784022694839208",
+        "250000": "0.9208858726562074",
+        "258000": "0.7080949705824090",
+        "260000": "0.6537742955876838",
+        "262000": "0.5989477482103726",
+        "264000": "0.5435815601731229"
+      },
+      "raw": "0.5435815601731229",
+      "triple_mass": "0.1004764679130692",
+      "cap": "3.4334101596554549",
+      "bounds": {
+        "271500": {
+          "two": "0.0382555293212927",
+          "unrefined": "0.0624167697488155",
+          "lower": "0.0672577113993722"
+        },
+        "273000": {
+          "two": "0.0458263332340023",
+          "unrefined": "0.0363907299100204",
+          "lower": "0.0412640363287158"
+        },
+        "274000": {
+          "two": "0.0508591071458362",
+          "unrefined": "0.0190896379996689",
+          "lower": "0.0239844592485764"
+        },
+        "275000": {
+          "two": "0.0558804583944586",
+          "unrefined": "0.0018278136084918",
+          "lower": "0.0067441008563576"
+        },
+        "275100": {
+          "two": "0.0563819692062589",
+          "unrefined": "0.0001037773610876",
+          "lower": "0.0050222085399454"
+        },
+        "275200": {
+          "two": "0.0568833669129810",
+          "unrefined": "-0.0016198700666741",
+          "lower": "0.0033007045596578"
+        },
+        "275300": {
+          "two": "0.0573846516158879",
+          "unrefined": "-0.0033431290229035",
+          "lower": "0.0015795885678174"
+        },
+        "275350": {
+          "two": "0.0576352516225272",
+          "unrefined": "-0.0042046129328814",
+          "lower": "0.0007191759590123"
+        },
+        "275400": {
+          "two": "0.0578858234161396",
+          "unrefined": "-0.0050659998553569",
+          "lower": "-0.0001411397828996"
+        }
+      }
+    }
+  },
+  "check.py": {
+    "exit": 0,
+    "stdout": {
+      "exact": {
+        "through": 60000,
+        "prime_powers": 63,
+        "deleted_tuples": 897,
+        "crossing_terms": 37887,
+        "repeated_crossing_prime": 4491
+      },
+      "previous_failure": "-0.0001395471676855",
+      "diagnostic": {
+        "raw": 0.5436346690619516,
+        "cap": 3.433341136332655,
+        "third": 0.10047559424660764,
+        "bounds": {
+          "271500": 0.0673233956266373,
+          "273000": 0.04133024311802269,
+          "274000": 0.024051013416661937,
+          "275000": 0.006811001614791534,
+          "275100": 0.00508914391432258,
+          "275200": 0.0033676745421702403,
+          "275300": 0.0016465931506655096,
+          "275350": 0.0007861978391061619,
+          "275400": -7.410060750789871e-05
+        }
+      }
+    }
+  },
+  "sha256_lf": {
+    "certificate.json": "d39b4ef7dabd640c338dbee588188697f2098b54f26e15afcde441945eaa8506",
+    "certify.py": "a14598f5bb20c57c011c1219c5f50bcc6ce39149ab9412b0d6639c45d78fa70c",
+    "check.py": "4944f928f9d9a3ba13331b1d8fd53b9011b13858a971a150602a5b89d7650923",
+    "README.md": "493cb7326a9859959a10b98b8893b3982967d715472099dd4953a9bf751927c3",
+    "RoughLog.lean": "89bf9f790df330e46a8e4dffa8984075570600c5e4b9d36e4515b8e3d6397923",
+    "source.md": "3b5e5808b1a0ee1eaaf107c65033ab7277ba54aa3370060b84bf919b0a255595"
+  }
+}
