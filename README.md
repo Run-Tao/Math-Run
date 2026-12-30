@@ -38,6 +38,8 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [Lean formalization](carmichael/research/2026-12-30/C3SquareFinal.lean) · [build log](carmichael/research/2026-12-30/C3SquareFinal-build.txt) | 47 verified declarations for the exponent inequalities |
 | [Current obstacles](carmichael/research/2026-12-30/Dot-C3-15-swarm-unified-target-and-obstructions.md) · [field and root refinements](carmichael/research/2026-12-30/Dot-C3-16-field-tail-and-joint-root-chart.md) | Exact local results and remaining gap toward $1/3$ |
 | [Endpoint reduction](carmichael/research/2026-12-30/Dot-C3-17-uniform-signed-mean-reduction.md) · [parametric exponent transfer](carmichael/research/2026-12-30/Dot-C3-18-parametric-signed-mean-exponent.md) | Independently audited conditional reductions; the signed average is unproved |
+| [Parametric Lean certificate](carmichael/research/2026-12-30/C3JointParametric.lean) · [build log](carmichael/research/2026-12-30/C3JointParametric-build.txt) | 24 verified parameterized exponent statements; analytic hypothesis not formalized |
+| [Restricted-modulus refinement](carmichael/research/2026-12-30/Dot-C3-21-factorable-modulus-joint-shifts.md) · [universal amplifier barrier](carmichael/research/2026-12-30/Dot-C3-22-universal-positive-amplifier-barrier.md) | Local gain and proof-strategy limitation, not a global bound |
 
 To reproduce the finite certificates from the repository root:
 
@@ -45,6 +47,7 @@ To reproduce the finite certificates from the repository root:
 python3 carmichael/paper/C3-Square-Sieve-Certificate.py
 # Lean 4.19.0 (Std)
 lean carmichael/research/2026-12-30/C3SquareFinal.lean
+lean carmichael/research/2026-12-30/C3JointParametric.lean
 ```
 
 The Lean file verifies the finite algebraic and optimization component, **not** the analytic square-sieve argument or the full counting theorem. Internal AI-assisted review is not external mathematical peer review.
