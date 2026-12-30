@@ -25,3 +25,9 @@ The reviewer separately enumerated 6,828 ordered triples in five boxes, includin
 ## [04 · Conditional exponent transfer](../../research/codex/C3-Codex-04-conditional-arc-transfer.md)
 
 30 December 2026. The same independent reviewer reran the exact certificate and checked V2.1 §§3–6, 9 and C3-25 §1 at 12ff2129a2. The five margins, range of $G$, raw $F$ fallback, exclusion of the $V,L_1$ branches, interpolation weights and equality witness passed. The horizontal margin $3/70$ exceeds the cutoff loss $5/2000$. The witness at $\sigma=1$ is a boundary point. The conclusion remains conditional on a uniform short-arc estimate. The script now refuses optimized Python runs that would skip assertions.
+
+## [05 · Weighted global graph determinant](../../research/codex/C3-Codex-05-global-graph-determinant.md)
+
+30 December 2026. The same independent AI reviewer tested this restricted theorem against 089d90749c, including C3-98, C3-108 and C3-109. The graph saturation, weighted normal monomials, many-prime valuation bound with excluded rows, bounded leaf degrees, Bézout charges when components differ, low-degree pencil and the split at $T^{4.77}$ passed. The revision to §5 spells out the enlargement of the box for both choices of vertex. The reviewer confirmed that this resolved the neighborhood concern.
+
+In addition to rerunning both companion files successfully, the reviewer separately checked 16,332 vertex instances and 60 nonzero denominator-cleared determinants with 256 positive prime-valuation tests, 208 including bad rows and 25 attaining the lower bound. These finite checks support the identities only. The generic small-gcd region remains open.
