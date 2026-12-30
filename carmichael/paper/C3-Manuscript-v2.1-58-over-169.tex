@@ -1,0 +1,541 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\hypersetup{pdftitle={Counting Carmichael numbers with three prime factors},pdfsubject={Working manuscript for independent review},pdfkeywords={Carmichael numbers, square sieve, character sums, geometry of numbers, successive minima}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Carmichael numbers with three prime factors}
+\fancyhead[R]{\small Research draft}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\xm}{\mathrel{\preccurlyeq}}
+\title{Counting Carmichael numbers with three prime factors\\
+by determinant moments, affine lattices,\\
+and the square sieve}
+\author{}
+\date{December 30, 2026\\[2pt]\small Working manuscript, revision 2.1}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(C_3(X)\) count Carmichael numbers up to \(X\) with exactly three prime factors. We establish the upper bound \(C_3(X)\ll_\eps X^{58/169+\eps}\) for every \(\eps>0\). Three estimates interact in the proof: a third factorial moment based on an exact determinant period; an affine-lattice count using the average second successive minimum and divisor restrictions on lines; and a switched-modulus square sieve. The last estimate uses classical one-variable rational character sums and a columnwise Fourier norm which is uniform in the length of the second summation interval. An exact rational optimization combines these estimates. The argument requires no unproved hypotheses about the distribution of primes. It proves neither the conjectural upper exponent \(1/3\) nor a matching lower bound.
+\end{abstract}
+
+\section{Introduction}
+A Carmichael number is a composite integer \(n\) such that \(u^{n-1}\equiv 1\bmod n\) for all \(u\) coprime to \(n\). By Korselt's criterion it is squarefree and \(p-1\mid n-1\) for every prime \(p\mid n\); conversely these conditions suffice. Write \(C_3(X)\) for the number of such \(n\le X\) with precisely three distinct prime factors. Granville and Pomerance \cite[Conjecture 1]{GP} discuss the conjectural order \(X^{1/3+o(1)}\). Heath-Brown \cite{HB} proved the upper exponent \(7/20\), improving the earlier exponent \(5/14\) of Balasubramanian and Nagaraj \cite{BN}. Nagaraj \cite{Na} studies a different question: an explicit bound with constant one on specified ranges of \(X\). Our estimates below are asymptotic and do not improve those finite ranges. We address the upper-bound side of the fixed-factor conjecture.
+\begin{theorem}\label{th:main}
+For every \(\eps>0\) one has \(C_3(X)\ll_\eps X^{58/169+\eps}\).
+\end{theorem}
+We first retain only a single modular consequence of Korselt's criterion. A determinant moment gives the preliminary exponent \(8/23\), attained in the optimization at \(A=X^{5/46},B=C=X^{7/46},M=X^{9/46}\). Returning to the full equation then gives a lattice estimate and the exponent \(9/26\). Finally we switch the modulus and apply a square sieve; its strongest local bound comes from a uniform Fourier-column estimate. Combining these results gives \(58/169\). The distinction between the full and relaxed counting problems is essential: the elementary divisor bounds of Lemma~\ref{le:hb} apply only to the full equation. These are mathematical proofs for a working manuscript; numerical comparison with the historical bounds does not imply a claim of publication priority or external peer review.
+\paragraph{Notation.}
+Throughout \(X\ge 2\), \(v\sim V\) means \(V\le v<2V\), and \((u,v)\) denotes a greatest common divisor. Write \(F\xm G\) when \(F\ll_\eps X^\eps G\) for every \(\eps>0\). A fixed number of factors \(X^{o(1)}\), including divisor counts of positive integers \(X^{O(1)}\), is absorbed in this notation.
+
+\section{The full count and two divisor bounds}
+Order the prime factors \(p_1<p_2<p_3\). Put \(m=(p_1-1,p_2-1,p_3-1)\) and write them as \(am+1,bm+1,cm+1\). Any common divisor of two of the \(p_i-1\) divides \(n-1\) and therefore also the third \(p_j-1\), by reduction of \(n\) modulo that divisor. Thus \(a,b,c\) are pairwise coprime. Since \(mabc=\lcm(am,bm,cm)\mid n-1\), expansion of \(n\) gives a positive integer \(k\) such that
+\begin{equation}\label{eq:full}
+m(ab+bc+ca)+a+b+c=abck.
+\end{equation}
+In an ordered dyadic box \(a\sim A,b\sim B,c\sim C,m\sim M\), we have \(A\le B\le C\) and \(ABCM^3\le X\). Let \(N\) count all positive integer solutions of \eqref{eq:full} in this box with \(a<b<c\) pairwise coprime, without requiring the three linear forms to be prime. Every integer counted by \(C_3(X)\) supplies just one normalized tuple. It suffices to bound \(N\) and sum over \(O((1+\log X)^4)\) boxes.
+
+Put \(q=bc,\ Q=BC,\ s=b+c,\ h=ak-m,\ t=a^2k+1\). Then
+\begin{align}
+ hq&=(am+1)s+a, & h(q+as)&=ts+a, \label{eq:aux}\\
+ s&\mid hb^2+a, & h(q+as)&\equiv s+a\pmod {a^2}. \label{eq:necessary}
+\end{align}
+The divisibility follows because \(bc\equiv-b^2\bmod s\). We have \(k\ll M/A\) by dividing \eqref{eq:full} by \(abc\), and \(1\le h\ll H:=AM/B\) by \eqref{eq:aux}. Thus the respective upper limits are bounded below by positive absolute constants in any occupied box.
+
+\begin{lemma}[Elementary divisor bounds of Heath-Brown]\label{le:hb}
+\(N\xm BM\) and \(N\xm M^2A/B\).
+\end{lemma}
+\begin{proof}
+Fix \(a,b,k\). One checks directly from \eqref{eq:full} that
+\[
+ ((a+b)c+ab)\big(abk-(a+b)m-1\big)=a^2b^2k+a^2+ab+b^2.
+\]
+The right side is positive, so a positive divisor determines \(c\), then \(m\); there are \(O(AB\cdot M/A)\) initial choices. Alternatively fix \(m,h\), and choose \(a,k\) from \(ak=m+h\). With \(p=am+1\), the identity \((hb-p)(hc-p)=p^2+ah\) gives a divisor count for \(b,c\), even allowing signed divisors. The initial choices now number \(O(MH)\).
+\end{proof}
+
+\section{Third factorial moment and the exponent \texorpdfstring{\(8/23\)}{8/23}}
+Reducing \eqref{eq:full} modulo \(q\) gives the necessary condition
+\begin{equation}\label{eq:rel}
+m\equiv-\bar a-\bar s\pmod q,
+\end{equation}
+where bars denote inverses modulo \(q\); both exist. For \(M\ge Q\) this permits \(O(M/Q)\) choices of \(m\) for each triple, so \(N\ll AM\le X^{1/3}\). Suppose \(M<Q\). For each fixed coprime pair \(b,c\), let \(Y_{bc}\) count the \(a\sim A\) coprime to \(q\) for which \eqref{eq:rel} has a solution \(m\sim M\); that solution is unique. If \(S=\sum_{b,c} Y_{bc}(Y_{bc}-1)(Y_{bc}-2)\), then H\"older's inequality gives
+\begin{equation}\label{eq:holder}
+N\le\sum_{b,c}Y_{bc}\ll Q+Q^{2/3}S^{1/3}.
+\end{equation}
+
+\begin{lemma}[Determinant moment]\label{le:moment}
+With \(T=5A^2M/Q\), we have \(S\xm A^2T^2+QT^2/A\).
+\end{lemma}
+\begin{proof}
+For each ordered triple of distinct \(a_i\) in a fibre let
+\[
+ t_{ij}=\frac{a_i a_j(m_j-m_i)+a_i-a_j}{q}\qquad (i<j).
+\]
+These are integers by subtraction in \eqref{eq:rel}; they are nonzero because \(0<|a_i-a_j|<a_i a_j\). They satisfy \(|t_{ij}|\le T\) and
+\begin{equation}\label{eq:syz}
+ a_1t_{23}-a_2t_{13}+a_3t_{12}=0,\qquad
+ qt_{ij}\equiv a_i-a_j\pmod {a_i a_j}.
+\end{equation}
+Let \(d=(a_1,a_2,a_3),u_i=a_i/d\),
+\(i_0=(u_1,u_2),j_0=(u_1,u_3),k_0=(u_2,u_3)\), and
+\(g=(d,u_1-u_2,u_1-u_3)\). For compactness write \(i,j,k\) for the three pairwise gcds in the rest of this proof only. The four integers \(g,i,j,k\) are pairwise coprime: a prime common to any two would divide all the \(u_i\). By definition \(g\mid d\); in particular we do not assume coprimality with \(d\).
+
+For fixed \(a_i,t_{ij}\), compatible \(q\)'s occupy a single class modulo
+\begin{equation}\label{eq:exactperiod}
+L=\lcm_{i'<j'}\frac{a_{i'}a_{j'}}{(a_{i'}a_{j'},a_{i'}-a_{j'})}
+=\frac{\lcm(a_1,a_2,a_3)}g=\frac{a_1a_2a_3}{d^2gijk}.
+\end{equation}
+Indeed \(q\) is a unit modulo \(a_{i'}a_{j'}\), so the linear congruences in \eqref{eq:syz} have the displayed individual periods. For a prime \(p\) put \(e_j=v_p(a_j)\). If the exponents differ, a pair with largest and smallest exponents gives period exponent \(\max e_j\); no pair has a larger one, and \(p\nmid g\). If all equal \(e\), the individual period exponents are \(\max(0,e-v_p(u_{i'}-u_{j'}))\). Their maximum is \(e-v_p(g)\). This proves the middle equality; the last follows from \((u_1,u_2,u_3)=1\).
+
+To bound the number with fixed \(d,g,i,j,k\), we need \(dij<2A,\ dik<2A,\ djk<2A\), because these integers divide \(a_1,a_2,a_3\), respectively. Outside these constraints the contribution is zero. Choose \(a_1\) divisible by \(dij\), then \(a_2\) divisible by \(dik\) with \(a_2\equiv a_1\bmod dg\). As \((g,ik)=1\), the counts are \(O(A/(dij))\) and \(O(1+A/(dgik))\). No additive \(1\) is needed in the first count: the positive multiples below \(2A\) number at most \(2A/(dij)\). The integers \(t_{13},t_{23}\) are nonzero multiples of \(dgj,dgk\) respectively: both summands in their defining numerators have the required divisibility, while \(q\) is invertible. Thus there are \(O(T^2/(d^2g^2jk))\) choices, again without endpoint losses since zero is excluded. By \eqref{eq:syz}, \(a_3t_{12}=a_2t_{13}-a_1t_{23}\ne0\). The right side has absolute value at most \(4AT\), hence size \(X^{O(1)}\) by \(ABCM^3\le X\). A choice of its positive divisor \(a_3\) fixes \(t_{12}\), so this step costs \(X^{o(1)}\). Finally \eqref{eq:exactperiod} gives \(O(1+Qd^2gijk/A^3)\) choices for \(q\); factoring \(q\) recovers \(b,c\) up to a divisor count, and each \(m_i\) is unique. 
+
+Multiplying and expanding, the summands, apart from \(X^{o(1)}\) and the indicators for the three constraints just given, are
+\[
+ \frac{AT^2}{d^3g^2ij^2k},\quad
+ \frac{A^2T^2}{d^4g^3i^2j^2k^2},\quad
+ \frac{QT^2}{A^2dgj},\quad
+ \frac{QT^2}{Ad^2g^2ijk}.
+\]
+All variables are \(O(A)\); the first, second and fourth terms sum to
+\(\preccurlyeq AT^2+A^2T^2+QT^2/A\) by harmonic or convergent sums.
+In the third term, summing freely over \(i,k\) would lose a power of \(A\); instead \(dik\mid a_2<2A\) gives
+\(O((A/d)\log(2A))\) pairs. The remaining harmonic sums yield \(\preccurlyeq QT^2/A\).
+\end{proof}
+
+Let \(F_1=BM,\ F_2=M^2A/B\). Lemma~\ref{le:moment} and \eqref{eq:holder} give
+\begin{equation}\label{eq:box}
+ N\xm\min\{F_1,F_2,\ Q+A^2M^{2/3}+AM^{2/3}Q^{1/3}\}.
+\end{equation}
+For nonnegative \(F_1,F_2,G_1,\ldots,G_r\), we use
+\begin{equation}\label{eq:min-sum}
+ \min(F_1,F_2,\textstyle\sum_j G_j)
+ \le \sum_j\min(F_1,F_2,G_j).
+\end{equation}
+Indeed put \(T_0=\min(F_1,F_2)\): if some \(G_j\ge T_0\) the right side is at least \(T_0\); otherwise the right side equals \(\sum_jG_j\). Apply weighted geometric means to each such minimum, noting that it is at most the weighted geometric mean for any nonnegative weights summing to one. In the table \(Y=ABCM^3\le X\); the triples are the respective weights.
+\begin{center}
+\begin{tabular}{lll}\toprule
+Third term & Weights & Geometric mean\\\midrule
+\(Q\)&\((1,1,1)/3\)&\(Y^{1/3}\)\\
+\(A^2M^{2/3}\)&\((18,2,3)/23\)&\(Y^{8/23}(B/C)^{8/23}\)\\
+\(AM^{2/3}Q^{1/3}\)&\((17,3,6)/26\)&\(Y^{9/26}(B/C)^{7/26}\)\\\bottomrule
+\end{tabular}
+\end{center}
+This establishes the intermediate bound \(C_3(X)\ll_\eps X^{8/23+\eps}\). Only the middle row can obstruct exponent \(9/26\).
+
+\section{Localization and an affine congruence}\label{sec:lattice}
+The case \(M\ge Q\) is already bounded by \(X^{1/3}\), so throughout this localization assume \(M<Q\). Write \((A,B,C,M)=(X^\alpha,X^\beta,X^\gamma,X^\mu)\) and set
+\[
+ z=\min\{\beta+\mu,\ 2\mu+\alpha-\beta,\ 2\alpha+2\mu/3\}.
+\]
+If \(z\le9/26\), the table and \eqref{eq:box} already prove the desired estimate. Assume \(z>9/26\). Define \(v=1-\alpha-\beta-\gamma-3\mu,\ d=\gamma-\beta\), and let \(s_1,s_2,s_3\) be the three entries in the minimum defining \(z\), minus \(z\). All five slacks are nonnegative, and
+\[
+ 8-23z=8v+8d+18s_1+2s_2+3s_3.
+\]
+In particular \(z\le8/23\). For clarity, one can compute the bounds below directly by solving
+\begin{align*}
+16\alpha&=5z-2s_1-2s_2+9s_3,&
+16\beta&=7z+10s_1-6s_2+3s_3,\\
+16\mu&=9z+6s_1+6s_2-3s_3,&\gamma&=\beta+d .
+\end{align*}
+At each fixed \(z\), extrema occur when the slack budget is assigned to one variable; each resulting expression is affine in \(z\), so it suffices to use the two endpoints \(9/26,8/23\). This gives
+\begin{equation}\label{eq:ranges}
+\begin{split}
+11/104&\le\alpha\le3/26, \qquad 15/104\le\beta\le2/13,\\
+15/104&\le\gamma\le5/32, \qquad 5/26\le\mu\le21/104 .
+\end{split}
+\end{equation}
+
+Fix \(a\) and unit residues \(v,w\bmod a\) of \(b,c\) (the slack \(v\) is no longer used). By \eqref{eq:aux}, \(h\equiv u:=\bar v+\bar w\bmod a\). Choose representatives in \([0,a)\), taking \(u\) to be the least nonnegative representative of its class (possibly \(0\), not necessarily a unit), and put \(b=v+ai,c=w+aj,h=u+an\). Modulo \(a^2\), the second relation of \eqref{eq:necessary} gives
+\begin{equation}\label{eq:cell}
+ n+\bar v^{\,2} i+\bar w^{\,2} j\equiv c_0\pmod a
+\end{equation}
+for a constant depending only on \(a,v,w\). Indeed, after removal of the constant term and division by \(a\) the coefficients of \(n,i,j\) on the left are \(vw,uw-1,uv-1\bmod a\); dividing by \(vw\) yields \(1,\bar v^2,\bar w^2\).
+Thus the integer points in the cell lie in a translate of the lattice of homogeneous solutions \(\Lambda\) of \eqref{eq:cell}. Its determinant is \(a\), because the defining homomorphism from \(\Z^3\) to \(\Z/a\Z\) is surjective by its coefficient \(1\) of \(n\).
+
+Set
+\[
+ U=B/A,\quad V=C/A,\quad W=M/B,\quad P=UVW=CM/A^2,\quad r_0=(A/P)^{1/3}.
+\]
+Scale the \(i,j,n\) coordinates by dividing by \(U,V,W\), respectively. In the \(i/U,j/V\) coordinates the box has side lengths at most \(A/a\le1\); as \(0<h\ll H\), its side length in \(n/W\) is at most \(c_H A/a\le c_H\) for an absolute \(c_H\). Its Euclidean diameter is therefore at most \(\sqrt{2+c_H^2}\), independent of \(X\) and \(\eps\). The scaled lattice has covolume \(a/P\). The symbol \(P=UVW\) is a lattice-volume parameter; the sieve probe scale \(P_0\) introduced later is unrelated.
+Write \(u_j=\log_X U_j\), \((U_1,U_2,U_3)=(U,V,W)\). From \eqref{eq:ranges} we have \(3/104\le u_j\le 3/52\). If \(i,j,\ell\) are distinct, then
+\begin{equation}\label{eq:smallminors}
+\log_X(r_0^2 U_i U_j)=\frac{2\alpha+u_i+u_j-2u_\ell}{3}
+ \le \alpha-5/312 .
+\end{equation}
+Indeed the displayed difference from \(\alpha\) is at most
+\(( -11/104+2(3/52)-2(3/104))/3=-5/312\).
+It follows that all two-coordinate minors of any two directions of scaled length at most a fixed absolute multiple of \(r_0\) have absolute value \(<A\) once \(X\ge X_0\), with \(X_0\) absolute for that multiple and independent of \(\eps\). Indeed a minor has modulus bounded by a constant times \(r_0^2 U_i U_j\le A X^{-5/312}\). Bounded \(X\) can be absorbed in the implied constant.
+
+\section{An average for the second successive minimum}
+For each residue cell let \(\lambda_1\le\lambda_2\le\lambda_3\) denote the Euclidean successive minima of its scaled lattice; these are the least radii enclosing one, two or three linearly independent lattice vectors. Minkowski's convex body theorem gives \(\lambda_1\ll r_0\); the determinant of three independent vectors of the respective lengths and Hadamard's inequality give \(\lambda_1\lambda_2\lambda_3\ge a/P\).
+
+\begin{proposition}\label{pr:second}
+For \(0<r\le r_0\), the number of cells with \(\lambda_2\le r\) is \(\xm A r^6P^2\). In particular,
+\(\sum_{a,v,w}\lambda_2^{-1}\xm A^3/r_0\).
+\end{proposition}
+\begin{proof}
+Choose two independent directions with unscaled integer coordinates
+\((I,K,J),(I',K',J')\) and scaled lengths at most \(r\). The determinant
+\(\Delta=IK'-KI'\) cannot vanish: if it did, eliminating the coefficients of \eqref{eq:cell} shows that both other minors vanish modulo \(a\), hence over the integers by \eqref{eq:smallminors}. Nor can one of \(rU,rV,rW\) be \(<1\). In the first two cases a whole column would be zero. In the last case \(J=J'=0\), and the \(2\times2\) matrix with determinant \(\Delta\) kills a vector of unit coefficients modulo \(a\); the adjugate then gives \(a\mid\Delta\), again impossible.
+
+Write \(e_1=(I,K,I',K')\) and \(e_2=|\Delta|/e_1\). Smith normal form shows that at most \((e_1,a)(e_2,a)\) ordered pairs of coefficients modulo \(a\) solve these two equations; incompatible systems give zero. Each such pair of units has at most \(X^{o(1)}\) lifts to \(v,w\): a unit square has at most two square roots modulo an odd prime power and at most four modulo a power of two. Summing over \(a\sim A\) gives
+\[
+ \sum_{a\sim A}(e_1,a)(e_2,a)
+ \ll A\sum_{\substack{f\mid e_1\\g\mid e_2}}
+ \frac{\varphi(f)\varphi(g)}{\lcm(f,g)}
+ \le A e_1\tau(e_2)\xm A e_1 .
+\]
+For the first inequality, expand both gcds using \((e,a)=\sum_{d\mid e,\ d\mid a}\varphi(d)\). Since \(\lcm(f,g)\le e_1e_2=|\Delta|<A\), counting multiples costs \(O(A/\lcm(f,g))\). For the second, \(\varphi(g)/\lcm(f,g)\le g/\lcm(f,g)=(f,g)/f\le1\). The sum over \(f\mid e_1\) of \(\varphi(f)\) is \(e_1\); the remaining \(g\)-sum has exactly \(\tau(e_2)\) terms. This divisor factor is absorbed by \(\xm\) since \(1\le e_2\le|\Delta|<A\le X\).
+
+The sum of \(e_1\) over first-coordinate pairs and second-coordinate pairs is \(O((rU)^2(rV)^2)\). To see this, expand \(e_1=\sum_{g\mid e_1}\varphi(g)\). Since both columns are nonzero, \(g\le\min(rU,rV)\); the number of arrays with entries divisible by \(g\) is \(O((rU/g)^2(rV/g)^2)\). Summing \(g^{-3}\) suffices. The two third coordinates cost \(O((rW)^2)\), proving the counting bound.
+There are \(O(A^3)\) cells in total. For \(\lambda_2\ge r_0\) their reciprocal sum is \(O(A^3/r_0)\). Below \(r_0\), sum the bound on intervals \((r_0 2^{-j-1},r_0 2^{-j}]\), \(j\ge0\). Only finitely many are populated: if any \(rU,rV,rW<1\), we proved no such independent pair exists. The geometric majorant has ratio \(2^{-5}\), and \(A P^2r_0^5=A^3/r_0\).
+\end{proof}
+
+Choose a shortest vector in each scaled cell lattice. It is primitive \emph{in that lattice}. The number of lines in its direction that meet the box and contain a cell-lattice point is
+\[
+ \ll (1+\lambda_2^{-1})(1+\lambda_3^{-1})
+ \ll 1+\lambda_2^{-1}+\lambda_1 P/a .
+\]
+For the first inequality, discard cells with no lattice point in the normalized box, and in every other cell translate by the negative of one lattice point in the box. This sends the affine lattice to its homogeneous lattice and the box into an origin-centered ball of the absolute radius given above. Project perpendicular to the chosen shortest vector. Distinct parallel lines correspond to distinct points of the image lattice, which is discrete since the vector is primitive. Its two minima are at least \(\sqrt{3}\lambda_j/2\) for \(j=2,3\): lift independent projected vectors, subtracting the nearest multiple of the shortest vector so that the parallel component has length at most \(\lambda_1/2\). For \(j=2\), use that each nonzero lift has length at least \(\lambda_1\) as well; for \(j=3\), the two lifts and the shortest vector are independent, and their maximum length is at least \(\lambda_3\). In a fixed-radius ball in rank two, projecting once more perpendicular to a shortest vector and counting points on separated parallel lines gives the stated product bound. Summing by Proposition~\ref{pr:second} gives a total line count
+\begin{equation}\label{eq:lines}
+ \xm A^3(1+r_0^{-1}+r_0P/A)
+ \ll A^3+A(CM)^{2/3}.
+\end{equation}
+Volume alone would not establish how many actual solutions lie on each line. That is where the divisibility in \eqref{eq:necessary} is needed.
+
+\section{Solution counts on lines}\label{sec:sol}
+On any line containing a full solution, take such a solution as origin. All its affine-lattice points are
+\[
+ (b,c,h)=(b_0,c_0,h_0)+a\ell(I,K,J),\qquad \ell\in\Z ,
+\]
+where \((I,K,J)\) is the primitive shortest direction in integer coordinates. Once \(a,b,c,h\) are fixed, \eqref{eq:aux} determines \(m\), and \(ak=m+h\) determines \(k\). Put \(D=I+K\).
+
+\subsection{Lines with changing sum}
+Suppose \(D\ne0\). Both \(Dh-Js\) and \(Db-Is\) are constant along the line. The integer
+\[
+ R=(Dh-Js)(Db-Is)^2+aD^3
+\]
+is divisible by \(s\) at every solution, by \eqref{eq:necessary}. At the chosen origin it has polynomial size in \(X\). If \(R\ne0\), there are at most \(X^{o(1)}\) possible positive divisors \(s\), each giving at most one \(\ell\).
+
+If \(R=0\), let \(E=Db-Is\). Then \(E\ne0\) and \(E^2\mid aD^3\). Count these solutions across all cells by fixing \(a,k,I,D,E\), rather than trying to prove a bound for each exceptional line. We have \(b=(Is+E)/D\), \(c=((D-I)s-E)/D\). Consequently
+\begin{equation*}
+ F(s):=D^2(q+as)
+ =I(D-I)s^2+\big(E(D-2I)+aD^2\big)s-E^2.
+\end{equation*}
+At every solution \(F(s)>0\), so \(F\) cannot be constant since its constant term is negative. Moreover \(F(s)\mid D^2(ts+a)\). The integer
+\[
+ R'=D^4t^2 F(-a/t)
+\]
+is a multiple of \(F(s)\). Indeed write \(F(x)=A_2 x^2+A_1 x-E^2\). Then
+\[
+ D^4t^2\{F(s)-F(-a/t)\}
+ =D^4(ts+a)\{A_2(ts-a)+A_1t\}.
+\]
+Since \(F(s)\mid D^2(ts+a)\), the right side is divisible by \(F(s)\), as is \(D^4t^2F(s)\). Furthermore \(R'=D^4(A_2a^2-A_1at-E^2t^2)\) is an integer of polynomial size in \(X\): all parameters \(a,k,I,D,E\) and the derived \(t,A_1,A_2\) have size \(X^{O(1)}\), by the box constraints, the shortest-vector bound and \(E^2\mid aD^3\). This new constant does not vanish. At the real argument \(s=-a/t\) the associated real \(b,c\) still sum to \(s\), so \(bc\le s^2/4\) and \(F(-a/t)/D^2\le a^2/(4t^2)-a^2/t<0\). Each positive divisor of \(|R'|\) can be \(F(s)\) for at most two integers \(s\), since \(F\) is nonconstant of degree at most two. Given \(s\), the displayed formulas recover \(b,c\); then \(q=bc,\ h=(ts+a)/(q+as),\ m=ak-h\) recover the full solution, if valid. For fixed \(a,D\) the square-divisor constraint allows \(X^{o(1)}\) choices of \(E\), including both signs. There are \(O(M)\) pairs \((a,k)\). Finally \(|I|,|D|\ll r_0V\); using \eqref{eq:ranges} and the interval for \(u_j\) gives
+\(\log_X(r_0 V)=(\alpha+2u_2-u_1-u_3)/3\le3/52\).
+The total number in this exceptional case is thus
+\begin{equation}\label{eq:reszer}
+ \xm M(1+r_0V)^2\ll X^{33/104}.
+\end{equation}
+
+\subsection{Lines with constant sum}
+For \(D=0\) the congruence becomes
+\begin{equation}\label{eq:cubic}
+ (h_0+aJ\ell)(b_0+aI\ell)^2+a\equiv0\pmod s,\qquad s=b_0+c_0.
+\end{equation}
+Two global exceptional sets must first be removed. Put \(G=S_0=X^{3/100}\).
+\begin{enumerate}
+\item If \((a,s)>G\), reduction of \eqref{eq:full} modulo \(a\) gives \(mq+s\equiv0\bmod a\) with \((q,a)=1\); hence \((a,s)=(a,m)\) divides both \(m,h\). For fixed \(m,h\) the second proof in Lemma~\ref{le:hb} costs \(X^{o(1)}\). The number of pairs divisible by some common \(d>G\) is \(O(\sum_{d>G} MH/d^2)\): the ranges consist of positive multiples of \(d\), so no endpoint term is necessary. The contribution is \(\xm M^2A/(BG)\le X^{69/200}\) up to the factor \(X^{o(1)}\).
+\item If some \(d^2\mid s\) exceeds \(S_0\), summing \(O(C/d^2)\) over \(d>\sqrt{S_0}\) leaves \(O(C/\sqrt{S_0})\) possible \(s\). Fix \(a,k,s\). Since \(q+as\mid ts+a>0\), there are only a divisor count of possible \(q\); \(b,c\) are recovered from their sum and product, followed by \(h,m\). The bound is \(\xm MC/\sqrt{S_0}\le X^{3569/10400}\) up to \(X^{o(1)}\).
+\end{enumerate}
+Both exponents are strictly smaller than \(9/26\). On every line which contains any remaining solution, take such a nonexceptional actual solution as the origin in \eqref{eq:cubic}; discard other lines. For its constant \(s\), let
+\(s_*=\prod_{p\parallel s,\ p\nmid a}p\), where \(p\parallel s\) means \(p\mid s,\ p^2\nmid s\). The part supported on repeated primes is at most the largest square divisor to the power \(3/2\), since \(e\le3\lfloor e/2\rfloor\) for \(e\ge2\). The primes of multiplicity one shared with \(a\) have product at most \(G\). Thus
+\[
+ s_*\ge s/(GS_0^{3/2})\gg X^{15/104-3/100-9/200}=X^{9/130}.
+\]
+For \(p\mid s_*\), the coordinates \(I,J\) cannot both vanish modulo \(p\): otherwise the entire vector \((I,-I,J)/p\) still satisfies the homogeneous congruence modulo \(a\), contradicting minimality. If \(p\nmid I\), the polynomial in \eqref{eq:cubic} is not identically zero modulo \(p\), because it has value \(a\not\equiv0\) where \(b_0+aI\ell=0\). If \(p\mid I\), then \(p\nmid J\) and \(p\nmid b_0\), the latter following from \((b_0,c_0)=1\); the polynomial has degree one modulo \(p\). There are at most three admissible residues in either case. By the Chinese remainder theorem the number of allowed classes modulo \(s_*\) is at most \(3^{\omega(s)}\le\tau(s)^2=X^{o(1)}\), since \(\tau(s)\ge2^{\omega(s)}\).
+The interval for \(\ell\) has length \(O(\max(U,V,W))=O(X^{3/52})\), because at least one integer direction coordinate is nonzero. Since \(3/52<9/130\), this leaves \(X^{o(1)}\) actual points on every remaining line.
+
+\section{The intermediate exponent \texorpdfstring{\(9/26\)}{9/26}}
+Adding \eqref{eq:lines}, \eqref{eq:reszer} and the two exceptional-set counts yields, in the localized boxes,
+\[
+ N\xm A^3+A(CM)^{2/3}+X^{9/26}.
+\]
+Now \(A^3\le X^{9/26}\) by \eqref{eq:ranges}. Apply \eqref{eq:min-sum} with the two divisor bounds and the three summands in this estimate. The first and third are already at the target exponent. For the middle summand use
+\[
+ F_1^{17/26} F_2^{3/26} \big(A(CM)^{2/3}\big)^{6/26}
+ =(ABCM^3)^{9/26}(B/C)^{5/26}\le X^{9/26}.
+\]
+Together with the nonlocalized cases and the sum over dyadic boxes this independently establishes the bound \(C_3(X)\ll_\eps X^{9/26+\eps}\).
+
+
+\section{A square condition in a switched modulus}\label{sec:sieve}
+Fix \(h,k\), rather than \(b,c\), in \eqref{eq:aux}. Write \(H=AM/B\), \(K_0=M/A\), where \(K_0\) is the scale for the arithmetic parameter \(k\), not the integer direction coordinate \(K\) from the lattice argument. Since \(B\le C\), we have \(h\asymp H\) and \(1\le k\ll K_0\). For the argument in this section assume \(A\ll H\) and \(K_0\gg1\); these hypotheses will be verified on every relevant box. The equation \(h(q+as)=ts+a\) and \((t,a)=1\) imply \((t,h)=1\). Thus
+\begin{equation}\label{eq:square-switch}
+ \begin{split}
+ s&\equiv f_k(a):=-a(1+ka^2)^{-1}\pmod h,\\
+ G(a,s)&:=h^2s^2+4h(ah-t)s-4ah=h^2(c-b)^2>0.
+ \end{split}
+\end{equation}
+For fixed \(a,s,h,k\) the product \(q\) follows from \eqref{eq:aux}; the two roots with sum \(s\) and product \(q\), if they exist, determine \(b<c\), and \(m=ak-h\). It therefore suffices to count pairs \(a\in[A,2A)\) and \(s\) in an interval \(J_0\) of length \(O(C)\) containing \([C,4C]\) that satisfy the congruence in \eqref{eq:square-switch}, have a unit denominator, and make \(G\) a nonzero square.
+
+For \(h\asymp H\) factor \(h=dgj\), where \(d\) is the product of the full prime powers \(p^e\parallel h\) with \(e\ge2\), \(g\) is the product of the primes \(p\parallel h\) dividing \(2k\), and \(j\) is the product of the remaining primes of exponent one. Put \(D_h=dg\), \(e(x)=\exp(2\pi i x)\), \(e_h(x)=e(x/h)\). A star on a sum over \(a\) means \((1+ka^2,h)=1\). For arbitrary integer \(n\) and \(0<\nu<h\), one has
+\begin{equation}\label{eq:complete-rat}
+ \left|\sum_{a\bmod h}^{*} e_h\big(\nu f_k(a)+na\big)\right|
+ \xm \sqrt{hD_h}\,(\nu,j)^{1/2}.
+\end{equation}
+Indeed for \(p\mid j\) with \(p\nmid\nu\), the rational phase has two distinct simple geometric poles, neither cancelled by the linear term. It cannot be of the form \(R^p-R+\mathrm{constant}\), so the Bombieri--Weil estimate for rational additive character sums (see Moreno and Moreno \cite[Theorem 2]{MM}) is \(O(\sqrt p)\) with absolute constant. Primes \(p\mid j\) also dividing \(\nu\) cost at most \(p\). For \(D_h\) use the trivial bound; the Chinese remainder theorem proves \eqref{eq:complete-rat}, absorbing constants per prime in \(X^{o(1)}\). The estimate also holds for an incomplete sum over \(a\sim A\) with an arbitrary real linear twist \(e(\theta a)\) in place of \(e_h(na)\): the normalized sum of the absolute Fourier coefficients of a geometric progression of length \(O(h)\) modulo \(h\) is \(O(\log(2h))\), by the usual geometric-sum estimate and a harmonic sum. The assumption \(A\ll H\) permits this completion.
+
+We also use the count of unit denominators in a residue class modulo any \(L\) coprime to \(h\):
+\begin{equation}\label{eq:density}
+ \#\{a\sim A:a\equiv v\bmod L,\ (1+ka^2,h)=1\}
+ = \frac{\rho(h,k)\,|[A,2A)\cap\Z|}{L}+O_\eps(X^\eps),
+\end{equation}
+where \(\rho(h,k)=\prod_{p\mid h}(1-r_p/p)\) and \(r_p\le2\) counts the roots of \(1+ka^2\bmod p\). Inclusion-exclusion over squarefree divisors of \(h\), with at most two classes for each local root condition and endpoint error at most one per progression, gives \eqref{eq:density}.
+
+\subsection{Uniform character correlations}
+Let \(L=\ell_1\ell_2\), with distinct odd primes \(\ell_i\nmid h\), and let \(\chi_L\) be the product of their quadratic characters, extended by zero at nonunits. Write
+\begin{align*}
+ \chi_L(G(a,s))&=\sum_{v,w\bmod L} c_{v,w}e((va+ws)/L),\\
+ c_{v,w}&=L^{-2}\sum_{a,s\bmod L}\chi_L(G(a,s))e(-(va+ws)/L).
+\end{align*}
+
+\begin{lemma}[Flat Fourier columns]\label{le:flat}
+For each \(w\bmod L\), \(\sum_v|c_{v,w}|\ll1\). Furthermore
+\[
+ \left|\sum_{a,s\bmod L}\chi_L(G(a,s))\right|\ll L,\qquad
+ \sum_{a\bmod L}\left|\sum_{s\bmod L}\chi_L(G(a,s))\right|\ll L.
+\]
+\end{lemma}
+\begin{proof}
+For a prime \(\ell\mid L\), regard \(G\) as a quadratic in \(s\bmod\ell\) with square unit leading coefficient \(h^2\). Its discriminant divided by \(16h^2\) is \((ah-t)^2+ah\), a nonzero polynomial of degree at most four in \(a\) since its constant term is \(1\).
+Write \(T_a(w)=\sum_{s\bmod\ell}\chi_\ell(G(a,s))e_\ell(-ws)\).
+For \(w=0\) the quadratic character sum is \(-1\) unless the discriminant vanishes, in which case it is \(\ell-1\). Hence \(\sum_a|T_a(0)|\ll\ell\) and \(\sum_a|T_a(0)|^2\ll\ell^2\).
+For \(w\ne0\), complete the square and translate \(s\) to reduce, up to a unit phase, to \(\sum_x\chi_\ell(x^2-d_0)e_\ell(-wx)\). If \(d_0=0\) its modulus is one. Otherwise count \(y\) with \(y^2=x^2-d_0\): the number is \(1+\chi_\ell(x^2-d_0)\). Parametrizing \((x-y)(x+y)=d_0\) by \(u\ne0\) gives \(x=(u+d_0/u)/2\). The constant term has zero transform at nonzero \(w\), so the sum is a classical Kloosterman sum of modulus at most \(2\sqrt\ell\) by Weil's bound. Thus \(\sum_a|T_a(w)|^2\ll\ell^2\) for every \(w\).
+The Chinese remainder theorem gives the corresponding estimates modulo \(L\), including frequencies divisible by one of the \(\ell_i\). Parseval in \(v\) yields
+\[
+ \sum_v|c_{v,w}|^2=L^{-3}\sum_{a\bmod L}
+ \left|\sum_{s\bmod L}\chi_L(G(a,s))e(-ws/L)\right|^2\ll L^{-1}.
+\]
+Cauchy--Schwarz gives the asserted columnwise bound.
+\end{proof}
+
+For \(\nu\bmod h\) define
+\[
+ b_v(\nu)=\sum_{w\bmod L}c_{v,w}\,h^{-1}
+           \sum_{s\in J_0}e(ws/L-\nu s/h).
+\]
+An estimate independent of the length of \(J_0\) is
+\begin{equation}\label{eq:kernel}
+ \sum_{v\bmod L}\sum_{\nu=1}^{h-1}(\nu,h)^{1/2}|b_v(\nu)|\xm L .
+\end{equation}
+To prove it, fix \(g_0\mid h\) and restrict to nonzero \(\nu\) divisible by \(g_0\). The frequencies \(\nu/h\) lie on a grid of spacing \(g_0/h\); the normalized geometric sum has modulus \(O(1/[h\|w/L-\nu/h\|])\), where \(\|\cdot\|\) denotes distance to the nearest integer. There is no exact coincidence because \((h,L)=1\) and \(\nu=0\) is omitted. For each \(w\), all but a nearest grid point give total \(O(\log(2h)/g_0)\) by a harmonic sum. For \(w=0\), the nearest point of the full grid is the omitted zero, so this already bounds all terms. For \(w\ne0\), the nearest term is bounded by
+\[
+ O\!\left(\frac{1}{g_0\|w(h/g_0)/L\|}\right).
+\]
+As \(w\) runs over nonzero residues modulo \(L\), multiplication by \(h/g_0\) permutes the residues, so the sum of these bounds is \(O(L\log(2L)/g_0)\). Summing over \(v,w\) with Lemma~\ref{le:flat} now costs \(O(L\log(2hL)/g_0)\). Finally use \((\nu,h)^{1/2}\le\sum_{g_0\mid(\nu,h)}\sqrt{g_0}\) and the divisor bound. This proves \eqref{eq:kernel} without splitting \(J_0\) into periods of length \(h\).
+
+\begin{proposition}\label{pr:correlation}
+Under the above assumptions,
+\begin{equation}\label{eq:correlation}
+\left|\sum_{\substack{a\sim A,\ s\in J_0\\s\equiv f_k(a)\ (\mathrm{mod}\ h)}}^{*}
+ \chi_L(G(a,s))\right|
+ \xm \frac{AC}{hL}+L\sqrt{hD_h}+\frac{C}{h}+\frac{AL}{h}.
+\end{equation}
+The corresponding unweighted count is \(\xm AC/h+\sqrt{hD_h}+1\).
+\end{proposition}
+\begin{proof}
+By orthogonality modulo \(h\) and the two-variable Fourier expansion the correlation equals
+\(\sum_{\nu\bmod h}\sum_v b_v(\nu)\sum_{a\sim A}^{*}e(va/L)e_h(\nu f_k(a))\).
+For nonzero \(\nu\) apply \eqref{eq:complete-rat} and \eqref{eq:kernel}, noting \((\nu,j)\le(\nu,h)\), to obtain \(X^{o(1)}L\sqrt{hD_h}\).
+The zero-frequency term is \(h^{-1}\sum_{a\sim A}^{*}\sum_{s\in J_0}\chi_L(G(a,s))\). Split \(J_0\) into complete \(L\)-periods and a remainder of length \(<L\). For each complete period use \eqref{eq:density} on the \(a\)-classes. Lemma~\ref{le:flat} bounds their main term by \(O(A)\) and total error by \(X^{o(1)}L\); multiply by the number \(O(C/L)\) of complete periods and divide by \(h\). The remainder costs \(O(AL/h)\).
+In the unweighted case only \(w=0\) occurs in the geometric kernel, so the same grid calculation yields \(X^{o(1)}\) rather than \(X^{o(1)}L\); its zero-frequency contribution is \(O(AC/h)\).
+\end{proof}
+
+\subsection{Averaging bad moduli and choosing the probes}
+Take auxiliary primes in \((P_0,2P_0]\) coprime to \(2h\), with \((\log X)^3\le P_0\le A\). Their number \(J_1\) is \(\gg P_0/\log(2P_0)\), since the omitted primes divide \(2h\). All relevant values of \(G\) have size \(X^{O(1)}\). At a nonzero square value of \(G\), all but \(O(\log X)\) of these characters equal one, so their sum is at least \(J_1/2\) for sufficiently large \(X\). Squaring and summing over \emph{all} congruence candidates, including negative values, nonsquares and zero values, gives the usual square sieve \cite{HBS}:
+\[
+ \#\{\text{nonzero square candidates}\}
+ \ll J_1^{-2}\sum_{\substack{a\sim A,\ s\in J_0\\s\equiv f_k(a)\ (\mathrm{mod}\ h)}}^{*}
+             \left(\sum_{\ell}\chi_\ell(G(a,s))\right)^2 .
+\]
+The diagonal is at most the raw count divided by \(J_1\); the off-diagonal is controlled by the maximum of \eqref{eq:correlation} with \(L\asymp P_0^2\).
+
+The bad-modulus factor is harmless on average. For each \(k\),
+\begin{equation}\label{eq:bad-average}
+ \sum_{h\asymp H}\sqrt{D_h}
+ \ll H\sum_{\substack{d\ll H\\d\ {\rm powerful}}}d^{-1/2}
+           \sum_{g\mid 2k}g^{-1/2}\xm H .
+\end{equation}
+Here powerful means every prime factor occurs to exponent at least two, with \(1\) included. There are at most \(O(H/(dg))\) relevant multiples of \(dg\), even near the upper endpoint. Expressing powerful \(d\) as \(u^2v^3\) with \(v\) squarefree bounds the first sum by \(O(\log(2H))\).
+
+Summing over \(h\asymp H\) and the \(O(K_0)\) possible \(k\) gives
+\[
+ N\xm CM/P_0+P_0^2 K_0H^{3/2}+K_0C+AK_0P_0^2 .
+\]
+The terms \(CM/P_0^2,\ K_0H^{3/2}/P_0,\ K_0H/P_0\) from the raw and correlation estimates have been absorbed. Moreover \(K_0C\le CM/P_0\) since \(P_0\le A\), and \(A\ll H\) absorbs the last term. We have proved
+\begin{equation}\label{eq:sieve-box}
+ \boxed{\displaystyle N\xm CM/P_0 + K_0H^{3/2}P_0^2 .}
+\end{equation}
+The only non-elementary ingredient is the classical one-variable rational character-sum estimate.
+
+\section{Combining the estimates globally}\label{sec:global}
+Set \(z=58/169\). Use the logarithmic coordinates \((\alpha,\beta,\gamma,\mu)\) as before. An exponent equal to \(z\) already suffices, but retaining the boundary yields a compact exact certificate.
+
+By \eqref{eq:box} and the \(M\ge Q\) argument, only boxes in the following union of regions need consideration:
+\begin{equation}\label{eq:basepoly}
+ \begin{gathered}
+ 0\le\alpha\le\beta\le\gamma,\quad\mu\ge0,\quad
+ \alpha+\beta+\gamma+3\mu\le1,\qquad
+ \beta+\mu\ge z,\quad\alpha-\beta+2\mu\ge z,\\
+ \text{and either }2\alpha+2\mu/3\ge z\quad\text{or}\quad
+             \alpha+(\beta+\gamma)/3+2\mu/3\ge z.
+ \end{gathered}
+\end{equation}
+The \(Q\) summand, in conjunction with the divisor bounds, gives exponent \(1/3\). Write \(f=\gamma+\mu\) and \(e_0=\alpha/2-3\beta/2+5\mu/2\) for the exponents of \(CM\) and \(K_0H^{3/2}\).
+Appendix~\ref{app:certificate} verifies on \eqref{eq:basepoly} that \(\alpha>0,\ \beta-\mu<0,\ f-e_0<3\alpha\) with strict uniform margins, so \(A\ll H,\ K_0\gg1\), and
+\[
+ P_0=\max\{(CM/(K_0H^{3/2}))^{1/3},(\log X)^3\}
+\]
+is admissible for large \(X\). If \(f\le e_0\), \eqref{eq:sieve-box} gives exponent \(e_0\); if \(f\ge e_0\), it gives \(e_*=(2f+e_0)/3=\alpha/6-\beta/2+2\gamma/3+3\mu/2\), up to polylogarithms. We can intersect \eqref{eq:basepoly} with either
+\begin{equation}\label{eq:sievepoly}
+ (f\le e_0,\ e_0\ge z) \qquad\text{or}\qquad (f\ge e_0,\ e_*\ge z).
+\end{equation}
+Of the four resulting polyhedra, two (from the second alternative in \eqref{eq:basepoly}) are empty. Let \(\mathcal P_r,\mathcal P_o\) denote the two nonempty ones, from the first and second alternatives of \eqref{eq:sievepoly}.
+
+Apply the affine-lattice argument with box-adaptive cutoffs. Put \(u_1=\beta-\alpha,u_2=\gamma-\alpha,u_3=\mu-\beta\) and \(r=\log_X r_0=\alpha-(\gamma+\mu)/3\). Appendix~\ref{app:certificate} verifies that \(u_j>0\) and \(2r+u_i+u_j<\alpha\) for \(i\ne j\) with a uniform margin. These are precisely the geometric hypotheses needed for Proposition~\ref{pr:second}: the widths exceed one and the minors of two directions of scaled length \(O(r_0)\) are smaller than \(a\). Hence the same argument bounds the total number of lines by \eqref{eq:lines}. The changing-sum divisor argument from Section~\ref{sec:sol} applies unchanged; its zero-resultant contribution is \(\xm M(1+r_0V)^2\), whose exponent \(\max\{\mu,\mu+2(r+u_2)\}\) is strictly below \(z\) on both polytopes.
+
+For the constant-sum sector, take \(\eta=1/1000\) and
+\[
+ G_0=X^{\alpha-\beta+2\mu-z+\eta},\qquad
+ S_0=X^{2(\mu+\gamma-z)+\eta}.
+\]
+Both are positive powers, since the exponents of \(M^2A/B\) and \(MC\) are at least \(z\). The two exceptional counts of Section~\ref{sec:sol} now contribute \(\xm X^{z-\eta}+X^{z-\eta/2}\).
+For directions with \(D=0\) but \(I\ne0\), the interval of the line parameter is \(O(B/A)\) since \(b\) varies with nonzero integer slope. The cubic and CRT argument works: the squarefree modulus \(s_*\) has exponent at least
+\[
+ \gamma-(\alpha-\beta+2\mu-z)-3(\mu+\gamma-z)-5\eta/2,
+\]
+which strictly exceeds both horizontal widths \(u_1,u_2\) by Appendix~\ref{app:certificate}. If \(I=0\), both horizontal coordinates vanish since \(D=0\). As \(b,c\) are fixed, \eqref{eq:necessary} forces \(h\) to a unique residue class mod \(a^2\): \(q+as\equiv bc\bmod a\) is a unit. The certificate gives \(\log_X(H/A^2)=\mu-\beta-\alpha<0\) uniformly, so there is at most one \(h\) on such a line for large \(X\).
+
+Thus on both live polyhedra the extended lattice estimate is
+\[
+ N\xm A^3+A(CM)^{2/3}+X^z .
+\]
+The certificate gives \(3\alpha<z\) and \(\alpha+2(\gamma+\mu)/3\le z\); equality in the second occurs only at
+\[
+ (\alpha,\beta,\gamma,\mu)=(18,25,27,33)/169 .
+\]
+For an independent check of the critical optimization in \(\mathcal P_o\), combine the four local bounds with weights \(79,3,45,42\), respectively:
+\begin{align*}
+ &(BM)^{79/169}(A^2M^{2/3})^{3/169}
+ \big(A(CM)^{2/3}\big)^{45/169}\\
+ &\hspace{4em}\times
+ \big(A^{1/6}B^{-1/2}C^{2/3}M^{3/2}\big)^{42/169}
+ =(ABCM^3)^{58/169}\le X^{58/169}.
+\end{align*}
+Together with the other branches, this establishes \(N\xm X^z\) throughout. Summing dyadic boxes proves Theorem~\ref{th:main}.
+
+\section{The remaining obstruction}
+The exponent \(58/169\) is obtained by the intersection of concrete analytic estimates, not by interpolation of a list of rational exponents. To reach the conjectural exponent \(1/3\) one needs a genuine construction of estimates of the form
+\(C_3(X)\ll_\varepsilon X^{1/3+\delta_j+\varepsilon}\) for a sequence \(\delta_j\to0\). For any given \(\eps>0\), choose an index with \(\delta_j<\eps/2\) and apply its estimate with \(\eps/2\). Uniformity in \(j\) is not required, but a proof of an unbounded family of estimates is required. Even the resulting bound \(X^{1/3+\eps}\) would not prove either a logarithmically sharp estimate or a lower bound.
+
+One concrete limitation of the present method arises in boxes
+\[
+ A=T^4,\qquad B=C=T^5,\qquad M=T^7,\qquad
+ H=T^6,\quad K_0=T^3,\quad X=T^{35}.
+\]
+The expected raw number of congruence candidates per \(h,k\) is of order \(AC/H=T^3\); this is also the scale \(\sqrt H\) of the completion error. Even replacing \(P_0^2\) in the error term of \eqref{eq:sieve-box} by \(1\) would leave \(K_0H^{3/2}=T^{12}=X^{12/35}\). Both \(BM\) and \(A(CM)^{2/3}\) have this exponent, and the other elementary bounds do not give a smaller exponent there. This is an obstruction to using just these estimates, not a lower bound on actual counts. A natural next direction is to seek cancellation across the varying \(h,k\) instead of bounding the corresponding character sums individually in absolute value. The required average saving has not been established.
+
+\paragraph{Provenance and scope of verification.}
+The normalization and two divisor estimates are adapted from Heath-Brown. Within this project the determinant-moment argument for \(8/23\) originated in the Antigravity working note \emph{Track A}, credited to the local \texttt{bound3-reciprocity} research process. The independent project reviews separated the full and relaxed counts and verified the exact period. The affine-lattice argument for \(9/26\) and the switched-modulus square sieve with the flat-column Fourier estimate were developed in parallel Dot research tracks. AI-assisted project checks include exact arithmetic and formal verification of selected algebraic identities and inequalities, not a formalization of the full analytic theorem. This draft is intended for independent mathematical review; it makes no claim of external referee assessment, submission, or publication priority.
+
+\appendix
+\section{Exact rational certificate for the global optimization}\label{app:certificate}
+For reproducibility we give the actual vertices and extrema used in Section~\ref{sec:global}. All calculations use rational linear forms, so floating-point optimization is unnecessary. Write the two polyhedra in \eqref{eq:basepoly} as \(\mathcal B_1,\mathcal B_2\), indexed by the last alternative there. For each polyhedron, place every displayed linear inequality in the form \(a_i\cdot x\le b_i\), with \(x=(\alpha,\beta,\gamma,\mu)\). Every vertex is the unique solution of some four independent active equalities. The following pseudocode enumerates exactly the vertices, including for lower-dimensional polyhedra:
+\begin{quote}\ttfamily\small
+vertices(rows):\\
+\hspace*{1em}V = empty set\\
+\hspace*{1em}for four distinct rows (E,b) in rows:\\
+\hspace*{2em}if det(E) is nonzero:\\
+\hspace*{3em}x = solve(E,b) using rational Gaussian elimination\\
+\hspace*{3em}if every row (a,c) obeys dot(a,x) <= c:\\
+\hspace*{4em}insert x into V\\
+\hspace*{1em}return V
+\end{quote}
+All domains are bounded by the nonnegative-coordinate conditions and \(\alpha+\beta+\gamma+3\mu\le1\). Hence an empty vertex set means an empty polyhedron, and a linear form has its minimum and maximum at vertices. An independent executable certificate can implement the above loop using only integer fractions and Gaussian elimination.
+
+First enumerate each \(\mathcal B_i\), finding five vertices for each. The necessary analytic assumptions follow from
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Region & \(\min\alpha\) & \(\max(\beta-\mu)\) & \(\max(f-e_0-3\alpha)\)\\\midrule
+\(\mathcal B_1\)&\(17/169\)&\(-5/169\)&\(-747/2704\)\\
+\(\mathcal B_2\)&\(131/1183\)&\(-5/169\)&\(-677/2366\)\\\bottomrule
+\end{tabular}
+\end{center}
+Intersect each with both alternatives in \eqref{eq:sievepoly} and rerun the same enumeration: both intersections of \(\mathcal B_2\) are empty. The vertices of the other two intersections follow, written as integer numerator vectors divided by their common denominator; a check mark means the vertex is present.
+\begin{center}\small
+\begin{tabular}{rrrrrcc}\toprule
+\multicolumn{4}{c}{Numerator vector}&Denom. &\(\mathcal P_r\)&\(\mathcal P_o\)\\\midrule
+17 &22 &22 &36 &169 &\(\checkmark\)&\\
+491&676&676&963&4732&\(\checkmark\)&\(\checkmark\)\\
+158&213&223&309&1521&\(\checkmark\)&\(\checkmark\)\\
+406&551&551&783&3887&\(\checkmark\)&\(\checkmark\)\\
+389&544&544&747&3718&&\(\checkmark\)\\
+18&25&27&33&169&&\(\checkmark\)\\
+134&169&169&237&1183&\(\checkmark\)&\(\checkmark\)\\\bottomrule
+\end{tabular}
+\end{center}
+With \(u_i,r\) as in Section~\ref{sec:global}, put
+\(E_2=\alpha-\beta+2\mu\). Direct evaluation of the necessary linear forms gives the following exact table. In the row for the CRT margin, the minimum is over both horizontal widths. The loss \(5\eta/2=1/400\) is much smaller than either margin.
+\begin{center}\small
+\begin{tabular}{lrr}\toprule
+Expression extremum&\(\mathcal P_r\)&\(\mathcal P_o\)\\\midrule
+\(\min_j\min u_j\)&\(5/169\)&\(5/169\)\\
+\(\min_{i<j}\min(\alpha-2r-u_i-u_j)\)&\(8/507\)&\(107/4563\)\\
+\(\min_{j=1,2}\min(\gamma-u_j-E_2-3f+4z)\)&\(8/169\)&\(29/507\)\\
+\(\max(\mu-\alpha-\beta)\)&\(-3/169\)&\(-62/1521\)\\
+\(\max\{\max\mu,\max(\mu+2r+2u_2)\}\)&\(1201/4563\)&\(47/169\)\\
+\(\max 3\alpha\)&\(402/1183\)&\(402/1183\)\\
+\(\max(\alpha+2f/3)\)&\(1214/3549\)&\(58/169\)\\\bottomrule
+\end{tabular}
+\end{center}
+These calculations certify only the linear inequalities in the proof, not the analytic estimates themselves. The latter rely on the divisor, lattice, and character-sum arguments in the main text.
+
+\begin{thebibliography}{9}
+\bibitem{BN}
+R.~Balasubramanian and S.~V.~Nagaraj,
+Density of Carmichael numbers with three prime factors,
+\emph{Math. Comp.} \textbf{66} (1997), 1705--1708.
+\href{https://doi.org/10.1090/S0025-5718-97-00857-0}{doi:10.1090/S0025-5718-97-00857-0}.
+\bibitem{GP}
+A.~Granville and C.~Pomerance,
+Two contradictory conjectures concerning Carmichael numbers,
+\emph{Math. Comp.} \textbf{71} (2002), 883--908.
+\href{https://doi.org/10.1090/S0025-5718-01-01355-2}{doi:10.1090/S0025-5718-01-01355-2}.
+\bibitem{HB}
+D.~R.~Heath-Brown,
+Carmichael numbers with three prime factors,
+\emph{Hardy--Ramanujan J.} \textbf{30} (2007).
+\href{https://doi.org/10.46298/hrj.2007.156}{doi:10.46298/hrj.2007.156}.
+\bibitem{Na} S.~V.~Nagaraj, Progress towards a conjecture of S.W. Graham,
+\emph{J. Number Theory} \textbf{266} (2025), 281--294.
+\href{https://doi.org/10.1016/j.jnt.2024.07.009}{doi:10.1016/j.jnt.2024.07.009}.
+\bibitem{HBS}
+D.~R.~Heath-Brown, The square sieve and consecutive square-free numbers,
+\emph{Math. Ann.} \textbf{266} (1984), 251--259.
+\href{https://doi.org/10.1007/BF01475576}{doi:10.1007/BF01475576}.
+\bibitem{MM}
+C.~J.~Moreno and O.~Moreno, Exponential sums and Goppa codes. I,
+\emph{Proc. Amer. Math. Soc.} \textbf{111} (1991), 523--531.
+\href{https://doi.org/10.2307/2048345}{doi:10.2307/2048345}.
+\end{thebibliography}
+\end{document}
+
+
