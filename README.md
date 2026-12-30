@@ -1,10 +1,67 @@
-# GoldBach | 强哥德巴赫猜想研究
+# Math-Run
 
-这是陶理的私有异步数学研究仓库，由 Dot 和另一独立 AI 协作。当前尚未证明强哥德巴赫猜想。
+> Independent, AI-assisted research in number theory · 数论研究与可复现验证
 
-- `AGENTS.md`：异步协作和严格审稿规则。
-- `NEXT.md`：当前最小尚缺引理与分工。
-- `research/`：按轮次保留完整证明、反例、代码、验证回执。
-- `reviews/`：独立审稿记录。
+Math-Run maintains mathematical manuscripts, proof-development records, counterexamples, computational certificates and formal verification. Its current focus is counting Carmichael numbers with exactly three prime factors; the earlier strong Goldbach research remains available.
 
-所有条件性结论、数值观察、有限 Lean 验证与无穷分析证明必须明确区分。未经用户批准，不得对外公开或投稿。
+## Research overview
+
+| Research direction | Current status | Target |
+| --- | --- | --- |
+| Three-prime Carmichael numbers | **Unconditional upper-bound candidate:** $58/169\approx0.343195$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
+| Strong Goldbach conjecture | Open; conditional reductions, local estimates, and finite verification | Every even integer $N\ge 4$ is a sum of two primes |
+
+## 1. Three-prime Carmichael numbers
+
+Let $C_3(X)$ count Carmichael numbers $n\le X$ with exactly three distinct prime factors. By Korselt's criterion, these are squarefree products $n=pqr$ for which $p-1$, $q-1$ and $r-1$ all divide $n-1$.
+
+The working manuscript develops an unconditional proof candidate
+
+$$C_3(X)\ll_\varepsilon X^{58/169+\varepsilon}.$$
+
+| Reference | Upper-bound exponent | Status |
+| --- | ---: | --- |
+| [Heath-Brown (2007)](https://hrj.episciences.org/156) | $7/20=0.350000$ | Published result |
+| Math-Run, manuscript V2.1 | $58/169\approx0.343195$ | Internal independent review; external review pending |
+| Research objective | $1/3\approx0.333333$ | Open |
+
+The approach combines an exact Korselt parametrization, affine lattice counting, geometry of numbers, a switched-modulus square sieve, and finite-field Fourier estimates. The exponent optimization is checked separately with exact rational arithmetic and Lean. No RH or GRH is assumed in the manuscript.
+
+### Manuscript and verification
+
+| Resource | Description |
+| --- | --- |
+| [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Current working proof |
+| [Revision history](carmichael/paper/C3-Manuscript-v2.1-CHANGELOG.txt) | Changes following independent review |
+| [Complete proof-development record](carmichael/research/2026-12-30/Dot-C3-14-uniform-square-sieve-58-over-169.md) | Derivation and exponent certificate |
+| [Exact Python certificate](carmichael/paper/C3-Square-Sieve-Certificate.py) | Rational linear-optimization checks |
+| [Lean formalization](carmichael/research/2026-12-30/C3SquareFinal.lean) · [build log](carmichael/research/2026-12-30/C3SquareFinal-build.txt) | 47 verified declarations for the exponent inequalities |
+| [Current obstacles](carmichael/research/2026-12-30/Dot-C3-15-swarm-unified-target-and-obstructions.md) · [field and root refinements](carmichael/research/2026-12-30/Dot-C3-16-field-tail-and-joint-root-chart.md) | Exact local results and remaining gap toward $1/3$ |
+
+To reproduce the finite certificates from the repository root:
+
+```bash
+python3 carmichael/paper/C3-Square-Sieve-Certificate.py
+# Lean 4.19.0 (Std)
+lean carmichael/research/2026-12-30/C3SquareFinal.lean
+```
+
+The Lean file verifies the finite algebraic and optimization component, **not** the analytic square-sieve argument or the full counting theorem. Internal AI-assisted review is not external mathematical peer review.
+
+## 2. Strong Goldbach conjecture
+
+The Goldbach project studies explicit formulae, zero-phase sums, sieve and Fourier estimates, and deterministic geometric representations. Several reductions and local statements have been investigated. The required pointwise positivity for every sufficiently large even integer is not proved.
+
+- [Research records](research/)
+- [Independent review records](reviews/)
+- [Goldbach research frontier](NEXT.md)
+
+## Research standards
+
+- Distinguish unconditional proofs, conditional statements, conjectures, counterexamples, and finite numerical or formal checks.
+- Publish independently reviewed results and reproducible certificates; maintain a dated revision history and correct errors openly.
+- Do not infer an infinite theorem from finite tests, or claim peer-reviewed publication from AI-assisted internal review.
+
+**中文说明：** 本仓库目前以三素因子卡迈克尔数的计数上界为主线，同时保留强哥德巴赫猜想的研究记录。当前 $58/169$ 是通过独立 AI 审查的无条件证明候选，尚待外部数学同行审查；目标 $1/3$ 仍未解决。所有论文、证明与验证均按其实际审查范围标注。
+
+_Last updated: 30 December 2026._
