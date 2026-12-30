@@ -67,3 +67,23 @@ N_{\{h\ {\rm odd\ prime},\,h\mid(c-b)\}}
 At the critical \(T^{169}\) box this is \(T^{44+\varepsilon}\), far below \(T^{58}\). This removes the nonunit-root branch when using the prime-modulus squared-root injectivity criterion modulo \(p^2\). It does not bound the generic unit-root branch or the \(h\) composite domain.
 
 All asserted gains concern specific sectors. They complement, rather than solve, the critical cross-collision estimate.
+
+
+## 3. Sharper absolute-irreducible fiber bound in a lopsided box
+
+Independently checked against Browning–Heath-Brown, [Plane curves in boxes and equal sums of two powers](https://arxiv.org/pdf/math/0506497), equation (3) and its stated uniformity in degree and epsilon.
+
+At fixed positive \(\Delta\), the original candidate ranges give
+\[
+|s-\sqrt\Delta|=\frac{4|q|}{s+\sqrt\Delta}\ll B,
+\qquad |q|\ll BC,\quad s\asymp C.
+\]
+Translate the second coordinate by the integer \(\lfloor\sqrt\Delta\rfloor\), writing \(y=s-\lfloor\sqrt\Delta\rfloor\). The absolutely irreducible cubic of Section 1 is unchanged in degree and irreducibility. Its translated polynomial contains the monomial \(a^2y\) with nonzero coefficient \(-4k\). Homogenize it in variables \((x_0,a,y)\); it is absolutely irreducible (dehomogenization is irreducible and the monomial \(a^2y\) prevents an additional \(x_0\) factor). Each counted integer pair gives a primitive triple \((1,a,y)\).
+
+Apply the cited affine-box bound with sides \(1,O(A),O(B)\). The maximum monomial box weight is at least a constant times \(A^2B\). Thus
+\[
+w_{k,h}(\Delta)
+\ll_\varepsilon X^\varepsilon
+\exp\left(\frac{\log A\log B}{\log(A^2B)}\right),
+\]
+with harmless adjustment when box sizes are bounded. At the critical scale this has exponent \(450/61\approx7.377\) in base \(T\), strictly better than the square-box \(C^{1/3}=T^9\). (One can also derive the weaker \(A^{1/9}B^{2/9}\) using the earlier ternary-form theorem.) This sharper fiber bound replaces \(C^{1/3}\) in (3). It remains a fiber estimate, not by itself a global cross-energy bound.
