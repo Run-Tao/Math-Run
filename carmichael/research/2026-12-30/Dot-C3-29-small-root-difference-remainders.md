@@ -60,3 +60,21 @@ There are consequently \(O_\varepsilon(X^\varepsilon AB)\) possible root classes
 At \(X=T^{169}\), \(A=T^{18}, B=T^{25}, C=T^{27}, H=T^{26}\), (1) gives \(T^{44+\varepsilon}(1+R)\). Thus the entire sector in which \(c-b\) has remainder within \(T^{14-\delta}\) of a nonzero multiple of \(h\) has a strict power saving below \(T^{58}\), for any fixed \(\delta>0\) and sufficiently small epsilon. This includes the divisibility sector of C3-28, without requiring \(h\) prime or odd.
 
 It is much wider than the exact-zero remainder sector, but it is not automatic for an arbitrary difference \(c-b\) modulo \(h\). The generic far-remainder case, and the global counting exponent, remain unresolved.
+
+
+## Rational-remainder extension (independently audited)
+
+Let \(n\ge1\), \((n,z)=1\), \(z\ne0\), and instead write
+\[
+n(c-b)=hz+e,\qquad n\le N_0,\quad |e|\le R\ll H.
+\]
+Multiplying the full equation by \(n\) and reducing modulo \(a^2\) gives
+\[
+z(a+b)h^2+[n b(b+2a)+e(a+b)-z]h-[n(2b+a)+e]\equiv0\bmod a^2.
+\]
+For \(\ell\mid a\) odd with \(\ell\mid z\), \(n\) is a unit and \(nb+e\equiv nc\bmod\ell\) is a unit for actual coprime tuples, so the linear derivative is a unit. For good primes not dividing \(2nz(e^4+64n^2z^2)\), the discriminant reduces to
+\((nb^2+eb+z)^2+4nz b^2\), a polynomial with simple roots by the same factorization as above. Treat the primes of that nonzero integer as bad and average their support in \(a\) exactly as in (1). At bad odd primes either a simple linear root or a quadratic with unit leading coefficient applies: if \(\ell\mid n\) then \(\ell\nmid z\). At 2, even \(a\) forces \(b,c\) odd, \(h,e\) even, and if \(z\) is even then \(n\) is odd and the linear coefficient is odd; otherwise the leading coefficient is odd. Thus the same 2-adic bound holds. Each fixed \((n,z,e)\) has at most \(X^\varepsilon AB(1+H/A^2)\) possibilities. Summing \(|z|\ll1+nC/H+R/H\) gives
+\[
+N_{\rm rational\ remainder}\ll_\varepsilon X^\varepsilon AB(1+C/H)(1+R)N_0^2(1+H/A^2).
+\]
+At \(T^{169}\) this is \(T^{44+\varepsilon}(1+R)N_0^2\); hence unusually good rational remainders with \((1+R)N_0^2<T^{14-\delta}\) are controllable. Ordinary Dirichlet approximation gives a remainder on the much larger scale \(H/N_0\), which does not suffice: this is a genuinely restricted sector, not a proof that all tuples can be deleted.
