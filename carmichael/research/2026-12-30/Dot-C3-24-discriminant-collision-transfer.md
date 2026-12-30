@@ -144,3 +144,14 @@ This right-hand side is strictly positive for all integer \(q\) (including negat
 \boxed{E_{\rm same\ s}\ll_\varepsilon X^\varepsilon M^2C/A.}
 \]
 This meets the same full \(\nu=1\) energy budget as equal-\(a\) collisions, without needing the previous case distinction or primitive assumptions. In particular, pairs with \(|s-s'|\le R\) now contribute at most \(O_\varepsilon(X^\varepsilon(R+1)M^2C/A)\) by the same bounded-fiber argument. The genuinely distinct-\(a\), distinct-\(s\) energy remains unbounded at the desired scale.
+
+
+## 7. Equal h and equal k are also harmless throughout the live boxes
+
+For fixed \(a,h,D>0\), the identity \(h(s^2+4as-D)=4(ts+a)\) implies \(s\mid hD+4a>0\). Thus there are divisor-many \(s\), each giving at most one \(t,k\). Consequently \(w_h(D)\ll_\varepsilon X^\varepsilon A\). The previously proved fixed-\((a,k,D)\) estimate likewise gives \(w_k(D)\ll_\varepsilon X^\varepsilon A\). Both equal-coordinate collision sums are therefore \(O_\varepsilon(X^\varepsilon AMC)\), and the respective near-coordinate sums for differences at most \(R\) are \(O_\varepsilon(X^\varepsilon(R+1)AMC)\).
+
+As shown in Section 6, on the live boxes at a threshold \(z\ge1/3\),
+\[
+\alpha+\mu+2\gamma=V_0-[B_1+(\mu-\gamma)]\le1-z\le2z.
+\]
+Thus the contributions of both equal-\(h\) and equal-\(k\) collisions to (2) are within the endpoint counting budget. In the \(T^{35}\) hard box even differences \(\ll T^{7/3}\) in either coordinate have this property. These are further exact removals: it is enough to address the contributions with all four coordinates \(a,k,h,s\) different. This does not bound the remaining, genuinely cross-parameter part of the energy.
