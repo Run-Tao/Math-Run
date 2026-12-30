@@ -1,0 +1,14 @@
+C3 manuscript revision 2.1 — 30 December 2026
+
+This revision starts from the 13-page v2 manuscript with main exponent 58/169. It retains the theorem, analytic estimates, rational certificate, and scope limitations.
+
+Clarifications following independent AI-assisted review of the older draft:
+- Explicitly track the three necessary d·gcd-product constraints and g|d in the determinant-moment count. Explain why positive and nonzero multiple counts have no additive endpoint 1, and why the remaining divisor argument concerns a polynomially bounded nonzero integer.
+- State the min-of-sums inequality used in the global exponent calculation, and exclude M≥Q before localization.
+- Allow the affine congruence's h-residue u to be zero. Explain the lattice index and bound the normalized box diameter by an absolute constant; distinguish its volume parameter P, the sieve scale P0, and the arithmetic k-scale K0.
+- Expand the Smith-normal-form gcd sums explicitly; their bound is A·e1·τ(e2), and τ(e2) is absorbed by the divisor-function factor. The old soft bound was sufficient but its justification was abbreviated.
+- Clarify translation of an occupied affine cell before projection, discreteness of the projected lattice, and why only finitely many dyadic minimum intervals are populated.
+- Add the resultant difference identity, its integrality and size check, and explicit recovery of b,c,h,m.
+- Choose a genuine nonexceptional solution as origin on each remaining constant-sum line; quantify the CRT root count by 3^ω(s)≤τ(s)^2.
+- No alteration to the 58/169 square-sieve proof or exact polyhedral certificate. No claim of external human peer review, journal submission, or a proof of the conjectural exponent 1/3.
+
