@@ -1,0 +1,315 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Three-prime Carmichael numbers: supplement}
+\fancyhead[R]{\small Working research supplement}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Z}{\mathbb Z}
+\title{Supplementary reductions for counting Carmichael numbers\\ with three prime factors}
+\author{}
+\date{December 30, 2026\\\small Working research supplement; external peer review pending}
+\begin{document}
+\maketitle
+\begin{abstract}
+We isolate two sufficient estimates which would improve the upper exponent for the number of Carmichael integers with exactly three prime factors: a signed joint character average and an ordinary collision energy of the quadratic discriminant. We give the exact parametric exponent transfer, remove several equal-parameter collision sectors, and derive a related high-digit congruence and energy criterion on prime moduli. All reductions and sector bounds stated here are unconditional; their proposed joint estimates are hypotheses only. This supplement does not change the exponent \(58/169\) of the main working manuscript or establish the limiting exponent \(1/3\).
+\end{abstract}
+
+\section{Counting framework}
+Let \(C_3(X)\) count Carmichael numbers up to \(X\) with exactly three prime factors. By the normalization of Korselt's criterion in the main manuscript \cite{Main}, an ordered full solution satisfies
+\[
+1\le a<b<c,\quad (a,b)=(a,c)=(b,c)=1,\quad
+m(ab+ac+bc)+a+b+c=abc k
+\]
+with positive integers \(m,k\). Use boxes \(a\sim A,b\sim B,c\sim C,m\sim M\) with
+\(A\le B\le C,\ ABCM^3\le X\), where \(u\sim U\) denotes \(U\le u<2U\).
+Set
+\[
+ t=1+ka^2,\qquad h=ak-m,\qquad s=b+c,\qquad
+ H=AM/B,\qquad K=M/A .
+\]
+The full equation gives \(h\asymp H>0,\ k\asymp K\), and
+\begin{equation}\label{eq:korselt}
+ h(bc+as)=ts+a .
+\end{equation}
+Let \(\mathcal W\) be the finite family of integer candidates with \(a\sim A\), \(1\le k\ll K\), \(h\asymp H\), \(s\in[C,4C)\), \((t,h)=1\), and \(h\mid ts+a\). The constants in these ranges can be fixed to contain all full solutions in the box. Write
+\begin{equation}\label{eq:delta}
+ Q=\frac{ts+a}{h},\qquad q=Q-as,\qquad
+ \Delta=s^2-4q=s^2+4as-4Q,\qquad G=h^2\Delta .
+\end{equation}
+For a genuine solution \(\Delta=(c-b)^2>0\), and the candidate determines the ordered pair \(b<c\) from its sum and product, and \(m=ak-h\). For any candidate we have \(Q>0\), \(|q|\ll BC\) and \(|\Delta|\ll C^2\). Fixing \(a,k,s\), the positive integer \(ts+a\) is polynomially bounded in \(X\); choosing its divisor \(h\) yields
+\begin{equation}\label{eq:raw}
+ |\mathcal W|\ll_\eps X^\eps AKC=X^\eps MC .
+\end{equation}
+Thus this raw count does not need a Fourier completion error. All weights in the supplement count \emph{tuples}, retaining repeated discriminants or polynomial values.
+
+\section{A parametric transfer theorem}\label{sec:transfer}
+The main manuscript gives the elementary box estimates
+\[
+ N\ll_\eps X^\eps\min\{BM,\ M^2A/B,\ BC+A^2M^{2/3}+AM^{2/3}(BC)^{1/3}\}
+\]
+when \(M<BC\); the case \(M\ge BC\) is already at the exponent \(1/3\). Here \(N\) is the number of full solutions, not the raw candidate count.
+Put \((A,B,C,M)=(X^\alpha,X^\beta,X^\gamma,X^\mu)\) and
+\begin{align*}
+ V_0&=\alpha+\beta+\gamma+3\mu\le1, & F&=\gamma+\mu,\\
+ B_1&=\beta+\mu, & B_2&=\alpha-\beta+2\mu,\\
+ U&=2\alpha+2\mu/3, & V&=\alpha+(\beta+\gamma)/3+2\mu/3 .
+\end{align*}
+At a target exponent \(z\ge1/3\), only boxes with \(B_1,B_2\ge z\) and at least one of \(U,V\ge z\) need further consideration: split the minimum with the sum into three minima, and use the weighted geometric mean of the two divisor bounds with \(BC\) for the \(1/3\) branch. Call these remaining boxes live. Their constraints imply
+\begin{equation}\label{eq:oldlive}
+ \mu-\gamma=2B_1+B_2-V_0\ge0,\qquad
+ \alpha+\mu\le1/3 .
+\end{equation}
+The second inequality follows from \(V_0\ge \alpha+2B_1+\mu\). In the \(U\) branch \(\alpha\ge1/12\), by \(U\ge1/3\) and \(\alpha+\mu\le1/3\); in the \(V\) branch \(\mu\le2\alpha\), by \(3V-V_0=2\alpha-\mu\), and \(B_1+B_2\ge2/3\) gives \(\alpha\ge2/21\).
+
+\begin{theorem}[Conditional transfer]\label{th:transfer}
+Fix \(0\le\eta\le1/2\). If every live box admits, uniformly in its parameters, the additional estimate
+\[
+ N\ll_\eps X^\eps MC/A^\eta ,
+\]
+then
+\[
+ C_3(X)\ll_\eps X^{\tau(\eta)+\eps},\qquad
+ \tau(\eta)=\max\left\{\frac{16}{46+5\eta},\frac{9+3\eta}{26+11\eta}\right\}.
+\]
+In particular \(\tau(1/2)=1/3\).
+\end{theorem}
+\begin{proof}
+Write \(J_\eta=F-\eta\alpha\). The dual identities are
+\begin{align}
+ 16J_\eta&=16V_0-(20-2\eta)B_1-(4-2\eta)B_2-(6+9\eta)U,\label{eq:dualU}\\
+ 7J_\eta&=(9+3\eta)V_0-(10+\eta)B_1-(3+\eta)B_2-(6+9\eta)V.\label{eq:dualV}
+\end{align}
+All subtracted coefficients are nonnegative. Thus \(B_1,B_2,U,J_\eta\ge z\) implies
+\((46+5\eta)z\le16\); \(B_1,B_2,V,J_\eta\ge z\) implies
+\((26+11\eta)z\le9+3\eta\). Taking \(z=\tau(\eta)\), each box is controlled by at least one of its applicable estimates. Dyadic summation completes the proof. The crossover is \(\eta=1/5\), since
+\[
+16(26+11\eta)-(9+3\eta)(46+5\eta)=(1-5\eta)(2+3\eta).
+\]
+\end{proof}
+In particular, on the old live branches at target \(1/3\), the same identities show
+\(F-\alpha/2\le1/3\). The theorem is a transfer of an additional estimate to an exponent, not a proof of that estimate.
+
+
+\subsection{Combining with the established square-sieve estimate}
+The preceding curve can be sharpened using the original square-sieve box bound of the main manuscript. Write
+\[
+ E=\alpha/2-3\beta/2+5\mu/2,\qquad
+ R=(E+2F)/3=\alpha/6-\beta/2+2\gamma/3+3\mu/2,
+\]
+where \(E=\log_X(KH^{3/2})\); \(R\) is an exponent here, not the number of probes. The bound \(N\ll_\eps X^{R+\eps}\) is valid throughout the old live domain at every \(z\ge1/3\). Indeed \(B_1+B_2\ge2/3\) gives \(\beta+\gamma\le1/3\), hence \(\beta\le1/6\) and \(\beta\le2\alpha\) by the lower bounds for \(\alpha\) above. By \eqref{eq:oldlive}, \(\mu\ge\gamma\ge\beta\), so \(H\ge A,\ K\ge1\), and
+\[
+ F-E=-\alpha/2+3\beta/2+\gamma-3\mu/2
+ \le\beta-\alpha/2\le3\alpha/2 .
+\]
+For \(F\ge E\) the probe choice \(P=X^{(F-E)/3}\), raised to \(\log^3X\) if necessary, is at most a constant times \(A^{1/2}\). It is admissible in the established bound \(N\ll_\eps X^\eps(MC/P+KH^{3/2}P^2)\), giving exponent \(R\). For \(F\le E\) the direct count \eqref{eq:raw} already gives \(F\le R\).
+
+\begin{theorem}[Combined conditional curve]\label{th:combined}
+Under the hypothesis of Theorem~\ref{th:transfer}, together with the established square-sieve and \(58/169\) bounds, one obtains
+\[
+ C_3(X)\ll_\eps X^{\tau_{\rm comb}(\eta)+\eps},
+ \qquad
+ \tau_{\rm comb}(\eta)=
+ \begin{cases}
+ 58/169,&0\le\eta\le1/9,\\
+ (46-8\eta)/(133-14\eta),&1/9\le\eta\le3/20,\\
+ 16/(46+5\eta),&3/20\le\eta\le1/5,\\
+ (9+3\eta)/(26+11\eta),&1/5\le\eta\le1/2 .
+ \end{cases}
+\]
+Thus any uniform saving with \(\eta>1/9\) suffices to improve the existing bound, and \(\eta=1/2\) yields \(1/3\).
+\end{theorem}
+\begin{proof}
+In addition to \eqref{eq:dualU}--\eqref{eq:dualV}, use the identities
+\begin{align}
+ 30J_\eta&=(46-8\eta)V_0-(58-14\eta)B_1
+             -(21+12\eta)U-(24-12\eta)R,\label{eq:newU}\\
+ 5J_\eta&=(24+8\eta)V_0-(26+7\eta)B_1
+             -(21+12\eta)V-(18+6\eta)R.\label{eq:newV}
+\end{align}
+With all subtracted coefficients nonnegative, the \(U\) branch having \(B_1,U,R,J_\eta\ge z\) requires \(z\le U_{\rm new}:=(46-8\eta)/(133-14\eta)\), and the \(V\) branch gives \(z\le V_{\rm new}:=(24+8\eta)/(70+25\eta)\). Combine the earlier branch bounds \(U_{\rm old}=16/(46+5\eta)\) and \(V_{\rm old}=(9+3\eta)/(26+11\eta)\) with these two, and take the smaller of the result and \(58/169\). In symbols the bound is
+\[
+ \min\{58/169,\max(\min(U_{\rm old},U_{\rm new}),
+                         \min(V_{\rm old},V_{\rm new}))\}.
+\]
+The old and new \(U\) bounds cross at \(3/20\), and the old and new \(V\) bounds cross at \(2/13\). On \([1/9,3/20]\), \(U_{\rm new}\ge V_{\rm new}\), since their cross-multiplied difference is \(28-138\eta-88\eta^2>0\). The old curves cross at \(1/5\), and \(U_{\rm new}(1/9)=58/169\). These comparisons give the stated piecewise formula.
+\end{proof}
+
+\subsection{A signed-probe sufficient estimate}
+Let \(\mathcal P\) consist of the odd primes in \((P,2P]\), with \(R=|\mathcal P|\) and \(P\gg\log^3 X\). Define
+\[
+ S(P)=R^{-2}\sum_{\substack{\ell,r\in\mathcal P\\\ell\ne r}}
+ \left|\sum_{\substack{\mathcal W\\(\ell r,2h)=1}}\chi_{\ell r}(G)\right|,
+\]
+where \(\chi_{\ell r}\) is the product of the two quadratic characters, zero at nonunits. The inner sum is signed over all candidate tuples, \emph{before} the absolute value.
+For a nonzero square \(G>0\) the sum
+\(\sum_{\ell\in\mathcal P}1_{(\ell,2h)=1}\chi_\ell(G)\) is at least \(R/2\) for sufficiently large \(X\): the excluded probes must divide \(2hG\), so their number is \(O(\log X/\log P)\), while \(R\gg P/\log P\). Include all candidates, including \(G=0\) and negative \(G\), in the nonnegative second moment of this sum. Expanding it and using \eqref{eq:raw} gives
+\begin{equation}\label{eq:sieve}
+ N\ll_\eps X^\eps MC/P+S(P).
+\end{equation}
+Consequently the hypothesis \(S(P)\ll_\eps X^\eps MC/P^\eta\) at \(P\asymp A\) suffices for Theorem~\ref{th:transfer}. More precisely, for \(\eta>0\) and \(z=\tau_{\rm comb}(\eta)\), after discarding boxes already controlled by the known bounds, it suffices at
+\[
+ P\asymp\max\{\log^3 X,\ (MC/X^z)^{1/\eta}\}
+\]
+in each live box where \(F>z\); if \(F\le z\), the raw count suffices. The applicable identities among \eqref{eq:dualU}--\eqref{eq:newV} imply \(F-\eta\alpha\le z\) for the remaining boxes, so this scale is available with \(P\ll A\). Both terms in \eqref{eq:sieve} are then at most \(X^{z+\eps}\).
+None of these signed-mean estimates is asserted unconditionally in this supplement. A bound for all candidates does not automatically bound the character sum after an arbitrary restriction of that set.
+
+\section{An ordinary discriminant collision criterion}\label{sec:collision}
+For positive integers \(d\) define
+\[
+ w(d)=\#\{(a,k,h,s)\in\mathcal W:\Delta=d\},
+ \qquad \mathcal E=\sum_{d>0}w(d)^2 .
+\]
+The index \(d\) is the \emph{integer discriminant}, not its squarefree kernel.
+Since \(d\ll C^2\), there are \(O(C)\) positive square values to be tested. Cauchy--Schwarz gives
+\begin{equation}\label{eq:energy}
+ N\le \sum_{j\ge1}w(j^2)\ll\sqrt{C\mathcal E}.
+\end{equation}
+In particular this argument has no quadratic large-sieve assumption.
+
+\begin{lemma}[Pointwise multiplicity]\label{le:multiplicity}
+For fixed \(a,k,d>0\) the number \(w_{a,k}(d)\) of candidates at those values is \(O_\eps(X^\eps)\). Consequently
+\(\mathcal E\ll_\eps X^\eps M^2C\).
+\end{lemma}
+\begin{proof}
+Write \(R_d(s)=s^2+4as-d\). At a candidate \(hR_d(s)=4(ts+a)>0\). Hence \(R_d(s)>0\) divides \(4(ts+a)\), and divides the constant integer
+\(16t^2R_d(-a/t)\). Indeed
+\[
+16t^2\big(R_d(s)-R_d(-a/t)\big)
+=16(ts+a)(ts-a+4at).
+\]
+The constant equals \(16(a^2-4a^2t-t^2d)<0\), so is nonzero and polynomially bounded in \(X\). Each of its positive divisors specifies at most one positive \(s\), because \(R_d\) is strictly increasing there, and \(h\) is then determined. The divisor bound proves the first claim. Since there are \(O(AK)\ll M\) pairs \((a,k)\), we have \(w(d)\ll_\eps X^\eps M\). Combining with \(\sum_d w(d)\le|\mathcal W|\ll_\eps X^\eps MC\) gives the second.
+\end{proof}
+
+\begin{theorem}[Discriminant energy transfer]\label{th:energy}
+Let \(0\le\nu\le1\). If, in every live box of Theorem~\ref{th:transfer},
+\[
+ \mathcal E\ll_\eps X^\eps M^2C/A^\nu,
+\]
+then the exponent transfers hold with \(\eta=\nu/2\), including the combined curve in Theorem~\ref{th:combined}. In particular \(\nu>2/9\) strictly improves \(58/169\), while \(\nu=1\) reaches \(1/3\).
+\end{theorem}
+\begin{proof}
+Insert the estimate in \eqref{eq:energy} to obtain \(N\ll_\eps X^\eps MC/A^{\nu/2}\), then apply Theorem~\ref{th:transfer}.
+\end{proof}
+The pointwise multiplicity and total count alone do not imply a saving in \(\mathcal E\): an abstract weight \(w(d)=M\) on \(C\) square indices is compatible with these two bounds and has energy \(M^2C\).
+
+\section{Equal-parameter and near-parameter collisions}\label{sec:diagonals}
+For a parameter \(\xi\in\{a,k,h,s\}\), let \(w_\xi(d)\) denote the count at its specified value and discriminant \(d\). Let \(\mathcal E_\xi=\sum_{\xi,d} w_\xi(d)^2\), counting ordered equal-discriminant pairs with the same \(\xi\).
+
+\begin{proposition}[Removable diagonal sectors]\label{pr:diagonals}
+Uniformly in the boxes,
+\begin{align*}
+ \mathcal E_a,\ \mathcal E_s&\ll_\eps X^\eps M^2 C/A,\\
+ \mathcal E_k,\ \mathcal E_h&\ll_\eps X^\eps A M C.
+\end{align*}
+The corresponding bounds for \(|\xi-\xi'|\le D_\xi\) hold after multiplication by \(O(1+D_\xi)\). At any live target \(z\ge1/3\), each exact equal-parameter sector contributes at most \(O_\eps(X^{z+\eps})\) after taking the square root in \eqref{eq:energy}.
+\end{proposition}
+\begin{proof}
+Lemma~\ref{le:multiplicity} gives the pointwise bounds \(w_a(d)\ll_\eps X^\eps K\) and \(w_k(d)\ll_\eps X^\eps A\). For fixed \(a,h,d\), the identity
+\[
+ h d+4a=s(hs+4ah-4t)
+\]
+forces the positive \(s\) to be a divisor of \(h d+4a>0\), and then \(t,k\) are uniquely determined. This gives \(w_h(d)\ll_\eps X^\eps A\).
+Finally fix \(s,d,k\), so \(q=(s^2-d)/4\) is fixed and must be an integer. At a candidate \(Q=q+as>0\), and \(hQ=(1+ka^2)s+a\). Multiplying the latter equation by \(s\) and using \(as\equiv-q\bmod Q\) gives
+\[
+ Q\mid kq^2+s^2-q .
+\]
+The right side is positive for every integer \(q\) and positive integer \(k,s\), because \(kq^2-q\ge0\). It is polynomially bounded in \(X\). Each divisor \(Q>0\) determines \(a=(Q-q)/s\) and then \(h\). Thus \(w_s(d)\ll_\eps X^\eps K\). Multiplying the pointwise bounds by the total mass in \eqref{eq:raw} yields the displayed energy bounds. For the near-parameter restriction sum the same bound over the \(O(1+D_\xi)\) possible neighbouring values.
+
+To see the endpoint implication, the square roots of \(C\mathcal E_a\) and \(C\mathcal E_s\) are controlled by \(MC/A^{1/2}\), whose exponent is at most \(1/3\) on live boxes by Section~\ref{sec:transfer}. The twice-exponent for \(C\mathcal E_k\) and \(C\mathcal E_h\) is \(\alpha+\mu+2\gamma\). This equals \(V_0-[B_1+(\mu-\gamma)]\le1-z\). Since \((1-z)/2\le z\) for \(z\ge1/3\), all these sectors are removable.
+\end{proof}
+
+Let \(\mathcal E^\times\) count equal-positive-discriminant ordered pairs with \(a\ne a'\), \(k\ne k'\), \(h\ne h'\), and \(s\ne s'\). The complementary energy is at most \(\mathcal E_a+\mathcal E_k+\mathcal E_h+\mathcal E_s\); use subadditivity of the square root in \eqref{eq:energy}. It therefore suffices in Theorem~\ref{th:energy} to bound \(\mathcal E^\times\), not the whole collision energy, at target \(z=\tau_{\rm comb}(\nu/2)\).
+
+For example, consider the previously identified hard scales
+\[
+ X=T^{35},\quad A=T^4,\quad B=C=T^5,\quad M=T^7,\quad H=T^6,\quad K=T^3 .
+\]
+At \(z=1/3\), the desired energy is at most \(T^{55/3+o(1)}\). The near-parameter inequalities remove the sectors in the following table, allowing the usual arbitrarily small exponent loss.
+\begin{center}
+\begin{tabular}{lll}\toprule
+Parameter & Same-parameter energy & Removable separation range\\\midrule
+\(a,s\)&\(T^{15+o(1)}\)&\(|\xi-\xi'|\le T^{10/3}\)\\
+\(k,h\)&\(T^{16+o(1)}\)&\(|\xi-\xi'|\le T^{7/3}\)\\\bottomrule
+\end{tabular}
+\end{center}
+The estimate for pairs outside these ranges remains open.
+
+\section{Prime-modulus high-digit energy}
+On boxes where \(h=p\) is an odd prime and \(a,k,s<p\), take only candidates with unit \(t\) and \(a,s\) modulo \(p\); this includes the hard scales above. For each such prime put
+\[
+ n_p(r)=\#\{(a,k,s):(a,k,p,s)\in\mathcal W,\ \Delta\equiv r\bmod p\},
+ \qquad E_p=\sum_{r\bmod p}n_p(r)^2 .
+\]
+For a genuine solution \(d=c-b\) lies in an interval of positive integers of length \(O(C)\). When \(d<p/2\) (as at the displayed hard scales), the squares \(d^2\bmod p\) are distinct. Therefore
+\[
+ N_{\rm prime}\ll\sum_{p\asymp H}\sqrt{C E_p}
+ \ll\sqrt{C H\sum_{p\asymp H}E_p}.
+\]
+At \(X=T^{35}\), an estimate \(\sum_{p\asymp H}E_p\ll_\eps T^{37/3+\eps}\) would control this prime-modulus sector at the endpoint. Its diagonal has at most \(T^{12+o(1)}\) mass by the direct raw candidate count. No upper estimate for its off-diagonal of the required strength is asserted.
+
+The discriminant congruence is exactly a high-digit constraint:
+\[
+\Delta_1\equiv\Delta_2\bmod p
+\quad\Longleftrightarrow\quad
+R_1\equiv R_2\bmod p^2,\qquad
+R=ts+a-\tfrac p4(s^2+4as)\pmod{p^2}.
+\]
+Indeed \(4R\equiv-p\Delta\bmod p^2\).
+For fixed unit \(a\), fixed \(k_0\bmod p\) with unit denominator, and its unique admissible residue \(s_0\bmod p\), choose representatives in \([0,p)\). Replacing \(k_0\) by \(k_0+pj\) yields
+\[
+ \Delta_j\equiv\Delta_0-4a^2s_0j\pmod p .
+\]
+The lift digit \(j\bmod p\) parametrizes all discriminant residues bijectively. But in the original short box \(k<p\) the lift digit is fixed at zero, so this exact uniformity in the enlarged domain does not prove short-box equidistribution. That distinction is the reason the energy condition above remains unproved.
+
+\section{Distinction from the square-modulus integer chart}
+For true tuples with integer \(b,c\), set \(n=ab,\ r=a+b,\ e=nk-rm-1>0\). Then
+\[
+ ec=nm+r,\qquad e(n+rc)=n^2k+r^2-n .
+\]
+Since \((r,n)=1\), the latter gives the exact modular hyperbola
+\(e(c+\alpha_0)\equiv\beta_0\bmod n^2\), with
+\(\alpha_0=n\bar r,\ \beta_0=r-\alpha_0\) modulo \(n^2\). In fact
+\(\alpha_0\equiv a\bmod a^2,\ \alpha_0\equiv b\bmod b^2\); hence this chart retains the simultaneous two congruences
+\[
+ e(c+a)\equiv b\bmod a^2,\qquad e(c+b)\equiv a\bmod b^2.
+\]
+At the hard scales, Pascadi's short-rectangle lemma \cite[Lemma 4.4]{Pascadi} applied to this chart recovers the order \(K\) per fixed pair \(a,b\) (apart from divisor-function factors), not a power improvement. To check the scale, the intervals have lengths \(C\) and \(E\asymp abM/C\), modulus \(n^2\), and normalized centers \((\bar r/n,0)\) after enlargement. The lemma's rational-rescaling minimum is
+\[
+ \min_{j\ge1}\{j+(n^2/C)\|j\bar r/n\|\}\asymp r.
+\]
+Taking \(j=r\) gives \(O(r+n/C)=O(r)\); for \(j<r\), the least absolute residue \(x\equiv j\bar r\bmod n\) satisfies \(rx-j\) a nonzero multiple of \(n\), so the penalty is \(\gg n^2/(Cr)\gg r\) in the hard box. The resulting bound is \(X^{o(1)}(1+CEr/n^2)=X^{o(1)}K\).
+
+This is a scale obstruction to that particular rectangle estimate, not a lower bound on actual solutions. Crucially, the integer chart starts with integer roots \(b,c\), whereas the collision energy in Section~\ref{sec:collision} includes all positive discriminants, including nonsquares. It is not valid to apply the integer product energy to those nonsquare candidates without a new reconstruction or estimate in their quadratic fields. A direct cross-energy saving for simultaneously distinct \(a,k,h,s\) remains an independent mathematical problem.
+
+\section*{Scope of formal and internal verification}
+The companion Lean file \texttt{C3JointParametric.lean}, checked with Lean 4.19.0, verifies the integer-scaled versions of the dual identities and inequalities (notably \texttt{rational\_u}, \texttt{rational\_v}, \texttt{u\_localize}, \texttt{v\_localize}, \texttt{m\_ge\_c}, and the branch witnesses). Its checked source SHA-256 is
+\begin{center}\small\ttfamily
+8ffdf3c4a364a84c1fb84e39f00f83333\\
+4a12a6dad366efddebcd2280602a51f
+\end{center}
+The companion file \texttt{C3CombinedTransfer.lean}, also compiled successfully in Lean 4.19.0, checks the combined branch inequalities, probe-scale applicability and branch comparisons through declarations including \texttt{rational\_u}, \texttt{rational\_v}, \texttt{u\_combined\_dominant\_iff}, and \texttt{u\_applicable}, \texttt{v\_applicable}. Its checked source SHA-256 is
+\begin{center}\small\ttfamily
+e47808468955d3a692c239a2366823e1\\
+95f70f1c1b7f627ad9816faca291d127
+\end{center}
+These rational certificates, together with the displayed exact real identities, certify the linear exponent optimization. They do not establish a signed character mean, a discriminant or high-digit energy saving, or the asymptotic counting theorem itself. The analytic and divisor arguments in this note have received independent internal AI-assisted mathematical checks. No claim of external human peer review, journal submission, or publication priority is made.
+
+\begin{thebibliography}{9}
+\bibitem{Main} Counting Carmichael numbers with three prime factors by determinant moments, affine lattices and the square sieve,
+working manuscript, revision 2.1 (December 2026).
+\bibitem{HB} D.~R.~Heath-Brown, Carmichael numbers with three prime factors,
+\emph{Hardy--Ramanujan J.} \textbf{30} (2007).
+\href{https://doi.org/10.46298/hrj.2007.156}{doi:10.46298/hrj.2007.156}.
+\bibitem{Pascadi} A.~Pascadi, Large sieve inequalities for exceptional Maass forms and the greatest prime factor of \(n^2+1\),
+\emph{Forum Math. Pi} (2026).
+\href{https://doi.org/10.1017/fmp.2026.10025}{doi:10.1017/fmp.2026.10025}.
+\end{thebibliography}
+\end{document}
+
