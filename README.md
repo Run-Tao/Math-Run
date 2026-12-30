@@ -40,6 +40,7 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [Endpoint reduction](carmichael/research/2026-12-30/Dot-C3-17-uniform-signed-mean-reduction.md) · [parametric exponent transfer](carmichael/research/2026-12-30/Dot-C3-18-parametric-signed-mean-exponent.md) | Independently audited conditional reductions; the signed average is unproved |
 | [Parametric Lean certificate](carmichael/research/2026-12-30/C3JointParametric.lean) · [build log](carmichael/research/2026-12-30/C3JointParametric-build.txt) | 24 verified parameterized exponent statements; analytic hypothesis not formalized |
 | [Restricted-modulus refinement](carmichael/research/2026-12-30/Dot-C3-21-factorable-modulus-joint-shifts.md) · [universal amplifier barrier](carmichael/research/2026-12-30/Dot-C3-22-universal-positive-amplifier-barrier.md) | Local gain and proof-strategy limitation, not a global bound |
+| [Relaxation-density obstruction](carmichael/research/2026-12-30/Dot-C3-23-prime-modulus-relaxation-density.md) · [Discriminant collision criterion](carmichael/research/2026-12-30/Dot-C3-24-discriminant-collision-transfer.md) | Second approach without auxiliary primes; cross-parameter energy estimate unproved |
 
 To reproduce the finite certificates from the repository root:
 
