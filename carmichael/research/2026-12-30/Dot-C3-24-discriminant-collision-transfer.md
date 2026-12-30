@@ -70,3 +70,31 @@ The full equation implies \(hq\equiv a\bmod s\), so
 An actual pairwise-coprime \(b,c\) has \((s,q)=1\), so its discriminant satisfies \((s,\Delta)\mid4\). We can impose this restriction on the counting weights without dropping any actual tuples. More generally the sector \((s,\Delta)>4R\) entails \((s,a)>R\); the divisor bound for \(h\) followed by counting multiples of a common divisor of \(a,s\) gives \(O_\varepsilon(X^\varepsilon MC/R)\) such candidates. Its contribution to cross-collisions with all candidates is at most \(O_\varepsilon(X^\varepsilon M^2C/R)\) by (1).
 
 These observations are proved, but the needed distinct-\(a\) collision saving (3) remains open. The reduction and primitive pruning are independent of a conjectured correlation or model of prime randomness.
+
+
+## 5. A different collision criterion on prime h: the high-digit carry
+
+In the original \(T^{35}\) hard box, restrict \(h=p\asymp H=T^6\) to primes; here \(a,k,s\) have sizes \(T^4,T^3,T^5<p\), and \(C=T^5\). For every such \(p\) let \(n_p(r)\) count the complete congruence candidates with \(\Delta\equiv r\bmod p\), and define \(E_p=\sum_{r\bmod p}n_p(r)^2\). Any actual difference \(d=c-b\) is positive and \(O(C)<p/2\); the admissible \(d^2\bmod p\) are distinct and number \(O(C)\). (One may harmlessly use the whole positive interval \(d\le O(C)\).) Thus Cauchy first in residues and then over the primes gives
+\[
+N_{\rm true,\ prime}\ll \sum_{p\asymp H}\sqrt{C E_p}
+\ll\sqrt{CH\sum_{p\asymp H}E_p}.
+\]
+In particular the new sufficient estimate
+\[
+\sum_{p\asymp H}E_p\ll_\varepsilon T^{37/3+\varepsilon}
+\]
+would bound this prime-modulus sector at \(T^{35/3+\varepsilon}\), since \(CH=T^{11}\). This is an exact criterion only for that sector. It is unproved.
+
+The collision is a high-digit carry problem: the integer
+\[
+\mathcal R=4(ts+a)-p(s^2+4as)=-p\Delta
+\]
+implies that two candidates for the same prime have equal \(\Delta\bmod p\) precisely when their \(\mathcal R\)'s agree modulo \(p^2\). For fixed unit \(a\) and \(k_0\bmod p\) with \(t_0=1+k_0a^2\) a unit, the low-digit congruence fixes \(s_0\equiv-a/t_0\bmod p\). Replacing \(k_0\) by \(k_0+pj\) at fixed \(s_0\) gives
+\[
+\Delta_j\equiv\Delta_0-4a^2s_0j\bmod p.
+\]
+The coefficient is a unit, so this is a bijection in the high digit \(j\bmod p\). If all high digits were averaged, exactly the number of admissible distinct \(d^2\) residues would pass. But the actual short \(k\)-interval is below \(p\) and fixes the high digit to zero. Such a lifting calculation does not prove the equidistribution needed for the true short interval.
+
+One exact deletion is the possible double root in \(a\bmod p\) of the low-digit equation. Its derivative is \(2ksa+1\), which on a candidate equals \((1-ka^2)/(1+ka^2)\bmod p\). A vanishing derivative requires \(p\mid ka^2-1\). This is a nonzero polynomially bounded integer in the hard box, so each fixed \(a,k\) has only \(O(1)\) such prime divisors, and \(s\) in the short interval is uniquely determined. The exceptional branch costs \(O(AK)\). Thus all remaining coordinate derivatives in the low-digit congruence may be assumed nonzero, but this does not control the joint carry energy.
+
+This prime-sector criterion, the lifting identity and the ramified-root deletion were independently audited. No high-digit mean bound is currently claimed.
