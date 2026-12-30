@@ -42,4 +42,16 @@ At \(X=T^{169}\), \(A=T^{18},M=T^{33},C=T^{27},K=T^{15}\). Choosing \(R_0\ge T^{
 
 The inequality \(\sum_\Delta (\sum_k w_k(\Delta))^2\ll K\sum_{k,\Delta}w_k(\Delta)^2\) applies to the **whole** same-\(k\) energy. Thus the above sector costs strictly less than \(T^{89}\) in that approach. It does not separately bound arbitrary cross-\(k\) pairs with large common divisors. The complementary near-coprime effective-modulus sector in the same-\(k\) energy remains unproved at the required scale.
 
+## 3. Further independently checked exceptional factors
+
+Fix \(k,\Delta\) and \(L=6k\Delta|9-4k\Delta|\ne0\). Let \(Q_{\rm bad}\) denote the largest divisor of \(Q\) supported on the primes of \(L\). The number of integers \(r\le X^{O(1)}\) supported on these primes is \(O_\varepsilon(X^\varepsilon)\), uniformly in \(k,\Delta\). Indeed, Rankin's bound with a small positive exponent \(u\) is \(X^{O(u)}\prod_{p\mid L}(1-p^{-u})^{-1}\); the logarithm of the product is \(O_u(\omega(L))=o(\log X)\). For \(Q_{\rm bad}\ge R\), sum the root cover over such divisors to get \(w_k^{\rm bad}(\Delta)\ll_\varepsilon X^\varepsilon(1+A/\sqrt R)\). Thus same-\(k\) collisions with at least one bad endpoint again contribute \(\ll_\varepsilon X^\varepsilon MC(1+A/\sqrt R)\).
+
+If \(r^2\mid Q\), \((r,L)=1\), and \(D_1\le r\le D_2\), the root cover has full modulus \(r^2\). Summing over \(r\) gives \(w_k^{\rm med}(\Delta)\ll_\varepsilon X^\varepsilon(A/D_1+D_2)\) and hence the corresponding same-\(k\) collision bound \(X^\varepsilon MC(A/D_1+D_2)\). At the critical point take \(D_1=T^{4+\delta}\), \(D_2=T^{14-\delta}\), with \(0<\delta<1/2\), to obtain a strict saving relative to \(T^{74}\).
+
+For completeness, if a good-prime square divisor has square root exceeding \(D_2\) but no divisor in \([D_1,D_2]\), it must contain a prime \(p>D_2\): otherwise a prime in the interval already suffices, or multiplying primes at most \(D_1\) up to the first product exceeding \(D_1\) produces a divisor at most \(D_1^2<D_2\). Here \(p^2>C\) by a fixed power. For \(D_2<p\le T^{23-\delta}\) and fixed \((a,k,p)\), \(p^2\mid Q\) implies \(p^2\mid ts+a\); since \(t\) is a unit, there is at most one relevant \(s\) modulo \(p^2\) in its interval (up to dyadic constants). Each such \(s\) has divisor-many \(h\). The total weight is therefore \(\ll_\varepsilon X^\varepsilon M T^{23-\delta}\). Using the trivial fixed-\((k,\Delta)\) cap \(X^\varepsilon A\) yields same-\(k\) collision energy below \(T^{74}\) by a power. For \(p>T^{23-\delta}\), \(j=Q/p^2\ll T^{6+2\delta}\), and the second square identity is
+\[
+(s+2a)^2-4jp^2=\Delta+4a^2.
+\]
+No sufficient uniform bound for this leftover sector is claimed here. All these energy bounds are applied before the global Cauchy--Schwarz in \(k\).
+
 **Status:** rigorous exceptional-sector bound, independently checked, no new global exponent or external peer review asserted.
