@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'C3NormGcd.affine_line_divisor' depends on axioms: [propext, Quot.sound]
+'C3NormGcd.affine_line_divisor_nonzero' depends on axioms: [propext, Quot.sound]
+'C3NormGcd.common_linear_divisor_determinant' depends on axioms: [propext, Quot.sound]
+'C3NormGcd.physical_gap_gcd' depends on axioms: [propext, Quot.sound]
+'C3NormGcd.scaled_edge_sum_gcd' depends on axioms: [propext, Quot.sound]
+Lean exit=0
+Theorem declarations: 13
+78e9d32b26275713c7a41489acd75568f630362d14625bce53aa2c719d1cd923  C3NormGcd.lean
