@@ -32,6 +32,7 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | Resource | Description |
 | --- | --- |
 | [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Current working proof |
+| [English research supplement (PDF)](carmichael/paper/C3-Supplement.pdf) · [LaTeX source](carmichael/paper/C3-Supplement.tex) | Seven-page companion note; conditional exponent transfers and collision reductions |
 | [Revision history](carmichael/paper/C3-Manuscript-v2.1-CHANGELOG.txt) | Changes following independent review |
 | [Complete proof-development record](carmichael/research/2026-12-30/Dot-C3-14-uniform-square-sieve-58-over-169.md) | Derivation and exponent certificate |
 | [Exact Python certificate](carmichael/paper/C3-Square-Sieve-Certificate.py) | Rational linear-optimization checks |
