@@ -44,6 +44,8 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [Relaxation-density obstruction](carmichael/research/2026-12-30/Dot-C3-23-prime-modulus-relaxation-density.md) · [Discriminant collision criterion](carmichael/research/2026-12-30/Dot-C3-24-discriminant-collision-transfer.md) | Second approach without auxiliary primes; cross-parameter energy estimate unproved |
 | [Combined transfer curve](carmichael/research/2026-12-30/Dot-C3-25-combined-transfer-threshold.md) | Conditional improvement threshold weakened to $\eta>1/9$ or collision saving $\nu>2/9$ |
 | [Combined Lean certificate](carmichael/research/2026-12-30/C3CombinedTransfer.lean) · [build log](carmichael/research/2026-12-30/C3CombinedTransfer-build.txt) | 21 verified combined-transfer statements; analytic hypothesis not formalized |
+| [Critical-neighborhood criterion](carmichael/research/2026-12-30/Dot-C3-27-localized-improvement-criterion.md) · [Lean certificate](carmichael/research/2026-12-30/C3LocalizationEnergy.lean) | 6 additional formalized localization statements; local energy saving would improve global exponent |
+| [Nonaxis sectors](carmichael/research/2026-12-30/Dot-C3-28-nonaxis-collision-and-nonunit-sector.md) · [Small-remainder bound](carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md) | Unconditional local counting gains; generic critical box remains open |
 
 To reproduce the finite certificates from the repository root:
 
@@ -53,6 +55,7 @@ python3 carmichael/paper/C3-Square-Sieve-Certificate.py
 lean carmichael/research/2026-12-30/C3SquareFinal.lean
 lean carmichael/research/2026-12-30/C3JointParametric.lean
 lean carmichael/research/2026-12-30/C3CombinedTransfer.lean
+lean carmichael/research/2026-12-30/C3LocalizationEnergy.lean
 ```
 
 The Lean file verifies the finite algebraic and optimization component, **not** the analytic square-sieve argument or the full counting theorem. Internal AI-assisted review is not external mathematical peer review.
