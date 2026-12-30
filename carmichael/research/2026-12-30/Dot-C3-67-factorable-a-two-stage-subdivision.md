@@ -3,7 +3,7 @@
 **Scope (independently reconstructed and cross-audited by AI mathematical reviewers).** A strict unconditional restricted-sector improvement at the critical
 \(X=T^{35}\), \((A,B,C,M,H,K)=(T^4,T^5,T^5,T^7,T^6,T^3)\) box.
 This uses the cell distribution, line count and composite-modulus quadric
-determinant of [Antigravity-R2 Energy-Geom §§1.1–1.4](../../antigravity_r2/Antigravity-R2-Energy-Geom-Reviewed.md) (audited separately; use its corrected strict pre-deletion margins).
+determinant of [Antigravity-R2 Energy-Geom §§1.1–1.4](../antigravity_r2/Antigravity-R2-Energy-Geom-Reviewed.md) (audited separately; use its corrected strict pre-deletion margins).
 It does **not** improve the global \(12/35\) exponent, and does not claim an
 entirely new proof of those underlying lemmas. Prime/rough \(a\) survives.
 
