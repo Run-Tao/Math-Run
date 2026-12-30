@@ -26,7 +26,7 @@ s\equiv-a\bar t,\quad d=c-b\equiv a\bar t z,\quad z²\equiv1-4t\bmod Q.
 \]
 The second and third equivalence follows from \(d²=s²+4as-4Q\). A further exact identity is \(t b²+ab+a²=Q[h(b+a)-t]\) and similarly c. This suggests simultaneous inverse and quadratic-root short intervals, rather than an arbitrary trace function. For fixed a,k, large ramification gcd(Q,4t−1)≥D implies d is divisible by the square-root divisor \(\prod p^{\lceil e_p/2\rceil}\ge\sqrt D\) for some divisor of 4t−1. The fixed(a,k,d) divisor estimate in C3-15 gives \(O_\varepsilon(X^\varepsilon AK(C/\sqrt D+1))\) tuples; D≥T^{2/3} already meets endpoint on this branch.
 
-The two-frequency phase for (b,s) is \(e_Q(a\bar\tau[u z-(u+2v)])\) with τ=2t. Lift the root z to w modulo τQ with w≡r mod τ and r²≡1 mod τ, using coprimality. CRT and reciprocity show it equals
+For the following Fourier calculation, replace the root label z by −z; this is a bijection on the root set and changes the preceding relation to d≡−a\bar t z. With b=(s−d)/2, the two-frequency phase for (b,s) is \(e_Q(a\bar\tau[u z-(u+2v)])\) with τ=2t. Lift the root z to w modulo τQ with w≡r mod τ and r²≡1 mod τ, using coprimality. CRT and reciprocity show it equals
 \[
  e_{\tau Q}(a u w)\ e_\tau(a\bar Q[(u+2v)-u r])\ e(-a(u+2v)/(\tau Q)).
 \]
