@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'C3BaseDivisor.dual_modular_elimination' depends on axioms: [propext, Quot.sound]
+'C3BaseDivisor.discriminant_edge_divisibility' depends on axioms: [propext, Quot.sound]
+'C3BaseDivisor.squarepart_norm_identity' depends on axioms: [propext, Quot.sound]
+Lean exit=0
+Public theorem declarations: 10
+bc90680cdaa4c861ca969bb820f163fc119eb482a48968ed9853fbd10f348777  C3BaseDivisor.lean
