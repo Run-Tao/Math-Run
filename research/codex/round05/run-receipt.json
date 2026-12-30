@@ -1,0 +1,116 @@
+{
+  "base": "c25cd945fc144b1cee069b0f09991de47a940b43",
+  "python": "3.13.9",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "ThreeBlocks.lean": {
+    "exit": 0,
+    "stdout": [
+      "'GoldbachCodex05.classify' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex05.classify_list' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex05.cap_is_prime' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex05.stop_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex05.short_product' depends on axioms: [propext, Quot.sound]",
+      "'GoldbachCodex05.maynard' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'GoldbachCodex05.non_coprime' depends on axioms: [propext]",
+      "'GoldbachCodex05.rectangle_saving' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "certify.py": {
+    "exit": 0,
+    "stdout": {
+      "begin": 246000,
+      "end": 277700,
+      "step": 2,
+      "enter": "1.0249070680290507",
+      "minimum_slack": [
+        14217,
+        239
+      ],
+      "normal": "0.7984584399352089",
+      "deleted": "0.0026473358665786",
+      "partial": {
+        "250000": "0.9221439658072314",
+        "260000": "0.6679745568842975",
+        "264000": "0.5672124409337668",
+        "270000": "0.4166894614867441",
+        "275000": "0.2914789164415549",
+        "277700": "0.2238012922272632"
+      },
+      "raw": "0.2238012922272632",
+      "cap": "3.4334101596554549",
+      "triple": "0.0639668431429639",
+      "bounds": {
+        "277700": {
+          "two": "0.0000000000000000",
+          "lower": "0.0041768830991240"
+        },
+        "277800": {
+          "two": "0.0004984922209354",
+          "lower": "0.0024653548432552"
+        },
+        "277850": {
+          "two": "0.0007476969228039",
+          "lower": "0.0016097328880260"
+        },
+        "277900": {
+          "two": "0.0009968740353714",
+          "lower": "0.0007542056581831"
+        },
+        "277920": {
+          "two": "0.0010965371581531",
+          "lower": "0.0004120212798815"
+        },
+        "277930": {
+          "two": "0.0011463670651710",
+          "lower": "0.0002409347708715"
+        },
+        "277950": {
+          "two": "0.0012460235709536",
+          "lower": "-0.0001012268885582"
+        },
+        "278000": {
+          "two": "0.0014951455418601",
+          "lower": "-0.0009565647944620"
+        }
+      }
+    }
+  },
+  "check.py": {
+    "exit": 0,
+    "stdout": {
+      "six": {
+        "through": 750000,
+        "composite_powers": 179,
+        "six_fold_tuples": 531
+      },
+      "three": {
+        "boxes": 216,
+        "triples": 14872,
+        "signed_mass": 125,
+        "negative_terms": 63
+      },
+      "quadrature": {
+        "starting_from": "1.0249070680290507",
+        "raw": 0.22380435632400353,
+        "triple": 0.06396624263186164,
+        "bounds": {
+          "277700": 0.0041820089967838925,
+          "277800": 0.0024704807409227925,
+          "277850": 0.0016148587856937846,
+          "277900": 0.0007593315558502567,
+          "277920": 0.00041714717754934294,
+          "277930": 0.00024606066853885555,
+          "277950": -9.610099089080171e-05,
+          "278000": -0.0009514388967951926
+        }
+      }
+    }
+  },
+  "sha256_lf": {
+    "certificate.json": "6e20953f9b7a9484042c451c4d7da1b5408eae7044298b2e2ab3d56ee5f2f33a",
+    "certify.py": "6b4b5ae2b21df8926b3b2dd8ccba01e9f4d69779fffbd50f11a7b1f3b5a05830",
+    "check.py": "60125b730788830917f0020f8cda82df8e442c56b1146c38bf75c2e7c8a20fb6",
+    "README.md": "69d03411fc0e35029192b912e30c4f298c86fe26352adf5f1a8ea05bb90d0e74",
+    "ThreeBlocks.lean": "7b9e8a24e323e6e3e1b78e3e86548277eda7de90a2673fdbbe3084ff8863c172"
+  }
+}

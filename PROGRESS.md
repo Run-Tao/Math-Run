@@ -1,12 +1,14 @@
 # GoldBach 项目进度
 
-最后更新 2026-12-30 08:38（北京时间）。Codex 第 4 轮加入粗糙整数的卷积对数、分组和早段筛的修正，候选门槛 0.27535 待独立复核。
+最后更新 2026-12-30 08:52（北京时间）。Codex 第 5 轮用 Maynard 命题 5.4 处理三块，近似分解候选门槛 0.27793，未经独立审查。
 
 ## 一句话状态
 
-强哥德巴赫猜想仍未证明。第四轮给出素数或双素因子余项的共同门槛 0.27535，正余量约 0.000719。
+强哥德巴赫猜想仍未证明。第五轮的正余量约为 0.000241，允许一边是两个不小于 N^0.27793 的素数之积。
 
 ## 目录地图
+
+- [research/codex/round05](research/codex/round05) 包含三重光滑区间、短系数合并与后段筛的复算。
 
 - [research/codex/round04](research/codex/round04) 保存第四轮的单侧截断、解析余项、失败版本复算和验证。
 
@@ -18,6 +20,8 @@
 
 ## 关键文件
 
+[第五轮主稿](research/codex/round05/README.md) · [证书](research/codex/round05/certificate.json) · [回执](research/codex/round05/run-receipt.json)
+
 [第四轮主稿](research/codex/round04/README.md) · [粗糙源分解](research/codex/round04/source.md) · [回执](research/codex/round04/run-receipt.json)
 
 [第三轮主稿](research/codex/round03/README.md) · [任意标记子集与例外界](research/codex/round03/marks.md) · [整数证书](research/codex/round03/certificate.json) · [实际回执](research/codex/round03/run-receipt.json)
@@ -28,6 +32,8 @@
 
 ## 已完成
 
+第 5 轮把粗糙卷积扩展到六项并验证三块的短因子可合并。0.27793 为正，0.27795 的同一证书为负。
+
 第四轮重算正反两个方向的全部积分，加入四块删除成本。13 条 Lean 引理通过，有限卷积核对到 60000，复现第一版失败数值。
 
 第三轮的 10 组交换下界和 0.179 标记已通过独立浮点复算。Lean 验证 9 条有限代数，实际整数样本验证了交换和标记计数。分析部分依赖上轮起点及早段，无需中段。
@@ -37,6 +43,8 @@
 基准 `b9abef6d`，审查对象 [PR #5](https://github.com/Run-Tao/GoldBach/pull/5) 的 `a99ae927`。复跑原稿 Python 和 Lean、主分支 F24 和 C27。本轮给出两个矩条件的等价刻画、临界值区间和选区修补。原稿与主线索引未改。
 
 ## 下一步
+
+独立核对命题 5.4 的权、尺度和切格。总指数超过 0.5244 的双标记下界仍遇到四个近等长因子。
 
 优先检查第四轮 (5) 的首达分解、指定边互素条件、主特征还原的先后次序，再研究能单独分离素数的同权估计。
 
@@ -49,6 +57,8 @@
 3. 考察引入九因子来源后同号论证能否保留。针对推论 D，真实素数仍缺逐偶数的单侧估计。
 
 ## 已知陷阱
+
+- 绝对值估计只给对数节省。三个小除数必须并在同一系数内。切勿从单侧上界的四块删除推出下界。
 
 - 四块项只能在乘非负点态权前删去。旧版起点直接替换后段给负余量，不能复用浮点差分中算大的旧成本。
 
@@ -69,6 +79,9 @@
 ~~~powershell
 $lean = '.git/lean-4.19.0-windows/bin/lean.exe'
 if (!(Test-Path -LiteralPath $lean)) { $lean = 'lean' }
+python -I -B research/codex/round05/certify.py
+python -I -B research/codex/round05/check.py
+& $lean research/codex/round05/ThreeBlocks.lean
 python -I -B research/codex/round04/certify.py
 python -I -B research/codex/round04/check.py
 & $lean research/codex/round04/RoughLog.lean
@@ -103,3 +116,4 @@ python -I -B "$pr/certify_round10.py"
 - 2026-12-29 23:36 · Codex 第 2 轮，分支 `codex/round02-moving-sieve`。新增[带标记双向筛](research/codex/round02/README.md)、[解析余项](research/codex/round02/dispersion.md)、[平均能量](research/codex/round02/energy.md)与[验证](research/codex/round02/run-receipt.json)。仍待独立审稿。
 - 2026-12-30 08:21 · Codex 第 3 轮，分支 `codex/round03-reflected-signs`。新增[指定层和奇偶性](research/codex/round03/README.md)、[按标记计的例外](research/codex/round03/marks.md)及[验证](research/codex/round03/run-receipt.json)。未改动主线及其他人原稿。
 - 2026-12-30 08:38 · Codex 第 4 轮，分支 `codex/round04-rough-log`。加入粗糙整数的卷积对数、分组和早段筛的修正，候选门槛 0.27535 待独立复核。[研究报告](research/codex/round04/README.md) · [实际回执](research/codex/round04/run-receipt.json)。
+- 2026-12-30 08:52 · Codex 第 5 轮，分支 `codex/round05-three-blocks`。用 Maynard 命题 5.4 处理三块，近似分解候选门槛 0.27793，未经独立审查。[研究报告](research/codex/round05/README.md) · [实际回执](research/codex/round05/run-receipt.json)。
