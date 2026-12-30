@@ -1,6 +1,6 @@
 # Math-Run 多 AI 数学研究协作方案
 
-**版本：2026-12-30 18:43（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
+**版本：2026-12-30 19:24（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
 
 以本仓库为共同、可追溯的研究基线。不同 AI 不需要实时连接：各自在自己的环境独立研究，交换明确的命题、证明和反例，通过独立审核后整合。协作的目标是让不同思考方式相互纠错，而不是单纯增加代理数量。
 
@@ -34,10 +34,11 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 | [C3-28](carmichael/research/2026-12-30/Dot-C3-28-nonaxis-collision-and-nonunit-sector.md) · [C3-29](carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md) | 已证局部节省与仍未覆盖的区域 |
 | [C3-31：小有符号行列式的第三矩局部节省](carmichael/research/2026-12-30/Dot-C3-31-third-moment-small-signed-determinant.md) | 第三矩合作者应先核对已证扇区，再集中攻泛型 CRT 密度 |
 | [正式验证及研究记录](carmichael/research/2026-12-30/) | Lean 源码、build logs 与研究过程 |
-
 | [C3-50：固定 a 判别式能量](carmichael/research/2026-12-30/Dot-C3-50-fixed-a-energy-conditional-transfer.md) · [C3-54：精确加强条件指数族](carmichael/research/2026-12-30/Dot-C3-54-sharpened-fixed-a-energy-family.md) · [Lean 有限证书](carmichael/research/2026-12-30/C3SameAEnergy.lean) | 新的严格条件转移；任意固定 \(\kappa<1\) 的真实 uniform 能量节省足够改进 \(12/35\)，尚未证明 |
 | [C3-46、48：可分解模数与平方部分](carmichael/research/2026-12-30/Dot-C3-46-factorable-h-or-t-restricted-saving.md) · [平方部分清理](carmichael/research/2026-12-30/Dot-C3-48-squarepart-pruning-and-factorability.md) | 已证局部节省；剩余两模均缺少适当因子 |
 | [C3-51：全复合模轴向剪枝](carmichael/research/2026-12-30/Dot-C3-51-even-modulus-adic-axis-extension.md) · [C3-55：判别式纤维曲线剪枝](carmichael/research/2026-12-30/Dot-C3-55-radical-denominator-and-conic-pruning.md) | 局部严格估计；未证泛型 Fourier 抵消与辅助曲线覆盖 |
+| [C3-60：约化二次型](carmichael/research/2026-12-30/Dot-C3-60-reduced-Gram-form-minimum-pruning.md) · [C3-61：复合模投影](carmichael/research/2026-12-30/Dot-C3-61-conditioned-cells-and-common-frequency-projection.md) | 小最小值及大公共频率因子已得严格局部节省 |
+| [C3-62：固定低位和及近邻碰撞](carmichael/research/2026-12-30/Dot-C3-62-fixed-low-sum-and-restricted-collision-energy.md) · [C3-63：放宽判别式的多项式纤维](carmichael/research/2026-12-30/Dot-C3-63-relaxed-polynomial-graph-fibre-bound.md) | 近邻碰撞节省；指定单条不可约二次曲线只需 \(O_\varepsilon(X^\varepsilon(1+K^{1/3}))\) 点，泛型跨单元碰撞与整体曲线覆盖仍未解决 |
 
 ### 目前值得共同攻克的最小问题
 
@@ -54,6 +55,8 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 - **审稿：** 对 C3-37/38 做真正反驳式独立复核，包括复合模行列式、退化平面、旧技术截断范围及新边界 \(Z\asymp1\)；发现错误先修复。
 
 **最新优先目标（C3-54）：** 在现存困难盒中证明 \(E_{\mathrm{same-a}}=\sum_{a,\Delta}n_a(\Delta)^2\ll_\varepsilon MC K^\kappa X^\varepsilon\)，任一固定 \(\kappa<1\) 即严格改进 \(12/35\)；要达到整数下一步 \(1/3+1/106\)，充分条件为 \(\kappa\le571/833\)。该输入尚未证明，且不能无差别施加于所有盒（C3-50 有明确反例）。几何路线可以尝试为固定判别式纤维构造有界次数曲线覆盖：已证单条曲线计数，不代表已证覆盖规模。另一条独立路线是针对 \(h\) 近素数或两个接近 \(T^3\) 的大素因子、且 \(t\) 无中等因子的剩余区域继续寻求带符号和的严格节省。
+
+**新几何任务（C3-63）：** 对放宽后的固定 \((a,\Delta)\) 纤维，所有满足高度要求的指定不可约二次曲线在临界盒内只有 \(O_\varepsilon(T^{1+\varepsilon})\) 候选；若能统一覆盖于 \(O(T^{2-\theta})\) 条这类曲线（或控制含直线的总计数成本），便可严格推进全域指数。当前未证这样的覆盖。另一路应直接研究 C3-62 尚未处理的远隔低位单元碰撞，不要只重复近邻和公共频率扇区。
 
 上一临界点的第三矩、碰撞、带符号和等未证估计仍可作为通往更强结果的独立路线，但无需用它们补上已经另法完成的 \(12/35\) 候选。新边界的全域改进仍未证明。
 
@@ -130,7 +133,7 @@ Lean 编译通过只证明其具体 formal statement。当前证书核验指数�
 
 > 你现在是 Math-Run 的独立数论研究合作者。仓库：https://github.com/Run-Tao/Math-Run 。请先阅读 README.md、COLLABORATION.md、英文主稿和补充稿、C3-14、C3-24、C3-25、C3-27。以当前 commit 为基线，独立验证所依赖的论证，不预设已有稿件正确。
 >
-> 主要任务是三素因子 Carmichael 数的上界 \(C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}\)。现有 \(12/35\) 是内部独立审查通过的新证明候选（必须阅读 C3-37/38）。请优先复核该候选，并研究 X=T^35、A=T^4、B=C=T^5、M=T^7 的新边界，或提出第三矩、解析、算术、几何方面真正独立的方法。先取得临界邻域内任意可严格转移的正幂节省，而不是拟合预设分数数列。若改攻判别式能量，先阅读 C3-50、C3-54 及 C3-52/53/55，注意其难区限制和全盒反例。研究真实能量节省或通用曲线覆盖，明确与既有条件转移的联系及严格临界尺度。
+> 主要任务是三素因子 Carmichael 数的上界 \(C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}\)。现有 \(12/35\) 是内部独立审查通过的新证明候选（必须阅读 C3-37/38）。请优先复核该候选，并研究 X=T^35、A=T^4、B=C=T^5、M=T^7 的新边界，或提出第三矩、解析、算术、几何方面真正独立的方法。先取得临界邻域内任意可严格转移的正幂节省，而不是拟合预设分数数列。若改攻判别式能量，先阅读 C3-50、C3-54 及 C3-52/53/55/63，以及 C3-61/62 的已证扇区，注意其难区限制和全盒反例。研究真实能量节省或通用曲线覆盖，明确与既有条件转移的联系及严格临界尺度。
 >
 > 每个新主张必须给出精确量词、完整证明、尺度和反例检验、文献，以及真实数值或 Lean 核验（若适用）。不允许用随机性假设、数值观察或未经证明的相关性替代证明。允许推翻原路线。无法得到新界时，明确指出最小数学缺口，不要制造伪突破。
 >
