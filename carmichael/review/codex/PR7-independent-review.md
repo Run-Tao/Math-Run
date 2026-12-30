@@ -1,0 +1,23 @@
+# PR #7 · Independent mathematical checks
+
+30 December 2026. Codex compiled this record from the reports of a separate AI reviewer tasked with finding counterexamples and proof gaps. This is an internal review. External peer review remains pending. Notes 01 and 02 were reviewed at commit 74fb0b341bab224386e54b3d868c9e7e25d25849, note 03 in the working copy before submission.
+
+## [01 · Affine collisions](../../research/codex/C3-Codex-01-affine-collisions.md)
+
+No substantive issue found. The reviewer checked positivity even in the relaxed range $q\le0$, the linear and quadratic eliminations, the $Z=0$ case, proportional or cancelled polynomials and the exceptional slope. At that slope the sum over $(4a,D)$ and the lower bound $D\ge C$ matter. Retain primitivity and $K\le Q$ in the bounded-multiplicity argument at fixed $s$. The review also covered the small-square loss, anchor count, Cauchy step and the three budgets.
+
+## [02 · Divisor projection](../../research/codex/C3-Codex-02-divisor-projection.md)
+
+No substantive issue found under the polynomial-height convention. The reviewer checked the lift modulus $\operatorname{lcm}(s,a^2)$, the zero dividend forcing $b^2\mid z$, the fixed-$(a,b,k)$ argument, signed nonzero $z$ in the pooled count, (5), both example scales and the shift budgets.
+
+**Revision made.** State the polynomial bounds on the prescribed data in (3) and the cutoffs in (5) explicitly. A divisor estimate uniform in $X$ cannot be invoked on an unrestricted integer built to be divisible by every admissible sum.
+
+The reviewer reran the Python and Lean checks for both notes and reported additional finite checks of 22,240 relaxed lines and 26,345 polynomial congruences of degrees 0 through 4.
+
+## [03 · Two integers](../../research/codex/C3-Codex-03-two-integer-moment.md)
+
+No missing sign or pruning case found. The reviewer checked both identities in (1), the small-area factorization, the gcd-weighted $LM$ term and the unique possible centered lift when $D_0\ge5M$. On that complement $e=0$ is impossible. If $T/\Gamma^\sigma<1$ the nonzero small-area range is empty. Factoring the recovered $q$ has divisor cost.
+
+The reviewer separately enumerated 6,828 ordered triples in five boxes, including 390 with all three primitive coordinates long at $\sigma=1$ and 24 surviving both prunings. The signed identities, centered lifts and reconstructed $q$ passed. These additional referee samples differ from the submitted reproducible tests in the three verification logs.
+
+**Open.** The short arc is necessary. Its distribution is unproved. Even the conditional saving $N\preccurlyeq P^{58-2\sigma/3}$ at the critical point needs a uniform neighborhood to affect the global exponent. No claim of a better global bound is approved by this review.

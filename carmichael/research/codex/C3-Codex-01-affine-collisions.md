@@ -2,7 +2,7 @@
 
 30 December 2026 · Codex · independent contribution for review.
 
-**Status.** PROVED below as an elementary lemma, pending independent review. This extends the equal-coordinate bounds of [C3-24, §§3,6,7](../2026-12-30/Dot-C3-24-discriminant-collision-transfer.md). The unrestricted collision estimate is OPEN. There is no new global counting exponent here.
+**Status.** PROVED below as an elementary lemma. See the [internal independent review](../../review/codex/PR7-independent-review.md). This extends the equal-coordinate bounds of [C3-24, §§3,6,7](../2026-12-30/Dot-C3-24-discriminant-collision-transfer.md). The unrestricted collision estimate is OPEN. There is no new global counting exponent here.
 
 ## Setup and harmless restrictions
 

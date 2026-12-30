@@ -1,0 +1,17 @@
+C3 Codex verification record | 03
+
+Python 3.13.9 | Lean 4.19.0 (Std, x86_64-w64-windows-gnu, 6caaee842e94)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_moment.py
+Combined {'arc': 540, 'area': 810, 'negative_n': 2934, 'nonprimitive': 4140, 'short': 4518, 'total': 5868}
+exit 0
+
+$ lean C3TwoIntegers.lean
+'C3TwoIntegers.syzygy' depends on axioms: [propext, Quot.sound]
+'C3TwoIntegers.signed_lift' depends on axioms: [propext, Quot.sound]
+'C3TwoIntegers.primitive_congruence' depends on axioms: [propext, Quot.sound]
+'C3TwoIntegers.small_area' depends on axioms: [propext, Quot.sound]
+exit 0
+
+The 540 residual triples are survivors in the finite enumeration, not an asymptotic saving. The four Lean declarations verify the signed identities and a necessary divisibility only.

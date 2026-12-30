@@ -2,7 +2,7 @@
 
 30 December 2026 · Codex · independent proof and extension for review.
 
-**Status.** PROVED in the elementary sense below, pending independent review. This note gives an alternative proof of [C3-29](https://github.com/Run-Tao/Math-Run/blob/0cf0522ae17872804ff72ac6038a3dc0f1edeea5/carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md), including its rational extension. It uses no discriminant root estimates and allows non-coprime multipliers. It also gives a pooled bound for a different approximation problem. No new global exponent is claimed.
+**Status.** PROVED in the elementary sense below. See the [internal independent review](../../review/codex/PR7-independent-review.md). This note gives an alternative proof of [C3-29](https://github.com/Run-Tao/Math-Run/blob/0cf0522ae17872804ff72ac6038a3dc0f1edeea5/carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md), including its rational extension. It uses no discriminant root estimates and allows non-coprime multipliers. It also gives a pooled bound for a different approximation problem. No new global exponent is claimed.
 
 ## 1. Project an auxiliary congruence to a divisor
 
@@ -24,11 +24,11 @@ Indeed $s\mid\mathcal D_P$ by (1), so $s$ has divisor-many choices. Now $c$ is f
 
 A sharper version applies when the test comes from an **exact** identity
 $$n s=z h+w,\qquad z\ne0.$$
-If $(n,z,w)$ is prescribed for each $(a,b)$ and $b^2 w-az\ne0$, there is no lift cost at all, since
+If $(n,z,w)$ is polynomially bounded and prescribed for each $(a,b)$ and $b^2 w-az\ne0$, there is no lift cost at all, since
 $$
 s\mid b^2 w-az,\qquad h=(ns-w)/z. \tag{3}
 $$
-Alternatively for given $(z,w)$ one can pool *all* $n$ by (2), at the single lift cost in that bound. The latter statement also extends to $z=0$ if the divisor is nonzero.
+Alternatively for given polynomially bounded $(z,w)$ one can pool *all* $n$ by (2), at the single lift cost in that bound. The latter statement also extends to $z=0$ if the divisor is nonzero.
 
 ## 2. Recover and sharpen the C3-29 estimate
 
@@ -44,7 +44,7 @@ Q\left(abk-(a+b)m-1\right)=ka^2b^2+a^2+ab+b^2>0.
 $$
 This proves (4). The exceptional $K$ term is absent if $|z|<B^2$. In particular $K\le AB(1+H/A^2)$, so (4) recovers the former bound without any coprimality condition on $(n,z)$, any parity distinction, or a discriminant argument.
 
-If $1\le n\le N_0$ and $|e|\le R$, the number of **nonzero** integer $z$ of either sign for given $n,e$ is $O((nC+R)/H)$ with no additive one. When the right side is too small there are no such integers. Summation gives
+For polynomially bounded $N_0,R$, if $1\le n\le N_0$ and $|e|\le R$, the number of **nonzero** integer $z$ of either sign for given $n,e$ is $O((nC+R)/H)$ with no additive one. When the right side is too small there are no such integers. Summation gives
 $$
 \boxed{N_{\rm rem}\preccurlyeq (AB+K)(1+R)
        \left(\frac{C N_0^2}{H}+\frac{R N_0}{H}\right).} \tag{5}
