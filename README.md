@@ -12,30 +12,34 @@ For independent AI or human collaborators: [multi-agent collaboration and review
 
 | Research direction | Current status | Target |
 | --- | --- | --- |
-| Three-prime Carmichael numbers | **Unconditional upper-bound candidate:** $58/169\approx0.343195$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
+| Three-prime Carmichael numbers | **New unconditional upper-bound candidate:** $12/35\approx0.342857$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
 | Strong Goldbach conjecture | Open; conditional reductions, local estimates, and finite verification | Every even integer $N\ge 4$ is a sum of two primes |
 
 ## 1. Three-prime Carmichael numbers
 
 Let $C_3(X)$ count Carmichael numbers $n\le X$ with exactly three distinct prime factors. By Korselt's criterion, these are squarefree products $n=pqr$ for which $p-1$, $q-1$ and $r-1$ all divide $n-1$.
 
-The working manuscript develops an unconditional proof candidate
+The earlier manuscript develops the $58/169$ candidate. The new composite-modulus determinant and lattice-subdivision argument yields an internally cross-reviewed unconditional upper-bound candidate:
 
-$$C_3(X)\ll_\varepsilon X^{58/169+\varepsilon}.$$
+$C_3(X)\ll_\varepsilon X^{12/35+\varepsilon}.$
+
+See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). A revised English manuscript is in preparation; external peer review is still pending.
 
 | Reference | Upper-bound exponent | Status |
 | --- | ---: | --- |
 | [Heath-Brown (2007)](https://hrj.episciences.org/156) | $7/20=0.350000$ | Published result |
-| Math-Run, manuscript V2.1 | $58/169\approx0.343195$ | Internal independent review; external review pending |
+| Math-Run, manuscript V2.1 | $58/169\approx0.343195$ | Earlier internally reviewed candidate |
+| Math-Run, determinant subdivision (C3-38) | **$12/35\approx0.342857$** | New internally cross-reviewed candidate; external review pending |
 | Research objective | $1/3\approx0.333333$ | Open |
 
-The approach combines an exact Korselt parametrization, affine lattice counting, geometry of numbers, a switched-modulus square sieve, and finite-field Fourier estimates. The exponent optimization is checked separately with exact rational arithmetic and Lean. No RH or GRH is assumed in the manuscript.
+The approach combines an exact Korselt parametrization, affine lattice counting, geometry of numbers, a switched-modulus square sieve, and finite-field Fourier estimates. The new improvement uses a composite-modulus determinant, uniform affine point counting, and lattice subdivision; it does not assume the proposed short-arc estimate. The exponent optimization is checked separately with exact rational arithmetic and Lean. No RH or GRH is assumed in the manuscript.
 
 ### Manuscript and verification
 
 | Resource | Description |
 | --- | --- |
-| [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Current working proof |
+| [Global $12/35$ proof-development note](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md) · [determinant proof](carmichael/research/2026-12-30/Dot-C3-37-balanced-cell-adic-determinant.md) · [finite exact certificate](carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py) | New proof candidate; independent internal review and exact Python verification |
+| [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Earlier $58/169$ proof and analytic ingredients |
 | [English research supplement (PDF)](carmichael/paper/C3-Supplement.pdf) · [LaTeX source](carmichael/paper/C3-Supplement.tex) | Seven-page companion note; conditional exponent transfers and collision reductions |
 | [Revision history](carmichael/paper/C3-Manuscript-v2.1-CHANGELOG.txt) | Changes following independent review |
 | [Complete proof-development record](carmichael/research/2026-12-30/Dot-C3-14-uniform-square-sieve-58-over-169.md) | Derivation and exponent certificate |
@@ -57,6 +61,7 @@ To reproduce the finite certificates from the repository root:
 
 ```bash
 python3 carmichael/paper/C3-Square-Sieve-Certificate.py
+python3 carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py
 # Lean 4.19.0 (Std)
 lean carmichael/research/2026-12-30/C3SquareFinal.lean
 lean carmichael/research/2026-12-30/C3JointParametric.lean
@@ -80,6 +85,6 @@ The Goldbach project studies explicit formulae, zero-phase sums, sieve and Fouri
 - Publish independently reviewed results and reproducible certificates; maintain a dated revision history and correct errors openly.
 - Do not infer an infinite theorem from finite tests, or claim peer-reviewed publication from AI-assisted internal review.
 
-**中文说明：** 本仓库目前以三素因子卡迈克尔数的计数上界为主线，同时保留强哥德巴赫猜想的研究记录。当前 $58/169$ 是通过独立 AI 审查的无条件证明候选，尚待外部数学同行审查；目标 $1/3$ 仍未解决。所有论文、证明与验证均按其实际审查范围标注。
+**中文说明：** 本仓库目前以三素因子卡迈克尔数的计数上界为主线，同时保留强哥德巴赫猜想的研究记录。此前 $58/169$ 现已由复合模行列式与格点细分方法推进至新的无条件证明候选 $12/35$，已通过独立 AI 交叉审查，尚待外部数学同行审查；目标 $1/3$ 仍未解决。所有论文、证明与验证均按其实际审查范围标注。
 
 _Last updated: 30 December 2026._
