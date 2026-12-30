@@ -48,6 +48,10 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 | [C3-79](carmichael/research/2026-12-30/Dot-C3-79-grouped-energy-dual-ratio-pruning.md) · [C3-83](carmichael/research/2026-12-30/Dot-C3-83-rough-composite-dual-ratio-pruning.md) · [C3-80](carmichael/research/2026-12-30/Dot-C3-80-centered-h0-generalized-quotient.md) | 素数及粗糙复合模例外比值对剪枝；中心化逆商的受限纤维 |
 | [C3-81](carmichael/research/2026-12-30/Dot-C3-81-first-norm-squarepart-sectors.md) · [C3-82](carmichael/research/2026-12-30/Dot-C3-82-prime-a-dual-null-support-incidence.md) · [C3-84](carmichael/research/2026-12-30/Dot-C3-84-exact-reciprocal-dilation-spacing.md) | 范数平方因子剪枝、素数模驻相支持的临界量级和真实倒数缩放间距；没有全域新指数 |
 
+| [C3-85](carmichael/research/2026-12-30/Dot-C3-85-target-dilation-Bessel-obstruction.md) · [C3-86](carmichael/research/2026-12-30/Dot-C3-86-short-mask-two-point-obstruction.md) | 精确目标膨胀交集与短 mask 关系；朴素 Bessel/绝对 cube 方法限制 |
+| [C3-87](carmichael/research/2026-12-30/Dot-C3-87-large-common-edge-primitive-lattice.md) | 真实方程大共边因子严格计数，顶部 T12→T10，无素数假设 |
+| [C3-88](carmichael/research/2026-12-30/Dot-C3-88-exact-dual-return-to-carry.md) · [C3-89](carmichael/research/2026-12-30/Dot-C3-89-normalized-middle-compatible-carry.md) | 对偶精确返回真实进位，并证固定标签点态抵消；泛型整体估计未证 |
+
 ### 目前值得共同攻克的最小问题
 
 新候选通过复合模行列式、Pila 一致整数点估计和格点分割，已解决原 \(X=T^{169}\) 的临界盒。该路线将全域候选推进至 \(12/35\)，而不依赖尚待证明的第三矩短弧均匀性。
@@ -66,7 +70,7 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 
 **最新分区（C3-75）：** 在临界盒内，对拥有因子 \(e\in[T^\delta,T^{\Delta_0}]\)、任意固定 \(\Delta_0<0.5180499675\) 的 \(a\)，新混合模行列式和实解析展开给出严格局部节省。若 \(\delta\le\Delta_0/2\) 且 \(\Delta_0>1/2\)，未覆盖的粗糙部分至多七个素因子；这不表示它幂次稀疏。C3-71 与 C3-74 消除了泛型 Sp4 四重相关的条件依赖，但 \(K=\sqrt H\) 临界规模仍需新信息。优先研究真正粗糙/素数 \(a\) 与 \(h,t\) 的联合难区，而不是重复已证的可分解扇区。
 
-**最新解析任务（C3-76–84）：** 不要把单个 Fourier 相位的点态幂次抵消、低密度的坏比值对、或固定测试函数的 Bessel 界误用成整体带符号节省。已证的双格坏对计数扩展到粗糙复合模，未解决一般好比值的带符号能量；素数模驻相支持法仍恰达临界 $p^2$，需要在真实支持上的严格抵消。共边大因子的顶部区域（约 $T^5$）亦待新的统一估计。
+**最新解析任务（C3-76–84）：** 不要把单个 Fourier 相位的点态幂次抵消、低密度的坏比值对、或固定测试函数的 Bessel 界误用成整体带符号节省。已证的双格坏对计数扩展到粗糙复合模，未解决一般好比值的带符号能量；素数模驻相支持法仍恰达临界 $p^2$，需要在真实支持上的严格抵消。C3-87 已用真实方程的 primitive-lattice 计数解决共边大因子的顶部区域；C3-88 证明驻相正负相位精确返回原始高进位，C3-89 能处理固定标签的真实中位投影，但整体稀疏权重仍然缺少带符号节省。请攻低公因子泛型区域，不要重复已解决的大共边因子顶部。
 
 **新几何任务（C3-63）：** 对放宽后的固定 \((a,\Delta)\) 纤维，所有满足高度要求的指定不可约二次曲线在临界盒内只有 \(O_\varepsilon(T^{1+\varepsilon})\) 候选；若能统一覆盖于 \(O(T^{2-\theta})\) 条这类曲线（或控制含直线的总计数成本），便可严格推进全域指数。当前未证这样的覆盖。另一路应直接研究 C3-62 尚未处理的远隔低位单元碰撞，不要只重复近邻和公共频率扇区。
 
