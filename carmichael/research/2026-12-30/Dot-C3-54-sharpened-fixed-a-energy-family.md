@@ -83,7 +83,7 @@ This envelope is continuous and strictly increasing in \(\kappa\); its endpoint 
 \]
 These are exact inversions, not a guessed sequence. The endpoint \(n=105\) corresponds to the trivial \(\kappa=1\). To establish the endpoint upper bound \(1/3+\varepsilon\), one would need energy estimates for arbitrarily small fixed \(\kappa>0\) on the respective hard domains; no uniformity in \(\kappa\) is necessary for that logical implication, but **no such family has been proved**. The new conditional curve is not part of the 17-page \(12/35\) preprint proof.
 
-For concrete integer targets, (n=106) requires (\kappa\le571/833\approx0.68547). An arbitrarily tiny fixed saving below \(\kappa=1\) is enough to improve the exponent continuously but is insufficient in general to reach that next integer target.
+For concrete integer targets, \(n=106\) requires \(\kappa\le571/833\approx0.68547\). An arbitrarily tiny fixed saving below \(\kappa=1\) is enough to improve the exponent continuously but is insufficient in general to reach that next integer target.
 
 ## Verification record
 
