@@ -1,0 +1,65 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+C3WingParametric.lean:26:56: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:31:56: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:36:56: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:41:57: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:46:57: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:51:57: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:56:54: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:61:54: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:66:57: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:71:56: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:76:63: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:81:55: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:86:57: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:91:63: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:96:64: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:101:64: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:106:64: warning: unused variable `hX`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:111:38: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:112:36: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:113:39: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:114:37: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:115:26: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:116:24: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:117:26: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:118:20: warning: unused variable `c`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:118:24: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:119:26: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:120:24: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:121:26: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+C3WingParametric.lean:122:24: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+
+compile exit=0
+
+Independent coordinating reviewer recompiled the identical source SHA-256 3bd2316c5bde48c1a567af7dfddebe3bef5e6ceeb73134a437c1d497f2f3cbf1 with Lean 4.19.0; exit 0, 29 theorem declarations, unused-variable warnings only.
