@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+441962cffb31c799fe0cda1d9dd6ca2465ba081b6175a0fe5cb4b55d3f5907df  C3SquareFinal.lean
+'C3SquareFinal.exclude_supercritical' depends on axioms: [propext, Quot.sound]
+'C3SquareFinal.unique_equality_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3SquareFinal.dual_bound' depends on axioms: [propext, Quot.sound]
+'C3SquareFinal.witness' does not depend on any axioms
+Compile exit: 0
