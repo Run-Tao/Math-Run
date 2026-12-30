@@ -98,3 +98,38 @@ The coefficient is a unit, so this is a bijection in the high digit \(j\bmod p\)
 One exact deletion is the possible double root in \(a\bmod p\) of the low-digit equation. Its derivative is \(2ksa+1\), which on a candidate equals \((1-ka^2)/(1+ka^2)\bmod p\). A vanishing derivative requires \(p\mid ka^2-1\). This is a nonzero polynomially bounded integer in the hard box, so each fixed \(a,k\) has only \(O(1)\) such prime divisors, and \(s\) in the short interval is uniquely determined. The exceptional branch costs \(O(AK)\). Thus all remaining coordinate derivatives in the low-digit congruence may be assumed nonzero, but this does not control the joint carry energy.
 
 This prime-sector criterion, the lifting identity and the ramified-root deletion were independently audited. No high-digit mean bound is currently claimed.
+
+
+## 6. All same-s collisions are removable at the endpoint
+
+This additional diagonal bound is independently audited and requires no primitive-gcd restriction. Fix \(a,s,D\), so \(q=(s^2-D)/4\) and \(Q=q+as>0\) are fixed (nonintegral \(q\) contributes no candidate). The full congruence-candidate equation gives
+\[
+hQ\equiv s+a\bmod a^2s.
+\]
+If solvable, its modulus after division by the gcd is
+\(a^2s/(Q,a^2s)\), and \((Q,a^2s)\mid(s+a,a^2s)\).
+Writing \(g=(a,s)\), \(a=ga_0,s=gs_0\), the last gcd is at most \(g^3\), since \(a_0+s_0\) is coprime to \(a_0^2s_0\).
+Thus the number of \(h\asymp H\) for this fixed triple is
+\(O(1+Hg^3/(A^2C))\); each \(h\) determines \(k\) uniquely if it exists. For fixed \(s\),
+\[
+\sum_{a\asymp A}(a,s)^3
+\le\sum_{\substack{d\mid s\\d\le 2A}}d^3\,O(A/d)
+\ll_\varepsilon X^\varepsilon A^3.
+\]
+The maximum multiplicity \(w_s(D)\) at fixed \(s,D\) consequently obeys
+\[
+w_s(D)\ll_\varepsilon X^\varepsilon A(1+H/C).
+\]
+Therefore the equal-\(s\) contribution to \(\sum_D w(D)^2\) is bounded by
+\[
+E_{\rm same\ s}=\sum_s\sum_D w_s(D)^2
+\ll_\varepsilon X^\varepsilon MC A(1+H/C).
+\]
+
+To see its effect on (2), let the live threshold be any \(z\ge1/3\). Use the old bounds \(B_1,B_2\ge z\), \(V_0\le1\), and ordered exponents. Also
+\(\mu-\gamma=2B_1+B_2-V_0\ge0\).
+If \(H\ge C\), the exponent of \(\sqrt{C E_{\rm same\ s}}\) is \(\mu+\alpha+(\gamma-\beta)/2\), whose double is
+\(V_0-[B_1+(\beta-\alpha)]\le1-z\).
+If \(H\le C\), its exponent is \((\alpha+\mu+2\gamma)/2\), whose double is
+\(V_0-[B_1+(\mu-\gamma)]\le1-z\).
+Thus in both cases it is at most \((1-z)/2\le z\). In particular equal-\(s\) collisions alone satisfy the endpoint counting budget. Combining with (4), the genuine difficult cross-energy can be restricted to pairs with both different \(a\) and different \(s\). No estimate of that remaining cross-energy is claimed.
