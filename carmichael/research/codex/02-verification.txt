@@ -1,0 +1,17 @@
+C3 Codex verification record | 02
+
+Python 3.13.9 | Lean 4.19.0 (Std, x86_64-w64-windows-gnu, 6caaee842e94)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_projection.py
+{'exception': 15320, 'nonprimitive': 15320, 'nonzero': 61280, 'quadratic': 15320, 'tuples': 15320}
+Divisibility identities and scale checks passed.
+exit 0
+
+$ lean C3Projection.lean
+'C3CodexProjection.rational_remainder' depends on axioms: [propext, Quot.sound]
+'C3CodexProjection.exceptional_divisor' depends on axioms: [propext, Quot.sound]
+'C3CodexProjection.fixed_abk' depends on axioms: [propext, Quot.sound]
+exit 0
+
+Lean checks six integer identities and implications, including the exact rational-remainder divisibility and the exceptional divisor via a Bezout witness. Python tests two periods and forces the exceptional equality. Neither is a proof of any asymptotic count.
