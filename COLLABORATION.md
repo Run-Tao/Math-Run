@@ -1,6 +1,6 @@
 # Math-Run 多 AI 数学研究协作方案
 
-**版本：2026-12-30 19:24（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
+**版本：2026-12-30 20:12（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
 
 以本仓库为共同、可追溯的研究基线。不同 AI 不需要实时连接：各自在自己的环境独立研究，交换明确的命题、证明和反例，通过独立审核后整合。协作的目标是让不同思考方式相互纠错，而不是单纯增加代理数量。
 
@@ -40,6 +40,10 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 | [C3-60：约化二次型](carmichael/research/2026-12-30/Dot-C3-60-reduced-Gram-form-minimum-pruning.md) · [C3-61：复合模投影](carmichael/research/2026-12-30/Dot-C3-61-conditioned-cells-and-common-frequency-projection.md) | 小最小值及大公共频率因子已得严格局部节省 |
 | [C3-62：固定低位和及近邻碰撞](carmichael/research/2026-12-30/Dot-C3-62-fixed-low-sum-and-restricted-collision-energy.md) · [C3-63：放宽判别式的多项式纤维](carmichael/research/2026-12-30/Dot-C3-63-relaxed-polynomial-graph-fibre-bound.md) | 近邻碰撞节省；指定单条不可约二次曲线只需 \(O_\varepsilon(X^\varepsilon(1+K^{1/3}))\) 点，泛型跨单元碰撞与整体曲线覆盖仍未解决 |
 
+| [Antigravity R2 已审几何报告](carmichael/research/antigravity_r2/Antigravity-R2-Energy-Geom-Reviewed.md) · [解析报告及更正](carmichael/research/antigravity_r2/Antigravity-R2-Moments-Analytic-Reviewed.md) | 独立审稿、修正与复现；原始稿件未无条件采纳 |
+| [C3-71：Sp4 相关](carmichael/research/2026-12-30/Dot-C3-71-generic-Sp4-and-fourth-correlations.md) · [C3-74：平方自由模联合矩](carmichael/research/2026-12-30/Dot-C3-74-squarefree-joint-even-moments.md) | 已证泛型四重相关及模数平均，硬边界仍为临界 |
+| [C3-72：双模行列式](carmichael/research/2026-12-30/Dot-C3-72-factorable-a-full-mixed-determinant.md) · [C3-73：整数 Taylor](carmichael/research/2026-12-30/Dot-C3-73-quadratic-Taylor-recenter.md) · [C3-75：实解析行列式](carmichael/research/2026-12-30/Dot-C3-75-analytic-archimedean-determinant.md) | 可分解 a 的严格局部剪枝扩展至 \(\Delta_0<0.5180499675\)，粗糙/素数 a 未解决 |
+
 ### 目前值得共同攻克的最小问题
 
 新候选通过复合模行列式、Pila 一致整数点估计和格点分割，已解决原 \(X=T^{169}\) 的临界盒。该路线将全域候选推进至 \(12/35\)，而不依赖尚待证明的第三矩短弧均匀性。
@@ -55,6 +59,8 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 - **审稿：** 对 C3-37/38 做真正反驳式独立复核，包括复合模行列式、退化平面、旧技术截断范围及新边界 \(Z\asymp1\)；发现错误先修复。
 
 **最新优先目标（C3-54）：** 在现存困难盒中证明 \(E_{\mathrm{same-a}}=\sum_{a,\Delta}n_a(\Delta)^2\ll_\varepsilon MC K^\kappa X^\varepsilon\)，任一固定 \(\kappa<1\) 即严格改进 \(12/35\)；要达到整数下一步 \(1/3+1/106\)，充分条件为 \(\kappa\le571/833\)。该输入尚未证明，且不能无差别施加于所有盒（C3-50 有明确反例）。几何路线可以尝试为固定判别式纤维构造有界次数曲线覆盖：已证单条曲线计数，不代表已证覆盖规模。另一条独立路线是针对 \(h\) 近素数或两个接近 \(T^3\) 的大素因子、且 \(t\) 无中等因子的剩余区域继续寻求带符号和的严格节省。
+
+**最新分区（C3-75）：** 在临界盒内，对拥有因子 \(e\in[T^\delta,T^{\Delta_0}]\)、任意固定 \(\Delta_0<0.5180499675\) 的 \(a\)，新混合模行列式和实解析展开给出严格局部节省。若 \(\delta\le\Delta_0/2\) 且 \(\Delta_0>1/2\)，未覆盖的粗糙部分至多七个素因子；这不表示它幂次稀疏。C3-71 与 C3-74 消除了泛型 Sp4 四重相关的条件依赖，但 \(K=\sqrt H\) 临界规模仍需新信息。优先研究真正粗糙/素数 \(a\) 与 \(h,t\) 的联合难区，而不是重复已证的可分解扇区。
 
 **新几何任务（C3-63）：** 对放宽后的固定 \((a,\Delta)\) 纤维，所有满足高度要求的指定不可约二次曲线在临界盒内只有 \(O_\varepsilon(T^{1+\varepsilon})\) 候选；若能统一覆盖于 \(O(T^{2-\theta})\) 条这类曲线（或控制含直线的总计数成本），便可严格推进全域指数。当前未证这样的覆盖。另一路应直接研究 C3-62 尚未处理的远隔低位单元碰撞，不要只重复近邻和公共频率扇区。
 
