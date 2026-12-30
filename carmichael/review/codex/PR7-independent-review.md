@@ -31,3 +31,9 @@ The reviewer separately enumerated 6,828 ordered triples in five boxes, includin
 30 December 2026. The same independent AI reviewer tested this restricted theorem against 089d90749c, including C3-98, C3-108 and C3-109. The graph saturation, weighted normal monomials, many-prime valuation bound with excluded rows, bounded leaf degrees, Bézout charges when components differ, low-degree pencil and the split at $T^{4.77}$ passed. The revision to §5 spells out the enlargement of the box for both choices of vertex. The reviewer confirmed that this resolved the neighborhood concern.
 
 In addition to rerunning both companion files successfully, the reviewer separately checked 16,332 vertex instances and 60 nonzero denominator-cleared determinants with 256 positive prime-valuation tests, 208 including bad rows and 25 attaining the lower bound. These finite checks support the identities only. The generic small-gcd region remains open.
+
+## [06 · Joint gap divisors](../../research/codex/C3-Codex-06-gap-residue-products.md)
+
+30 December 2026. The independent reviewer found no required correction. The review covered the content exception at (1,2), prime powers including the even case, the affine lift and its weighted average, overlap accounting and the application of 05 to a graph with different weights. Additional independent tests passed on 17,918 tuples, 3,705 prime-power root counts and 48 nonzero graph minors with 203 positive valuation checks. The claimed threshold concerns the gap product in 06. It does not automatically apply to the larger product in C3-103.
+
+Both submitted scripts were also rerun independently and exited 0. The nine Lean statements are finite identities and inequalities.
