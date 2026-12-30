@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'C3IsolatedTop.positive_genus_low_graph_classification' depends on axioms: [Lean.ofReduceBool]
+'C3IsolatedTop.line_bound_coverage' depends on axioms: [propext, Quot.sound]
+'C3IsolatedTop.positive_genus_low_graph_kernel_check' does not depend on any axioms
+'C3IsolatedTop.admissible_classification' depends on axioms: [propext, Quot.sound]
+'C3IsolatedTop.determinant_margin' does not depend on any axioms
+'C3IsolatedTop.high_degree_exponent_margin' does not depend on any axioms
+Lean exit=0
+Public theorem declarations: 6
+7b2f93734813e80ad3a449e96db0f0de4dad3cbebd4d7b932665d897ef698919  C3IsolatedTop.lean
