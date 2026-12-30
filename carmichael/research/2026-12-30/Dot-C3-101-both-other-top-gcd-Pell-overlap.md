@@ -125,3 +125,22 @@ The same argument, before specialization of the witness scales, bounds a dyadic 
 For the actual positive witnesses G1≲C,G2≲B, the endpoint terms are harmless. The top regime in (1) is the useful application.
 
 **Consequence with the other-vertex lift-line lemma.** That lemma already sparsifies any medium divisor T^{1+delta}<=G<=T^{5-delta} of either g_b or g_c, and thus reduces each large surviving common factor to a near-prime one of top size. The present norm-equation argument additionally sparsifies the simultaneous top regime, even when each large witness is prime. Only an isolated top near-prime common factor at one of the other vertices may remain. Nothing here bounds that isolated case or the generic small-gcd energy.
+
+## 6. Independently checked strengthening: triple-common edge divisor and improved Pell count
+
+A common divisor \(\eta\) of all three symmetric edges \(U_{ab},U_{ac},U_{bc}\) is coprime to each vertex and to \(h_x=kx-m\) at every vertex \(x\), because the incident product is \(P(x)=(mx+1)^2+xh_x\) and \((mx+1,h_x)=1\). Subtracting incident factors shows \(a\equiv b\equiv c\bmod\eta\). Reducing \(U_{ab}=0\bmod\eta\) gives \(ka^2-2ma-1\equiv0\); reducing the full normalized equation and dividing by the unit \(a\) gives \(ka^2-3ma-3\equiv0\). Subtracting yields \(ma+2\equiv0\), and consequently
+\[
+t+2=1+a^2k+2\equiv0,\qquad s\equiv2a\pmod{\eta}.
+\]
+For each fixed \(a,k\), there are divisor-many positive \(\eta\mid t+2\), a nonzero polynomial-height integer. A witness \(\eta\ge T^{\varepsilon_0}\) gives \(O(1+C/\eta)\ll C/\eta\) choices of \(s\), since \(\eta\le O(C)\) in the actual box. Each fixed \(a,k,s\) leaves divisor-many \(h\mid ts+a\), hence \(b,c\) up to exchange. Thus the entire triple-common-edge sector \(\eta\ge T^{\varepsilon_0}\) costs \(O_\varepsilon(T^{12-\varepsilon_0+\varepsilon})\) for fixed \(\varepsilon_0>0\).
+
+In the simultaneous other-vertex top problem, \(\eta=(G_b,G_c)\) is precisely a common divisor of all three edges. After this stronger deletion we may impose \(\eta<T^{\varepsilon_0}\) instead of the earlier threshold \(T^{1+\delta}\). The norm-equation argument above is unchanged, including its uniform count, but the short quotient sum is now
+\[
+\sum_{\eta<T^{\varepsilon_0}}O(T^{1+2\delta}\eta)
+ =O(T^{1+2\delta+2\varepsilon_0}).
+\]
+Consequently for simultaneous \(G_b,G_c\ge T^{5-\delta}\) the retained count is
+\[
+\boxed{O_\varepsilon(T^{8+4\delta+2\varepsilon_0+\varepsilon}).}
+\]
+For every fixed \(0<\delta<1\) choose \(0<\varepsilon_0<2(1-\delta)\) and then sufficiently small divisor-bound exponent. Both the preliminary deletion and this estimate are then strictly below \(T^{12}\). This replaces the narrower \(\delta<1/3\) restriction in the original overlap bound; a single isolated top factor is still not controlled.
