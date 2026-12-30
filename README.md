@@ -23,7 +23,7 @@ The earlier manuscript develops the $58/169$ candidate. The new composite-modulu
 
 $C_3(X)\ll_\varepsilon X^{12/35+\varepsilon}.$
 
-See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). A revised English manuscript is in preparation; external peer review is still pending.
+See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). The 13-page English V3.0 companion is available below; external peer review is still pending.
 
 | Reference | Upper-bound exponent | Status |
 | --- | ---: | --- |
@@ -38,6 +38,7 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 
 | Resource | Description |
 | --- | --- |
+| [English V3.0 companion (PDF)](carmichael/paper/C3-Manuscript-v3.0-12-over-35-Companion.pdf) · [LaTeX](carmichael/paper/C3-Manuscript-v3.0-12-over-35-Companion.tex) · [full exact range certificate](carmichael/paper/c3_v3_certificate.py) | New complete determinant and subdivision argument with the earlier analytic dependencies |
 | [Global $12/35$ proof-development note](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md) · [determinant proof](carmichael/research/2026-12-30/Dot-C3-37-balanced-cell-adic-determinant.md) · [finite exact certificate](carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py) | New proof candidate; independent internal review and exact Python verification |
 | [Subdivision Lean certificate](carmichael/research/2026-12-30/C3Subdivision.lean) · [build log](carmichael/research/2026-12-30/C3Subdivision-build.txt) | 35 additional finite arithmetic declarations, compiled independently with Lean 4.19.0 |
 | [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Earlier $58/169$ proof and analytic ingredients |
@@ -63,6 +64,7 @@ To reproduce the finite certificates from the repository root:
 ```bash
 python3 carmichael/paper/C3-Square-Sieve-Certificate.py
 python3 carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py
+python3 carmichael/paper/c3_v3_certificate.py
 # Lean 4.19.0 (Std)
 lean carmichael/research/2026-12-30/C3SquareFinal.lean
 lean carmichael/research/2026-12-30/C3JointParametric.lean
