@@ -1,0 +1,523 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[margin=0.97in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\hypersetup{pdftitle={A composite-modulus determinant refinement for three-prime Carmichael numbers},pdfsubject={Research companion, revision 3.0; external review pending}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Three-prime Carmichael numbers}
+\fancyhead[R]{\small Research companion}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\xm}{\mathrel{\preccurlyeq}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\title{A composite-modulus determinant refinement\\
+for Carmichael numbers with three prime factors}
+\author{}
+\date{December 30, 2026\\[2pt]\small Research companion, revision 3.0\\External mathematical peer review pending}
+\begin{document}
+\maketitle
+\begin{abstract}
+We develop a refinement of the determinant-moment, affine-lattice, and square-sieve argument of the companion manuscript (revision 2.1). A fixed composite-modulus determinant method, applied in reduced integer coordinates on affine residue cells, produces an auxiliary polynomial with controlled degree. Its nonlinear surface components are counted by Pila's uniform theorem; its planar components require a second determinant and an independent prime-power argument. Combining this with an adaptive subdivision of the lattice cells yields the upper bound
+\(C_3(X)\ll_\eps X^{12/35+\eps}\),
+where \(C_3(X)\) counts Carmichael numbers up to \(X\) with exactly three prime factors. The proof uses the unconditional estimates established in revision 2.1, and explicitly verifies their technical range at the new exponent. No conjectural prime-distribution, character-correlation, or short-arc estimate is invoked. An accompanying exact rational certificate checks the remaining finite optimization. This is a research manuscript for independent review, not a claim of publication priority or a proof of the exponent \(1/3\).
+\end{abstract}
+
+\section{Introduction and dependence on the preceding work}
+
+Let \(C_3(X)\) count those Carmichael numbers at most \(X\) which have three prime factors. The conjectural order \(X^{1/3+o(1)}\) is discussed by Granville and Pomerance \cite{GP}. Balasubramanian and Nagaraj \cite{BN} obtained an upper exponent \(5/14\), and Heath-Brown \cite{HB} obtained \(7/20\). The preceding manuscript \cite{V21} develops a determinant moment, a full-equation affine lattice, and a uniform switched-modulus square sieve; it obtains the exponent \(58/169\). We refine the lattice portion of that argument.
+
+\begin{theorem}\label{th:main}
+For every \(\eps>0\),
+\[
+ C_3(X)\ll_\eps X^{12/35+\eps}.
+\]
+\end{theorem}
+
+This document is a companion to \cite{V21}, not a replacement for its earlier analytic proofs. We state precisely the local estimates taken from that manuscript, including their hypotheses, recheck their range at \(12/35\), and give the new determinant and subdivision arguments in full. In particular no conjectural estimate for a signed short arc is part of the proof. The elementary and analytic inputs of \cite{V21} are proofs in the preceding working manuscript, not assumptions about the truth of conjectures. As with that manuscript, external expert review of the combined argument remains pending.
+
+\paragraph{Notation.} We write \(f\xm g\) to mean \(f\ll_\eps X^\eps g\) for every \(\eps>0\). Integer quantities occurring in divisor arguments have size \(X^{O(1)}\). Their divisor-function losses, fixed powers of logarithms, and a fixed number of such losses are absorbed by this notation. The notation \(v\sim V\) means \(V\le v<2V\). Constants in fixed-degree determinant arguments may depend on the chosen degree, but not on the coefficients of the polynomials, the residue cell, or \(X\).
+
+\section{Normalization and the previous estimates}\label{sec:inputs}
+
+By Korselt's criterion, write the prime factors in order as \(am+1,bm+1,cm+1\), where \(m\) is the common greatest divisor of their predecessors. Then \(a<b<c\) are pairwise coprime: a divisor of two predecessors divides \(n-1\), and hence divides the third predecessor. Expanding their product and imposing \(mabc\mid n-1\) gives a positive integer \(k\) such that
+\begin{equation}\label{eq:full}
+ m(ab+ac+bc)+a+b+c=abck .
+\end{equation}
+Every Carmichael number counted here gives one such tuple. It suffices to count all positive integral solutions of \eqref{eq:full} with \(a<b<c\) pairwise coprime, in a dyadic box
+\[
+ a\sim A,\quad b\sim B,\quad c\sim C,\quad m\sim M,
+ \qquad A\le B\le C,\quad ABCM^3\le X.
+\]
+There are \(O((1+\log X)^4)\) such boxes. Write \(N\) for this full-equation count. Primality is not imposed in the rest of the argument.
+
+Set
+\[
+ q=bc,\quad s=b+c,\quad Q=q+as,\quad
+ h=ak-m,\quad t=1+a^2k,\quad H=AM/B,\quad K=M/A .
+\]
+The distinction between the integer \(Q=q+as\) and a dyadic scale will be maintained. Directly from \eqref{eq:full},
+\begin{equation}\label{eq:ident}
+ hq=(am+1)s+a,\qquad hQ=ts+a,\qquad
+ s\mid hb^2+a,\qquad hQ\equiv s+a\pmod{a^2}.
+\end{equation}
+Here \(h>0\), \(h\asymp H\), and \(1\le k\ll K\). Also \((h,t)=1\), since a common divisor divides \(a\) and \(t\equiv1\bmod a\). The pairwise coprimality gives
+\begin{equation}\label{eq:Qunit}
+ (Q,a^2s)=1
+\end{equation}
+because \(Q\equiv bc\bmod a\), \(Q\equiv-b^2\bmod s\), and \((b,s)=1\).
+
+We use the following earlier local estimates, always for \(N\), not for an unrestricted relaxed set. The divisor estimates and the determinant-moment estimate are proved in Sections 2--3 of \cite{V21}; the uniform square-sieve estimate is proved there in the switched-modulus section.
+\begin{proposition}[Previous local bounds]\label{prop:inputs}
+The following bounds are available:
+\begin{align}
+ N&\xm \min(BM,AM^2/B), \label{eq:HB}\\
+ N&\ll AM &&(M\ge BC),\label{eq:largeM}\\
+ N&\xm BC+A^2M^{2/3}+AM^{2/3}(BC)^{1/3}
+       &&(M<BC),\label{eq:moment}\\
+ N&\xm MC. \label{eq:raw}
+\end{align}
+In the region \(A\ll H\), for a logarithmic lower cutoff
+\(P_0\ge(\log X)^3\) and \(P_0\le A\), the earlier square sieve gives
+\begin{equation}\label{eq:sieve}
+ N\xm \frac{MC}{P_0}+K H^{3/2}P_0^2.
+\end{equation}
+\end{proposition}
+For clarity, the first two divisor counts in \eqref{eq:HB} can be seen from
+\[
+ ((a+b)c+ab)\big(abk-(a+b)m-1\big)
+       =a^2b^2k+a^2+ab+b^2
+\]
+and
+\[
+ (hb-am-1)(hc-am-1)=(am+1)^2+ah.
+\]
+Fixing \((a,b,k)\), or fixing \((m,h)\) and then factoring \(ak=m+h\), gives divisor-many completions. For \eqref{eq:raw}, fix \((a,k,s)\): \(h\) divides the positive integer \(ts+a\); after \(h\) is chosen, \(q\) is determined by \eqref{eq:ident}, and the ordered roots \(b,c\), then \(m\), are uniquely determined if they exist.
+
+The estimate \eqref{eq:moment} comes from a third factorial moment in the relaxed congruence \(m\equiv-\bar a-\bar s\bmod q\), followed by bounding the full count. Its proof and the elementary period calculation are in \cite{V21}; it does not assert that the divisor bounds hold for the relaxed set. For \eqref{eq:sieve}, the congruence \(s\equiv-a/t\bmod h\) is combined with the nonzero-square condition
+\[
+ h^2s^2+4h(ah-t)s-4ah=h^2(c-b)^2>0.
+\]
+The full candidate set is retained in the quadratic character moment, with square selection imposed only on the true target. The earlier proof uses the square sieve \cite{HBS}, classical rational-function complete sums \cite{MM}, and a columnwise Fourier norm uniform in the length of the \(s\)-interval. In particular \eqref{eq:sieve} is not an estimate for a truncated positive-character sum, and makes no primality assumption on \(h\).
+
+\section{The exponent regions at the new target}\label{sec:regions}
+
+Use normalized logarithms base \(X\):
+\[
+ A=X^\alpha,\quad B=X^\beta,\quad C=X^\gamma,\quad M=X^\mu,\qquad
+ \mathcal V=\alpha+\beta+\gamma+3\mu\le1.
+\]
+Define the linear forms
+\begin{align*}
+ F&=\gamma+\mu,& B_1&=\beta+\mu,& B_2&=\alpha-\beta+2\mu,\\
+ U&=2\alpha+2\mu/3,& V&=\alpha+(\beta+\gamma)/3+2\mu/3,\\
+ E&=\alpha/2-3\beta/2+5\mu/2,&
+ R&=(2F+E)/3=\alpha/6-\beta/2+2\gamma/3+3\mu/2,\\
+ L_1&=3\alpha,& L_2&=\alpha+2F/3 .
+\end{align*}
+The letters \(U,V\) denote the two nontrivial third-moment terms, while \(\mathcal V\) is the volume exponent.
+
+Put \(z_0=12/35\). If \(M\ge BC\), \eqref{eq:largeM} and \(ABCM^3\le X\) give \(AM\le X^{1/3}\), since \(A^2\le BC\le M\). The case \(M<BC\) reduces to the input bounds in \eqref{eq:HB} and \eqref{eq:moment}. In fact the \(BC\) term, combined with the two divisor bounds, costs at most \(X^{1/3+\eps}\): the minimum of \(BC,BM,AM^2/B\) is at most their geometric mean, \((ABCM^3)^{1/3}\). For the remaining terms we may restrict to the union of regions
+\[
+ 0\le\alpha\le\beta\le\gamma,\quad \mu\ge0,\quad
+ \mathcal V\le1,\quad B_1,B_2\ge z_0,
+ \quad\text{and either } U\ge z_0\text{ or } V\ge z_0.
+ \tag{3.1}
+\]
+All bounds are understood with an \(X^\eps\) allowance; closed inequalities are convenient for optimization. Since \(F\ge B_1\), \(F\ge z_0\) on \((3.1)\).
+
+Minimizing \eqref{eq:sieve} subject to the probe cutoffs gives exponent \(R\) if \(F\ge E\), and a polylogarithmic-boundary estimate of exponent \(E\) if \(E\ge F\). In the latter region the raw bound \eqref{eq:raw}, of exponent \(F\), is at least as strong. The required probe on the first region is \(P_0=\max((MC/(KH^{3/2}))^{1/3},(\log X)^3)\), with polylogarithmic losses absorbed. Appendix~\ref{sec:certificate} verifies on all of \((3.1)\) that \(\alpha\ge1/10\), \(\beta-\mu\le-1/35\), and \(F-E-3\alpha\le-11/40\). These ensure the hypotheses \(A\ll H\), \(P_0\le A\), and a positive-power \(A\). We do not merely extrapolate the analytic range from \(58/169\).
+
+For the old lattice estimate we retain the four closed subregions of \((3.1)\) obtained by choosing \(U\) or \(V\) and either
+\[
+ E\ge F,\ E\ge z_0
+ \qquad\text{or}\qquad
+ F\ge E,\ R\ge z_0.
+ \tag{3.2}
+\]
+If one of these conditions fails, the prior bounds finish that box. The geometric and arithmetic conditions for the original lattice argument on \((3.2)\) are made explicit in the next section and verified exactly in the appendix.
+
+\section{The affine cells, their lines, and exceptional sectors}\label{sec:lattice}
+
+We work initially on \((3.2)\), fixing \(a\) and unit residues \(b_0,c_0\bmod a\). Reduce \eqref{eq:ident} modulo \(a\) to define uniquely \(h_0\bmod a\) by
+\[
+ h_0\equiv \bar b_0+\bar c_0\pmod a .
+\]
+Write \(b=b_0+ai,\ c=c_0+aj,\ h=h_0+an\). Expanding the last congruence in \eqref{eq:ident} modulo \(a^2\) and dividing the constant-corrected expression by \(a\) gives an affine congruence
+\begin{equation}\label{eq:affine}
+ n+\bar b_0^{\,2}i+\bar c_0^{\,2}j\equiv c_1\pmod a .
+\end{equation}
+Here \(c_1\) is a fixed residue depending on the cell. This follows by collecting the linear terms and dividing by the unit \(b_0c_0\). Its homogeneous solution lattice has determinant \(a\) since the coefficient of \(n\) is one.
+
+Normalize the three coordinates by
+\[
+ W_1=B/A,\qquad W_2=C/A,\qquad W_3=H/A=M/B,\qquad
+ P=W_1W_2W_3=CM/A^2 .
+\]
+Write \(Z=CM/A^3\), \(r_0=Z^{-1/3}\). The scaled lattice has covolume \(a/P\asymp Z^{-1}\), and the affine box is in a translate of a ball of absolute radius. Let \(\lambda_1\le\lambda_2\le\lambda_3\) denote successive Euclidean minima and \(R_i=\lambda_i^{-1}\). Minkowski's theorems yield \(\lambda_1\ll r_0\) and \(R_1R_2R_3\asymp Z\). We will also use the affine coordinates \((b,s,h)\), obtained from \((b,c,h)\) by an integer unimodular substitution. In the normalized coordinates the substitution has bounded operator norm and inverse norm, because \(B\le C\); it changes all such constants by absolute factors.
+
+\begin{lemma}[Average second minimum]\label{le:minima}
+Under the strict width and minor inequalities in Appendix~\ref{sec:certificate}, one has
+\[
+ \sum_{\rm cells}\lambda_2^{-1}\xm A^3 Z^{1/3}.
+\]
+\end{lemma}
+\begin{proof}
+For \(0<r\le r_0\), two independent integer directions
+\((I,J,N),(I',J',N')\) of scaled length at most \(r\) have all their two-by-two minors strictly smaller than \(a\) in absolute value, by the minor inequalities. If \(D=IJ'-JI'=0\), eliminate the two coefficient residues in \eqref{eq:affine} to see that the other minors are multiples of \(a\), and hence zero, a contradiction. Thus \(D\ne0\). Each of \(rW_1,rW_2,rW_3\) is at least one up to absolute factors: the first two assertions follow from \(D\ne0\); if both \(N,N'\) vanish, the two unit coefficients in \eqref{eq:affine} and the adjugate imply \(a\mid D\), which is impossible.
+
+Put \(d_1=(I,J,I',J')\), \(d_2=|D|/d_1\), the positive Smith invariants of the horizontal two-by-two matrix. The two equations for its coefficient residues have at most \((a,d_1)(a,d_2)\) solutions. Each coefficient residue has divisor-many unit square roots modulo \(a\), including powers of two. For a fixed direction pair the sum of this bound over \(a\sim A\) is
+\[
+ \ll A\sum_{u\mid d_1,v\mid d_2}
+       \frac{\varphi(u)\varphi(v)}{\lcm(u,v)}
+ \xm A d_1 .
+\]
+Indeed \(\lcm(u,v)\le |D|\ll A\) and the summand is at most
+\((u,v)\le u\); summing first over \(v\mid d_2\) and then using
+\(\sum_{u\mid d_1}\varphi(u)=d_1\) also yields this inequality since
+\(\varphi(u)\varphi(v)/\lcm(u,v)\le\varphi(u)\).
+The total horizontal direction weight \(\sum d_1\) is
+\(\ll (rW_1)^2(rW_2)^2\), by writing \(d_1=\sum_{d\mid d_1}\varphi(d)\) and summing the convergent divisor weight \(\sum d^{-3}\). Both horizontal columns are nonzero, so the common divisor never exceeds either nonzero column's coordinate bound. The remaining two direction coordinates cost \(O((rW_3)^2)\). Thus
+\[
+ \#\{{\rm cells}:\lambda_2\le r\}\xm A r^6 P^2.
+\]
+The sum of reciprocals up to \(r_0\) follows by dyadic summation (a convergent geometric series in \(r^5\)); above \(r_0\) the \(O(A^3)\) cells cost \(O(A^3/r_0)\). Since \(A P^2 r_0^5=A^3/r_0\), the claim follows.
+\end{proof}
+
+\paragraph{Line cover and coordinate bounds.}
+Choose a shortest nonzero lattice vector \(v_1\), primitive in the lattice. The orthogonal projection perpendicular to \(v_1\) has a discrete rank-two lattice, because the primitive vector extends to an integer lattice basis. If a projected vector is lifted and adjusted by the nearest multiple of \(v_1\), its lift has length at most \((|\pi v|^2+\lambda_1^2/4)^{1/2}\). Lifting independent projected vectors proves that the two projected minima are \(\gg\lambda_2,\lambda_3\). A rank-two reduced basis therefore bounds the number of projected points in a fixed-radius translated ball by \(O((1+R_2)(1+R_3))\). Since \(R_3\le R_2\), the number of parallel lines through the affine box is
+\begin{equation}\label{eq:lines}
+ O(1+R_2+R_2R_3).
+\end{equation}
+
+We will also need individual coordinate widths in a full integer basis. Choose a Gauss-reduced basis in the projected lattice and lift both vectors, adjusting by nearest multiples of \(v_1\). The two projected coordinate intervals have lengths \(O(R_2),O(R_3)\); the angle between the reduced projected vectors is bounded away from zero. The removed parallel components of these lifts have absolute sizes at most \(\lambda_1/2\). Thus an integer vector of bounded scaled size, measured from an occupied anchor in the box, has shortest-vector coordinate \(O(R_1)\) as well. The three vectors are an integer lattice basis because the projection kernel is exactly \(\Z v_1\). These arguments apply with absolute constants in every cell.
+
+\paragraph{Adaptive exceptional cutoffs.}
+Choose
+\[
+ \eta=\frac1{1000},\qquad
+ G_0=X^{B_2-z_0+\eta},\qquad
+ S_0=X^{2(F-z_0)+\eta}.
+\]
+Here \(G_0,S_0\ge1\). We discard actual solutions with \((a,s)>G_0\) or with a perfect-square divisor of \(s\) exceeding \(S_0\). From \eqref{eq:ident}, \((a,s)=(a,m)\mid(m,h)\). Fix \((m,h)\) and use the divisor count in \eqref{eq:HB}; summing multiples \(d>G_0\) in these two dyadic ranges gives cost \(\xm MH/G_0=X^{z_0-\eta}\). For the square-divisor exception fix \((a,k,s)\), as in \eqref{eq:raw}. The possible \(s\)'s are \(O(C/S_0^{1/2})\), from the convergent sum over square divisors, and the cost is \(\xm MC/S_0^{1/2}=X^{z_0-\eta/2}\).
+
+On the remaining points put
+\begin{equation}\label{eq:sstar}
+ s_*=\prod_{\substack{p\parallel s\\p\nmid a}}p
+     \gg \frac{C}{G_0 S_0^{3/2}}.
+\end{equation}
+Indeed the full prime-power support of the primes of exponent at least two divides a quantity at most the maximal square divisor raised to \(3/2\); prime factors dividing \(a\) not already removed cost at most \((a,s)\). The normalized exponent of the lower bound in \eqref{eq:sstar} is
+\begin{equation}\label{eq:zeta}
+ \zeta_*=\gamma-B_2-3F+4z_0-\frac{5\eta}{2}.
+\end{equation}
+The appendix verifies that this strictly exceeds both horizontal width exponents throughout \((3.2)\).
+
+\begin{lemma}[Actual points along lattice lines]\label{le:line}
+After removing a set of \(\xm X^{z_0}\) full-equation points uniformly on \((3.2)\), each line in the cover \eqref{eq:lines} contains divisor-many actual points.
+\end{lemma}
+\begin{proof}
+In unscaled physical coordinates write a line with actual anchor as
+\[
+ (b,s,h)=(b_*,s_{\mathrm{anc}},h_*)+a j(u,w,v),\qquad j\in\Z .
+\]
+For \(w\ne0\) the integer
+\[
+ D_0=(wh-vs)(wb-us)^2+aw^3
+\]
+is constant on the line. Since \(s\mid hb^2+a\), the integer \(s\) divides \(D_0\). If \(D_0\ne0\), divisor-counting determines divisor-many values of \(s\), each determining \(j\).
+
+For \(D_0=0\), let \(e=wb-us\ne0\). Then \(e^2\mid aw^3\) up to sign. Fix \(a,k,u,w,e\). We have \(b=(us+e)/w,\ c=((w-u)s-e)/w\), and
+\[
+ P_2(s)=w^2Q=
+ u(w-u)s^2+[e(w-2u)+aw^2]s-e^2 .
+\]
+This integer polynomial is nonconstant (its constant term is negative and it is positive at an actual point), and \(P_2(s)\mid w^2(ts+a)\). At the real point \(s=-a/t\) we have \(bc\le s^2/4\), so
+\(P_2(-a/t)/w^2\le a^2/(4t^2)-a^2/t<0\).
+Consequently the nonzero integer \(w^4t^2P_2(-a/t)\) is divisible by \(P_2(s)\) at the actual points; this follows by substituting \(w^2ts\equiv-w^2a\bmod P_2(s)\). Each divisor gives at most two values of \(s\). The possible \(e\)'s are divisor-many, and the shortest-vector bounds give \(|u|,|w|\ll1+r_0 W_2\). Thus the total count of these degenerate lines' points is
+\(\xm M(1+r_0W_2)^2\), which the appendix bounds strictly below \(X^{z_0}\).
+
+Finally suppose \(w=0\). If \(u=0\), then \(b,s\) are fixed; by \eqref{eq:Qunit} and \eqref{eq:ident}, \(h\) is unique modulo \(a^2s\). The technical strict bound \(H\ll a^2 X^{-c}\) for a fixed \(c>0\), checked in the appendix, gives at most one actual \(h\). If \(u\ne0\), the line condition is
+\[
+ (h_*+avj)(b_*+auj)^2+a\equiv0\pmod s.
+\]
+For every prime \(p\mid s\) with \(p\nmid a\), at least one of \(u,v\) is a unit modulo \(p\): otherwise the primitive lattice direction could be divided by \(p\) and would remain in the homogeneous lattice \eqref{eq:affine}. If \(u\) is a unit, evaluation at the root of \(b_*+auj\) gives the nonzero value \(a\bmod p\). Otherwise \(v\) is a unit and \(b_*\) is a unit by coprimality, so the polynomial is nonconstant linear modulo \(p\). In either case it has at most three roots even for small primes. Apply the Chinese remainder theorem to the product in \eqref{eq:sstar}. This product exceeds the length \(O(B/A)\) of the integer parameter interval (because \(u\ne0\)), and there are at most \(3^{\omega(s)}\) classes. This gives divisor-many actual points. All exceptional deletions have already been counted.
+\end{proof}
+
+Combining Lemmas \ref{le:minima}--\ref{le:line} and Minkowski's bound \(R_2R_3\ll Z^{2/3}\) yields the old expression
+\begin{equation}\label{eq:old}
+ N\xm X^{z_0}+A^3(1+Z^{2/3}).
+\end{equation}
+The \(Z^{1/3}\) term from the second minimum is absorbed. Thus the old terms really are \(L_1,L_2\) at the new target, with the technical margins and exceptional cutoffs just specified.
+
+\section{Reduction to the five-vertex region}
+
+The exact linear identities
+\begin{align}
+ 18R&=24\mathcal V-45B_1-7L_1-12(\gamma-\beta),\label{eq:id1}\\
+ 18R&=24\mathcal V-31B_1-21V-5(\gamma-\beta),\label{eq:id2}\\
+ 16F&=24\mathcal V-33B_1-21L_2-6(E-F)\label{eq:id3}
+\end{align}
+are checked by expanding the definitions. In the raw branch \(E\ge F\) we already have \(F\ge z_0\), and \(R\ge F\) by its definition. In the optimized branch we may assume \(R\ge z_0\). Equations \eqref{eq:id1} and \eqref{eq:id2}, together with \(B_1\ge z_0\) and \(\mathcal V\le1\), force \(L_1,V\le z_0\), since \(70z_0=24\). Hence only the \(U\) branch of the third moment needs further attention, and \eqref{eq:old} reduces to its \(L_2\) term. If \(L_2\le z_0\) the old proof already finishes. With \(E\ge F\) and \(L_2\ge z_0\), \eqref{eq:id3} forces \(F\le z_0\), so the raw bound finishes those boxes as well.
+
+It remains sufficient to establish the new estimate on the compact polytope
+\begin{equation}\label{eq:P}
+ \mathcal P=\left\{
+ \begin{gathered}
+ 0\le\alpha\le\beta\le\gamma,\quad \mu\ge0,\quad \mathcal V\le1,\\
+ B_1,B_2,U,R,L_2\ge z_0
+ \end{gathered}\right\}.
+\end{equation}
+Using the entire polytope, even without \(E\le F\), is a harmless enlargement. We verify in the appendix that \(F-3\alpha\ge0\) on \(\mathcal P\), so \(Z\ge1\).
+
+\section{A composite-modulus determinant lemma}\label{sec:det}
+
+We now give the new algebraic input. Work in \(p\) integer coordinates, where \(p=2\) or \(3\), and suppose
+\begin{equation}\label{eq:detproblem}
+ YS(z)=T(z),\qquad
+ z\in\Z^p,\quad |z_i|\ll X^\lambda,\quad |Y|\ll X^\kappa .
+\end{equation}
+Here \(T\in\Z[z]\) has degree at most three and its cubic coefficients are divisible by an integer \(a'\gg X^\theta\), while \(S(z)=c+a' L(z)\) is affine with \((c,a')=1\). Assume \(\theta>0\), \(S\) is nonconstant and \((T,S)=1\) over \(\Q[z]\). Reorder coordinates so the coefficient of \(z_p\) is nonzero.
+
+Fix an integer \(D\) and take the monomials
+\begin{equation}\label{eq:mons}
+ z^\nu\ (|\nu|\le D),\qquad
+ Y^j z_1^{\nu_1}\cdots z_{p-1}^{\nu_{p-1}}
+ \ (j\ge1,\ |\nu|+5j/2\le D).
+\end{equation}
+Let \(n_D\) be their number, \(S_D=\sum|\nu|\), \(J_D=\sum j\) (including zero for pure monomials), and \(B_D\) be the smallest possible sum of degrees of \(n_D\) distinct monomials in \(p\) variables. Define \(V_D=B_D-S_D-2J_D\).
+
+\begin{lemma}[Determinant with a fixed composite modulus]\label{le:det}
+If \(V_D>0\) and
+\begin{equation}\label{eq:comparison}
+ \theta V_D>\lambda S_D+\kappa J_D
+\end{equation}
+by a fixed positive margin, the \(z\)-coordinates of all the points in \eqref{eq:detproblem} satisfy a nonzero polynomial of bounded degree, for sufficiently large \(X\). The degree depends only on \(D\).
+\end{lemma}
+
+\begin{proof}
+The monomials \eqref{eq:mons} are independent modulo \(YS-T\): in lexicographic order with \(Y\) first and \(z_p\) next, the leading monomial of \(YS-T\) is \(Yz_p\). No selected monomial is divisible by it. A nonzero linear combination of the selected monomials therefore cannot be a multiple of \(YS-T\).
+
+We estimate an \(n_D\)-by-\(n_D\) evaluation determinant. Work in the localization of \(\Z\) in which denominators coprime to \(a'\) are permitted. For any fixed positive integer \(J_0\), expand \(1/S\) as a finite geometric series modulo \((a')^{J_0}\):
+\[
+ \frac1S \equiv
+ c^{-1}\sum_{j=0}^{J_0-1}(-a' L/c)^j\pmod{(a')^{J_0}} .
+\]
+Because the cubic coefficients of \(T\) are multiples of \(a'\), the coefficient of \(z^\beta\) in the resulting \(T/S\) is divisible by
+\((a')^{\max(0,|\beta|-2)}\). By multiplying such expansions, the coefficient of \(z^\beta\) in \(Y^j z^\nu\) after substituting \(Y=T/S\) is divisible by
+\((a')^{\max(0,|\beta|-|\nu|-2j)}\). This last assertion follows from the triangle inequality for monomial degrees in each product; pure monomials satisfy it as well.
+
+Expand the evaluation determinant by multilinearity in these ordinary monomial columns. Any term with two equal monomial columns vanishes. In every remaining term the sum of the ordinary monomial degrees is at least \(B_D\). Thus each such term is divisible by \((a')^{V_D}\). Taking \(J_0>V_D\) suffices for the finite congruence argument. As the evaluation determinant is an integer and localization denominators are coprime to \(a'\), it is divisible in \(\Z\) by this same power. This proof does not require \(a'\) to be prime, squarefree, or a prime power.
+
+The determinant has absolute size \(O_D(X^{\lambda S_D+\kappa J_D})\). The strict inequality \eqref{eq:comparison} implies that every such determinant vanishes for sufficiently large \(X\). If there are fewer than \(n_D\) points, the same rank conclusion is automatic. Hence there is a nonzero auxiliary polynomial \(G(Y,z)\), supported on \eqref{eq:mons}, vanishing on all the points. Its coefficients can be chosen rational by ordinary linear algebra. The coprimality assumption makes \(YS-T\) primitive linear in \(Y\), hence irreducible over \(\Q\), so the kernel of substitution \(Y=T/S\) in \(\Q[Y,z]\) is the ideal \((YS-T)\). The monomial independence proved above shows that \(G\) is not in this ideal. Clearing powers of \(S\) from \(G(T/S,z)\) gives the required nonzero bounded-degree polynomial in \(z\). At the actual points we require \(S\ne0\), as is automatic when \(S\) is a unit modulo \(a'\) and \(a'>1\).
+\end{proof}
+
+\paragraph{Integer monomial totals.}
+Writing \(r_j=\lfloor D-5j/2\rfloor\), with \(1\le j\le\lfloor2D/5\rfloor\), we have
+\begin{align*}
+ n_D&=\binom{D+p}{p}+\sum_j\binom{r_j+p-1}{p-1},\\
+ S_D&=p\binom{D+p}{p+1}+(p-1)\sum_j\binom{r_j+p-1}{p},\\
+ J_D&=\sum_j j\binom{r_j+p-1}{p-1}.
+\end{align*}
+If \(d\) is least with \(\binom{d+p}{p}\ge n_D\), then
+\[
+ B_D=p\binom{d-1+p}{p+1}
+        +d\left(n_D-\binom{d-1+p}{p}\right).
+\]
+These formulas follow by summing ordinary monomial degrees in a simplex and by selecting the \(n_D\) lowest degrees. Our fixed degree choices yield the exact totals below.
+\begin{center}
+\small
+\begin{tabular}{rrrrrrr}
+\toprule
+\(p\)&\(D\)&\(n_D\)&\(S_D\)&\(J_D\)&\(B_D\)&\(V_D\)\\\midrule
+3&200&1906981&258845870&10933840&319429544&38715994\\
+2&10&84&486&33&644&92\\\bottomrule
+\end{tabular}
+\end{center}
+The degree choices are intentionally fixed. The proof uses only finite integer arithmetic with these totals, not a limit in the degree.
+
+\section{Applying the determinant in a residue subbox}\label{sec:apply}
+
+Return to the lattice cells. Let \(g=(a,s_0)\), where \(s_0\) is any representative of the cell value of \(s\bmod a\). Discard the large-gcd cells \(g>G=X^{1/500}\). For each \(a\) and \(b_0\bmod a\), the number of \(s_0\) divisible by some divisor \(d\mid a\), \(d>G\), is at most \(a\tau(a)/G\). Thus these cells number \(\xm A^3/G\). Lemma~\ref{le:line} and \eqref{eq:lines} bound their contributions by the already included \(1+R_2\) terms plus
+\begin{equation}\label{eq:gcd}
+ X^\eps A^3Z^{2/3}/G.
+\end{equation}
+No small-gcd assumption about all actual tuples is being made.
+
+Consider a retained subbox in integer lattice-basis coordinates, of side \(O(X^\lambda)\), with an occupied anchor chosen as origin. In physical coordinates the map
+\[
+ z\longmapsto (b,s,h)
+\]
+is invertible affine-linear, with integer linear part equal to \(a\) times an integer matrix of determinant \(\pm a\). Put
+\[
+ T(z)=\frac{h[(a+b)s-b^2]-s-a}{a^2}.
+\]
+This is a polynomial with integer coefficients of degree at most three. To see integrality as a polynomial rather than merely as a function, the constant term is divisible by \(a^2\) before division because the anchor is actual; the linear coefficients are divisible by \(a^2\) because the basis vectors satisfy the homogeneous congruence \eqref{eq:affine}; and every higher term already contains at least \(a^2\). The cubic coefficients contain an extra factor \(a\).
+
+Set \(Y=gk\), \(a'=a/g\), \(S=s/g\). Then the full equation gives \(YS=T(z)\); moreover \(S\) is affine with constant term coprime to \(a'\) and all linear coefficients divisible by \(a'\). These properties persist after any integer affine substitution in \(z\). The affine function \(S\) is nonconstant on the full three-dimensional coordinate space. On its zero plane, \(a^2T=-hb^2-a\) is not identically zero in the independent affine coordinates \(b,h\). Hence \((S,T)=1\). The hypotheses of Lemma~\ref{le:det} hold with
+\begin{equation}\label{eq:params}
+ \theta=\alpha-\frac1{500},\qquad
+ \kappa=\mu-\alpha+\frac1{500}.
+\end{equation}
+
+Under the strict comparison \eqref{eq:comparison} for \(p=3,D=200\), all the actual subbox points lie on a nonzero bounded-degree affine surface equation. Write \(L=X^\lambda\) and assume \(L\ge1\). For its nonlinear irreducible degree-\(d\) components, \(d\ge2\), Pila's uniform theorem \cite[Theorem A]{Pila} bounds integer points of height \(O(L)\) by \(O_\eps(L^{1+1/d+\eps})\), in particular \(O_\eps(L^{3/2+\eps})\). For a rational factor which is not absolutely irreducible, rational points lie in intersections of conjugate components of dimension at most one and bounded degree, hence cost \(O_D(L)\) by elementary dimension slicing. Equivalently one can apply Pila to real irreducible factors and separate real planes; an irrational plane with three affinely independent integer points is necessarily rational. The constants in these bounds depend on the bounded degree, not on the height of the surface coefficients.
+
+\paragraph{Parametrizing planar components.}
+A plane with fewer than three affinely independent integer points in the box costs \(O(L)\), since all its integer points there are collinear or fewer. Otherwise it is a rational plane. Choose one integer point in the box as anchor and a Gauss-reduced integer basis of the saturated rank-two lattice of its parallel directions. The basis vectors have lengths at least one and angle bounded away from zero. Since the difference between any box point and the anchor has norm \(O(L)\), the two plane coefficients are integers of size \(O(L)\). Substitution into the physical affine map preserves the integral coefficients, the divisibility properties of \(S,T\), and the residue \(s\bmod a\).
+
+\paragraph{Planes on which \(s\) varies.}
+On such a plane the condition \(s=0\) cuts out an affine line. It maps to a nonconstant affine line in \((b,h)\), since the full physical coordinate map is invertible. The equality \(hb^2=-a\) is impossible identically on this line: its nonzero constant value would force both affine polynomial factors \(h,b\) to be constant. Thus \(S,T\) remain coprime and \(S\) nonconstant on the plane. Apply Lemma~\ref{le:det} in two coordinates with \(D=10\) and the same exponents \eqref{eq:params}, \(\lambda\). The resulting nonzero polynomial in the two coordinates costs \(O_D(L)\) integer zeros in the box by elementary slicing. This takes care of all varying-\(s\) planes.
+
+\paragraph{Planes on which \(s\) is constant.}
+Here we use the product in \eqref{eq:sstar}, retaining the full divisor condition \(s\mid hb^2+a\). For any prime \(p\mid s_*\), the determinant \(\pm a^4\) of the full physical linear map is a unit modulo \(p\). The saturated plane-direction basis is a basis of the integer kernel of the nonzero \(s\)-direction row; adjoining an integer vector makes a unimodular basis. Its reduction modulo \(p\) has rank two. Indeed the map to the \(s\)-lift coordinate from the homogeneous lattice in the \((b,s,h)\) representation is onto \(\Z\), since the \(h\)-lift coefficient in the congruence is one. The primitive \(s\)-row in lattice coordinates therefore has gcd one before multiplication by \(a\), and is nonzero modulo \(p\). Its kernel in physical coordinates consists precisely of the two independent \(b,h\) directions. Thus on the plane the cubic homogeneous part of
+\(F_0(x,y)=h(x,y)b(x,y)^2+a\) is nonzero modulo \(p\).
+
+Use all two-variable monomials of degree at most \(10\). For a fixed \(p\mid s_*\) choose a leading monomial \(M_p\) of the homogeneous cubic part of \(F_0\bmod p\), in a graded monomial order. Write each selected monomial uniquely as \(M_p^r\gamma\) with \(r\) maximal; replace its column by \(F_0^r\gamma\). This is a transformation of the polynomial coefficient basis with determinant a unit modulo \(p\): ordered by degree and then by the monomial order, the top surviving monomial modulo \(p\) is exactly \(M_p^r\gamma\) times a unit, so the matrix is triangular modulo \(p\) with unit diagonal. The replaced column is divisible by \(p^r\) at each actual point. More generally the same argument gives divisibility by \(p^{er}\) if a prime power \(p^e\mid s\), although our squarefree product already suffices.
+
+The total exponent sum \(\sum r\) is independent of the shape of the degree-three monomial \(M_p\):
+\[
+ \sum r=\sum_{j=1}^{3}\binom{10-3j+2}{2}=54.
+\]
+The original evaluation determinant is therefore divisible by \(s_*^{54}\). Its archimedean bound is \(O(X^{440\lambda})\), since the degree sum of the monomials is \(2\binom{12}{3}=440\). The strict comparison \(54\zeta_*>440\lambda\) forces it to vanish. The resultant nonzero auxiliary polynomial in \((x,y)\) gives \(O_D(L)\) integer zeros as before. This argument covers primes of all characteristics; the refined support restriction arises from the previously counted exceptions, not an assumption that \(s\) is squarefree.
+
+We have proved the following local subbox bound.
+\begin{proposition}\label{prop:subbox}
+For retained cells \(g\le X^{1/500}\), assume the three strict determinant comparisons of this section. Every integer lattice-coordinate subbox of side \(O(L)\), \(L=X^\lambda\ge1\), contributes \(O_\eps(L^{3/2+\eps})\) actual points, uniformly in its translate and its residue coefficients.
+\end{proposition}
+
+\section{Adaptive subdivision and exact transfer}\label{sec:sub}
+
+On \(\mathcal P\), set
+\begin{equation}\label{eq:ell}
+ L=Z^{1/4},\qquad \lambda=(F-3\alpha)/4 .
+\end{equation}
+This length is independent of the shortest direction of a particular cell. It is here that subdividing the cells, rather than applying the determinant to an entire elongated cell, improves the exponent.
+
+For the first two terms of \eqref{eq:lines}, Lemma~\ref{le:minima} gives global cost
+\[
+ X^\eps A^3(1+Z^{1/3}).
+\]
+For the remaining term distinguish two possibilities. If \(R_3<L\), then
+\(R_2R_3\ll (ZR_3)^{1/2}\ll Z^{5/8}\), using \(R_1\ge R_2\) and \(R_1R_2R_3\asymp Z\). Thus the old line estimate suffices for these cells, including all cells whose third minimum is large. Otherwise \(R_1\ge R_2\ge R_3\ge L\ge1\). Subdivide the three coordinate intervals, with lengths \(O(R_i)\) as proved in Section~\ref{sec:lattice}, into subintervals of length \(O(L)\). The number of resulting cubes is \(O(Z/L^3)\). Choose an occupied anchor in each nonempty cube and use Proposition~\ref{prop:subbox}, whose polynomial integrality and residue conditions are unaffected by this integer translation. The cube contribution is therefore
+\[
+ \xm (Z/L^3)L^{3/2}=Z^{5/8}
+\]
+per cell. These two cases cover all cells, including \(Z\asymp1\); all harmless absolute constants and integer endpoints are absorbed.
+
+The three resulting exponent bounds are
+\begin{equation}\label{eq:bounds}
+ B_{\rm new}=\frac{9\alpha+5F}{8},\qquad
+ B_{\rm rank}=2\alpha+F/3,\qquad
+ B_{\rm gcd}=L_2-\frac1{500}.
+\end{equation}
+We also include the exceptional counts established earlier, of exponent at most \(z_0\).
+All three expressions in \eqref{eq:bounds} are at most \(z_0\) on \(\mathcal P\). In particular,
+\[
+ 72B_{\rm new}=96\mathcal V-133 B_1-3 L_2-72R-(\gamma-\beta)
+\]
+gives \(B_{\rm new}\le96/280=12/35\) immediately. The other two comparisons, the condition \(Z\ge1\), and the strict determinant comparisons, are verified by the finite exact arithmetic of Appendix~\ref{sec:certificate}. This finishes the proof of Theorem~\ref{th:main} after summing dyadic boxes. \(\square\)
+
+\section{Conclusion and limitations}
+
+The refinement combines the earlier uniform square-sieve estimates with a composite-modulus determinant lemma and geometry of the affine residue cells. Its exponent arises from the explicit subdivision \(L=Z^{1/4}\) and the count \(L^{3/2+\eps}\) within each cube, not from interpolating a prescribed sequence of fractions.
+
+Equality in the final exponent optimization occurs at
+\[
+ (\alpha,\beta,\gamma,\mu)=(4,5,5,7)/35,
+ \qquad F=12/35,\quad Z=1 .
+\]
+Here the residue-cell volume no longer grows and subdivision has no further power to save. Improvement at this boundary requires additional information about which sparse affine cells contain actual solutions, or a different reduction. The present proof does not establish \(C_3(X)\ll_\eps X^{1/3+\eps}\), a lower bound of that order, or the infinitude of three-prime Carmichael numbers. The paper and companion proofs are intended for external mathematical review; the finite certificate is not a formal verification of their analytic arguments.
+
+\appendix
+\section{Exact range and determinant certificate}\label{sec:certificate}
+
+The accompanying Python 3 standard-library file \texttt{c3\_v3\_certificate.py} uses rational arithmetic exclusively. For each bounded polytope in four dimensions it solves every four-active-constraint system by exact Gaussian elimination and retains the feasible solutions. Every vertex arises in this enumeration, and each relevant linear expression attains its extrema at vertices. All assertions reported below were executed.
+
+\paragraph{Analytic input range.}
+On the union \((3.1)\) the extrema of \(\alpha\), \(\beta-\mu\), and \(F-E-3\alpha\), in the directions needed respectively for the positive scale, \(A/H\), and the probe cap, are \(1/10,-1/35,-11/40\). These are exact, not limiting estimates.
+
+For the lattice range put \(u_i=\log_X W_i\), \(r=\log_X r_0\). The following table records the minima of the log-widths \(u_i\), the minor margins \(\alpha-2r-u_i-u_j\) for \(i<j\), and the horizontal CRT margins \(\zeta_*-\max(u_1,u_2)\). The next two columns are the maxima of \(\mu-\alpha-\beta=\log_X(H/A^2)\) and \(\max(\mu,\mu+2r+2u_2)\), the latter bounding the degenerate strip cost. The CRT column already includes the cutoff loss \(5\eta/2\).
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Region&Verts.&Width&Minor&CRT&\(H/A^2\)&Strip\\\midrule
+\(U,\,E\ge F\)&5&\(1/35\)&\(1/70\)&\(113/2800\)&\(-1/70\)&\(748/2835\)\\
+\(U,\,F\ge E\)&6&\(1/35\)&\(13/567\)&\(1297/25200\)&\(-38/945\)&\(442/1575\)\\
+\(V,\,E\ge F\)&1&\(1/35\)&\(1/35\)&\(233/2800\)&\(-2/35\)&\(9/35\)\\
+\(V,\,F\ge E\)&1&\(1/35\)&\(1/35\)&\(233/2800\)&\(-2/35\)&\(9/35\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every width, minor, and CRT margin is strictly positive; the vertical exponent is strictly negative; and all strip exponents are strictly below \(12/35\). This verifies the hypotheses used in the old affine-lattice and exceptional-line analysis on every relevant box at the new target.
+
+\paragraph{Remaining polytope and new estimates.}
+The five vertices of \(\mathcal P\) are listed below as numerator vectors divided by the indicated common denominator, and the last column is \(B_{\rm new}\).
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\toprule
+\(\alpha\)&\(\beta\)&\(\gamma\)&\(\mu\)&Denominator&\(B_{\rm new}\)\\\midrule
+4&5&5&7&35&\(12/35\)\\
+56&78&85&102&525&\(1439/4200\)\\
+26&36&39&48&245&\(669/1960\)\\
+294&410&441&540&2765&\(7551/22120\)\\
+108&150&162&198&1015&\(99/290\)\\\bottomrule
+\end{tabular}
+\end{center}
+At these vertices \(0\le F-3\alpha\le9/245\),
+\(\max B_{\rm rank}=12/35\), and
+\(\max B_{\rm gcd}=10777/31500<12/35\). In addition,
+the exact minima of the three determinant margins, with the parameters \eqref{eq:params} and \eqref{eq:ell}, are
+\[
+\begin{array}{rl}
+ \displaystyle\min_{\mathcal P}
+   (38715994\theta-258845870\lambda-10933840\kappa)
+   &=3983493446/6125,\\[2pt]
+ \displaystyle\min_{\mathcal P}
+   (92\theta-486\lambda-33\kappa)
+   &=409/196,\\[2pt]
+ \displaystyle\min_{\mathcal P}
+   (54\zeta_*-440\lambda)
+   &=19557/9800 .
+\end{array}
+\]
+They are strictly positive. Since the parameters are linear in the four logarithmic coordinates, vertex checking suffices. The certificate also verifies the integer monomial totals in Section~\ref{sec:det}. These finite calculations do not depend on guessed exponents or on a floating-point optimizer. The separate Lean 4.19.0 file \texttt{C3Subdivision.lean} was successfully compiled and contains 35 declarations formalizing the finite linear-exponent and determinant-column arithmetic. Neither that file nor the Python certificate is a formalization of the analytic counting proof, lattice arguments, or Pila's theorem.
+
+\begin{thebibliography}{9}
+\bibitem{BN} R.~Balasubramanian and S.~V.~Nagaraj,
+Density of Carmichael numbers with three prime factors,
+\emph{Math. Comp.} \textbf{66} (1997), 1705--1708.
+\href{https://doi.org/10.1090/S0025-5718-97-00857-0}{doi:10.1090/S0025-5718-97-00857-0}.
+\bibitem{GP} A.~Granville and C.~Pomerance,
+Two contradictory conjectures concerning Carmichael numbers,
+\emph{Math. Comp.} \textbf{71} (2002), 883--908.
+\href{https://doi.org/10.1090/S0025-5718-01-01355-2}{doi:10.1090/S0025-5718-01-01355-2}.
+\bibitem{HB} D.~R.~Heath-Brown,
+Carmichael numbers with three prime factors,
+\emph{Hardy--Ramanujan J.} \textbf{30} (2007).
+\href{https://doi.org/10.46298/hrj.2007.156}{doi:10.46298/hrj.2007.156}.
+\bibitem{HBS} D.~R.~Heath-Brown,
+The square sieve and consecutive square-free numbers,
+\emph{Math. Ann.} \textbf{266} (1984), 251--259.
+\href{https://doi.org/10.1007/BF01475576}{doi:10.1007/BF01475576}.
+\bibitem{MM} C.~J.~Moreno and O.~Moreno,
+Exponential sums and Goppa codes. I,
+\emph{Proc. Amer. Math. Soc.} \textbf{111} (1991), 523--531.
+\href{https://doi.org/10.2307/2048345}{doi:10.2307/2048345}.
+\bibitem{Pila} J.~Pila,
+Density of integral and rational points on varieties,
+\emph{Astérisque} \textbf{228} (1995), 183--187, Theorem A.
+\href{https://www.numdam.org/item/AST_1995__228__183_0.pdf}{Numdam article}.
+\bibitem{V21} \emph{Counting Carmichael numbers with three prime factors by determinant moments, affine lattices, and the square sieve}, companion working manuscript, revision 2.1 (December 30, 2026).
+File: \texttt{C3-Manuscript-v2.1-58-over-169.tex}.
+\end{thebibliography}
+
+\end{document}
+
