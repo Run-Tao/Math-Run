@@ -40,6 +40,8 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | --- | --- |
 | [English V3.0 companion (PDF)](carmichael/paper/C3-Manuscript-v3.0-12-over-35-Companion.pdf) · [LaTeX](carmichael/paper/C3-Manuscript-v3.0-12-over-35-Companion.tex) · [full exact range certificate](carmichael/paper/c3_v3_certificate.py) | New complete determinant and subdivision argument with the earlier analytic dependencies |
 | [Global $12/35$ proof-development note](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md) · [determinant proof](carmichael/research/2026-12-30/Dot-C3-37-balanced-cell-adic-determinant.md) · [finite exact certificate](carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py) | New proof candidate; independent internal review and exact Python verification |
+| [Parameterized conditional family $1/3+1/n$](carmichael/research/2026-12-30/Dot-C3-40-wing-parametric-extended-transfer.md) · [finite Lean certificate](carmichael/research/2026-12-30/C3WingParametric.lean) | Exact conditional transfer; the required uniform signed estimate is open |
+| [Aggregate reciprocity at new boundary](carmichael/research/2026-12-30/Dot-C3-39-aggregate-reciprocity-weak-count.md) | Independently proved weak-graph bound reaches but does not beat new exponent |
 | [Subdivision Lean certificate](carmichael/research/2026-12-30/C3Subdivision.lean) · [build log](carmichael/research/2026-12-30/C3Subdivision-build.txt) | 35 additional finite arithmetic declarations, compiled independently with Lean 4.19.0 |
 | [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Earlier $58/169$ proof and analytic ingredients |
 | [English research supplement (PDF)](carmichael/paper/C3-Supplement.pdf) · [LaTeX source](carmichael/paper/C3-Supplement.tex) | Seven-page companion note; conditional exponent transfers and collision reductions |
@@ -65,12 +67,14 @@ To reproduce the finite certificates from the repository root:
 python3 carmichael/paper/C3-Square-Sieve-Certificate.py
 python3 carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py
 python3 carmichael/paper/c3_v3_certificate.py
+python3 carmichael/research/2026-12-30/C3-Wing-Parametric-Certificate.py
 # Lean 4.19.0 (Std)
 lean carmichael/research/2026-12-30/C3SquareFinal.lean
 lean carmichael/research/2026-12-30/C3JointParametric.lean
 lean carmichael/research/2026-12-30/C3CombinedTransfer.lean
 lean carmichael/research/2026-12-30/C3LocalizationEnergy.lean
 lean carmichael/research/2026-12-30/C3Subdivision.lean
+lean carmichael/research/2026-12-30/C3WingParametric.lean
 ```
 
 The Lean file verifies the finite algebraic and optimization component, **not** the analytic square-sieve argument or the full counting theorem. Internal AI-assisted review is not external mathematical peer review.
