@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+e47808468955d3a692c239a2366823e195f70f1c1b7f627ad9816faca291d127  C3CombinedTransfer.lean
+'C3CombinedTransfer.rational_u' depends on axioms: [propext, Quot.sound]
+'C3CombinedTransfer.rational_v' depends on axioms: [propext, Quot.sound]
+'C3CombinedTransfer.u_combined_le_old_iff' depends on axioms: [propext, Quot.sound]
+'C3CombinedTransfer.v_combined_le_old_iff' depends on axioms: [propext, Quot.sound]
+'C3CombinedTransfer.u_combined_dominant_iff' depends on axioms: [propext, Quot.sound]
+'C3CombinedTransfer.u_below_current_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3CombinedTransfer.u_applicable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3CombinedTransfer.v_applicable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3CombinedTransfer.u_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compile exit: 0
+
+Independent root compilation: Lean 4.19.0, exit 0; 21 theorem declarations. Analytic counting and joint energy hypotheses are not formalized.
