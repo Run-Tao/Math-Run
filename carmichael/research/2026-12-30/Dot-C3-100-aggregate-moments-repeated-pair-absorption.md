@@ -108,3 +108,28 @@ Here the separated moment counts quadruples with no identical or exact mirror pa
 For the prime case \(a=p\), take \(r=p,\ V\asymp1\), no composite exceptional parameters needed. The same-low estimates specialize to \(\sum R_s(z)\ll p^2\), \(\max R_s(z)\ll p^{1/2+\varepsilon}\), \(\sum R_s(z)^2\ll p^{5/2+\varepsilon}\), while \(E_2\ll p^3\). Thus \(E_4\ll E_{4,\mathrm{distinct\ low}}+O_\varepsilon(p^{3+\varepsilon})\), including mirror equivalence and all repeated-class patterns, not merely quadruples with all four in one class.
 
 The sharper moment separation removes **any** pair having a sufficiently large common low divisor, even if the high cell admits rank two. It does not bound the separated moment itself. The generic low-divisor/independent-class problem remains open; no inference from finite frequencies or random occupancy has been used.
+
+## 4. Independently checked stronger cutoff using the inverse-square congruence on lattice rows
+
+The preceding absorption can be improved from \(r\ge A^{3/4+\xi}\) to \(r\ge A^{2/3+\xi}\) by retaining the actual inverse-square relation already present in the prime-to-\(a\) CRT map. This is a restricted-pair improvement only.
+
+In addition to the squarepart and common-gcd deletions above, delete actual sums \(s\) whose squarepart root is at least \(A^{\rho/2}\). There are \(O(CA^{-\rho/2})\) of them, by counting multiples of large squares. Fixed \(a,k,s\) allows divisor-many actual \(h\), so this deletion costs a strict power smaller than the critical count. On the retained sums \(\mathcal R(s)\le A^\rho\), and the prime-to-\(a\) part \(t_s\) of \(s\) satisfies
+\[
+t_s\ge s/((a,s)\mathcal R(s))\gg C/(A^{\gamma+\rho}).
+\]
+
+In a same-\(z,b_0\bmod r\) high cell, choose a shortest nonzero vector \(\mathbf v_1\) of its lattice \(\Lambda\) from Section 2 and extend it to an integer basis of determinant \(\pm r\). It is primitive in this lattice; as \((r,t_s)=1\), the two components of \(\mathbf v_1\) cannot both vanish modulo any prime \(\ell\mid t_s\). Its length satisfies \(\lambda_1\ll\sqrt r\). Counting the parallel rows in the high-coordinate square gives
+\[
+O(1+L_r\lambda_1/r)\ll 1+L_r/\sqrt r\ll\sqrt V,\qquad V=1+L_r^2/r.
+\]
+Along each such row, parameterized by an integer \(j\), the physical variables have the form \(b=b_*+r v_d j\), \(h_{t_s}=H_*+r v_e j\). The parameter interval has length \(O(1+L_r/\lambda_1)=O(L_r+1)\), less than \(t_s\) for \(r\ge A^\beta\) with fixed \(\beta>\gamma+\rho\) and large \(A\), by the lower bound on \(t_s\).
+
+The canonical inverse-square condition \(h_{t_s}b^2\equiv-a\bmod t_s\) imposes
+\[
+(H_*+rv_e j)(b_*+rv_d j)^2+a\equiv0\bmod t_s.
+\]
+For every prime \(\ell\mid t_s\), this degree-at-most-three polynomial is nonzero: if both direction coordinates are units there is a cubic leading term; if only one is nonzero the polynomial is linear or quadratic unless the static coefficient vanishes, in which case the constant unit \(a\) rules out a root. Hence there are at most three roots modulo each such prime. Trivial prime-power lifts and CRT give \(O_\varepsilon(X^\varepsilon\mathcal R(t_s))\le O_\varepsilon(X^\varepsilon\mathcal R(s))\) classes modulo \(t_s\), and each occurs at most once in the short row interval, up to fixed endpoint factors. Thus **uniformly over the first minimum**, each high cell has at most \(O_\varepsilon(X^\varepsilon\mathcal R(s)\sqrt V)\) points.
+
+In particular \(R_s^{(r)}(z)\ll_\varepsilon X^\varepsilon A^\rho\sqrt V\,r_s(z)\). The Cauchy absorption of Section 3 now has squared error at most \(X^\varepsilon A^{2\rho} V E_2\). If \(r\asymp A^\beta\) with \(2/3+\xi\le\beta\le5/6\), its exponent is at most \(11/2-3\beta+2\eta+2\rho\), strictly less than \(7/2\) when \(2\eta+2\rho<3\xi\). For larger \(\beta\), \(V=O(1)\) and the exponent is at most \(3+2\eta+2\rho<7/2\) with small parameters. The same reflection argument handles mirror pairs.
+
+This establishes absorption of any pair coincident or mirror-coincident modulo any \(r\mid a\) at least \(A^{2/3+\xi}\), after the stated actual deletions. The genuinely separated quartic moment is still not bounded.
