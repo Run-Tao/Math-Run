@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+972473665a8d754178923ad6db56c1796ef58e9eeacdf819b717773c2025d1b4  C3Subdivision.lean
+'C3Subdivision.new_count_cap' depends on axioms: [propext, Quot.sound]
+'C3Subdivision.rank2_cap' depends on axioms: [propext, Quot.sound]
+'C3Subdivision.determinant_3D_D200' depends on axioms: [propext, Quot.sound]
+'C3Subdivision.determinant_2D_D10' depends on axioms: [propext, Quot.sound]
+'C3Subdivision.constant_plane_D10' depends on axioms: [propext, Quot.sound]
+'C3Subdivision.determinant_counts3_D200' does not depend on any axioms
+'C3Subdivision.determinant_counts2_D10' does not depend on any axioms
+'C3Subdivision.constant_plane_counts_D10' does not depend on any axioms
+Compile exit: 0
+
+Independent coordinating reviewer recompiled the identical SHA-256 source with Lean 4.19.0, exit 0; 35 theorem declarations. These statements verify finite exponent and monomial arithmetic, not the analytic counting argument.
