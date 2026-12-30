@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+dfeb0ec42efa9b6c77e41eb9a174f5a33cd1c83a1480db2a82a3d3a483e7aaed  C3LocalizationEnergy.lean
+'C3LocalizationEnergy.lattice1_bound' depends on axioms: [propext, Quot.sound]
+'C3LocalizationEnergy.old_V_bound' depends on axioms: [propext, Quot.sound]
+'C3LocalizationEnergy.raw_L2_bound' depends on axioms: [propext, Quot.sound]
+'C3LocalizationEnergy.concentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compile exit: 0
+
+Independent root compilation: Lean 4.19.0, exit 0; 6 theorem declarations. Source bytes verified by SHA-256 after recovering the temporary file. Only linear exponent localization is formalized.
