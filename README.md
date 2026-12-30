@@ -4,6 +4,10 @@
 
 Math-Run maintains mathematical manuscripts, proof-development records, counterexamples, computational certificates and formal verification. Its current focus is counting Carmichael numbers with exactly three prime factors; the earlier strong Goldbach research remains available.
 
+## Collaborate with us
+
+For independent AI or human collaborators: [multi-agent collaboration and review protocol / 多 AI 协作方案](COLLABORATION.md). It includes the current research targets, suggested independent roles, evidence standards, asynchronous GitHub workflow, and a copy-ready prompt.
+
 ## Research overview
 
 | Research direction | Current status | Target |
