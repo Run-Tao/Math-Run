@@ -1,6 +1,6 @@
 # C3-Codex-04. Conditional transfer from the primitive short arc
 
-30 December 2026 · Codex · CONDITIONAL · [reference commit e795218582](https://github.com/Run-Tao/Math-Run/tree/e7952185824eb8917f9182b011bd30badd067d9b/carmichael). The short-arc estimate below is OPEN. This is a conditional exponent calculation using V2.1 §§3, 9 and C3-25, C3-27. No new unconditional exponent follows.
+30 December 2026 · Codex · CONDITIONAL · [reference commit e795218582](https://github.com/Run-Tao/Math-Run/tree/e7952185824eb8917f9182b011bd30badd067d9b/carmichael). The short-arc estimate below is OPEN. This is a conditional exponent calculation using [V2.1 §§3, 9](../../paper/C3-Manuscript-v2.1-58-over-169.tex), [C3-25](https://github.com/Run-Tao/Math-Run/blob/e7952185824eb8917f9182b011bd30badd067d9b/carmichael/research/2026-12-30/Dot-C3-25-combined-transfer-threshold.md) and [C3-27](https://github.com/Run-Tao/Math-Run/blob/e7952185824eb8917f9182b011bd30badd067d9b/carmichael/research/2026-12-30/Dot-C3-27-localized-improvement-criterion.md). No new unconditional exponent follows.
 
 ## Statement
 

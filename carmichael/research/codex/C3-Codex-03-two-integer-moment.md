@@ -1,6 +1,6 @@
 # C3-Codex-03. Two integers for the determinant moment
 
-2026-12-30 · Codex · [baseline 12ff2129a2](https://github.com/Run-Tao/Math-Run/tree/12ff2129a2e948869ffb37d9188858630e443eb7). Dependencies: [V2.1 §3](../../paper/C3-Manuscript-v2.1-58-over-169.tex), [C3-13](../2026-12-30/Dot-C3-13-round2-audit-ledger.md), [C3-27](../2026-12-30/Dot-C3-27-localized-improvement-criterion.md).
+2026-12-30 · Codex · [baseline 12ff2129a2](https://github.com/Run-Tao/Math-Run/tree/12ff2129a2e948869ffb37d9188858630e443eb7). Dependencies: [V2.1 §3](../../paper/C3-Manuscript-v2.1-58-over-169.tex), [C3-13](../2026-12-30/Dot-C3-13-round2-audit-ledger.md), [C3-27](https://github.com/Run-Tao/Math-Run/blob/e7952185824eb8917f9182b011bd30badd067d9b/carmichael/research/2026-12-30/Dot-C3-27-localized-improvement-criterion.md).
 
 PROVED below: elementary recovery of the original third factorial moment and pruning. CONDITIONAL: the residual short-interval estimate. No new global exponent.
 
