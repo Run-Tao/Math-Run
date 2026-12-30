@@ -64,4 +64,15 @@ e_{b+c}(n\overline{b^2})\,e_a(rbc)\right|^2
 \]
 for some \(\delta>0\) (or an appropriately weighted version reflecting the Kloosterman coefficients and nonprimitive frequency factors). If established, Cauchy and the Fejér weights yield a strict power saving at the critical point. This displayed upper bound is an **unproved sufficient target**, not a consequence of the ordinary additive large sieve. It may instead be necessary to exploit the additional full condition \(a\mid(m+h)\), or the coherent common-center phase, in another way.
 
+## 4. Power-sparse support corollaries
+
+If \(a\) is restricted to an arbitrary subset of cardinality \(A'\) of its dyadic interval, the sum over complete Ramanujan periods can be bounded by \(X^\varepsilon QA'\) rather than \(X^\varepsilon QA\): fix the first \(a\), enumerate \(g\mid a\), and sum the divisor weights of the second coordinate \(v\asymp A/g\). The same upper bound \(X^\varepsilon A^3\) for the incomplete remainder continues to apply. If the product \(q=bc\) is also restricted to a set of cardinality \(Q'\), its coefficient norm squared is at most \(X^\varepsilon Q'\) (and the zero mode costs \(X^\varepsilon A'Q'M/Q\)). Hence
+\[
+N_{\mathrm w}(A',Q')\ll_\varepsilon X^\varepsilon
+\left(A'Q'M/Q+\sqrt{Q'(QA'+A^3)}+Q/M\right).
+\]
+At the low-volume boundary this gives a strict power saving for any fixed power-sparse subset of \(a\) or of \(q\); the saving is limited by the \(A^3\) remainder if the \(a\)-subset becomes very small.
+
+For instance let \(\rho=\overline{b^2}\bmod s\) and suppose there are integers \(d\le D<s\), \(v=d\rho-js\) with \(|v|\le V\). Then \(s\mid vb^2-d\), a nonzero integer if \(D\ll B^2\): \(v=0\) implies \(s\mid d\), impossible, and if \(vb^2=d\) then positive \(d\ge b^2\). Fixing \(b,d,v\) leaves divisor-many choices of \(s\), and thereby \(q=b(s-b)\). Thus \(Q'\ll_\varepsilon X^\varepsilon BD(1+V)\). At the boundary, all such sectors with \(D(1+V)\le T^{5-\delta}\) have a power saving by the preceding inequality. Ordinary Dirichlet approximation only ensures a product scale about \(T^5\), so this does not cover the generic region.
+
 **Status:** reciprocity, the finite Fourier majorant, Ramanujan main terms, composite-modulus completion and divisor-weighted pair sum were independently reviewed and passed. The remaining dispersion target and any improved exponent are open. External peer review remains pending.
