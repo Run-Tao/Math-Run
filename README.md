@@ -66,8 +66,10 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [C3-47: separable adic Fourier axes](carmichael/research/2026-12-30/Dot-C3-47-separable-adic-axis-pruning.md) · [C3-49: inverse-chart conductor pruning](carmichael/research/2026-12-30/Dot-C3-49-inverse-chart-conductor-pruning.md) | New exact congruences and restricted Fourier savings; generic signed correlations remain open |
 | [C3-50: fixed-a energy criterion](carmichael/research/2026-12-30/Dot-C3-50-fixed-a-energy-conditional-transfer.md) | Simpler conditional \(1/3+1/n\) family, with explicit counterexamples to an unrestricted all-box energy hypothesis |
 | [C3-51: even composite modulus](carmichael/research/2026-12-30/Dot-C3-51-even-modulus-adic-axis-extension.md) · [C3-52: discriminant fibres](carmichael/research/2026-12-30/Dot-C3-52-fixed-discriminant-fibre-pruning.md) · [C3-53: conic fibres](carmichael/research/2026-12-30/Dot-C3-53-conic-fibres-and-curve-cover-target.md) | All moduli lower axes (with explicit even exceptional mode), local fibre gains, conditional curve-cover target |
+| [C3-54: sharpened fixed-a energy family](carmichael/research/2026-12-30/Dot-C3-54-sharpened-fixed-a-energy-family.md) · [Lean coefficient certificate](carmichael/research/2026-12-30/C3SameAEnergy.lean) · [build log](carmichael/research/2026-12-30/C3SameAEnergy-build.txt) | Any uniform $\kappa<1$ energy saving on surviving boxes would improve $12/35$; no such saving established |
+| [C3-55: radical denominator and conic pruning](carmichael/research/2026-12-30/Dot-C3-55-radical-denominator-and-conic-pruning.md) | Stronger bounds for retained actual-square fibres on specified polynomial graphs and conics; no generic cover |
 
-**Current frontier:** The strongest internally reviewed global candidate remains $12/35$. The remaining challenge is a generic strict saving in the critical neighborhood. The new fixed-$a$ discriminant energy criterion (C3-50) gives a simple sufficient conditional route to $1/3+1/n$, while C3-46--49 unconditionally handle restricted factors and frequencies. No improvement for arbitrary $n>105$ is proved.
+**Current frontier:** The strongest internally reviewed global candidate remains $12/35$. The remaining challenge is a generic strict saving in the critical neighborhood. The new fixed-$a$ discriminant energy criteria (C3-50/54) gives a simple sufficient conditional route to $1/3+1/n$, while C3-46–49 and C3-51 unconditionally handle restricted factors and frequencies, and C3-52/53/55 bound individual curve fibres. No improvement for arbitrary $n>105$ is proved.
 
 To reproduce the finite certificates from the repository root:
 
@@ -83,6 +85,7 @@ lean carmichael/research/2026-12-30/C3CombinedTransfer.lean
 lean carmichael/research/2026-12-30/C3LocalizationEnergy.lean
 lean carmichael/research/2026-12-30/C3Subdivision.lean
 lean carmichael/research/2026-12-30/C3WingParametric.lean
+lean carmichael/research/2026-12-30/C3SameAEnergy.lean
 ```
 
 The Lean file verifies the finite algebraic and optimization component, **not** the analytic square-sieve argument or the full counting theorem. Internal AI-assisted review is not external mathematical peer review.
