@@ -72,7 +72,7 @@ At \(\kappa=53/77\), the dense target is \(302/881\), exactly the lower edge of 
 
 ## 3. The inverse family
 
-This envelope is continuous and strictly increasing in \(\kappa\) except possible zero derivative at isolated boundaries; its endpoint values are \(1/3\) and \(12/35\). In particular **any fixed \(\kappa<1\)** in the surviving-box energy hypothesis would give a strict improvement over \(12/35\). For a target \(1/3+1/n,\ n\ge105\), sufficient values are
+This envelope is continuous and strictly increasing in \(\kappa\); its endpoint values are \(1/3\) and \(12/35\). In particular **any fixed \(\kappa<1\)** in the surviving-box energy hypothesis would give a strict improvement over \(12/35\). For a target \(1/3+1/n,\ n\ge105\), sufficient values are
 \[
 \kappa_n=\begin{cases}
 (1182-11n)/(n-78),&105\le n\le2643/25,\\
@@ -82,3 +82,9 @@ This envelope is continuous and strictly increasing in \(\kappa\) except possibl
 \end{cases}
 \]
 These are exact inversions, not a guessed sequence. The endpoint \(n=105\) corresponds to the trivial \(\kappa=1\). To establish the endpoint upper bound \(1/3+\varepsilon\), one would need energy estimates for arbitrarily small fixed \(\kappa>0\) on the respective hard domains; no uniformity in \(\kappa\) is necessary for that logical implication, but **no such family has been proved**. The new conditional curve is not part of the 17-page \(12/35\) preprint proof.
+
+For concrete integer targets, (n=106) requires (\kappa\le571/833\approx0.68547). An arbitrarily tiny fixed saving below \(\kappa=1\) is enough to improve the exponent continuously but is insufficient in general to reach that next integer target.
+
+## Verification record
+
+The [Lean certificate](C3SameAEnergy.lean) contains 12 finite integer coefficient identities, splitting each dual identity into its constant and parameter-linear parts. It has been independently compiled twice using Lean 4.19.0, exit 0; see the [build record](C3SameAEnergy-build.txt). This is not a formalization of the open analytic energy estimate or a formal proof of the complete counting theorem.
