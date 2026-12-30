@@ -1,0 +1,4 @@
+Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release
+SHA256 d1d642792f005f7aa754d02fbbc9c968cdb19652c85b3d4ee7d736539d13b8e3  C3SameAEnergy.lean
+Independent authoring-agent and coordinating-reviewer compilations: exit 0, no diagnostics.
+12 finite integer-scale coefficient identities, not a proof of the analytic same-a energy hypothesis or the counting theorem.
