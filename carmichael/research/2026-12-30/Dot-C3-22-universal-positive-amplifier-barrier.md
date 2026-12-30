@@ -51,3 +51,41 @@ f(x)=\tfrac14(x_5+x_7+x_{11}+x_{23})
 is 1 on kernel 1 and 0 on kernels 2, 3, 6. It is nonnegative on these actual sign vectors but is not nonnegative on the full cube; its uniform-cube mean is zero. This exhibits precisely why an arithmetic restriction of the sign set could bypass the theorem.
 
 Such a restricted kernel family has not been established for the Carmichael candidates. Other ways around the barrier include cancellation before triangle inequalities, a modulus-specific stronger analytic estimate, or a genuinely different parametrization. No claim of a universal impossibility theorem or a new global counting exponent follows from (1).
+
+
+## 4. Arithmetic-only strengthening at the critical box
+
+The preceding whole-cube hypothesis can be replaced, in the critical-box proof-budget obstruction, by positivity on *all* positive squarefree integers up to \(D=T^{24+\delta}\) for any fixed \(\delta>0\). The support moduli are still squarefree odd products bounded by a fixed power of \(T\). Write
+\[
+f(d)=\sum_m c_m\chi_m(d),\qquad f(1)=1,\qquad f(d)\ge0
+\quad(d\le D,\ d\text{ squarefree}).
+\]
+This is not a claim about which sign vectors the actual Carmichael candidates attain.
+
+For completeness, average over these squarefree \(d\). For a product of \(j\) character monomials the relevant period \(q\) is the radical of the product of their moduli. Applying
+\(\mu^2(d)=\sum_{\ell^2\mid d}\mu(\ell)\), terms with \((\ell,q)>1\) vanish (unless the relevant character product is constant, handled separately). For the remaining terms, a square \(\ell^2\) does not change the value of a character on a unit. Truncate at \(Y\asymp\sqrt{D/q}\) when \(q\le D\). The discarded absolute error is \(O(D/Y)\), and period completion costs \(O(qY)\). The limiting density over squarefree integers follows by the absolutely convergent Möbius sum. Thus after normalization by the number of squarefree integers, each product moment equals that in the independent ternary model with probability \(1/(p+1)\) of zero, and probability \(p/[2(p+1)]\) of each sign, up to \(O(\sqrt{q/D})\). For \(q>D\) this error bound is trivial. Prime divisibility, hence zero symbols, is incorporated in this computation.
+
+Let \(B=\sum_m m|c_m|,\ L_2=(\sum_m|c_m|^2)^{1/2},\ A_1=\sum_m\sqrt m|c_m|\). As above, \(B\ge1,\ L_2\gg B^{-1/2}\). For \(Y=(B/L_2)^{2/3}\ge1\), Cauchy on \(m\le Y\) and the weight bound on \(m>Y\) give
+\[
+A_1\ll Y L_2+B/\sqrt Y\ll B^{2/3}L_2^{1/3}\ll B L_2.
+\]
+Consequently the error in comparing the \(j\)-th moment of \(f\) to the model is at most \(O(A_1^j/\sqrt D)\), since \(\sqrt q\) is at most the product of the square roots of the \(j\) moduli. This improves the comparison that would follow from bounding every supported modulus by its maximum.
+
+In the ternary model the orthogonal monomials have squared norms between \((3/4)^d\) and 1, where \(d=O(\log T/\log\log T)\) is the degree. In a single coordinate with \(\mathbb E x^2=\mathbb E x^4=\sigma^2\ge3/4\), replacing \(b x\) by \(b x/\sqrt3\) in \(a+b x\) is an \(L^2\)-to-\(L^4\) contraction: expanding the fourth power gives the coefficient \(6/3=2\) of \(a^2b^2\sigma^2\), and \(\sigma^2/9\le\sigma^4\). Tensorization by Minkowski gives \(\|f\|_4\le3^{d/2}\|f\|_2\) in this model. Its second moment is thus at least \(T^{-o(1)}L_2^2\), and its third moment in absolute value is at most \(T^{o(1)}L_2^3\).
+
+At the critical box \(W=T^{60},V=T^{54}\), suppose that the legitimate separate-modulus budget
+\[
+W\max(c_1,0)+V B_0,\qquad B_0=\sum_{m>1}m|c_m|,
+\]
+were at most \(T^{58-\epsilon_0}\) for a fixed \(\epsilon_0>0\). The positive-part convention is required when only an upper bound for the raw count is known and \(c_1\) has not yet been proved positive. It follows that \(B_0\le T^{4-\epsilon_0}\), \(\max(c_1,0)\le T^{-2-\epsilon_0}\). If \(c_1<0\), compare first moments and use empirical nonnegativity to obtain
+\(|c_1|\ll(B_0+|c_1|)/\sqrt D\); hence in all cases \(B\ll T^{4-\epsilon_0}+1\). (For the nontrivial range one may take \(0<\epsilon_0<4\).)
+
+The moment comparison for \(j=1,2,3\) has power-small error relative to \(L_2^j\), since \(B^3/\sqrt D\) is power-small. Empirical nonnegativity and Cauchy–Schwarz yield
+\[
+(\mathbb E_{\rm emp} f^2)^2\le
+(\mathbb E_{\rm emp} f)(\mathbb E_{\rm emp} f^3),
+\]
+so \(\mathbb E_{\rm emp} f\ge T^{-o(1)}L_2\). First-moment comparison gives
+\(c_1\gg T^{-o(1)}L_2\gg T^{-2+\epsilon_0/2-o(1)}\), contradicting the proposed budget. Thus even this weaker all-squarefree-integers positivity hypothesis does not allow a power improvement of the same weighted triangle budget in that box.
+
+This arithmetic strengthening was derived and cross-checked separately. It still does **not** assume, or establish, positivity on a prescribed much thinner set of actual candidate kernels. Such positivity, truly joint signed cancellation, or stronger individual estimates could bypass the obstruction.
