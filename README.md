@@ -37,6 +37,7 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [Exact Python certificate](carmichael/paper/C3-Square-Sieve-Certificate.py) | Rational linear-optimization checks |
 | [Lean formalization](carmichael/research/2026-12-30/C3SquareFinal.lean) · [build log](carmichael/research/2026-12-30/C3SquareFinal-build.txt) | 47 verified declarations for the exponent inequalities |
 | [Current obstacles](carmichael/research/2026-12-30/Dot-C3-15-swarm-unified-target-and-obstructions.md) · [field and root refinements](carmichael/research/2026-12-30/Dot-C3-16-field-tail-and-joint-root-chart.md) | Exact local results and remaining gap toward $1/3$ |
+| [Endpoint reduction](carmichael/research/2026-12-30/Dot-C3-17-uniform-signed-mean-reduction.md) · [parametric exponent transfer](carmichael/research/2026-12-30/Dot-C3-18-parametric-signed-mean-exponent.md) | Independently audited conditional reductions; the signed average is unproved |
 
 To reproduce the finite certificates from the repository root:
 
