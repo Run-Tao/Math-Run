@@ -1,0 +1,15 @@
+C3-63 finite polynomial spacing certificate
+Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release
+Source SHA256: d64f3acc0f9752b9e114613c004c8ae1bee412274d3cee15e977dc83042b568c
+Python SHA256: 4ebdb060773b0fb443cf817b472c40f775981ce224d54204a62ab10e2be0af6b
+
+lean C3PolynomialSpacing.lean: exit 0, independently rerun by the coordinating agent.
+6 public theorem declarations, 3 private arithmetic helper theorem declarations, 2 definitions.
+The interpolation argument, CRT root-class count and complex-root bound are not formalized.
+
+python3 c3_polynomial_spacing_check.py: exit 0 (independently rerun)
+Ceil inequalities: 50000 PASS
+Primitive root-class tests (incl p=2): 2348 PASS
+CRT modulus product checks: 3000 PASS
+Rational polynomial progression occupancy tests: 1331 PASS
+These are finite checks, not a proof of the full analytical graph bound.
