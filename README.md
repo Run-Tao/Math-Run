@@ -51,6 +51,8 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [Critical-neighborhood criterion](carmichael/research/2026-12-30/Dot-C3-27-localized-improvement-criterion.md) · [Lean certificate](carmichael/research/2026-12-30/C3LocalizationEnergy.lean) | 6 additional formalized localization statements; local energy saving would improve global exponent |
 | [Nonaxis sectors](carmichael/research/2026-12-30/Dot-C3-28-nonaxis-collision-and-nonunit-sector.md) · [Small-remainder bound](carmichael/research/2026-12-30/Dot-C3-29-small-root-difference-remainders.md) | Unconditional local counting gains; generic critical box remains open |
 
+| [Low-height collision pruning](carmichael/research/2026-12-30/Dot-C3-30-projective-height-collision-pruning.md) · [Third-moment sector](carmichael/research/2026-12-30/Dot-C3-31-third-moment-small-signed-determinant.md) · [Close-moduli quadratic pruning](carmichael/research/2026-12-30/Dot-C3-32-close-moduli-quadratic-pruning.md) | New independently checked exceptional-sector savings and a joint-congruence target; generic estimate open |
+
 To reproduce the finite certificates from the repository root:
 
 ```bash
