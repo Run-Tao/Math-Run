@@ -1,0 +1,7 @@
+C3WingLocalization.lean:13:63: warning: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+
+compile exit=0
+
+Coordinating reviewer independently recompiled identical SHA-256 source 15762d61aaed4316a6824049ffbbcc9ddac8165fe7a3053d00602d5c0e2a38a9; exit status 0, 16 declarations, one nonsemantic syntax deprecation warning.
