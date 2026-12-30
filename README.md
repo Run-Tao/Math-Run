@@ -39,6 +39,7 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | Resource | Description |
 | --- | --- |
 | [Global $12/35$ proof-development note](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md) · [determinant proof](carmichael/research/2026-12-30/Dot-C3-37-balanced-cell-adic-determinant.md) · [finite exact certificate](carmichael/research/2026-12-30/C3-Balanced-Subdivision-Certificate.py) | New proof candidate; independent internal review and exact Python verification |
+| [Subdivision Lean certificate](carmichael/research/2026-12-30/C3Subdivision.lean) · [build log](carmichael/research/2026-12-30/C3Subdivision-build.txt) | 35 additional finite arithmetic declarations, compiled independently with Lean 4.19.0 |
 | [English manuscript V2.1 (LaTeX)](carmichael/paper/C3-Manuscript-v2.1-58-over-169.tex) | Earlier $58/169$ proof and analytic ingredients |
 | [English research supplement (PDF)](carmichael/paper/C3-Supplement.pdf) · [LaTeX source](carmichael/paper/C3-Supplement.tex) | Seven-page companion note; conditional exponent transfers and collision reductions |
 | [Revision history](carmichael/paper/C3-Manuscript-v2.1-CHANGELOG.txt) | Changes following independent review |
@@ -67,6 +68,7 @@ lean carmichael/research/2026-12-30/C3SquareFinal.lean
 lean carmichael/research/2026-12-30/C3JointParametric.lean
 lean carmichael/research/2026-12-30/C3CombinedTransfer.lean
 lean carmichael/research/2026-12-30/C3LocalizationEnergy.lean
+lean carmichael/research/2026-12-30/C3Subdivision.lean
 ```
 
 The Lean file verifies the finite algebraic and optimization component, **not** the analytic square-sieve argument or the full counting theorem. Internal AI-assisted review is not external mathematical peer review.
