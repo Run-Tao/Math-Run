@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'C3MixedProduct.propagated_exponent_sum' depends on axioms: [propext, Quot.sound]
+'C3MixedProduct.dual_second_index_exponent' depends on axioms: [propext, Quot.sound]
+'C3MixedProduct.mixed_second_index_exponent' depends on axioms: [propext, Quot.sound]
+Lean exit=0
+Theorem declarations: 4
+d2568ba318019763940859a7df8ffdc49076b94a990cdf1fabb8b54dc6539cd7  C3MixedProduct.lean
