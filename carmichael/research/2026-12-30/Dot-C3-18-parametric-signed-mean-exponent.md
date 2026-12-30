@@ -27,7 +27,7 @@ Equivalently,
 \end{cases}
 \]
 
-The assumption must hold at the stated scale, with constants uniform in the boxes. Its validity at merely some unspecified scale \(P\le A\) does not imply (2). The endpoint C3-17 uses a weaker, adaptive-scale assumption.
+The assumption must hold at the stated scale, with constants uniform in the boxes. Its validity at merely some unspecified scale \(P\le A\) does not imply (2). The proof below also yields a weaker, explicit adaptive-scale assumption, which at the endpoint agrees with C3-17.
 
 ## Proof
 
@@ -88,6 +88,14 @@ and with \(z=(9+3\eta)/(26+11\eta)\), the V branch has equality point
 (\alpha,\beta,\gamma,\mu)=\frac{(11z-3,6z-1,8-20z,1+z)}7.
 \]
 In their respective dominant parameter ranges these satisfy the ordered, nonnegative constraints, \(V_0=1\), and \(B_1=B_2=U=J_\eta=z\) or \(B_1=B_2=V=J_\eta=z\). Their existence is not a lower bound for actual Carmichael tuples.
+
+## Adaptive-scale refinement (independently audited)
+
+For a fixed \(\eta>0\), put \(z=\tau(\eta)\). On every old-live box, (3) already gives \(F-\eta\alpha\le z\) without using the signed-mean hypothesis. If \(F\le z\), the raw count suffices. Otherwise (1) need only be available at the box-dependent scale
+\[
+P\asymp\max\{(\log X)^3,(MC/X^z)^{1/\eta}\}.
+\]
+Indeed \((F-z)/\eta\le\alpha\); the previously proved lower bounds on \(A\) permit a constant-factor choice \(P\le A\), with sufficient probes. Then \(MC/P^\eta\ll X^z\), and since \(\eta\le1\), the diagonal \(MC/P\) has the same upper bound. The full transfer theorem follows under this weaker hypothesis. At \(\eta=1/2\) the scale is exactly the endpoint scale in C3-17. For \(\eta=0\), (3) and the raw count give the old \(8/23\) bound directly. This refinement is not a proof of (1).
 
 ## Quantitative targets and status
 
