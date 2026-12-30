@@ -65,7 +65,9 @@ K_p(k; N, R) := \frac{1}{\sqrt{p}} \sum_{\substack{x \bmod p \\ 1 + k x^2 \not\e
 ---
 
 
-## 2. 素模四阶矩：带条件的范围
+## 2. 素模四阶矩：原报告依赖与后续证明
+
+**Subsequent result:** C3-71 now independently establishes the generic Sp4 monodromy and nonpaired fourth-correlation estimate under its precise nondegeneracy conditions. See [C3-71](../2026-12-30/Dot-C3-71-generic-Sp4-and-fourth-correlations.md). The following paragraph records the status of the original R2 reduction before that new proof; its exceptional cases and interval multiplicity restrictions still apply.
 
 Let \(K_0\asymp T^3\), \(p\asymp T^6\), and short dual intervals of lengths \(N_0\asymp Tw,R_0\asymp T^2w\) as in the original report. The verified two-point correlation and exact Mellin formula are useful, but they do not prove the needed generic fourfold trace correlation. Complete the \(k\)-sum only over \(\mathbb F_p^\times\): the omitted \(k=0,r=n\) term has size \(\sqrt p\) and invalidates unrestricted \(O(p)\) fourth moments. Remove or separately treat \(r=0,n,-n/8\) in the indicated small-range regime; the original dense-side fourth-moment savings use the still-unproved fourfold GKR hypothesis, not just the two-point result. At \(K_0=\sqrt p\), the dense factor \((\sqrt p/K_0)^{1/4}\) is exactly one. Distinct critical-value sets also need the small-height or explicit exceptional-pair restriction in the correction report.
 
