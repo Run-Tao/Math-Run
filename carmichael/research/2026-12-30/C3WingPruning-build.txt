@@ -1,0 +1,7 @@
+C3-65 finite neighborhood comparison certificate
+Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release
+C3WingPruning.lean SHA256: 77cd6c05053284250416308606e09333aca714de17dafab58a11e951bca514ab
+lean C3WingPruning.lean: exit 0 (independently rerun by coordinating agent).
+Seven theorem declarations, one structure. Only finite integer-scaled
+logarithmic exponent comparisons are formalized. The analytic lattice
+count, Fourier projection, CRT and Gram-form estimates are not formalized.
