@@ -37,3 +37,7 @@ In addition to rerunning both companion files successfully, the reviewer separat
 30 December 2026. The independent reviewer found no required correction. The review covered the content exception at (1,2), prime powers including the even case, the affine lift and its weighted average, overlap accounting and the application of 05 to a graph with different weights. Additional independent tests passed on 17,918 tuples, 3,705 prime-power root counts and 48 nonzero graph minors with 203 positive valuation checks. The claimed threshold concerns the gap product in 06. It does not automatically apply to the larger product in C3-103.
 
 Both submitted scripts were also rerun independently and exited 0. The nine Lean statements are finite identities and inequalities.
+
+## [07 · Mixed norm product](../../research/codex/C3-Codex-07-mixed-norm-threshold.md)
+
+30 December 2026. The independent reviewer passed the threshold $43/20$ on the stated full product. Checks covered the three C3-104 inputs, the use of C3-108 with just $b,c,h$, rational expansions in the lifted lattice, the lower bound on the leading weight, the graph degree between $d$ and $3d$, and all three endpoint margins. The smallest rational margin is $0.00169631372$ before separate deletion losses. Independent additional tests passed on 8,834 actual tuples, including 369 nontrivial derivative gcds and 320 split-edge cases. Both submitted checks were independently rerun and exited 0. These are restricted-sector results. The generic complement remains open.
