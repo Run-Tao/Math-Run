@@ -1,12 +1,14 @@
 # GoldBach 项目进度
 
-最后更新 2026-12-30 08:52（北京时间）。Codex 第 5 轮用 Maynard 命题 5.4 处理三块，近似分解候选门槛 0.27793，未经独立审查。
+最后更新 2026-12-30 11:22（北京时间）。Codex 第 6 轮提出层平均和保留相位的分散估计，把双标记素数源归约为四、五块有号差。
 
 ## 一句话状态
 
-强哥德巴赫猜想仍未证明。第五轮的正余量约为 0.000241，允许一边是两个不小于 N^0.27793 的素数之积。
+第六轮为真素数源找到显式四块与五块误差。解析证明稿待审，强哥德巴赫猜想仍未证明。
 
 ## 目录地图
+
+- [research/codex/round06](research/codex/round06) 含移动余数的层平均、相位修补、双标记主稿和有限验证。
 
 - [research/codex/round05](research/codex/round05) 包含三重光滑区间、短系数合并与后段筛的复算。
 
@@ -20,6 +22,8 @@
 
 ## 关键文件
 
+[第六轮主稿](research/codex/round06/README.md) · [谱估计](research/codex/round06/spectral.md) · [分散](research/codex/round06/transfer.md) · [回执](research/codex/round06/run-receipt.json)
+
 [第五轮主稿](research/codex/round05/README.md) · [证书](research/codex/round05/certificate.json) · [回执](research/codex/round05/run-receipt.json)
 
 [第四轮主稿](research/codex/round04/README.md) · [粗糙源分解](research/codex/round04/source.md) · [回执](research/codex/round04/run-receipt.json)
@@ -32,6 +36,8 @@
 
 ## 已完成
 
+第 6 轮得到 17 个总指数至少 0.5244 的标记格。在 P6 下，四个近等长素因子可计，六块及以上均可覆盖。近极限零素数模型需要有号差超过 0.00000851。
+
 第 5 轮把粗糙卷积扩展到六项并验证三块的短因子可合并。0.27793 为正，0.27795 的同一证书为负。
 
 第四轮重算正反两个方向的全部积分，加入四块删除成本。13 条 Lean 引理通过，有限卷积核对到 60000，复现第一版失败数值。
@@ -43,6 +49,8 @@
 基准 `b9abef6d`，审查对象 [PR #5](https://github.com/Run-Tao/GoldBach/pull/5) 的 `a99ae927`。复跑原稿 Python 和 Lean、主分支 F24 和 C27。本轮给出两个矩条件的等价刻画、临界值区间和选区修补。原稿与主线索引未改。
 
 ## 下一步
+
+先独查第六轮 S2、S3 及 (8) 的相位分离，再处理剩余四、五块。此前 2–5 轮引用的引理 4.6 需联读本轮 transfer.md 的第 1、5 节。
 
 独立核对命题 5.4 的权、尺度和切格。总指数超过 0.5244 的双标记下界仍遇到四个近等长因子。
 
@@ -57,6 +65,8 @@
 3. 考察引入九因子来源后同号论证能否保留。针对推论 D，真实素数仍缺逐偶数的单侧估计。
 
 ## 已知陷阱
+
+- 反射余数和尺度同阶，互反余相不能直接丢弃。μ 模型的双标记缺额只给必要条件。即使排除该类也未证明猜想。
 
 - 绝对值估计只给对数节省。三个小除数必须并在同一系数内。切勿从单侧上界的四块删除推出下界。
 
@@ -79,6 +89,9 @@
 ~~~powershell
 $lean = '.git/lean-4.19.0-windows/bin/lean.exe'
 if (!(Test-Path -LiteralPath $lean)) { $lean = 'lean' }
+python -I -B research/codex/round06/certify.py
+python -I -B research/codex/round06/check.py
+& $lean research/codex/round06/HeckeWindow.lean
 python -I -B research/codex/round05/certify.py
 python -I -B research/codex/round05/check.py
 & $lean research/codex/round05/ThreeBlocks.lean
@@ -117,3 +130,4 @@ python -I -B "$pr/certify_round10.py"
 - 2026-12-30 08:21 · Codex 第 3 轮，分支 `codex/round03-reflected-signs`。新增[指定层和奇偶性](research/codex/round03/README.md)、[按标记计的例外](research/codex/round03/marks.md)及[验证](research/codex/round03/run-receipt.json)。未改动主线及其他人原稿。
 - 2026-12-30 08:38 · Codex 第 4 轮，分支 `codex/round04-rough-log`。加入粗糙整数的卷积对数、分组和早段筛的修正，候选门槛 0.27535 待独立复核。[研究报告](research/codex/round04/README.md) · [实际回执](research/codex/round04/run-receipt.json)。
 - 2026-12-30 08:52 · Codex 第 5 轮，分支 `codex/round05-three-blocks`。用 Maynard 命题 5.4 处理三块，近似分解候选门槛 0.27793，未经独立审查。[研究报告](research/codex/round05/README.md) · [实际回执](research/codex/round05/run-receipt.json)。
+- 2026-12-30 11:22 · Codex 第 6 轮，分支 `codex/round06-hecke-average`。提出层平均和保留相位的分散估计，把双标记素数源归约为四、五块有号差。[研究报告](research/codex/round06/README.md) · [实际回执](research/codex/round06/run-receipt.json)。
