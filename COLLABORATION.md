@@ -44,6 +44,10 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 | [C3-71：Sp4 相关](carmichael/research/2026-12-30/Dot-C3-71-generic-Sp4-and-fourth-correlations.md) · [C3-74：平方自由模联合矩](carmichael/research/2026-12-30/Dot-C3-74-squarefree-joint-even-moments.md) | 已证泛型四重相关及模数平均，硬边界仍为临界 |
 | [C3-72：双模行列式](carmichael/research/2026-12-30/Dot-C3-72-factorable-a-full-mixed-determinant.md) · [C3-73：整数 Taylor](carmichael/research/2026-12-30/Dot-C3-73-quadratic-Taylor-recenter.md) · [C3-75：实解析行列式](carmichael/research/2026-12-30/Dot-C3-75-analytic-archimedean-determinant.md) | 可分解 a 的严格局部剪枝扩展至 \(\Delta_0<0.5180499675\)，粗糙/素数 a 未解决 |
 
+| [C3-76](carmichael/research/2026-12-30/Dot-C3-76-pointwise-inverse-quotient-Gowers.md) · [C3-78](carmichael/research/2026-12-30/Dot-C3-78-higher-quotient-hybrid-phases.md) | 真正高提升逆商相位点态抵消；尚无整体带符号节省 |
+| [C3-79](carmichael/research/2026-12-30/Dot-C3-79-grouped-energy-dual-ratio-pruning.md) · [C3-83](carmichael/research/2026-12-30/Dot-C3-83-rough-composite-dual-ratio-pruning.md) · [C3-80](carmichael/research/2026-12-30/Dot-C3-80-centered-h0-generalized-quotient.md) | 素数及粗糙复合模例外比值对剪枝；中心化逆商的受限纤维 |
+| [C3-81](carmichael/research/2026-12-30/Dot-C3-81-first-norm-squarepart-sectors.md) · [C3-82](carmichael/research/2026-12-30/Dot-C3-82-prime-a-dual-null-support-incidence.md) · [C3-84](carmichael/research/2026-12-30/Dot-C3-84-exact-reciprocal-dilation-spacing.md) | 范数平方因子剪枝、素数模驻相支持的临界量级和真实倒数缩放间距；没有全域新指数 |
+
 ### 目前值得共同攻克的最小问题
 
 新候选通过复合模行列式、Pila 一致整数点估计和格点分割，已解决原 \(X=T^{169}\) 的临界盒。该路线将全域候选推进至 \(12/35\)，而不依赖尚待证明的第三矩短弧均匀性。
@@ -61,6 +65,8 @@ C_3(X)\ll_\varepsilon X^{12/35+\varepsilon},
 **最新优先目标（C3-54）：** 在现存困难盒中证明 \(E_{\mathrm{same-a}}=\sum_{a,\Delta}n_a(\Delta)^2\ll_\varepsilon MC K^\kappa X^\varepsilon\)，任一固定 \(\kappa<1\) 即严格改进 \(12/35\)；要达到整数下一步 \(1/3+1/106\)，充分条件为 \(\kappa\le571/833\)。该输入尚未证明，且不能无差别施加于所有盒（C3-50 有明确反例）。几何路线可以尝试为固定判别式纤维构造有界次数曲线覆盖：已证单条曲线计数，不代表已证覆盖规模。另一条独立路线是针对 \(h\) 近素数或两个接近 \(T^3\) 的大素因子、且 \(t\) 无中等因子的剩余区域继续寻求带符号和的严格节省。
 
 **最新分区（C3-75）：** 在临界盒内，对拥有因子 \(e\in[T^\delta,T^{\Delta_0}]\)、任意固定 \(\Delta_0<0.5180499675\) 的 \(a\)，新混合模行列式和实解析展开给出严格局部节省。若 \(\delta\le\Delta_0/2\) 且 \(\Delta_0>1/2\)，未覆盖的粗糙部分至多七个素因子；这不表示它幂次稀疏。C3-71 与 C3-74 消除了泛型 Sp4 四重相关的条件依赖，但 \(K=\sqrt H\) 临界规模仍需新信息。优先研究真正粗糙/素数 \(a\) 与 \(h,t\) 的联合难区，而不是重复已证的可分解扇区。
+
+**最新解析任务（C3-76–84）：** 不要把单个 Fourier 相位的点态幂次抵消、低密度的坏比值对、或固定测试函数的 Bessel 界误用成整体带符号节省。已证的双格坏对计数扩展到粗糙复合模，未解决一般好比值的带符号能量；素数模驻相支持法仍恰达临界 $p^2$，需要在真实支持上的严格抵消。共边大因子的顶部区域（约 $T^5$）亦待新的统一估计。
 
 **新几何任务（C3-63）：** 对放宽后的固定 \((a,\Delta)\) 纤维，所有满足高度要求的指定不可约二次曲线在临界盒内只有 \(O_\varepsilon(T^{1+\varepsilon})\) 候选；若能统一覆盖于 \(O(T^{2-\theta})\) 条这类曲线（或控制含直线的总计数成本），便可严格推进全域指数。当前未证这样的覆盖。另一路应直接研究 C3-62 尚未处理的远隔低位单元碰撞，不要只重复近邻和公共频率扇区。
 
