@@ -1,0 +1,19 @@
+C3 Codex verification record | 04
+
+Python 3.13.9
+Working directory: carmichael/research/codex
+
+$ python -I -B check_arc_transfer.py
+margins 5 1/35 1/70 3/70 1/70 14/225
+core 5 Gamma exponent range (Fraction(1, 105), Fraction(2, 35))
+26/245 36/245 39/245 48/245
+42/395 82/553 63/395 108/553
+108/1015 30/203 162/1015 198/1015
+8/75 26/175 17/105 34/175
+4/35 1/7 1/7 1/5
+tested parameter 0 target 58/169
+tested parameter 1/2 target 35/102
+tested parameter 1 target 12/35
+exit 0
+
+This exact finite certificate checks linear margins and exponent identities. The short-arc estimate is an open hypothesis. No Lean proof is asserted for this transfer.

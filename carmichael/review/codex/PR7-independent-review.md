@@ -21,3 +21,7 @@ No missing sign or pruning case found. The reviewer checked both identities in (
 The reviewer separately enumerated 6,828 ordered triples in five boxes, including 390 with all three primitive coordinates long at $\sigma=1$ and 24 surviving both prunings. The signed identities, centered lifts and reconstructed $q$ passed. These additional referee samples differ from the submitted reproducible tests in the three verification logs.
 
 **Open.** The short arc is necessary. Its distribution is unproved. Even the conditional saving $N\preccurlyeq P^{58-2\sigma/3}$ at the critical point needs a uniform neighborhood to affect the global exponent. No claim of a better global bound is approved by this review.
+
+## [04 · Conditional exponent transfer](../../research/codex/C3-Codex-04-conditional-arc-transfer.md)
+
+30 December 2026. The same independent reviewer reran the exact certificate and checked V2.1 §§3–6, 9 and C3-25 §1 at 12ff2129a2. The five margins, range of $G$, raw $F$ fallback, exclusion of the $V,L_1$ branches, interpolation weights and equality witness passed. The horizontal margin $3/70$ exceeds the cutoff loss $5/2000$. The witness at $\sigma=1$ is a boundary point. The conclusion remains conditional on a uniform short-arc estimate. The script now refuses optimized Python runs that would skip assertions.
