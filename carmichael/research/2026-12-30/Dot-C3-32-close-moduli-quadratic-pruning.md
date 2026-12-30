@@ -23,7 +23,7 @@ At \(\ell=4\) the left polynomial is the square \((b+2a)^2\). The different modu
 
 ## 2. An unconditional exceptional-sector bound
 
-Suppose \((a,s)=1\), \(K\ll B\), and set
+Suppose \((a,b)=1\), \(K\ll B\), and set
 \[
 g=(a^2+ab+b^2,R),\qquad a\asymp A,\ b\asymp B,\ k\asymp K.
 \]
@@ -31,7 +31,7 @@ For **actual integer solutions of the full equation**, the number with \(g\ge D\
 \[
 \boxed{\ll_\varepsilon X^\varepsilon ABK/D, \qquad D\ge1.}
 \]
-The second congruence implies \(g\mid k\) and \((g,a)=1\), so \(g\ll K\). For fixed \(a,g\), the polynomial in \(b/a\bmod g\) is \(u^2+u+1\). At primes other than \(2,3\) its roots are simple (discriminant \(-3\)), giving at most two roots per prime power by Hensel lifting. There are no roots modulo 2. Modulo 3 the unique root is \(u\equiv1\); substituting \(b=a+3v\) gives \(a^2+ab+b^2=3a^2+9av+9v^2\), of 3-adic valuation exactly one, so no roots modulo 9. Thus there are \(O_\varepsilon(X^\varepsilon)\) roots modulo \(g\).
+Since \((a,a^2+ab+b^2)=(a,b^2)=1\), the second congruence implies \(g\mid k\) and \((g,a)=1\), so \(g\ll K\). This does not require \((a,s)=1\); the individual reductions remain valid in that sector. For fixed \(a,g\), the polynomial in \(b/a\bmod g\) is \(u^2+u+1\). At primes other than \(2,3\) its roots are simple (discriminant \(-3\)), giving at most two roots per prime power by Hensel lifting. There are no roots modulo 2. Modulo 3 the unique root is \(u\equiv1\); substituting \(b=a+3v\) gives \(a^2+ab+b^2=3a^2+9av+9v^2\), of 3-adic valuation exactly one, so no roots modulo 9. Thus there are \(O_\varepsilon(X^\varepsilon)\) roots modulo \(g\).
 
 Consequently the number of \(b,k\) for fixed \(a,g\) is \(O_\varepsilon(X^\varepsilon (1+B/g)K/g)\). Since \(K\ll B\) and \(g\ll K\), the \(1\) is absorbed by \(B/g\). For fixed \(a,b,k\), write \(n=ab,r=a+b,e=nk-rm-1>0\). As in C3-19,
 \[
@@ -39,7 +39,7 @@ e(n+rc)=r^2-n+kn^2>0.
 \]
 The integer on the right is polynomially bounded in \(X\); each positive divisor \(e\) fixes both \(m\) and \(c\). Hence there are \(O_\varepsilon(X^\varepsilon)\) actual completions. Summing over \(a\) and \(D\le g\ll K\), and absorbing the several divisor losses in \(\varepsilon\), yields the bound since \(\sum_{g\ge D}g^{-2}\ll D^{-1}\).
 
-Without \(K\ll B\) the same proof gives the extra \(O_\varepsilon(X^\varepsilon AK)\) term after absorbing a logarithm; without primitivity the invertibility step also requires modification. The completion argument does not apply to arbitrary triples satisfying just the relaxed two congruences.
+Without \(K\ll B\) the same proof gives the extra \(O_\varepsilon(X^\varepsilon AK)\) term after absorbing a logarithm; without \((a,b)=1\) the invertibility step also requires modification. The completion argument does not apply to arbitrary triples satisfying just the relaxed two congruences.
 
 ## 3. Critical box and the remaining bridge
 
