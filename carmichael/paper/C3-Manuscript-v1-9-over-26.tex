@@ -1,0 +1,294 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\hypersetup{pdftitle={Counting Carmichael numbers with three prime factors},pdfsubject={Working manuscript for independent review},pdfkeywords={Carmichael numbers, divisor bounds, geometry of numbers, successive minima}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Carmichael numbers with three prime factors}
+\fancyhead[R]{\small Research draft}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\xm}{\mathrel{\preccurlyeq}}
+\title{Counting Carmichael numbers with three prime factors\\
+by determinant moments and affine lattices}
+\author{}
+\date{December 30, 2026\\[2pt]\small Working manuscript for independent review}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(C_3(X)\) count the Carmichael numbers up to \(X\) having exactly three prime factors. We give an argument for \(C_3(X)\ll_\eps X^{9/26+\eps}\). The starting point is a third factorial moment for a necessary congruence modulo a product \(bc\). An exact period for a three-point determinant controls this moment, giving an intermediate exponent \(8/23\). To improve it, we return to the full Korselt equation: its solutions in each residue cell lie in a translate of a rank-three lattice. A bound averaged over the second successive minimum controls the number of lines to be examined; a further divisibility condition bounds the number of solutions on each line outside two explicit exceptional sets. The argument concerns an upper bound only. It proves neither a matching lower bound nor an iteration to exponent \(1/3\).
+\end{abstract}
+
+\section{Introduction}
+A Carmichael number is a composite integer \(n\) such that \(u^{n-1}\equiv 1\bmod n\) for all \(u\) coprime to \(n\). By Korselt's criterion it is squarefree and \(p-1\mid n-1\) for every prime \(p\mid n\); conversely these conditions suffice. Write \(C_3(X)\) for the number of such \(n\le X\) with precisely three distinct prime factors. Granville and Pomerance \cite[Conjecture 1]{GP} discuss the conjectural order \(X^{1/3+o(1)}\). Heath-Brown \cite{HB} proved the upper exponent \(7/20\), improving the earlier exponent \(5/14\) of Balasubramanian and Nagaraj \cite{BN}. Nagaraj \cite{Na} studies a different question: an explicit bound with constant one on specified ranges of \(X\). Our estimates below are asymptotic and do not improve those finite ranges. We address the upper-bound side of the fixed-factor conjecture.
+\begin{theorem}\label{th:main}
+For every \(\eps>0\) one has \(C_3(X)\ll_\eps X^{9/26+\eps}\).
+\end{theorem}
+There are two distinct counting problems. The first keeps only a single modular consequence of Korselt's criterion; it allows a third-moment estimate without any distribution hypothesis. Its exponent \(8/23\) is attained in the optimization at \(A=X^{5/46}, B=C=X^{7/46}, M=X^{9/46}\). The second returns to the integer equation in the small region where the first estimate does not suffice. Passing from one problem to the other is essential: the classical divisor bounds in Lemma~\ref{le:hb} do not follow for solutions of the single relaxed congruence. The comparison with \(7/20\) is numerical; priority and external peer review are not claimed by this working version.
+\paragraph{Notation.}
+Throughout \(X\ge 2\), \(v\sim V\) means \(V\le v<2V\), and \((u,v)\) denotes a greatest common divisor. Write \(F\xm G\) when \(F\ll_\eps X^\eps G\) for every \(\eps>0\). A fixed number of factors \(X^{o(1)}\), including divisor counts of positive integers \(X^{O(1)}\), is absorbed in this notation.
+
+\section{The full count and two divisor bounds}
+Order the prime factors \(p_1<p_2<p_3\). Put \(m=(p_1-1,p_2-1,p_3-1)\) and write them as \(am+1,bm+1,cm+1\). Any common divisor of two of the \(p_i-1\) divides \(n-1\) and therefore also the third \(p_j-1\), by reduction of \(n\) modulo that divisor. Thus \(a,b,c\) are pairwise coprime. Since \(mabc=\lcm(am,bm,cm)\mid n-1\), expansion of \(n\) gives a positive integer \(k\) such that
+\begin{equation}\label{eq:full}
+m(ab+bc+ca)+a+b+c=abck.
+\end{equation}
+In an ordered dyadic box \(a\sim A,b\sim B,c\sim C,m\sim M\), we have \(A\le B\le C\) and \(ABCM^3\le X\). Let \(N\) count all positive integer solutions of \eqref{eq:full} in this box with \(a<b<c\) pairwise coprime, without requiring the three linear forms to be prime. Every integer counted by \(C_3(X)\) supplies just one normalized tuple. It suffices to bound \(N\) and sum over \(O((1+\log X)^4)\) boxes.
+
+Put \(q=bc,\ Q=BC,\ s=b+c,\ h=ak-m,\ t=a^2k+1\). Then
+\begin{align}
+ hq&=(am+1)s+a, & h(q+as)&=ts+a, \label{eq:aux}\\
+ s&\mid hb^2+a, & h(q+as)&\equiv s+a\pmod {a^2}. \label{eq:necessary}
+\end{align}
+The divisibility follows because \(bc\equiv-b^2\bmod s\). We have \(k\ll M/A\) by dividing \eqref{eq:full} by \(abc\), and \(1\le h\ll H:=AM/B\) by \eqref{eq:aux}. Thus the respective upper limits are bounded below by positive absolute constants in any occupied box.
+
+\begin{lemma}[Elementary divisor bounds of Heath-Brown]\label{le:hb}
+\(N\xm BM\) and \(N\xm M^2A/B\).
+\end{lemma}
+\begin{proof}
+Fix \(a,b,k\). One checks directly from \eqref{eq:full} that
+\[
+ ((a+b)c+ab)\big(abk-(a+b)m-1\big)=a^2b^2k+a^2+ab+b^2.
+\]
+The right side is positive, so a positive divisor determines \(c\), then \(m\); there are \(O(AB\cdot M/A)\) initial choices. Alternatively fix \(m,h\), and choose \(a,k\) from \(ak=m+h\). With \(p=am+1\), the identity \((hb-p)(hc-p)=p^2+ah\) gives a divisor count for \(b,c\), even allowing signed divisors. The initial choices now number \(O(MH)\).
+\end{proof}
+
+\section{Third factorial moment and the exponent \texorpdfstring{\(8/23\)}{8/23}}
+Reducing \eqref{eq:full} modulo \(q\) gives the necessary condition
+\begin{equation}\label{eq:rel}
+m\equiv-\bar a-\bar s\pmod q,
+\end{equation}
+where bars denote inverses modulo \(q\); both exist. For \(M\ge Q\) this permits \(O(M/Q)\) choices of \(m\) for each triple, so \(N\ll AM\le X^{1/3}\). Suppose \(M<Q\). For each fixed coprime pair \(b,c\), let \(Y_{bc}\) count the \(a\sim A\) coprime to \(q\) for which \eqref{eq:rel} has a solution \(m\sim M\); that solution is unique. If \(S=\sum_{b,c} Y_{bc}(Y_{bc}-1)(Y_{bc}-2)\), then H\"older's inequality gives
+\begin{equation}\label{eq:holder}
+N\le\sum_{b,c}Y_{bc}\ll Q+Q^{2/3}S^{1/3}.
+\end{equation}
+
+\begin{lemma}[Determinant moment]\label{le:moment}
+With \(T=5A^2M/Q\), we have \(S\xm A^2T^2+QT^2/A\).
+\end{lemma}
+\begin{proof}
+For each ordered triple of distinct \(a_i\) in a fibre let
+\[
+ t_{ij}=\frac{a_i a_j(m_j-m_i)+a_i-a_j}{q}\qquad (i<j).
+\]
+These are integers by subtraction in \eqref{eq:rel}; they are nonzero because \(0<|a_i-a_j|<a_i a_j\). They satisfy \(|t_{ij}|\le T\) and
+\begin{equation}\label{eq:syz}
+ a_1t_{23}-a_2t_{13}+a_3t_{12}=0,\qquad
+ qt_{ij}\equiv a_i-a_j\pmod {a_i a_j}.
+\end{equation}
+Let \(d=(a_1,a_2,a_3),u_i=a_i/d\),
+\(i_0=(u_1,u_2),j_0=(u_1,u_3),k_0=(u_2,u_3)\), and
+\(g=(d,u_1-u_2,u_1-u_3)\). For compactness write \(i,j,k\) for the three pairwise gcds in the rest of this proof only. The four integers \(g,i,j,k\) are pairwise coprime: a prime common to any two would divide all the \(u_i\). We do not assume coprimality with \(d\).
+
+For fixed \(a_i,t_{ij}\), compatible \(q\)'s occupy a single class modulo
+\begin{equation}\label{eq:exactperiod}
+L=\lcm_{i'<j'}\frac{a_{i'}a_{j'}}{(a_{i'}a_{j'},a_{i'}-a_{j'})}
+=\frac{\lcm(a_1,a_2,a_3)}g=\frac{a_1a_2a_3}{d^2gijk}.
+\end{equation}
+Indeed \(q\) is a unit modulo \(a_{i'}a_{j'}\), so the linear congruences in \eqref{eq:syz} have the displayed individual periods. For a prime \(p\) put \(e_j=v_p(a_j)\). If the exponents differ, a pair with largest and smallest exponents gives period exponent \(\max e_j\); no pair has a larger one, and \(p\nmid g\). If all equal \(e\), the individual period exponents are \(\max(0,e-v_p(u_{i'}-u_{j'}))\). Their maximum is \(e-v_p(g)\). This proves the middle equality; the last follows from \((u_1,u_2,u_3)=1\).
+
+To bound the number with fixed \(d,g,i,j,k\), choose \(a_1\) divisible by \(dij\), then \(a_2\) divisible by \(dik\) with \(a_2\equiv a_1\bmod dg\). As \((g,ik)=1\), the counts are \(O(A/(dij))\) and \(O(1+A/(dgik))\). The integers \(t_{13},t_{23}\) are nonzero multiples of \(dgj,dgk\) respectively: both summands in their defining numerators have the required divisibility, while \(q\) is invertible. There are \(O(T^2/(d^2g^2jk))\) choices. By \eqref{eq:syz}, \(a_3t_{12}=a_2t_{13}-a_1t_{23}\ne0\), leaving only a divisor count for this pair. Finally \eqref{eq:exactperiod} gives \(O(1+Qd^2gijk/A^3)\) choices for \(q\); factoring \(q\) recovers \(b,c\), and each \(m_i\) is unique.
+
+Multiplying and expanding, the summands, apart from \(X^{o(1)}\), are
+\[
+ \frac{AT^2}{d^3g^2ij^2k},\quad
+ \frac{A^2T^2}{d^4g^3i^2j^2k^2},\quad
+ \frac{QT^2}{A^2dgj},\quad
+ \frac{QT^2}{Ad^2g^2ijk}.
+\]
+All variables are \(O(A)\); the first, second and fourth terms sum to
+\(\preccurlyeq AT^2+A^2T^2+QT^2/A\) by harmonic or convergent sums.
+In the third term, summing freely over \(i,k\) would lose a power of \(A\); instead \(dik\mid a_2<2A\) gives
+\(O((A/d)\log(2A))\) pairs. The remaining harmonic sums yield \(\preccurlyeq QT^2/A\).
+\end{proof}
+
+Let \(F_1=BM,\ F_2=M^2A/B\). Lemma~\ref{le:moment} and \eqref{eq:holder} give
+\begin{equation}\label{eq:box}
+ N\xm\min\{F_1,F_2,\ Q+A^2M^{2/3}+AM^{2/3}Q^{1/3}\}.
+\end{equation}
+Apply weighted geometric means to \(F_1,F_2\) and the largest summand in the third entry. In the table \(Y=ABCM^3\le X\); the triples are the respective weights.
+\begin{center}
+\begin{tabular}{lll}\toprule
+Third term & Weights & Geometric mean\\\midrule
+\(Q\)&\((1,1,1)/3\)&\(Y^{1/3}\)\\
+\(A^2M^{2/3}\)&\((18,2,3)/23\)&\(Y^{8/23}(B/C)^{8/23}\)\\
+\(AM^{2/3}Q^{1/3}\)&\((17,3,6)/26\)&\(Y^{9/26}(B/C)^{7/26}\)\\\bottomrule
+\end{tabular}
+\end{center}
+This establishes the intermediate bound \(C_3(X)\ll_\eps X^{8/23+\eps}\). Only the middle row can obstruct exponent \(9/26\).
+
+\section{Localization and an affine congruence}\label{sec:lattice}
+Write \((A,B,C,M)=(X^\alpha,X^\beta,X^\gamma,X^\mu)\) and set
+\[
+ z=\min\{\beta+\mu,\ 2\mu+\alpha-\beta,\ 2\alpha+2\mu/3\}.
+\]
+If \(z\le9/26\), the table and \eqref{eq:box} already prove the desired estimate. Assume \(z>9/26\). Define \(v=1-\alpha-\beta-\gamma-3\mu,\ d=\gamma-\beta\), and let \(s_1,s_2,s_3\) be the three entries in the minimum defining \(z\), minus \(z\). All five slacks are nonnegative, and
+\[
+ 8-23z=8v+8d+18s_1+2s_2+3s_3.
+\]
+In particular \(z\le8/23\). For clarity, one can compute the bounds below directly by solving
+\begin{align*}
+16\alpha&=5z-2s_1-2s_2+9s_3,&
+16\beta&=7z+10s_1-6s_2+3s_3,\\
+16\mu&=9z+6s_1+6s_2-3s_3,&\gamma&=\beta+d .
+\end{align*}
+At each fixed \(z\), extrema occur when the slack budget is assigned to one variable; each resulting expression is affine in \(z\), so it suffices to use the two endpoints \(9/26,8/23\). This gives
+\begin{equation}\label{eq:ranges}
+\begin{split}
+11/104&\le\alpha\le3/26, \qquad 15/104\le\beta\le2/13,\\
+15/104&\le\gamma\le5/32, \qquad 5/26\le\mu\le21/104 .
+\end{split}
+\end{equation}
+
+Fix \(a\) and unit residues \(v,w\bmod a\) of \(b,c\) (the slack \(v\) is no longer used). By \eqref{eq:aux}, \(h\equiv u:=\bar v+\bar w\bmod a\). Choose representatives in \([0,a)\) and put \(b=v+ai,c=w+aj,h=u+an\). Modulo \(a^2\), the second relation of \eqref{eq:necessary} gives
+\begin{equation}\label{eq:cell}
+ n+\bar v^{\,2} i+\bar w^{\,2} j\equiv c_0\pmod a
+\end{equation}
+for a constant depending only on \(a,v,w\). Indeed, after removal of the constant term and division by \(a\) the coefficients of \(n,i,j\) on the left are \(vw,uw-1,uv-1\bmod a\); dividing by \(vw\) yields \(1,\bar v^2,\bar w^2\).
+Thus the integer points in the cell lie in a translate of the lattice of homogeneous solutions \(\Lambda\) of \eqref{eq:cell}, of determinant \(a\).
+
+Set
+\[
+ U=B/A,\quad V=C/A,\quad W=M/B,\quad P=UVW=CM/A^2,\quad r_0=(A/P)^{1/3}.
+\]
+Scale the \(i,j,n\) coordinates by dividing by \(U,V,W\), respectively. The cell box lies in a translated ball of bounded radius; the scaled lattice has covolume \(a/P\).
+Write \(u_j=\log_X U_j\), \((U_1,U_2,U_3)=(U,V,W)\). From \eqref{eq:ranges} we have \(3/104\le u_j\le 3/52\). If \(i,j,\ell\) are distinct, then
+\begin{equation}\label{eq:smallminors}
+\log_X(r_0^2 U_i U_j)=\frac{2\alpha+u_i+u_j-2u_\ell}{3}
+ \le \alpha-5/312 .
+\end{equation}
+Indeed the displayed difference from \(\alpha\) is at most
+\(( -11/104+2(3/52)-2(3/104))/3=-5/312\).
+It follows that all two-coordinate minors of any two directions of scaled length \(O(r_0)\) have absolute value \(<A\) once \(X\) is sufficiently large. Bounded \(X\) can be absorbed in the implied constant.
+
+\section{An average for the second successive minimum}
+For each residue cell let \(\lambda_1\le\lambda_2\le\lambda_3\) denote the Euclidean successive minima of its scaled lattice; these are the least radii enclosing one, two or three linearly independent lattice vectors. Minkowski's convex body theorem gives \(\lambda_1\ll r_0\); the determinant of three independent vectors of the respective lengths and Hadamard's inequality give \(\lambda_1\lambda_2\lambda_3\ge a/P\).
+
+\begin{proposition}\label{pr:second}
+For \(0<r\le r_0\), the number of cells with \(\lambda_2\le r\) is \(\xm A r^6P^2\). In particular,
+\(\sum_{a,v,w}\lambda_2^{-1}\xm A^3/r_0\).
+\end{proposition}
+\begin{proof}
+Choose two independent directions with unscaled integer coordinates
+\((I,K,J),(I',K',J')\) and scaled lengths at most \(r\). The determinant
+\(\Delta=IK'-KI'\) cannot vanish: if it did, eliminating the coefficients of \eqref{eq:cell} shows that both other minors vanish modulo \(a\), hence over the integers by \eqref{eq:smallminors}. Nor can one of \(rU,rV,rW\) be \(<1\). In the first two cases a whole column would be zero. In the last case \(J=J'=0\), and the \(2\times2\) matrix with determinant \(\Delta\) kills a vector of unit coefficients modulo \(a\); the adjugate then gives \(a\mid\Delta\), again impossible.
+
+Write \(e_1=(I,K,I',K')\) and \(e_2=|\Delta|/e_1\). Smith normal form shows that at most \((e_1,a)(e_2,a)\) ordered pairs of coefficients modulo \(a\) solve these two equations; incompatible systems give zero. Each such pair of units has at most \(X^{o(1)}\) lifts to \(v,w\): a unit square has at most two square roots modulo an odd prime power and at most four modulo a power of two. Summing over \(a\sim A\) gives
+\[
+ \sum_{a\sim A}(e_1,a)(e_2,a)
+ \ll A\sum_{\substack{f\mid e_1\\g\mid e_2}}
+ \frac{\varphi(f)\varphi(g)}{\lcm(f,g)}\xm A e_1 .
+\]
+Here \(\lcm(f,g)\le e_1 e_2=|\Delta|<A\), so counting multiples introduces no extra endpoint term, and the fraction is at most \((f,g)\le e_1\).
+
+The sum of \(e_1\) over first-coordinate pairs and second-coordinate pairs is \(O((rU)^2(rV)^2)\). To see this, expand \(e_1=\sum_{g\mid e_1}\varphi(g)\). Since both columns are nonzero, \(g\le\min(rU,rV)\); the number of arrays with entries divisible by \(g\) is \(O((rU/g)^2(rV/g)^2)\). Summing \(g^{-3}\) suffices. The two third coordinates cost \(O((rW)^2)\), proving the counting bound.
+There are \(O(A^3)\) cells in total. For \(\lambda_2\ge r_0\) their reciprocal sum is \(O(A^3/r_0)\). Below \(r_0\), sum the bound on dyadic \(\lambda_2\) intervals; the series has ratio \(2^{-5}\), and \(A P^2r_0^5=A^3/r_0\).
+\end{proof}
+
+Choose a shortest vector in each scaled cell lattice. It is primitive \emph{in that lattice}. The number of lines in its direction that meet the box and contain a cell-lattice point is
+\[
+ \ll (1+\lambda_2^{-1})(1+\lambda_3^{-1})
+ \ll 1+\lambda_2^{-1}+\lambda_1 P/a .
+\]
+For the first inequality, project perpendicular to the chosen vector. The image lattice is discrete since the vector is primitive. Its two minima are at least \(\sqrt{3}\lambda_j/2\) for \(j=2,3\): lift independent projected vectors, subtracting the nearest multiple of the shortest vector so that the parallel component has length at most \(\lambda_1/2\). For \(j=2\), use that each nonzero lift has length at least \(\lambda_1\) as well; for \(j=3\), the two lifts and the shortest vector are independent, and their maximum length is at least \(\lambda_3\). In a fixed-radius ball in rank two, projecting once more perpendicular to a shortest vector and counting points on separated parallel lines gives the stated product bound. Summing by Proposition~\ref{pr:second} gives a total line count
+\begin{equation}\label{eq:lines}
+ \xm A^3(1+r_0^{-1}+r_0P/A)
+ \ll A^3+A(CM)^{2/3}.
+\end{equation}
+Volume alone would not establish how many actual solutions lie on each line. That is where the divisibility in \eqref{eq:necessary} is needed.
+
+\section{Solution counts on lines}\label{sec:sol}
+On any line containing a full solution, take such a solution as origin. All its affine-lattice points are
+\[
+ (b,c,h)=(b_0,c_0,h_0)+a\ell(I,K,J),\qquad \ell\in\Z ,
+\]
+where \((I,K,J)\) is the primitive shortest direction in integer coordinates. Once \(a,b,c,h\) are fixed, \eqref{eq:aux} determines \(m\), and \(ak=m+h\) determines \(k\). Put \(D=I+K\).
+
+\subsection{Lines with changing sum}
+Suppose \(D\ne0\). Both \(Dh-Js\) and \(Db-Is\) are constant along the line. The integer
+\[
+ R=(Dh-Js)(Db-Is)^2+aD^3
+\]
+is divisible by \(s\) at every solution, by \eqref{eq:necessary}. At the chosen origin it has polynomial size in \(X\). If \(R\ne0\), there are at most \(X^{o(1)}\) possible positive divisors \(s\), each giving at most one \(\ell\).
+
+If \(R=0\), let \(E=Db-Is\). Then \(E\ne0\) and \(E^2\mid aD^3\). Count these solutions across all cells by fixing \(a,k,I,D,E\), rather than trying to prove a bound for each exceptional line. We have \(b=(Is+E)/D\), \(c=((D-I)s-E)/D\). Consequently
+\begin{equation*}
+ F(s):=D^2(q+as)
+ =I(D-I)s^2+\big(E(D-2I)+aD^2\big)s-E^2.
+\end{equation*}
+At every solution \(F(s)>0\), so \(F\) cannot be constant since its constant term is negative. Moreover \(F(s)\mid D^2(ts+a)\). The integer
+\[
+ R'=D^4t^2 F(-a/t)
+\]
+is a multiple of \(F(s)\): reduce each term of \(D^4t^2 F(s)\) using \(D^2ts\equiv-D^2a\bmod F(s)\). This new constant does not vanish. At the real argument \(s=-a/t\) the associated real \(b,c\) still sum to \(s\), so \(bc\le s^2/4\) and \(F(-a/t)/D^2\le a^2/(4t^2)-a^2/t<0\). Each positive divisor of \(|R'|\) can be \(F(s)\) for at most two integers \(s\). For fixed \(a,D\) the square-divisor constraint allows \(X^{o(1)}\) choices of \(E\). There are \(O(M)\) pairs \((a,k)\). Finally \(|I|,|D|\ll r_0V\); using \eqref{eq:ranges} and the interval for \(u_j\) gives
+\(\log_X(r_0 V)=(\alpha+2u_2-u_1-u_3)/3\le3/52\).
+The total number in this exceptional case is thus
+\begin{equation}\label{eq:reszer}
+ \xm M(1+r_0V)^2\ll X^{33/104}.
+\end{equation}
+
+\subsection{Lines with constant sum}
+For \(D=0\) the congruence becomes
+\begin{equation}\label{eq:cubic}
+ (h_0+aJ\ell)(b_0+aI\ell)^2+a\equiv0\pmod s,\qquad s=b_0+c_0.
+\end{equation}
+Two global exceptional sets must first be removed. Put \(G=S_0=X^{3/100}\).
+\begin{enumerate}
+\item If \((a,s)>G\), reduction of \eqref{eq:full} modulo \(a\) gives \(mq+s\equiv0\bmod a\) with \((q,a)=1\); hence \((a,s)=(a,m)\) divides both \(m,h\). For fixed \(m,h\) the second proof in Lemma~\ref{le:hb} costs \(X^{o(1)}\). The number of pairs divisible by some common \(d>G\) is \(O(\sum_{d>G} MH/d^2)\): the ranges consist of positive multiples of \(d\), so no endpoint term is necessary. The contribution is \(\xm M^2A/(BG)\le X^{69/200}\) up to the factor \(X^{o(1)}\).
+\item If some \(d^2\mid s\) exceeds \(S_0\), summing \(O(C/d^2)\) over \(d>\sqrt{S_0}\) leaves \(O(C/\sqrt{S_0})\) possible \(s\). Fix \(a,k,s\). Since \(q+as\mid ts+a>0\), there are only a divisor count of possible \(q\); \(b,c\) are recovered from their sum and product, followed by \(h,m\). The bound is \(\xm MC/\sqrt{S_0}\le X^{3569/10400}\) up to \(X^{o(1)}\).
+\end{enumerate}
+Both exponents are strictly smaller than \(9/26\). For a remaining \(s\), let
+\(s_*=\prod_{p\parallel s,\ p\nmid a}p\), where \(p\parallel s\) means \(p\mid s,\ p^2\nmid s\). The part supported on repeated primes is at most the largest square divisor to the power \(3/2\), since \(e\le3\lfloor e/2\rfloor\) for \(e\ge2\). The primes of multiplicity one shared with \(a\) have product at most \(G\). Thus
+\[
+ s_*\ge s/(GS_0^{3/2})\gg X^{15/104-3/100-9/200}=X^{9/130}.
+\]
+For \(p\mid s_*\), the coordinates \(I,J\) cannot both vanish modulo \(p\): otherwise the entire vector \((I,-I,J)/p\) still satisfies the homogeneous congruence modulo \(a\), contradicting minimality. If \(p\nmid I\), the polynomial in \eqref{eq:cubic} is not identically zero modulo \(p\), because it has value \(a\not\equiv0\) where \(b_0+aI\ell=0\). If \(p\mid I\), then \(p\nmid J\) and \(p\nmid b_0\), the latter following from \((b_0,c_0)=1\); the polynomial has degree one modulo \(p\). There are at most three admissible residues in either case. By the Chinese remainder theorem the number of allowed classes modulo \(s_*\) is at most \(3^{\omega(s)}=X^{o(1)}\).
+The interval for \(\ell\) has length \(O(\max(U,V,W))=O(X^{3/52})\), because at least one integer direction coordinate is nonzero. Since \(3/52<9/130\), this leaves \(X^{o(1)}\) actual points on every remaining line.
+
+\section{Completion and the limit of the argument}
+Adding \eqref{eq:lines}, \eqref{eq:reszer} and the two exceptional-set counts yields, in the localized boxes,
+\[
+ N\xm A^3+A(CM)^{2/3}+X^{9/26}.
+\]
+Now \(A^3\le X^{9/26}\) by \eqref{eq:ranges}. For the remaining term take the minimum with the two divisor bounds, and use
+\[
+ F_1^{17/26} F_2^{3/26} \big(A(CM)^{2/3}\big)^{6/26}
+ =(ABCM^3)^{9/26}(B/C)^{5/26}\le X^{9/26}.
+\]
+Together with the nonlocalized cases and the sum over dyadic boxes this proves Theorem~\ref{th:main}.
+
+In terms of the proposed exponents \(e_j=(7+j)/(20+3j)\), the intermediate and final estimates here correspond to \(j=1,2\). They do not prove a step \(e_j\Rightarrow e_{j+1}\). At \((\alpha,\beta,\gamma,\mu)=(3/26,2/13,2/13,5/26)\), the scales obey \(P=A\) and \(A^3=X^{9/26}\). Estimate \eqref{eq:lines} charges even a residue cell containing only one point. For an improved bound by this route one must save on the population of actual cells or use a different estimate for their full solutions; merely continuing the rational sequence gives no such saving.
+\paragraph{What a limiting argument would require.}
+The identity \(e_j-\tfrac13=1/[3(20+3j)]\) by itself says nothing about \(C_3\). A sufficient result would be: for an unbounded set of indices \(j\), and for each \(\eta>0\), there is a constant \(K_{j,\eta}\) with \(C_3(X)\le K_{j,\eta}X^{e_j+\eta}\) for all sufficiently large \(X\) (the threshold may depend on \(j,\eta\)). Indeed, given \(\eps>0\), first fix an available \(j\) with \(e_j-1/3<\eps/2\), then take \(\eta=\eps/2\). This proves \(C_3(X)\ll_\eps X^{1/3+\eps}\) without uniformity in \(j\). No implication of this kind is established by two exponents alone; even that limiting upper bound would not give the conjectural logarithmic factor or a lower bound.
+% Further results, if independently established, belong in a separate section here.
+
+\paragraph{Provenance and scope of verification.}
+The normalization and two divisor estimates are adapted from Heath-Brown. Within this project the determinant-moment argument for \(8/23\) originated in the Antigravity working note \emph{Track A}, credited to the local \texttt{bound3-reciprocity} research process. Its independent project reviews distinguished the full count from the relaxed congruence and checked the exact period. The affine-lattice argument for \(9/26\) originated in the separate Dot research track. AI-assisted project checks included exact arithmetic and formal verification of selected algebraic identities and inequalities, not a formalization of the full theorem. The proof above is intended to be read without relying on numerical tests or private project files. No external referee assessment or submission is represented by this draft.
+
+\begin{thebibliography}{9}
+\bibitem{BN}
+R.~Balasubramanian and S.~V.~Nagaraj,
+Density of Carmichael numbers with three prime factors,
+\emph{Math. Comp.} \textbf{66} (1997), 1705--1708.
+\href{https://doi.org/10.1090/S0025-5718-97-00857-0}{doi:10.1090/S0025-5718-97-00857-0}.
+\bibitem{GP}
+A.~Granville and C.~Pomerance,
+Two contradictory conjectures concerning Carmichael numbers,
+\emph{Math. Comp.} \textbf{71} (2002), 883--908.
+\href{https://doi.org/10.1090/S0025-5718-01-01355-2}{doi:10.1090/S0025-5718-01-01355-2}.
+\bibitem{HB}
+D.~R.~Heath-Brown,
+Carmichael numbers with three prime factors,
+\emph{Hardy--Ramanujan J.} \textbf{30} (2007).
+\href{https://doi.org/10.46298/hrj.2007.156}{doi:10.46298/hrj.2007.156}.
+\bibitem{Na} S.~V.~Nagaraj, Progress towards a conjecture of S.W. Graham,
+\emph{J. Number Theory} \textbf{266} (2025), 281--294.
+\href{https://doi.org/10.1016/j.jnt.2024.07.009}{doi:10.1016/j.jnt.2024.07.009}.
+\end{thebibliography}
+\end{document}
