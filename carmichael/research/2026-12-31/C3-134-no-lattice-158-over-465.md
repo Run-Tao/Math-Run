@@ -53,3 +53,5 @@ at \((134/1085,1/7,1/7,641/3255)\), \(u=12189/125000\), and the margin
 2123034836984057/20343750000000000000>10^{-4}.
 \]
 The [exact rational certificate](C3NoLattice155Certificate.py) was independently executed using Python Fraction. It checks all four compact regions and their base and width signs; the complete finite envelope is encoded explicitly. The remaining analytic theorem requires external human review; the \(1/3\) endpoint is open.
+
+The [finite Lean witness certificate](C3Mahler155Certificate.lean) contains 29 selected-point rational declarations and compiled under Lean 4.19.0, exit 0. It is not a formalization of the full analytic theorem or of vertex enumeration.
