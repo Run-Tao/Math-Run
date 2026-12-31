@@ -81,3 +81,7 @@ In the T35 critical scales A=T^4,B=C=T^5,M=T^7, ABC=T^14, the reduced-minimum ex
 ## 5. Exact scope
 
 The result is unconditional for all actual tuples admitting the stated hard-box norm widths and nonzero row coordinates. It uses no fundamental discriminant, common ideal class, conductor, bounded-prime-factor, or auxiliary random distribution assumptions. It is a local reduced-minimum sector theorem, not a claim that generic r≈M falls in the cutoff. The generic high-minimum sector remains open.
+
+## Formal algebra verification
+
+[C3TriangleAlgebra.lean](C3TriangleAlgebra.lean) contains eight universal integer polynomial identities for the triangle inertia, null-cone identities, plane discriminant, and rational-line resultant, kernel-checked using Lean 4.19.0 with Std, exit code 0 and no `sorry`. The real sign arguments, geometric lattice count and analytic divisor bounds are proved in the mathematical text; they are not asserted to be formally verified by this file.
