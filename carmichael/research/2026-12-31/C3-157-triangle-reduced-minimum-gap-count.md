@@ -84,3 +84,7 @@ All estimates count actual normalized tuples (or overcount via admissible recons
 ## Audit status
 
 Root independently checked the signed resultant, negativity at the real pole, F nonconstancy, widths and endpoint scales. Three additional independent mathematical audits returned PASS for the complete argument. The universal common form and [lattice triangle](C3-155-universal-common-lattice-triangle.md) had previously passed independent audits.
+
+## Formal algebra verification
+
+[C3TriangleAlgebra.lean](C3TriangleAlgebra.lean) contains eight universal integer polynomial identities for the triangle inertia, null-cone identities, plane discriminant, and rational-line resultant, kernel-checked using Lean 4.19.0 with Std, exit code 0 and no `sorry`. The real sign arguments, geometric lattice count and analytic divisor bounds are proved in the mathematical text; they are not asserted to be formally verified by this file.
