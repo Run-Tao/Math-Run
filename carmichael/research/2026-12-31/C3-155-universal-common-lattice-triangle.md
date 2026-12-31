@@ -71,3 +71,7 @@ For ℓ selecting second coordinates this is the identity for the leading coeffi
 Geometrically, a v,b w,−c u are the three side vectors of a lattice triangle, with contents exactly a,b,c (primitive underlying vectors) and area abc/2. The common quadratic form records a weighted positive second-moment tensor of those side directions. This may be useful for further arithmetic packing, but the identity alone provides no upper bound on generic reduced minimum r.
 
 Open issue: show a meaningful proportion or suitable average of actual hard tuples have r below the Eisenstein threshold, or control the high-minimum class by a different counting method. Equality of the three minima rules out an unsupported independent-class heuristic.
+
+## Formal algebra verification
+
+[C3TriangleAlgebra.lean](C3TriangleAlgebra.lean) contains eight universal integer polynomial identities for the triangle inertia, null-cone identities, plane discriminant, and rational-line resultant, kernel-checked using Lean 4.19.0 with Std, exit code 0 and no `sorry`. The real sign arguments, geometric lattice count and analytic divisor bounds are proved in the mathematical text; they are not asserted to be formally verified by this file.
