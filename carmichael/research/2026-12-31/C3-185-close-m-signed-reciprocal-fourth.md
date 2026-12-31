@@ -72,3 +72,27 @@ Choose eta sufficiently small in terms of epsilon to absorb W into X^epsilon. Co
 ## 4. Scope
 
 The key requirement R≤c A/sqrt(N) ensures the phase derivative in the common integer shift stays below the first nonzero Poisson mode. For larger R there are genuine nonzero stationary modes and this argument no longer removes them. The generic separated-m quartet sum, and hence the divisor-weighted square-root fourth moment, remains open. This theorem should not be described as a bound for the full cross-m contribution.
+
+## 5. Extension: all low common-shift derivative quartets
+
+Closeness of all four m_i is not needed for the common-shift derivative argument. Keep the same notation h=m4, d_i=m_i−h, x_i=d_i−theta_i, a=P1−P2, b=Q1−Q2, and restrict instead to the h-independent condition
+ |b|≤c A²/N.
+Here the d_i may range over the full O(A) dyadic differences. The resulting signed restricted contribution is
+ ≪_epsilon X^epsilon A²(1+K⁴/N).
+At balanced scales this is the full diagonal order, although this is still only one part of the fourth moment.
+
+To prove it, note the extra exact feature x4=−theta4=O(1), so Q2=x3 x4=O(A) even when x3=O(A). Thus h²−Q2~A² with positive sign on the support for large A. The numerator formula can be rewritten as
+ L(h)=−a(h²−Q2)−b(2h+P2).
+On the same shell |y|≤2W we obtain
+ a h=−b (2+P2/h)/(1−Q2/h²)+O(W A/N),
+ L'(h)=2b (1+P2/h+Q2/h²)/(1−Q2/h²)+O(W A/N).
+The numerator factor 1+P2/h+Q2/h²=(h+x3)(h+x4)/h² is positive and comparable to one, since every m_i−theta_i is in the fixed positive A range. Consequently the derivative bounds and the signed lower bound |y'|~N|b|/A² when |b|≫W A/N hold uniformly in these arbitrary dyadic differences. Differentiating L/D_h gives the same higher derivative estimates: |a|≪|b|/A+W/N, L''=−2a, and the denominator and its derivatives have scale A^4 and its successive A factors.
+
+The new low-b restriction, with c sufficiently small, therefore replaces the old |b|≪R² hypothesis in the nonzero Poisson-mode estimate. The proof of Section 2 is unchanged, including the compact smooth supports and the nondegenerate zero mode. The only surviving labels obey |b|≪W A/N and |a|≪W/N.
+
+Even with |x3|=O(A), the exact identity b=(x1−x3)(x2−x3)+x3 a still yields product magnitude O(W A/N)=o(1). The integer differences hence fall into the two near-pairing patterns from Section 3, now with O(A) choices of the one free difference rather than O(R+1). The identical weighted near-Farey sum count and the trivial O(A) common-shift sum give the displayed A² bound.
+
+This extension includes the earlier close-m theorem's sector when the closeness constant is taken sufficiently small, and additionally permits separated but near-paired carriers. It isolates the remaining obstruction to quartets with |b|≫A²/N, for which genuine nonzero common-shift Poisson stationary modes may occur.
+
+
+Independent mathematical AI audit: PASS for the low-b extension. High-b stationary modes remain open.
