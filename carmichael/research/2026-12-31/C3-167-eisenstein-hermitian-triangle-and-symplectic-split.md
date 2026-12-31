@@ -135,3 +135,19 @@ Hence a short complex Hermitian basis or its symplectic complement alone does no
 The complex inverse chart does yield transparent restricted counting. For instance fix positive $q\$ coprime to $Q$, and let integers $\alpha,\beta$ represent the coefficients of $q\bar\zeta\eta\pmod Q$. Necessarily $Q\mid\alpha^2+\alpha\beta+\beta^2+kq^2\$, a strictly positive integer. Thus fixing $(k,q,\alpha,\beta)$ gives divisor-many $Q$ and uniquely recovers $a,c,b$ as above. Setting $q=a$ forces $\beta=-1$, $\alpha\equiv-ac^{-1}\pmod Q$, so the count for a short residue window $|\alpha|\le L\$ is $\ll_\epsilon X^\epsilon AK(1+L)\$. On near-balanced endpoint boxes this is useful only when $L\$ is at about the geometric mean of $a,b,c$; no generic short-residue guarantee is known. The two inverse-component short-interval distribution with the exact norm congruence and $Q=ab+bc+ca$ is a natural concrete arithmetic target, not a proved estimate.
 
 All constructions are deterministic. No random class model, independence of congruence components, or generic small-minimum hypothesis is used.
+
+## 6. O-content of the complementary vector and an actual sparse deletion
+
+In the determinant-one basis (R,e), orthogonality and det(R,T)=Q barζ give the coordinates of T as barζ(-η,Q). Its Eisenstein content ideal d therefore divides both η and Q, and also k=Q C1−η barη. Because T is primitive over Z, d is not divisible by any rational prime ideal (p), i.e. d is not contained in (p). Inert primes cannot occur in d. For a split rational prime, at most one of the two prime ideals above it can occur; its exponent is at most the rational valuation of gcd(k,Q). For the ramified prime 3, at most one copy of its prime ideal occurs (two copies would make T divisible by 3), and if it occurs then 3 divides both k,Q. Consequently the positive integer Norm(d) divides gcd(k,Q). This explains the precise distinction between Z-primitivity and Eisenstein primitivity.
+
+There is a direct actual-tuple pruning bound for this gcd. Put g=gcd(k,Q); the complete equation gives g | a+b+c. Since a,b are units modulo Q, the residue x=b/a modulo g satisfies x²+x+1=0. The number of roots is at most 2^ω(g): for p≠3, roots have nonzero derivative and at most two choices modulo p; for p=3 the only root modulo 3 has no lift modulo 9, by substituting x=1+3j. Here ω(g) counts distinct prime factors.
+
+For fixed a,b,k, the positive divisor identity
+    Q | (1+a² k)b²+a(a+b)
+follows by eliminating c from hQ=(1+a² k)(b+c)+a and Q=(a+b)c+ab. Thus there are divisor-many Q, and c and m are determined. Summing over all possible g≥G dividing k, and all a,b in their dyadic boxes, gives
+    N(gcd(k,Q)≥G) ≪_ε X^ε A sum_{g≥G}^{O(K)} (K/g)(B/g+1)
+                    ≪_ε X^ε (AKB/G+AK).
+When AK≈M and B≫K, this is X^ε(MB/G+M). In the adjacent endpoint ray A=T^(3−δ), B,C≈T³, M=T^(4+δ/3), K=T^(1+4δ/3), the count is strictly below T⁷ for G=T^(δ/3+η) with fixed η>0 and sufficiently small ε. Thus O-content of T is controlled in an actual sparse deletion, unlike a blanket primitive assumption. This restricted estimate does not imply a generic primitive or global C3 count.
+
+
+The content and sparse-deletion argument passed an independent mathematical AI audit; no novelty claim is made for this elementary gcd bound.
