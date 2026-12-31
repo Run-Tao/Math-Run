@@ -67,3 +67,9 @@ Additional reviewer checks covered 6,453 tuples, 2,907 overlaps, 10,954 lattice 
 An independent AI reviewer attempted to falsify both strip bounds, including the linear restriction of Q, the discriminant on the saturated plane, the sign of the other root, degenerate cyclic references, overlapping labels and the endpoint exponents. The report passed. The note specifies the strict adjacent-ray gain for 0 < δ < 1. The reviewer separately checked 59,268 primitive row incidences and 13,575 line resultants.
 
 Both runs of the submitted Python and Lean checks exited 0 with matching output for 8,027 nonzero reduced rows, 12,400 additional rows, 102 exponent checks and eight Lean declarations. The reviewer also checked [the R5 review](PR10-pencil-review.md), reproduced the four errors in the original Lean draft and compiled the one-line modification. These are restricted estimates. No assertion about generic window occupancy or a new global bound is made.
+
+## 12 · Centered divisor pairs · 31 December 2026
+
+The independent AI review passed the conditional CRT averaging, the arbitrary original-index selections, the reduced-denominator multiplicity, the pointwise removal under $q>t$, and the witness transfer including the cutoff at one. The reviewer separately tested 827 conditional residues, 700 masked products and 10,632 pointwise samples. A second review passed the four-distinct-prime obstruction in §6 after checking aggregation before taking absolute values and the loss from shared primes.
+
+Both runs of the submitted Python and Lean checks exited 0 with matching output. The tests cover 3,074 conditional classes, 2,540 ordered products, 1,025 original-gcd splits and seven Lean declarations. There were 125 retained nonzero projections with $n=L>B$ and six more with $B<n<L$. These checks are finite. The signed estimate for the remainder in (3) is open.
