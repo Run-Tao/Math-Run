@@ -141,3 +141,70 @@ The independently audited exact diagonal also gives a genuine finite-interval es
 More generally the same proof applies to the restricted square polynomial formed from any subset of ordered high-denominator pairs with lcm(d_1,d_2)≤O(A). Its aggregated coefficient squared norm is bounded by the absolute exact four-frequency energy used in (D4), even when the retained pairs are not a Cartesian product. This fact can be used to separate that part from the complementary square polynomial by the triangle inequality in L². It does not permit discarding the complementary large-lcm pairs in the full fourth moment.
 
 The unresolved part is the finite-interval energy of the remaining high-denominator pairs, for which pair-frequency denominators may be O(A²). No finite F4 assertion for the full high polynomial follows from the exact diagonal or this restricted cutoff.
+
+## 8. A strictly weaker sufficient sampled variance, after solving the principal t-class term
+
+This refinement of the target uses the actual correlated samples rather than all q,z. It isolates the nonprincipal residue-class dependence.
+
+Since all a,l are units modulo t in F_{t,z}, write the condition a≡z l (mod t) by multiplicative characters:
+    F_{t,z}(q)=(1/φ(t)) sum_{ψ mod t} conjugate(ψ(z))
+        sum_{a~A, l in I_y, gcd(a,t)=gcd(l,a t)=1}
+             ψ(a) conjugate(ψ(l)) 1_{q l≡t (mod a)}.
+Let P_t(q) be the principal character term. It is independent of z and equals 1/φ(t) times the same divisor count with the entire l interval and only the unit masks, not the progression modulo t.
+
+Apply the proofs of §§1–2 to this unrestricted l count with the progression step replaced by 1 and length parameter L_* in place of J_t. The proof uses only the fact that the congruence count for any e|a is O(L_*/e+1); removing the t-nonunits only decreases it. Thus the part of P_t cut at additive denominator L_* is pointwise O(X^eps L_*/t)=O(X^eps J_t), and the complementary part has q-variance
+    sum_{q~Q}|P_t^{hi,L_*}(q)|² ≪ X^eps Q L_*/t²,
+using φ(t)^(-1)≪X^eps/t.
+
+On each actual skew annulus in §4, the witness multiplicity after even dropping z is still X^eps for each (q,t): b,c are divisor-many for q, and each pair had only subpower candidate vectors. Sum the principal high variance over t≥c V ell, with L_*≪X^eps L0/ell. The sum is
+    ≪ X^eps Q L0/(V ell²)=X^eps Q J/ell²,
+using the elementary bound sum_{t≥cVell}t^(-2)≪1/(Vell) (trivially still valid if Vell<1). Cauchy over the actual O(X^eps B²ell²) sample labels gives principal high contribution O(X^eps B² sqrt(J))=O(X^eps B sqrt(AM))≤O(X^eps AM) because J≥1. The principal low contribution is also O(X^eps AM), as in §5. Thus the principal residue-class term is already harmless on the full actual witness sample; no fourth-moment hypothesis is needed for it.
+
+Define R_{t,z}=F_{t,z}−P_t, containing only nonprincipal t-characters. Its low additive denominators up to J_t are pointwise O(X^eps J_t) by subtracting the corresponding projections. The principal intermediate denominators J_t<d≤L_* are harmless as well, since the principal low bound with cutoff L_* and with cutoff J_t each is O(X^eps J_t). Let R_high=R−its low additive part up to J_t.
+
+A sufficient target genuinely implied by (F4), but asking only about the nonprincipal excess on the actual samples, is the following. Let C_eps X^eps J_t dominate the pointwise bound for the principal intermediate denominators and define
+    Exc(q,t,z)=(|R_high(q,t,z)|−C_eps X^eps J_t)_+.
+The sampled target is
+    sum over the witness labels (q,t,z) of one skew annulus
+               Exc(q,t,z)^2 ≪ X^eps B² L0.                  (SV-excess)
+
+Multiplicities are counted as in §4. Cauchy on O(X^eps B²ell²) labels then gives excess contribution O(X^eps B² sqrt(L0) ell). The baseline C_eps X^eps J_t summed over the labels is O(X^eps AM); the principal term and all low modes are already harmless. Summing annuli gives the same gap-adaptive conclusion as the conditional F4 transfer.
+
+To verify the logical implication from (F4), denote the principal intermediate part by P_mid, so R_high=F_high−P_mid−P_t^{hi,L_*}. Since the baseline dominates |P_mid|, the positive-part excess is at most |F_high|+|P_t^{hi,L_*}|. By Hölder, (F4) on q,z,t gives the sampled squared norm of F_high at most O(X^eps B² L0), as in §5. The principal very-high sampled squared norm is at most O(X^eps Q J/ell²) by the variance sum above. This is no larger than O(X^eps B² L0), because J/L0=1/V and the retained skew ell≥c V^(-1/3) X^(-eta) has V ell²≫V^(1/3) X^(-2eta)≥1 for sufficiently small fixed eta in the hard boxes. Hence (F4) implies (SV-excess). A literal squared norm target for the uncapped pure nonprincipal R_high is not asserted to follow from F4: the principal intermediate denominators can cost extra in squared norm on skew annuli even though they are harmless in the required first moment.
+
+The known unweighted high variance over all q,z,t is of size O(X^eps B² L0 V/ell²), too large to imply (SV-excess) directly. Actual witness sampling is sparse and correlated. A proof of (SV-excess) does not need uniform fourth moments or full equidistribution; only this nonprincipal sampled excess must be controlled. In particular no random distribution of z=s/w modulo t may be assumed.
+
+No claim of (SV-excess) or F4 is made. The principal-term bound follows rigorously from the already proved variance theorem with the unrestricted l interval.
+
+## 9. Stronger universal witness lower bound and uncapped nonprincipal sampled target
+
+A further improvement replaces the lower witness bound V ell by a fixed positive multiple of V. This makes the uncapped pure nonprincipal sampled squared norm itself a logically weaker target than (F4) on the indicated hard boxes.
+
+In the scaled lattice on a dyadic annulus lambda_1~ell, choose the first basis vector v_1 to be a primitive shortest vector. Its coordinates obey |t_1|≪V ell, |w_1|≪W ell. A primitive shortest vector extends to an integer basis. Choose its complement v_2 with parallel projection reduced into half the first vector; the perpendicular height is the scaled determinant divided by the first vector length. This gives |t_2|≪V/ell, |w_2|≪W/ell. Orient the two signs independently so t_i≥0.
+
+If t_2≥c V for a sufficiently small fixed c>0, take combinations v_2+r v_1 with r in a positive interval of subpower length R as before. If t_2<c V, the determinant identity
+    s=|t_1 w_2−t_2 w_1|~VW
+and |t_2 w_1|≪c VW ell≤s/2 (choose c using the fixed upper bound for ell) force t_1≳V ell. In this case take r in an interval of length R starting at r_0=ceil(C/ell) for a sufficiently large fixed constant C. Then again t=t_2+r t_1≳V. The added coordinates have sizes
+    O((1/ell+R)·(V,W) ell)=O(X^eps (V,W))
+and the total remains O(X^eps (V,W)/ell).
+
+In both branches (r,1) is primitive in the chosen basis. The inclusion-exclusion argument of §4 works unchanged for an interval of R consecutive integers starting at r_0, since the counting error for each residue class is at most one regardless of the starting point. Also gcd(t_1,t_2)=1; primes dividing t_1 do not divide t_2. Thus the same O(X^eps) candidates per b,c, independent of a,m except for selection, provide an admissible unit witness with
+    cV≤t≪X^eps V/ell,   |w|≪X^eps W/ell.
+All original upper-bound, primitiveness, coprimality and sampling assertions remain valid. In particular L_*≪X^eps L0/ell and now
+    J_t=L_*/t≪X^eps J/ell
+for every retained sampled witness.
+
+Return to the uncapped pure nonprincipal R_high defined in §8. The principal intermediate part P_mid has pointwise magnitude O(X^eps J_t). Its sampled squared norm on an annulus is therefore
+    ≪ X^eps (B²ell²)(J/ell)² = X^eps B² J².
+In the balanced, adjacent and historical hard boxes J≤V (respectively J~V, J=T^(1−2delta/3)≤T^(1−delta/6)=V, and J=T≤T^(3/2)=V). Hence J²≤JV=L0, so this intermediate squared norm is at most O(X^eps B² L0).
+
+The principal very-high sampled squared norm is now at most
+    ≪ X^eps Q L_*/V ≪ X^eps Q J/ell
+by the stronger lower t≳V and the same normalized variance. On the retained range ell≥c V^(-1/3) X^(-eta) we have V ell≫1 for sufficiently small fixed eta, so this too is O(X^eps B² L0).
+
+Consequently full (F4) implies the uncapped, pure nonprincipal sampled variance
+    sum over actual witness labels (q,t,z) in one skew annulus
+               |R_high(q,t,z)|² ≪ X^eps B² L0.                (SV)
+Indeed the sampled F_high squared norm was already bounded by O(X^eps B² L0) under F4, and the two principal pieces have just been controlled in squared norm. The low part of R remains pointwise O(X^eps J_t). Conversely, (SV) is sufficient, by Cauchy on the O(X^eps B²ell²) labels and the proved harmless principal contribution, for the same gap-adaptive bound in §5. Thus (SV) is now a rigorously weaker sufficient target on these boxes, without requiring the excess truncation of §8. The excess alternative remains valid as stated.
+
+This is an improvement in the conditional reduction and its witness construction, not a proof of either sampled variance or the endpoint.
