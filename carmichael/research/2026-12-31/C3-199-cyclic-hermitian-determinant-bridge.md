@@ -291,3 +291,47 @@ Consequently the genuine quadratic field of the positive real quotient form at a
 Independent mathematical checks: PASS of the sum-zero minimum, special congruence-basis lower bound and the same-squarefree-field obstruction. These show why retaining the exact ideal field or a norm-O(m) basis in the nonzero residual is invalid, not a generic counting theorem.
 
 **Extended formal certificate:** [C3CyclicHermitianExtended.lean](C3CyclicHermitianExtended.lean) includes the original 18 declarations and four additional polynomial identities: doubled real Gram determinant, doubled sum-zero determinant, sum-zero rank-one congruence polynomial, and the real comparison norm. Actual Lean 4.19.0 kernel compilation exited 0 with no warnings/output; all 22 declarations are proved, no `sorry`. This does not formalize the analytic bounds or the field-change theorem's divisibility argument.
+
+
+## 8. The nearby affine cubic is three-nodal, not Cayley itself
+
+A further structural distinction makes the arithmetic issue explicit. In the integer shifted coordinates
+\[
+ x=ka-m,\qquad y=kb-m,\qquad z=kc-m,
+\]
+the corrected equation is the cubic
+\[
+ xyz-D(x+y+z)=C_0,\qquad
+ C_0=2m^3+3mk+k^2e.
+\]
+Its projective homogenization is
+\[
+ xyz-D(x+y+z)t^2-C_0t^3=0. \tag{14}
+\]
+The three coordinate points in the plane \(t=0\) are ordinary double points: for example at \(x=1,y=z=t=0\), the leading quadratic form is \(yz-Dt^2\), which is nondegenerate. In the affine chart \(t=1\), a singularity must satisfy \(yz=xz=xy=D\), hence \(x=y=z=\pm\sqrt D\). Such a point lies on (14) exactly when \(C_0=\mp2D^{3/2}\). This condition also makes the homogeneous derivative in \(t\) vanish. On the positive near-Korselt hard boxes, the only possible sign is \(C_0=2D^{3/2}\), equivalent to \(e=\rho\) from Section 5. Since \(0<\rho<1\) there and \(e\) is an integer, no fourth singularity occurs. Thus the corrected cubic in these boxes is three-nodal, approaching but not equal to the four-nodal Cayley cubic.
+
+By contrast the raw homogeneous equation \(kP=mQ\) yields the same form of (14) with \(D=m^2,C_0=2m^3\), for which the fourth node at \(x=y=z=-m,t=1\) is rational. This is consistent with the direct Cayley counting theorem for the exact homogeneous sector.
+
+For fixed \(x\), the two remaining coordinates obey the exact divisor factorization
+\[
+ (xy-D)(xz-D)=D x^2+C_0 x+D^2.
+\]
+The discriminant of the quadratic on the right is
+\[
+ C_0^2-4D^3=k^2\{k^2e^2+2m(2m^2+3k)e-\Delta\},
+\]
+the same polynomial as the algebraic norm of the real determinant in Section 5. For the raw homogeneous cubic it is zero, whereas for the corrected near family it is generally nonzero. Hence the singularity and perfect-square factorization that underpin the exact Cayley argument do not persist merely because the corrected residual is small. This is another exact structural distinction, not a uniform counting result for the three-nodal family.
+
+There is also a direct rationality obstruction for a real rank-two matrix with the same integer diagonals. Keeping \(h_a,h_b,h_c>0\), let \(r>0\) be the unique constant magnitude of negative real off-diagonals giving determinant zero. It solves
+\[
+ F(r)=h_a h_b h_c-r^2(h_a+h_b+h_c)-2r^3=0.
+\]
+Existence and uniqueness follow from \(F(0)>0\), \(F(r)\to-\infty\), and strict decrease for \(r>0\). Write \(E=kP-mQ=S+e\) for the raw homogeneous residual. Then
+\[
+ F(m)=k^2 E.
+\]
+In the near boxes of Section 2, \(|F(m)|=O(k^2 B)\), while each change from \(m\) to \(m\pm1/2\) has magnitude \(\gg m kB\) by the derivative \(F'(r)=-2r(h_a+h_b+h_c)-6r^2\). Since \(m/k\asymp A\to\infty\), the unique root lies strictly between \(m-1/2\) and \(m+1/2\). The rational root theorem for this integral cubic says that a rational root has denominator dividing 2, so the only possible rational value in that interval is \(m\). It occurs precisely when \(E=0\).
+
+Consequently, except for the exact raw homogeneous resonance, a near-Korselt tuple in these boxes cannot be made an exact real rational rank-two matrix by keeping its three integer diagonals and choosing a common rational negative off-diagonal. This obstruction is independent of approximation accuracy and is narrower than a claim about all possible rational changes of coordinates. It further prevents a direct exact-Cayley transfer from the real comparison (11).
+
+Independent audit: PASS for the three-nodal comparison and fixed-diagonal rational root obstruction. The rational-root subregion is counted separately in [C3-208](C3-208-reducible-real-cubic-cayley-sector.md).
