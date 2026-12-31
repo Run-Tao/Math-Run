@@ -120,3 +120,77 @@ The real missing input is therefore the signed mixed arithmetic covariance (4), 
 The existing rational-witness fourth-moment route is an alternative sufficient mechanism. Its witness enlargement and skew-annulus weights have their own reviewed hypotheses; equation (1) here has no such enlargement, so its intervals and multiplicities are the direct m-only ones. We do not transfer a bound for the original interval to enlarged witness intervals without restating the corresponding length and scale conditions.
 
 No new global bound or endpoint follows from this note alone.
+
+
+### Reciprocal-sum variance used below
+
+Let Q≳A² and λ≠0 have polynomial height. Define
+    S_λ(q)=sum_{a≈A, (a,q)=1} e_a(λ q^{-1}).
+Then
+    sum_{q≈Q}|S_λ(q)|²≪X^ε Q A.                 (Vrec)
+
+Expand the square and write a_1=g x_1,a_2=g x_2, gcd(x_1,x_2)=1, L=g x_1 x_2, μ=λ(x_2−x_1). The q sum is over units modulo L with phase e_L(μ q^{-1}). Split the interval q≈Q into full periods and at most two partial periods. For the full periods use the Ramanujan-sum bound O(τ(L) gcd(L,μ)). Since gcd(x_1x_2,x_2−x_1)=1,
+    gcd(L,μ)/L ≤ gcd(x_1x_2,λ)/(x_1x_2).
+For each fixed g and x_i≈A/g, the sum of this bound is subpower: gcd(x_1x_2,λ)≤gcd(x_1,λ)gcd(x_2,λ) and
+    sum_{x≈U} gcd(x,λ)/x ≪ sum_{d|λ,d≲U} (d/U)(U/d+1) ≪ τ(λ).
+Thus the sum of the main pieces over g≤O(A) is ≪X^ε Q A.
+
+For the partial periods use ordinary discrete Fourier completion of the indicator of an interval modulo L. The zero coefficient contributes the same Ramanujan bound divided by L times interval length, included above. Nonzero frequency h has normalized coefficient ≪1/min(h,L−h). The Weil bound for the classical complete Kloosterman sum (including composite L) is ≪τ(L)√L sqrt(gcd(μ,h,L)). The weighted h sum is subpower uniformly, since
+    sum_{1≤h≤L/2} sqrt(gcd(μ,h,L))/h
+       ≤ sum_{d|gcd(μ,L)} sqrt d sum_{d|h,h≤L/2}1/h
+       ≪ τ(L) log(2L).
+Hence the completion error per pair is ≪X^ε √L. Summing over pairs gives at most X^ε A³: fixed g contributes ≤(A/g)² A/√g and the g^(-5/2) sum converges. Because Q≳A², this establishes (Vrec). This includes the diagonal a_1=a_2, nonunit λ, and arbitrary composite a.
+
+For the m-only Fourier-majorant representation, after reciprocity each λ contributes a common phase depending on b,c,s times S_λ(bc). In the *square* of this representation, the λ=λ' diagonal cancels the common s phase. The q=bc labeling has divisor-many preimages and |c_λ|≪Δ(1+|λ|Δ)^(-N), Δ=M/B². Consequently the total nonzero-λ diagonal is
+    ≪X^ε Σ_{λ≠0}|c_λ|² Q A
+    ≪X^ε Δ Q A = X^ε AM,
+already below the desired second-moment size B²J² when J≥1. The generic cross frequencies λ≠λ' still contain the unimodal inverse-square phase in s=b+c. Their cancellation is not supplied by (Vrec), which is not an F4 or sampled-pair proof.
+
+The exact m-only count, finite signed F4, and (S2) remain open at the desired endpoint. Any claim of full coverage from these identities or from absolute near-frequency energy would overstate their scope.
+
+
+
+## 4. Exact centered low-total-frequency estimate
+
+This is an internal partial bound on the covariance Fourier expansion, not an estimate for its high-total-frequency part. It uses the independently reviewed reciprocal-sum variance (Vrec) proved in the preceding subsection. The exact integer interval \(I_M\) is sufficient; no smooth majorant is needed here.
+
+Write \(\mu_q=N_q\)'s center mean \(=|I_M|\#\{a\sim A:(a,q)=1\}/q\ll J\), so
+\(N_q(u)^2\le 2\mu_q^2+2|N_q(u)-\mu_q|^2\).
+The contribution of \(\mu_q^2\) to the actual sample is already \(O(QJ^2)\). In the exact Fourier expansion of the squared centered function, both individual frequencies \(n_1,n_2\) are nonzero. Choose signed representatives of size at most \(q/2\). Set \(\Delta=M/Q\) for this paragraph only, and
+\[
+ w(n)=\min(\Delta,1/|n|)\quad(n\ne0),\qquad w(0)=0.
+\]
+Because \(q\asymp Q\), the exact interval Fourier coefficients satisfy
+\(\left|\widehat I_q(n)\right|\ll w(n)\) for these representatives, and
+\(\sum_{n\in\mathbf Z}w(n)^2\ll\Delta\).
+
+For each fixed nonzero signed integer \(n\) with \(|n|\ll Q\), reciprocity gives
+\[
+ S_q(n)=\sum_{a\sim A,\,(a,q)=1} e_a(n\bar q)+ O(|n|/Q),
+\]
+uniformly in the hard \(q\)-interval: the correction per summand is \(e(-n/(aq))=1+O(|n|/(a q))\). The reciprocal-sum variance (Vrec) therefore yields
+\[
+ \sum_{q\sim Q}|S_q(n)|^2\ll_\varepsilon X^\varepsilon QA.
+\]
+Including the actual ordered \(b,c\) factor multiplicity costs only \(X^\varepsilon\). Hence, for any fixed ordinary integer total \(k=n_1+n_2\), the absolute contribution of the terms with that total to the actual centered second moment is at most
+\[
+ \begin{aligned}
+ &\ll_\varepsilon X^\varepsilon QA
+       \sum_{n\in\mathbf Z} w(n)w(k-n)\\
+ &\ll_\varepsilon X^\varepsilon QA\,\Delta
+  = X^\varepsilon AM .
+ \end{aligned}
+\]
+The first inequality uses Cauchy--Schwarz over the sample \(q=bc\) for each \(n_1,n_2\), discarding the unit center phase. Dependence of the admissible signed-representative range on \(q\) causes no problem: for an absolute upper bound one extends the positive majorant to all permitted fixed pairs \(n_1,n_2\). The second inequality is ordinary Cauchy--Schwarz in \(n\).
+
+Thus the contribution with ordinary signed total \(|k|\le K_0\) is
+\[
+ \ll_\varepsilon X^\varepsilon AM(1+K_0).
+\]
+If the total is instead within \(K_0\) of \(q\) or \(-q\) (wrap in the chosen signed representatives), both individual frequencies have size comparable to \(q\) when \(1\le K_0\ll q\), and there are \(O(K_0^2)\) such pairs for each \(q\). Use the coefficient bound \(O(1/Q)\) for each and the trivial \(|S_q(n)|\ll A\). Summing the \(O(Q)\) actual pairs gives
+\[
+ \ll A^2 K_0^2/Q\ll AM(1+K_0)\qquad (K_0\le J).
+\]
+The same bound therefore holds for all total frequencies whose distance to \(q\mathbf Z\) is at most \(K_0\le J\). In particular those terms, including the centered zero-frequency diagonal, are of permissible size \(X^\varepsilon QJ^2\).
+
+This argument does not estimate terms with large total frequency, which are the generic covariance problem in (5). The low-total-frequency bound relies neither on a uniform-center hypothesis nor on an interval-dependent choice of Fourier coefficient normalization. It is not a proof of (2) or (4) in full.
