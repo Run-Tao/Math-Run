@@ -142,3 +142,60 @@ Thus the signed bound in §7 sharpens to
 For Q_*=T^κ with 0≤κ≤1+4δ/3, this gives a strict saving when
     D_*≤T^(5−2δ/3+κ/2−η).
 At η=0 the remaining linear exponent is 6+2δ/3−κ/2<7 and the cone term exponent is 13/2+δ/3+κ/4≤27/4+2δ/3<7 for sufficiently small δ. In particular a subpower gcd(k,m) implies q≈K up to subpower factors and allows D_*≤T^(11/2−η) on the adjacent ray. This sharper cutoff is **restricted**; high gcd(k,m) may occur in the near-residual shells. The separate deletion of high gcd(k,m) using divisibility by S in the exact e=0 problem is not a deletion in these near-residual shells, so it cannot be invoked to claim this sharper cutoff unconditionally. The unconditional result remains §7. Both the q-threshold and anisotropic cone refinements have independent arithmetic/scale audit.
+
+## 9. Rank-one/rank-two strip improvement of the multiplier theorem
+
+This strengthens §§4,7,8 further. It uses the exact normalized congruence and norm lower bound, then elementary rank geometry of the entire short strip, instead of estimating pair spacing alone.
+
+Retain β,q,k',μ as fixed labels in §3. All candidate normalized multipliers determine integer points (d',n) in
+    |d'|≤L_0, |d'θ−n|≤τ_0,
+    L_0=C_1 Bq/Z, τ_0=C_2 η_0/K, θ=(β^+−2μ)/(2q),
+with sufficiently large fixed constants; τ_0=o(1) uniformly on the retained shells. Allow both signs and d'=0 in this symmetric parallelogram, keeping only positive d' afterward; each positive d' has at most one n for large T. The determinant of the linear coordinates (d',d'θ−n) is −1, so the parallelogram has Euclidean area 4L_0τ_0. The full set of its integer points is finite, includes the origin, and is centrally symmetric.
+
+If this set spans rank two over R, its convex hull has positive area. Triangulate the hull polygon using its extreme vertices (a fan from one vertex suffices). Then insert all remaining points one by one. A point strictly inside a triangle splits that triangle into three; a point on an existing edge splits each adjacent triangle into two using the opposite vertex, including the single adjacent triangle on a boundary edge. This explicitly accommodates collinear boundary points. All produced triangles have nonzero area, integer vertices, and disjoint interiors. Starting from h−2 triangles for h hull vertices, each inserted point increases the number of triangles by at least one. With n_pts total points there are thus at least n_pts−2 triangles, each of area at least 1/2 by its nonzero integer determinant. Consequently n_pts≤2 area(hull)+2≪1+L_0τ_0. Rank two already implies area(hull)≥1/2, so 1≪L_0τ_0. The count in this case is O(L_0τ_0), with no residual additive 1.
+
+If the set has rank zero it has no positive multiplier; if rank one, all points lie on a line through the origin. Every integer point on this line is an integer multiple of a primitive vector (s,n_0), with s>0 after sign orientation; a vertical line would contain no positive multiplier (and is impossible for τ_0<1). Dividing any nonzero point on the line by its positive integer content shows the primitive vector lies in the same symmetric strip. In particular |sθ−n_0|≤τ_0 and s≤L_0. Its norm identity is the same as in §4:
+    ξ=sβ−2sμ−2qn_0≠0, q²|Norm ξ.
+The local rank-two component congruence applies to every s,n_0, not just previously admissible multipliers. The three absolute real embeddings are bounded by
+    O(qτ_0), O(sλ Z+qτ_0), O(sZ+qτ_0)
+using the small root separation from §7. First the coarser two other bounds O(sZ+qτ_0) give sZ+qτ_0≫sqrt(q/τ_0). The ratio (qτ_0)^2/(λ² q/τ_0)=λ^(-2)q τ_0³≪λ^(-2)η_0³/K²=o(1) uniformly. Thus qτ_0 may be absorbed first into sZ and then into sλ Z, exactly as for differences in §7. Retaining the precise first embedding |ξ^+|=2q|sθ−n_0| gives
+    |sθ−n_0| ≫ q/(λ s² Z²).
+The primitive vector is irrationally off the central line (ξ≠0). Every positive multiplier on its integer line is of the form j(s,n_0), j≥1, and satisfies
+    j≤L_0/s,   j≤τ_0/|sθ−n_0|≪τ_0 λ s² Z²/q.
+For any s>0, the minimum of these two upper bounds is bounded by their weighted geometric mean (first to exponent 2/3, second to exponent 1/3), giving
+    #d'≪(L_0² τ_0 λ Z²/q)^(1/3)
+         ≪(B² q λ η_0/K)^(1/3).
+This bound also includes a single occupied primitive vector, so no extra 1 is necessary. The rank-two estimate and the trivial length estimate combine to the uniform bound
+    #d' ≪ min(Bq/Z, Bq η_0/(K Z)+(B² q λ η_0/K)^(1/3)).   (5)
+
+As before the normalized diagonal reconstitution is independent of t until final recovery, and the t weight sum is O(1/q). Thus after retaining q≥Q_* the fixed primitive β contributes at most
+    X^ε min(B/Z, B η_0/(K Z)+(B² λ η_0/K)^(1/3) Q_*^(-2/3)).
+The stronger anisotropic minimal-polynomial discriminant bound is now useful: β has two small embeddings O(λZ) and one O(Z), so the three pairwise differences have squared product O(λ² Z^6). Since D_L q² |disc(β),
+    Z≫D_L^(1/6) q^(1/3) λ^(-1/3).
+In multiplying the primitive anisotropic cone bound of §7 by the per-β multiplier count, use this last lower bound and the second member of the minimum for the constant term, and the trivial B/Z for the nonconstant term. As there are divisor-many q,k',μ per fixed β, dyadic summation gives the per-field weighted bound
+    X^ε [
+       B η_0 λ^(1/3)/(K Q_*^(1/3) D_L^(1/6))
+       +(B² λ η_0/K)^(1/3) Q_*^(-2/3)
+       +λ^(2/3) B f_tr^(1/2)/sqrt(D_L)].
+Summing fields by the previously reviewed uniform counts yields
+    M(E_*;D_L≤D_*) ≪ X^ε [
+       B η_0 λ^(1/3)/(K Q_*^(1/3)) D_*^(5/6)
+       +(B² λ η_0/K)^(1/3) Q_*^(-2/3) D_*
+       +λ^(2/3) B D_*^(1/2)].                      (6)
+
+For the stationary shell sum, η_0≪(1+W B/(b_0J_0))/A. The prefactor J_0K/J, b_0², rapid W decay and J_0≲J imply that the factors η_0^j, for j=1 or 1/3, cost at most O(K A^(-j)(1+(B/J)^j)): indeed (J_0/J) (B/J_0)^j≤(B/J)^j for 0<j≤1, b_0^(2−j) and W decay are summable. This proves the signed estimate
+    ≪ X^ε [
+       (B/A) λ^(1/3) Q_*^(-1/3) (1+B/J) D_*^(5/6)
+       +(K²B)^(1/3) Q_*^(-2/3) (1+(B/J)^(1/3)) D_*
+       +λ^(2/3) KB D_*^(1/2)].                      (7)
+Here λ=A/B, and all estimates are on the same retained shells as above. No new endpoint smoothness or analytic transfer is being asserted; this is only a stronger arithmetic bound inserted into the already reviewed transfer.
+
+For Q_*=T^κ, 0≤κ≤1+4δ/3, the three exponents in (7) at D_*=T^d are respectively
+    2δ/3−κ/3+(5/6)d,
+    5/3+8δ/9−2κ/3+d,
+    4+2δ/3+d/2.
+The first has a fixed margin below 7 throughout d≤6 and small δ. Thus strict savings follow for
+    D_*≤T^[ min(16/3−8δ/9+2κ/3, 6−4δ/3) −η ].
+In particular the unconditional all-gcd cutoff improves to
+    D_*≤T^(16/3−8δ/9−η)
+for small fixed δ (then ε), and the restricted q≈K case allows D_*≤T^(6−4δ/3−η). At balance these are 16/3 and 6 respectively. The latter is not a generic claim about near-residual gcd(k,m); q≈K must be imposed (up to subpower losses). Arbitrary large field discriminants remain open.
