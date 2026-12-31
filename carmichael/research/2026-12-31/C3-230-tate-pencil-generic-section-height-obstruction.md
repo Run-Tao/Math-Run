@@ -108,3 +108,39 @@ The line through T=(0,0) and Q0 has slope alpha³/(−D0). Its third intersectio
 Use the usual absolute multiplicative Weil height of an algebraic number in a quadratic field: the nonarchimedean factor is the square root of the norm of its denominator ideal and the archimedean factor is the geometric mean over the two embeddings of max(1,|x|). Here both embeddings have the same complex absolute value |P alpha/beta²|=P/sqrt(D0). On the stated hard scale this is >1, so
     H_abs(x(Q0±T))=D0(P/sqrt(D0))=P sqrt(D0)≈M⁴,
 whereas H_abs(x(Q0))=D0≈M² (x rational integral). Thus translating by either nontrivial rational 3-torsion point increases this actual arithmetic x-height by a power, rather than yielding a descending parameter of comparable positive integer height. The cyclic alternatives in the Hesse cover likewise require the corresponding torsion translate (permuting the z coordinate needs a cube-root scaling). These statements do not exclude arbitrary non-torsion translations or other descent mechanisms, but this simplest one demonstrably goes in the wrong direction in the genuine coprime hard sector.
+
+
+## 6. Translation by the rational h-factor points: strict archimedean obstruction
+
+For any actual positive h_1,h_2,h_3 with distinct h_i (so G>0 by strict AM-GM), there are six rational points on the specialized nonsingular E,
+    R_{ij}=(-h_i h_j,h_i² h_j),  i≠j.
+Their substitution into the Tate equation uses H=sum h_i and P=product; the inverse of R_{ij} is R_{ji}. These are the rational points supplied by the original factorization, independently of generic section issues (they need only exist after the specialization).
+
+In fact translating Q0 by any such point increases the archimedean x-height for every positive exact h tuple, without a coprimality or compactness assumption. Write
+    r_i=h_i/m, r=r_i r_j, τ=k/m², A0=1+τ,
+    c0=1+3τ/2, dτ=τ sqrt(3+4τ)/2.
+Then c0²+dτ²=A0³ and alpha³/m³=−c0−i dτ for the chosen imaginary embedding. The exact h relation becomes
+    r_1 r_2 r_3=A0(r_1+r_2+r_3)+2c0.
+In particular g=r−A0>0 (multiply by the remaining positive r_k). Solving this relation for r_k gives
+    H/m=[r(r_i+r_j)+2c0]/g.
+The slope of the line through Q0 and R_{ij} is
+    slope/m=−(c0+r r_i+i dτ)/g,
+because their x difference is h_i h_j−D0=m² g. The addition formula on the Tate model gives x(Q0+R_{ij})=slope²+H slope+D0+h_i h_j. Substitution and expansion yield the exact expression
+    x(Q0+R_{ij})/m²
+      = r[-c0(r_i+r_j)−A0(r+A0)+i dτ(r_i−r_j)]/(r−A0)².
+For the conjugate embedding the imaginary sign is reversed. The real part here is negative, and its absolute value is larger than A0, since r>A0 and r(r+A0)>(r−A0)². Thus
+    |x(Q0+R_{ij})|>m² A0=D0
+in both archimedean embeddings, for every positive exact tuple on the stated nonsingular curve. The same covers Q0−R_{ij} by interchanging i,j. Since nonarchimedean factors in the absolute multiplicative Weil height of an algebraic number are at least one, all six such elementary translates strictly increase the actual x-height relative to H_abs(x(Q0))=D0. This is an exact obstruction, not just an asymptotic inequality on one branch.
+
+There is also a denominator bound showing a power increase in the balanced hard region without assuming gcd(m,k)=1. Let g_0=h_i h_j−D0>0 and eta=alpha³−h_i² h_j. The slope is eta/g_0; write its integral ideal denominator as d_1=(g_0)/(g_0,eta), where the gcd means the sum of the two principal ideals. Its conjugate denominator is bar d_1. At each prime ideal, the exponent in the lcm of d_1 and bar d_1 is at least the exponent in (g_0)/(g_0,eta−bar eta), by the valuation triangle inequality. Since eta−bar eta=−k sqrt(−D), norm comparison gives
+    N(d_1)^2 ≥ N(lcm(d_1,bar d_1))
+               ≥ g_0²/gcd(g_0²,k²D),
+so N(d_1)≥ g_0/(k sqrt(D)) as well as the potentially stronger displayed bound. Here the rational gcd bounds the norm of the ideal gcd since that norm divides the norms of both containing principal multiples. At every prime where the slope has negative valuation, its square is the unique term of smallest valuation in slope²+H slope+D0+h_i h_j; elsewhere all terms are integral. The denominator ideal of x(Q0+R_{ij}) is therefore exactly d_1². Its nonarchimedean factor in the absolute Weil height is N(d_1).
+
+On the balanced hard compact h_i≈m, k≪m², g_0=(D0(h_i+h_j)+C0)/h_k≈m² and sqrt(D)≈m. Hence
+    H_abs(x(Q0+R_{ij})) ≫ m² · (m/k)=m³/k,
+a power increase over m² since m/k grows by a power. In the absence of significant gcd(g_0²,k²D), the stronger bound is ≫m⁴/gcd(g_0²,k²D)^(1/2). This argument imposes no gcd(m,k)=1 condition. The precise archimedean formula remains valid also at anisotropic positive ratios, regardless of the compact-scale statement of the denominator gain.
+
+For completeness the earlier torsion translates themselves have strict archimedean increase for every positive h tuple, even without gcd(m,k)=1: AM-GM gives H³/27≥P=D0 H+C0>D0 H, hence H>3sqrt(3) sqrt(D0), so |x(Q0±T)|=P/sqrt(D0)>3sqrt(3)D0. The coprime ideal statement of Section 5 gives the stronger exact arithmetic height in its stated sector. Over the extension containing a cube root of P the Hesse cyclic permutation of (u,v,P^(1/3)z) gives x=−P v z/u² or −P u z/v², exactly the two torsion-translate x coordinates, so the cyclic alternatives do not recover a lower-height x under the same map.
+
+None of these elementary-translation obstructions classifies arbitrary sums of specialized rational and anti-invariant points, or implies a bound on the specialized Mordell-Weil rank or the count of original Korselt triples.
