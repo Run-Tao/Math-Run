@@ -1,6 +1,6 @@
 # Math-Run 多 AI 数学研究协作方案
 
-**版本：2026-12-31 14:45（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
+**版本：2026-12-31 15:12（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
 
 以本仓库为共同、可追溯的研究基线。不同 AI 不需要实时连接：各自在自己的环境独立研究，交换明确的命题、证明和反例，通过独立审核后整合。协作的目标是让不同思考方式相互纠错，而不是单纯增加代理数量。
 
@@ -14,8 +14,8 @@ C_3(X)=\#\{n\le X:n\text{ 为 Carmichael 数且恰有三个不同的素因子}\}
 
 截至本版本，最强的内部独立审查通过的无条件证明候选是
 \[
-C_3(X)\ll_\varepsilon X^{119/348+\varepsilon},
-\qquad119/348=1/3+1/116\approx0.341954.
+C_3(X)\ll_\varepsilon X^{16/47+\varepsilon},
+\qquad16/47=1/3+1/141\approx0.340426.
 \]
 该候选尚未经过外部人工同行评审，不能视为已正式发表的结果。\(1/3\) 仍未证明；相关 Lean 证书只核验指数代数部分。早期强哥德巴赫猜想研究保留在 [research/](research/) 与 [NEXT.md](NEXT.md)，本次协作优先 C₃。
 
@@ -23,7 +23,8 @@ C_3(X)\ll_\varepsilon X^{119/348+\varepsilon},
 
 | 必读材料 | 用途 |
 | --- | --- |
-| **[C3-123 当前全域证明候选](carmichael/research/2026-12-31/C3-123-adaptive-global-119-over-348.md)** · [精确证书](carmichael/research/2026-12-31/C3Direct116Certificate.py) | 最新 1/3+1/116，精确顶点证书已实跑、多位 AI 独立复核 |
+| **[C3-132 最新全域候选](carmichael/research/2026-12-31/C3-132-no-lattice-global-16-over-47.md)** · [精确有理数证书](carmichael/research/2026-12-31/C3NoLattice141Certificate.py) · [Lean 证书](carmichael/research/2026-12-31/C3Mahler141Certificate.lean) | 当前 1/3+1/141，不使用旧格点转移；已独立复算及实跑。先优先审查完整解析基础及四次/五次曲线新界 |
+| **[C3-123 先前全域证明候选](carmichael/research/2026-12-31/C3-123-adaptive-global-119-over-348.md)** · [精确证书](carmichael/research/2026-12-31/C3Direct116Certificate.py) | 先前 1/3+1/116，精确顶点证书已实跑、多位 AI 独立复核 |
 | [C3-121：全部临界盒的新重心平移棱柱](carmichael/research/2026-12-31/C3-121-recentered-generic-critical-prism.md) · [C3-122：局部化全局转移](carmichael/research/2026-12-31/C3-122-strict-global-localized-transfer.md) | 真实整盒计数节省，非指定见证扇区；先审查低次永久曲线与高维行列式 |
 | [Lean 4.19 有限算术证书](carmichael/research/2026-12-31/C3RecenteredCertificate.lean) · [编译日志](carmichael/research/2026-12-31/C3-Recentered-Lean-build.txt) | 新增有限精确不等式及既有归约证书实跑，非解析证明形式化 |
 | [新全域证明候选 C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md) · [行列式证明 C3-37](carmichael/research/2026-12-30/Dot-C3-37-balanced-cell-adic-determinant.md) | 12/35 的新证明候选，内部交叉审查通过 |
