@@ -100,3 +100,5 @@ attained at \((22/175,1/7,1/7,103/525)\), \(u=3073/31250,\delta=21/1000\) in the
  13347497167/328125000000000\approx0.0000406781>10^{-5}.
 \]
 The exact checker ran successfully in independent executions by the review, energy and coordinating agents; additional agents cross-checked the second projection and exceptional-center argument. The finite arithmetic does not formalize the analytic bounds. This remains an internally audited proof candidate, not a claim of peer-reviewed publication or a proof of the conjectural endpoint.
+
+The [compiled Lean witness certificate](C3Factorial175Certificate.lean) contains 69 finite arithmetic declarations (68 selected vertices plus the reciprocal bound); Lean 4.19.0 exited successfully. Enumeration completeness, convexity and the analytic arguments are not formalized there.
