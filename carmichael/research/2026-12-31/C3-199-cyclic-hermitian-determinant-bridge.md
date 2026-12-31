@@ -289,3 +289,5 @@ Consequently the genuine quadratic field of the positive real quotient form at a
 
 
 Independent mathematical checks: PASS of the sum-zero minimum, special congruence-basis lower bound and the same-squarefree-field obstruction. These show why retaining the exact ideal field or a norm-O(m) basis in the nonzero residual is invalid, not a generic counting theorem.
+
+**Extended formal certificate:** [C3CyclicHermitianExtended.lean](C3CyclicHermitianExtended.lean) includes the original 18 declarations and four additional polynomial identities: doubled real Gram determinant, doubled sum-zero determinant, sum-zero rank-one congruence polynomial, and the real comparison norm. Actual Lean 4.19.0 kernel compilation exited 0 with no warnings/output; all 22 declarations are proved, no `sorry`. This does not formalize the analytic bounds or the field-change theorem's divisibility argument.
