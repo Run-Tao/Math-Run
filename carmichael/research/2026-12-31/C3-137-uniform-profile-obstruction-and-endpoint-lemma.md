@@ -135,3 +135,16 @@ This alone yields BM(AC/B²)^(1/3)=M(ABC)^(1/3)≤X^(1/3). It is an exact arithm
 ## Finite arithmetic verification
 
 The [Lean certificate of rational constants](C3UniformProfileConstants.lean) contains nine finite declarations, compiled under Lean 4.19.0 (exit 0). The integral rearrangement argument and the scope of the cost model are mathematical proofs, not formalized by those finite declarations.
+
+## 6. Equivalent third-moment sufficient target
+
+For an ordered box, fix \(a,k,b\bmod a\) and let \(n_\xi\) count the distinct occupied \(b\)-values in that cell (with at least one genuine normalized completion). For fixed \(a,b,k\) there are only divisor-many completions by the elementary positive resultant, so the full count differs from the number of occupied \(b\)'s by an \(X^\varepsilon\) factor. There are \(O(AM)\) cells, since \(a\sim A\), there are \(O(A)\) residues \(b\bmod a\), and \(k\ll M/A\). Hölder's inequality and the elementary estimate \(n\ll1+[n(n-1)(n-2)]^{1/3}\) give
+\[
+ N\ll_\varepsilon X^\varepsilon\left(AM+(AM)^{2/3}S_3^{1/3}\right),
+ \qquad S_3=\sum_\xi n_\xi(n_\xi-1)(n_\xi-2).
+\]
+Therefore the single uniform averaged third factorial moment
+\[
+ S_3\ll_\varepsilon X^\varepsilon MBC/A
+\]
+would imply \(N\ll_\varepsilon X^\varepsilon M(ABC)^{1/3}\) (using \(A^2\le BC\)). For imbalance ratios \(r=B/A,\ s=C/B\), this asks for a factor \(r/s\) of saving over the trivial \(AMr^3\) when \(r>s\), rather than a superpolynomial or per-cell subpower bound. This precise join estimate is open; the known fixed low-digit-cell occupancy bound does not control it across differing \(s=b+c\) and high-digit data.
