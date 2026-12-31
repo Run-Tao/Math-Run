@@ -92,3 +92,46 @@ The exact identity rQ=kC1+W also shows that gcd(r,k) divides the fixed positive 
     N(r≤R, gcd(r,k)≥G) ≪_ε X^ε (M/(A G))(ABC)^(3/4)(R/M)^(5/4).
 
 For R≈M this reaches endpoint size when G≥(ABC)^(5/12)/A, namely G≥T^(11/6) at T35 or G≥T^(3/4) at balanced T21. If G exceeds the k range there are no points. This covers another genuine high-minimum subgroup, including those for which k divides r, without assuming resonance; no statement that gcd(r,k) is typically large is made. Independently AI-audited: PASS.
+
+## 6. Joint W-divisor sublattices (independently audited)
+
+Use actual normalized tuples in ordered hard boxes A≤B≤C, a≈A,b≈B,c≈C,m≈M,k≲K=M/A, ABCM³≤X, with common reduced triangle leading coefficient r≪M, second row (x,y,z) nonzero and primitive, relation a z=c x−b y. Let
+  Q=ab+bc+ca,
+  C1=b²y²+c²x²−bc xy=a²z²+bc xy=b²y²+ac xz=c²x²−ab yz,
+  W=(x+z)²+(y−z)²+(x+z)(y−z)>0.
+Then r Q=k C1+W. Put signed deviations n_a=r−kxy, n_b=r−kxz,n_c=r+k yz. Exact cyclic identities imply
+  n_a Q≡W mod a k, n_b Q≡W mod b k, n_c Q≡W mod c k,
+and gcd(r,k)|W. In particular any divisors d_a|gcd(n_a,a), d_b|gcd(n_b,b), d_c|gcd(n_c,c) are divisors of W and pairwise coprime (as a,b,c pairwise coprime), and d_a d_b d_c|W. Any independently chosen g_k|gcd(r,k) also divides W; its prime overlap with d_a,d_b,d_c is unrestricted. We enumerate these divisor labels of W (only X^ε choices), so no false disjointness assumption is needed.
+
+Fix r≤R and the row. Its widths are X1=H0/C, Y1=H0/B, Z1=H0/A, H0=sqrt(ABC R/M). W has polynomial height and W≪BC R/(M A)=H0²/A².
+
+## Exact congruence sublattice index
+
+Let Λ={(a,b,c)∈Z³:z a+y b−x c=0}, saturated rank two because gcd(x,y,z)=1. The image of the a-coordinate on Λ is exactly gcd(x,y)Z: solving y b−x c=−z a is possible iff gcd(x,y)|z a, equivalently gcd(x,y)|a since row primitive. Likewise images of b,c are gcd(x,z)Z and gcd(y,z)Z. Crucially gcd(W,gcd(x,y))=1 since W≡z² modulo gcd(x,y), and cyclically W≡y² modulo gcd(x,z), W≡x² modulo gcd(y,z).
+
+It follows for d_a,d_b,d_c|W that each coordinate map Λ→Z/d_i is surjective. As d_a,d_b,d_c pairwise coprime for actual labels, their joint map to the direct product is surjective by multiplying chosen preimage vectors by CRT idempotents and summing. Thus simultaneous constraints a≡0 mod d_a,b≡0 mod d_b,c≡0 mod d_c define a rank-two sublattice of exact index Dv=d_a d_b d_c in Λ. For just a single vertex, index is its d_a with no extra factors.
+
+Under scaling diag(1/A,1/B,1/C), the sublattice covolume is
+  Dv·Dn, Dn=||(Az,By,−Cx)||/(ABC),
+by the cross-product formula of C3-161. Apply its shortest-basis-vector proof on this sublattice. The shortest vector is primitive in the sublattice, not necessarily Z³, which causes no loss: on the line of its nonzero integer multiples t=0, an actual original triple is primitive in Z³, so its scalar is ±1 if the vector is primitive in Z³, and there are no actual triples otherwise. For every fixed nonzero transverse coordinate t, the original unscaled plane parametrization (a,b,c)=s e+t f still consists of integer linear polynomials. All basis coordinates polynomial in X since covolume inverse-polynomial and scales/indices polynomial. The same real-null-cone sign proof applies: Q=ab+bc+ca restricted to the plane containing an actual positive triple is indefinite nondegenerate, so along t≠0 it is nonconstant with real roots; at any real nonzero vector with Q=0, abc and S=a+b+c have opposite signs if all coordinates nonzero, or abc=0,S≠0, hence k abc−S≠0. The nonzero integer resultant of Q(s) and k abc−S has polynomial height; actual Q(s) divides it, and ≤2 s per divisor. Thus per fixed row,k,vertex labels the count is
+  ≪ X^ε (1 + sqrt(ABC/(Dv ||(Az,By,−Cx)||))).
+
+Independently k is a positive multiple of g_k with k≪K, at most O(K/g_k) possibilities (if g_k>K times the absolute constant, empty). Summing over row widths exactly as C3-161, using ||...||≥A|z| and Σ_{1≤|z|≲Z1}|z|^−1/2≪sqrt(Z1), gives, for any actual labels satisfying g_k sqrt(Dv)≥G,
+  N(r≤R, such labels)
+   ≪_ε X^ε K [X1Y1Z1 + (X1Y1Z1) sqrt(ABC/H0)/G]
+   = X^ε (M/A)[sqrt(ABC)(R/M)^(3/2)+(ABC)^(3/4)(R/M)^(5/4)/G].
+Here labels are enumerated separately per row as divisors of W, absorbing their number in X^ε.
+
+In balanced hard neighborhoods where BC≪A³ by a fixed power, W Dn≪(H0²/A²)(H0/(ABC))=sqrt(BC/A³)(R/M)^(3/2)≪1. Hence Dv|W implies Dv Dn≪1, so the second term of each per-row estimate dominates its +1 before summation. The first global term may be dropped:
+  N ≪_ε X^ε (M/(A G))(ABC)^(3/4)(R/M)^(5/4).
+At generic high R≈M, endpoint size follows if G≥(ABC)^(5/12)/A (strictly larger by a power gives strict saving).
+
+## Applications
+
+1. Let g=gcd(r,k). Choose g_k=g, Dv=1. At r≈M, all g≥(ABC)^(5/12)/A are endpoint-covered. Thresholds T35 g≥T^(11/6) (k~T³) and balanced T21 g≥T^(3/4) (k~T). In particular r divisible by k is a genuine high-r sector when admissible.
+
+2. For a cyclic deviation n_a, let g=gcd(n_a,a k). By the exact congruence g|W. Factor g=g_a g_k with g_k=gcd(g,k) and g_a=g/g_k|a; both divide W. We have g_k|k and g_k|r (because n_a≡r modulo k), and g_a|a, so impose index Dv=g_a (it is also a divisor of gcd(n_a,a)). The saving g_k sqrt(g_a)≥sqrt(g). Thus at r≈M the endpoint follows for g≥(ABC)^(5/6)/A² (T35 T^(11/3), balanced T21 T^(3/2)). The same proof applies at b or c. No pairwise coprimality of the two factors g_a,g_k is required.
+
+3. General joint sector: d_a|gcd(n_a,a),d_b|gcd(n_b,b),d_c|gcd(n_c,c),g_k|gcd(r,k), with g_k sqrt(d_a d_b d_c)≥G threshold above. Their independent coordinate constraints yield the product index and k counting gain even when k-label shares primes with coordinate labels.
+
+All are genuine high-minimum congruence sectors, not a generic statement that such large divisors exist. Exact n_i=0 is separately impossible in balanced hard BC<AM (and cyclic corresponding margins), by W positive and too small to be a nonzero multiple of the relevant vertex times k. Generic r≈M, all deviations large and all these gcds small, remains open.
