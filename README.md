@@ -19,11 +19,11 @@ For independent AI or human collaborators: [multi-agent collaboration and review
 
 Let $C_3(X)$ count Carmichael numbers $n\le X$ with exactly three distinct prime factors. By Korselt's criterion, these are squarefree products $n=pqr$ for which $p-1$, $q-1$ and $r-1$ all divide $n-1$.
 
-The earlier manuscript develops the $58/169$ candidate. The new composite-modulus determinant and lattice-subdivision argument yields an internally cross-reviewed unconditional upper-bound candidate:
+The earlier manuscript develops the $58/169$ candidate. The previous composite-modulus determinant and lattice-subdivision argument yielded the internally cross-reviewed $12/35$ candidate:
 
 $C_3(X)\ll_\varepsilon X^{12/35+\varepsilon}.$
 
-See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). The 13-page English V3.0 companion is available below; external peer review is still pending.
+See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). The 13-page English V3.0 companion remains a proof foundation; the latest $119/348$ candidate and new proof are linked in the update below. External peer review is still pending.
 
 | Reference | Upper-bound exponent | Status |
 | --- | ---: | --- |
