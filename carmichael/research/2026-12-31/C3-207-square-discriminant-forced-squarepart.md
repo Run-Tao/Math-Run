@@ -70,3 +70,15 @@ This is not a saving for all nearby rational matrices. The argument uses the per
 
 
 Independent mathematical audit: FULL PASS of the exact forced-squarepart congruence, nonzero factors, weighted divisor and squarepart count, and stated top-ray endpoint summation. External human peer review pending. The generic nonsquare sector remains open.
+
+
+## 4. Upper dyadic J0 ranges and the nonvanishing margins
+
+The full high-frequency range need not have N≈JK. Write N≈J0 K with J0≤J. For the generic remaining upper dyads use, for example, N≥T^(19/5−η0) with a fixed small η0>0; the independently reviewed ordinary high-frequency root-moment partial transfer covers all classes below that boundary with strict margin after taking adjacent ρ sufficiently small relative to η0 (see Section 5 of the harmonic-high-frequency-root-fourth-moment note, C3-177). The angular stationary and freezing conditions of the corrected quadratic transfer remain power-safe uniformly on these upper dyads. Away from the top endpoint b=1; near the endpoint J0≈J as before. For nonzero δ, |δ|≪q(d W/(bN)+1/K) is o(pA) and o(qd²) uniformly here, since d≈A/λ, W≤X^η small, and either b=1 with N≥T^(19/5−η0), or b≥1/J with N≈JK. The compact one-vs-three triangle gives M=q(dx−yz)<−c qd², because the negative square-root branch for x has y,z bounded away from ±d. Thus t=−2qσ would give δ=pa_0−2q uv=M−q uv<−c' qd², impossible. This proves both factor nonvanishing margins also at λ bounded/comparable, without requiring asymptotically small λ.
+
+Retain the complete factor 1+(Kd/N)²; it can exceed one on lower upper-frequency dyads. Dividing the harmonic contribution of Section 3 by the sufficient target A³K/(Jλ²) gives
+    X^ε [ Nλ/(A^(3/2) sqrt(K)) + A^(1/2) K^(3/2)/(λ N) ].
+The first term is largest at N≈JK and is bounded by T^(−1+5ρ/3) on the stated adjacent ray (ρ=0 balanced). Uniformly down to N≥T^(19/5−η0), the second is at most T^(−4/5+η0+5ρ/2). Both are strictly power-small for fixed η0 sufficiently small and then sufficiently small adjacent ρ. The exact-det ratio Nλ/(A²K) is at most Jλ/A², likewise power-small. The logarithmic sum over all upper N dyads is absorbable. Hence this square-product sector bound plus the preexisting all-class lower-N estimate is uniform over the full balanced and small adjacent frequency range where this harmonic transfer is applied, rather than only N≈JK. It still does not control generic nonsquare products in the upper range.
+
+
+Independent audit of Section 4: FULL PASS, including all upper dyad scale ratios and use of C3-177 for the low dyads.
