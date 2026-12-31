@@ -104,3 +104,30 @@ At the adjacent ray, B sqrt(K/A)=T^(2+7δ/6) and B/J≤O(1), so the controlling 
 for any fixed η>0 and sufficiently small fixed δ, then ε. At η=0, the first exponent is 6+δ/6<7, the third is 13/2+3δ/4<7. At balance this is the cutoff D_*≤T^(5−η). For comparison the previous unconditioned ramification-weighted field cutoff was T^(13/3−8δ/9−η). This theorem is stronger than the continued-fraction multiplier refinement: it exploits the very short actual normalized near-root tolerance after the algebraic congruence (and sums the gcd normalization via the twist weight), rather than an estimate for arbitrary rotations.
 
 The theorem does not assert that the generic cubic field discriminant is this small. It does not require gcd(k,m)=1, a squarefree k, or unramified primes dividing k. It applies only on the established hard near-residual shells and to irreducible real cubics, with separating rational-root cases already handled. No global C3 endpoint has been proved.
+
+## 7. Anisotropic real-root and cone refinement (independently audited)
+
+Write λ=A/B≤O(1), with λ≈T^(-δ) on the adjacent ray. The cubic f has a large negative root at most −2H/3, since its local maximum there is positive; this root has size ≍KB by the root bound and H≈KB. Its positive root is ≍KA. Since the product of all three roots is 4P_h≈K³ A² B, the other negative root has size O(KA). Therefore in every actual normalized α'=d'β, for one of the two nonpositive embeddings σ,
+    |β^σ−β^+|≪λ Z,
+while the other embedding difference is O(Z). The two small embeddings themselves are O(λ Z). There are only finitely many choices of their identities.
+
+For the norm spacing proof in §4, replace the two other embedding bounds by
+    O(rλ Z+qη_0/K),   O(rZ+qη_0/K).
+The earlier uniform lower gap rZ≫sqrt(qK/η_0) and
+    (qη_0/K)^2 / (λ² qK/η_0)
+       ≤ O(λ^(-2) η_0³/K²)
+       ≪ T^(−1/2+7δ/3)=o(1)
+for sufficiently small δ allow absorption into the narrower term as well. The norm divisibility now gives
+    r≫sqrt(qK/(λ η_0))/Z,
+and the multiplier count improves to
+    #d'≪min(Bq/Z,1+B sqrt(λ qη_0/K)).
+After the unchanged weight sum over t, the constant cone term is bounded by X^ε(1+B sqrt(λ η_0/K)) per field.
+
+There is also a direct archimedean gain in the nonconstant primitive cone term, with no distribution assumption. For each choice of large negative embedding, use the embedding lattice of O_L with the two small coordinates scaled by λ^(-1), and the usual Euclidean norm in this scaled space. An LLL-reduced integral basis of that lattice corresponds to a unimodular integral basis of O_L. Its Gram--Schmidt lengths have product λ^(-2)sqrt(D_L), while the coordinate bounds for the admissible β are O(Z/g_i) by size reduction as before. Consequently their product is O(λ² Z³/sqrt(D_L)). The matrix determinant and the minor gcd of the trace cone in this unimodular basis are unchanged. Applying the same uniform Browning--Sofos bound (positive coordinate widths are allowed, including those below one) yields
+    #primitive β ≪ X^ε(1+λ^(2/3) Z f_tr^(1/2)/sqrt(D_L)).
+We use the trivial multiplier factor B/Z on the nonconstant term exactly as in §5. The weighted near-field bound improves (2) to
+    M(E_*;D_L≤D_*) ≪ X^ε [
+       D_*(1+B sqrt(λ η_0/K)) + λ^(2/3) B D_*^(1/2)].
+After the same endpoint/radial sums, (3) improves to
+    ≪ X^ε [K D_* + sqrt(BK)(1+sqrt(B/J)) D_* + λ^(2/3) KB D_*^(1/2)].
+In particular D_*≤T^(5−2δ/3−η) suffices for a strict signed saving. At η=0 the other exponents are 6+2δ/3 and 13/2+δ/3, both strictly below 7 for small δ. (Even without the anisotropic cone refinement the last exponent would be 13/2+δ.) This sharpens the adjacent exponents of §6; at balance the field cutoff T^(5−η) is unchanged. The generic large-field sector remains outside the theorem.
