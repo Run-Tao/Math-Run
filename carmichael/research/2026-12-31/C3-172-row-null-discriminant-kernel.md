@@ -40,3 +40,7 @@ In particular at generic high R≈M this is endpoint-sized M(ABC)^(1/3) when
 At the historical T35 scales ABC=T¹⁴,M=T⁷ this reads N≪X^ε D_* T^(21/2), hence reaches the endpoint for D_*≤T^(7/6). At balanced T21, ABC=T⁹,M=T⁴, the bound is D_* T^(25/4), reaching endpoint for D_*≤T^(3/4). A lower cutoff by a fixed power gives strict saving. The rationally split null cone (D=1) is included.
 
 The estimate is completely unconditional in the stated nonzero-label hard boxes, using only the exact normalized equation, common-lattice construction, and audited row-lattice resultant. It does not imply that generic H has small squarefree kernel. The large-kernel sector remains open.
+
+## Finite actual example outside the simple small-kernel pattern
+
+Take (a,b,c,m,k)=(207,266,317,596,7). The three prime factors 123373,158537,188933 pass trial division through their square roots, and their product satisfies all three Korselt divisibilities (also verified by the exact normalized equation). The reduced form [r,B,C]=[484,−218,575] and u=(11,−7), w=(17,8), v=(−5,−21) give determinants a,b,−c and the common triangle. The second row (−7,8,−21) yields H=1072=16·67, hence D=67, while W=813 and gcd(H,W)=1. This finite genuine Carmichael example warns against asserting a universal exact small-kernel or shared-W divisibility condition; it does not disprove an asymptotic weighted estimate.
