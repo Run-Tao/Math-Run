@@ -78,3 +78,5 @@ The strict global margin to \(z=16/47\) is
 The worst optimized vertex is \((68/611,92/611,103/611,116/611)\), width \(13957/100000\). Exact Python assertions passed at publication; determinant/refinement/curve slacks of \(10^{-6}\) each fit in the strict gap.
 
 Summing all dyadic boxes yields the displayed new candidate. The improvement comes from actual coefficient arithmetic and an exact global convex transfer, not a fitted exponent sequence. The \(1/3\) endpoint is not proved, and the finite certificate does not formalize the full analytic chain.
+
+The selected-vertex rational inequalities were also independently compiled in [C3Mahler141Certificate.lean](C3Mahler141Certificate.lean) (29 theorem declarations, Lean 4.19.0, exit 0, [build log](C3-Mahler141-Lean-build.txt)). The Lean scope is finite arithmetic, not enumeration completeness or the full analytic proof.
