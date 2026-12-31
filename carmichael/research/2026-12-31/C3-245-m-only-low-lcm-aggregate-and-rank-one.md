@@ -80,7 +80,7 @@ Thus actual nearby congruences in this lcm range necessarily have a common RATIO
     a_i | C_i N + (a_i+s)r/c,
     k_i=(a_i+s)( (q+a_i s)r-c )/(c a_i^2 s),
 
-where the displayed rational expressions are exact for actual integer variables. No general small-codegree claim follows merely from these identities. A larger-lcm rank compression observation is that z=(z_1,z_2,z_3) lies at perpendicular distance O(M/Q) from the line through the integer vector (c_1,c_2,c_3), and |z|=O(L/A) for canonical t. Therefore if L/A times (M/Q)^2 is sufficiently small, any three such z-vectors together with the line have zero integer determinant when using two transverse errors, so their span has dimension at most two. Counting the nonparallel classes in this medium-lcm range is not proved.
+where the displayed rational expressions are exact for actual integer variables. No general small-codegree claim follows merely from these identities. A larger-lcm rank compression observation is that z=(z_1,z_2,z_3) lies at perpendicular distance O(M/Q) from the line through the integer vector (c_1,c_2,c_3), and |z|=O(L/A) for canonical t. Therefore if L/A times (M/Q)^2 is sufficiently small, every determinant formed by three vectors selected from the fixed c-vector and the candidate z-vectors vanishes (expand using at least two transverse errors); thus their span, for fixed labels a_i,s, has dimension at most two. Counting the nonparallel classes in this medium-lcm range is not proved.
 
 ## 4. Exact entropy-equality family with full k, no common-resonance assumption
 
