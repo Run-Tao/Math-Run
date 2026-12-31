@@ -168,3 +168,55 @@ Independent audit: FULL PASS of the determinant, adjugate, positivity/spectral b
 
 
 **Formal algebra verification.** [C3CyclicHermitian.lean](C3CyclicHermitian.lean) contains 18 universal integer pair-polynomial identities (quadratic order multiplication/conjugation, cyclic determinant, adjugate entries, row sum, V times a, products TV, determinant and adjugate of V, angular product). Actual Lean 4.19.0 kernel compilation exited 0 without warnings or output; no `sorry`. This covers the algebraic statements, not the analytic or spectral/counting arguments.
+
+
+## 5. Real equal-diagonal Cayley comparison
+
+For a direct comparison with the real equal-diagonal rank-two matrices arising in the root-cone duality, retain the diagonals \(h_a,h_b,h_c\) of \({\cal T}\) but replace its cyclic off-diagonal entries by \(-\sqrt D\), obtaining a real symmetric matrix \(T_{\rm R}\). Define
+\[
+ \rho=\frac{2}{k^2}\left(D^{3/2}-m^3-\frac32 mk\right),\qquad
+ \epsilon_0=\frac{\sqrt D-m}{k}=\frac1{\sqrt D+m}.
+\]
+Strict convexity of \((1+x)^{3/2}\) gives \(\rho>0\) for \(k>0\), and the Taylor formula for \(k/m^2=o(1)\) gives
+\[
+ \rho=\frac{3}{4m}+O(k/m^3).
+\]
+Comparing the cubic determinant expansions directly,
+\[
+ \det T_{\rm R}=k^2(e-\rho),\qquad
+ T_{\rm R}=k\,\mathrm{diag}(a+\epsilon_0,b+\epsilon_0,c+\epsilon_0)
+             -\sqrt D\,\mathbf1\mathbf1^T.
+\]
+By the rank-one determinant lemma, putting
+\[
+ P_{\epsilon_0}=\prod_{u=a,b,c}(u+\epsilon_0),\quad
+ Q_{\epsilon_0}=\sum_{u<v}(u+\epsilon_0)(v+\epsilon_0),
+\]
+one obtains the exact common-shift reciprocal equation
+\[
+ e-\rho=kP_{\epsilon_0}-\sqrt D\,Q_{\epsilon_0}. \tag{10}
+\]
+Over the positive diagonal regime of Section 2, normalize \(T_{\rm R}\) on both sides by the inverse square roots of its diagonal entries. The resulting real correlation matrix has equal diagonal entries 1 and off-diagonal entries
+\[
+ x=-\frac{\sqrt D}{\sqrt{h_a h_b}},\quad
+ y=-\frac{\sqrt D}{\sqrt{h_b h_c}},\quad
+ z=-\frac{\sqrt D}{\sqrt{h_c h_a}}.
+\]
+Its Cayley cubic determinant is
+\[
+ 1+2xyz-x^2-y^2-z^2=\frac{k^2(e-\rho)}{h_a h_b h_c}. \tag{11}
+\]
+Thus the exact corrected equation \(e=0\) is a specific negative perturbation of the real rank-two equal-diagonal Cayley surface. The perturbation is not zero. These off-diagonal coordinates are not the rational linear labels in the separate root-cone derivation; the square-root normalization is a substantive arithmetic difference.
+
+When \(D=m^2+k\) is nonsquare, the algebraic norm of \(\det T_{\rm R}\) in \(\mathbb Q(\sqrt D)\) is also exact. Indeed
+\[
+ \det T_{\rm R}=k^2 e+2m^3+3mk-2D^{3/2},
+\]
+so squaring the rational part and subtracting \(4D^3\) gives
+\[
+ N_{\mathbb Q(\sqrt D)/\mathbb Q}(\det T_{\rm R})
+ =k^2[k^2 e^2+2m(2m^2+3k)e-\Delta].
+\]
+This comparison gives a precise structural relation to real equal-diagonal determinants and common shifts, without asserting an arithmetic counting transfer.
+
+Independent mathematical audit of Section 5: PASS. The real normalization introduces algebraic square roots and is not a rational-label count.
