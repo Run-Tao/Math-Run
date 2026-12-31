@@ -131,3 +131,14 @@ We use the trivial multiplier factor B/Z on the nonconstant term exactly as in �
 After the same endpoint/radial sums, (3) improves to
     ≪ X^ε [K D_* + sqrt(BK)(1+sqrt(B/J)) D_* + λ^(2/3) KB D_*^(1/2)].
 In particular D_*≤T^(5−2δ/3−η) suffices for a strict signed saving. At η=0 the other exponents are 6+2δ/3 and 13/2+δ/3, both strictly below 7 for small δ. (Even without the anisotropic cone refinement the last exponent would be 13/2+δ.) This sharpens the adjacent exponents of §6; at balance the field cutoff T^(5−η) is unchanged. The generic large-field sector remains outside the theorem.
+
+## 8. A retained-q threshold refinement
+
+If one restricts to the subsector q≥Q_*≥1 of the modulus in §2 (equivalently k'≥Q_* up to absolute factors), do not discard the factors 1/q in the weighted multiplier estimate. The proof of §7 gives, for each fixed β after the t weight sum, at most
+    X^ε min(B/Z, Q_*^(-1)+B sqrt(λ η_0/(K Q_*))).
+Thus the signed bound in §7 sharpens to
+    ≪ X^ε [(K/Q_*+sqrt(BK/Q_*)(1+sqrt(B/J)))D_*
+           + λ^(2/3) KB D_*^(1/2)].
+For Q_*=T^κ with 0≤κ≤1+4δ/3, this gives a strict saving when
+    D_*≤T^(5−2δ/3+κ/2−η).
+At η=0 the remaining linear exponent is 6+2δ/3−κ/2<7 and the cone term exponent is 13/2+δ/3+κ/4≤27/4+2δ/3<7 for sufficiently small δ. In particular a subpower gcd(k,m) implies q≈K up to subpower factors and allows D_*≤T^(11/2−η) on the adjacent ray. This sharper cutoff is **restricted**; high gcd(k,m) may occur in the near-residual shells. The separate deletion of high gcd(k,m) using divisibility by S in the exact e=0 problem is not a deletion in these near-residual shells, so it cannot be invoked to claim this sharper cutoff unconditionally. The unconditional result remains §7. Both the q-threshold and anisotropic cone refinements have independent arithmetic/scale audit.
