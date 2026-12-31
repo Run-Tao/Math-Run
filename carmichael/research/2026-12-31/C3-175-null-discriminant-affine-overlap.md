@@ -89,3 +89,46 @@ Labels g|xyz, j_p≤e, and cosets are divisor-many for each fixed row, with poly
           +(ABC)^(3/4)(R/M)^(5/4)/G
        ].
 Use the full actual gcd as g to cover every tuple in this sector. No assumption that individual p exponents are one is used. At high R≈M, the sector reaches the endpoint M(ABC)^(1/3) if G≥(ABC)^(5/12)/A and A≥(ABC)^(1/6); strict power margins give strict saving. Historical T35 threshold G≥T^(11/6), balanced T21 threshold G≥T^(3/4). Generic small gcd and other high-minimum sectors remain entirely open.
+
+## Unified prescribed-row denominator overlap
+
+Independent mathematical AI audit: PASS. This consolidates the preceding sectors and does not assert a generic overlap.
+
+Use the notation and hypotheses of the null-discriminant affine overlap note: actual normalized positive pairwise coprime a<b<c, m,k, Q=ab+bc+ca, S=a+b+c, k abc=mQ+S; ordered scales A≤B≤C,M, K=M/A; primitive nonzero common row n=(z,y,−x), relation az+by−cx=0, H=(x+y+z)²−4yz>0. Reduced r≤R≪M, coordinate widths X_1,Y_1,Z_1 defined there. In particular Q is odd, since at most one of a,b,c is even, and for every p|Q all three physical coordinates are units modulo p.
+
+Let F(n) be any nonzero integer assigned to the fixed primitive row, uniformly of polynomial height X^{O(1)}. It may be a fixed polynomial, a finite product of such labels, or a deterministic row-basis coefficient/resultant with polynomial height. It must be fixed before counting k and original tuples for that row; this theorem does not silently allow dependence on actual m,k,a,b,c.
+
+For any divisor g=∏p^e of the actual gcd(Q,F(n)) (all primes odd), define ν_p=v_p(H) and
+    η_p=e−floor(min(e,ν_p)/2),
+    G_eff(g)=∏p^η_p.
+We prove exactly the previous local count with G_eff(g) as the effective saving parameter.
+
+## Projective roots modulo the effective prime power
+
+Choose any saturated plane basis so Q is integral binary quadratic with discriminant H (as follows from the coordinate change ±x and xQ=z a²+(x+y+z)ab+y b²). Actual coefficient pair s,t is primitive because the physical triple is primitive and the basis saturated.
+
+If ν_p=0, Q modulo p is a nondegenerate binary quadratic. At most two projective roots occur, each simple. In a chart with one coefficient s or t a unit (including the root at infinity via the other chart), simple Hensel lifting gives at most one projective lift per root modulo p^e. Thus at most two projective ratios modulo p^η with η=e. This does not require all original row coordinates to be units.
+
+If ν_p>0, from p|Q,H the H-adic proof gives x,y,z units modulo p: if z or y vanished, H=0 and xQ=z a²+L ab+y b² force all row entries zero (physical coordinates units); if x vanished, y=z and the row equation force a+b=0, Q=ab≠0. With L=x+y+z, the exact identity
+    (2za+L b)²−H b²=4zx Q
+and b unit give T²≡H mod p^e for T=2za/b+L.
+If e≤ν_p, then T≡0 mod p^ceil(e/2), which is p^η. If e>ν_p, solubility forces ν_p even: the valuation of T² must equal ν_p. Write T=p^(ν_p/2)u, divide p^ν_p, and solve the unit square-root congruence modulo p^(e−ν_p). There are at most two simple roots, determining T modulo p^(e−ν_p/2)=p^η. Thus in every case at most two possible a/b modulo p^η, and c/b follows by the row relation since x is a unit. This proves at most two projective ratios modulo p^η, including all higher powers.
+
+For each permitted projective root, discard it if a physical component is a nonunit mod p (impossible for an actual point). Normalize one physical component to 1, obtaining a fixed projective vector A_0 with unit product P_0, and write the actual vector as λ A_0 modulo p^η, λ unit. Then
+    k P_0 λ²≡S_0 mod p^η
+by k abc=mQ+S. As before j=min(v_p(k),η); if j<η, divide by p^j (or discard the impossible case), and the unit square-root congruence fixes λ in at most two residues modulo p^(η−j). If j=η ignore the scale condition. For each projective root and scale residue, the constraints define an affine coset in the saturated plane lattice of index exactly p^(2η−j): in the plane basis, fix one independent projective linear relation modulo p^η and one independent scale coordinate modulo p^(η−j). The physical-coordinate normalization is permissible because one component is a unit; equivalently choose a basis coordinate unit in the projective chart, in which scale differs by a fixed unit. The reduction of the saturated row lattice onto its compatible plane is surjective, by correcting a lift by a multiple of p^η of an integral row-dot-product-one vector. Thus indices are exact, not just upper bounds.
+
+## CRT and count
+
+For each fixed row enumerate divisor-many g|F(n) and j_p labels; F(n) has polynomial height. The number of projective/scale cosets is at most 4^ω(g)≪X^ε. CRT yields affine translated sublattice index D_idx=∏p^(2η_p−j_p), and k a positive multiple of J=∏p^j_p. Therefore
+    J √D_idx=∏p^(η_p+j_p/2)≥G_eff(g).
+For each row,k,coset use the already audited affine shortest-basis/resultant bound
+    ≪ X^ε[1+√(ABC/(D_idx ||(Az,By,−Cx)||))],
+whose radial through-zero line is handled by primitive physical triples and all other lines have nonzero real-null-cone resultant. Sum the O(K/J) positive multiple labels k, divisor-many g,j and cosets, then sum row widths exactly as before. For effective overlap ≥G_target the result is
+    N≪_ε X^ε (M/A)[
+       √(ABC)(R/M)^(3/2)
+       +(ABC)^(3/4)(R/M)^(5/4)/G_target
+    ].
+The additive first term is retained and endpoint-harmless in the hard A≥(ABC)^(1/6) region. At high R≈M, G_target≥(ABC)^(5/12)/A yields endpoint size. No claim is made that such an overlap typically occurs.
+
+Taking F=H recovers the earlier powered H-overlap because e≤ν_p and η=ceil(e/2). Taking F=xyz recovers the full-power coordinate overlap, since p|Q,xyz excludes p|H by the H-adic unit proof. Taking F as a product of all prescribed nonzero row denominators combines the gains at distinct primes, and gives full exponent e whenever p∤H. Thus this single theorem handles any finite fixed-row denominator exceptional gcd sector without repeating separate affine arguments. Generic small effective overlap remains open.
