@@ -41,3 +41,9 @@ Both submitted scripts were also rerun independently and exited 0. The nine Lean
 ## [07 · Mixed norm product](../../research/codex/C3-Codex-07-mixed-norm-threshold.md)
 
 30 December 2026. The independent reviewer passed the threshold $43/20$ on the stated full product. Checks covered the three C3-104 inputs, the use of C3-108 with just $b,c,h$, rational expansions in the lifted lattice, the lower bound on the leading weight, the graph degree between $d$ and $3d$, and all three endpoint margins. The smallest rational margin is $0.00169631372$ before separate deletion losses. Independent additional tests passed on 8,834 actual tuples, including 369 nontrivial derivative gcds and 320 split-edge cases. Both submitted checks were independently rerun and exited 0. These are restricted-sector results. The generic complement remains open.
+
+## [08 · Global modular determinant for mixed pairs](../../research/codex/C3-Codex-08-mixed-pair-separation.md)
+
+31 December 2026. The same independent AI reviewer found no required mathematical correction. The audit checked the signed CRT classes, residual prime powers, factorial and modular divisibility without double counting, polynomial persistence, both cubic and quartic exceptions, first-moment absorption and stability in a neighborhood. It reproduced the eight rational maxima in §4 and the minimum margin $1/168$. Its additional checks covered 3,407 mixed pairs including 665 requiring mixed signs, 1,481 square lifts and 16 nonzero determinants of degrees 3–9.
+
+The submitted Python and Lean files also exited 0 in both runs. The Python categories of 1,476 mixed and 1,496 split-sign pairs can overlap. An initial synthetic test anchor in development failed the unit condition on $Q$ and was replaced by a valid one before the reruns. The seven Lean statements cover finite algebra and inequalities. The separated-moment bound and a global improvement are open.
