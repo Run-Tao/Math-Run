@@ -169,3 +169,36 @@ For actual full-k solutions one additionally has t_i=h_i/(a_i+s)=(D_i+1)/q in an
 This follows from m_i=(q t_i-1)(1/a_i+1/s) and k_i=(m_i+h_i)/a_i. It supplies further integer values close to a fixed quadratic in 1/a on each t cluster, but no counting theorem for these values is asserted.
 
 **Addendum review:** Sections 4–6 passed independent review and coordinating checks. The uniform bounded rank is independent of p at fixed positive clustering margin; the c-in-span sector is aggregate-controlled, but the complementary nonspan incidence sector remains open. No global exponent change.
+
+
+## 7. Optional full-k row-dependence dichotomy
+
+This extension applies only if all retained clustered neighbors obey the additional integer k condition. For fixed denominator labels and any occupied actual product q_j, let m_j,k_j be its two integer row vectors and f=(1/a_i+1/s)_i. The exact full equation gives
+
+    k_j = diag(1/a_i) m_j + (s/q_j) m_j + (s/q_j) f.
+
+Indeed m_j Q_i+(a_i+s)=k_ij a_i q_j with Q_i=q_j+a_i s. Dividing by a_i q_j gives the displayed identity.
+
+Let M_rows be the collection of occupied m rows (rank r_m<=r_0 from section 4), and let u_j=1/q_j on that row index set. There are two exact alternatives.
+
+(A) Some rational row dependence sum_j beta_j m_j=0 has sum_j beta_j/q_j nonzero. This can be witnessed on at most r_m+1 occupied rows: choose a row basis of r_m, and an additional row whose coefficients relative to the basis do not give the corresponding combination of u_j. Equivalently if all such basis-augmentation dependencies annihilate u then every dependence does. The beta coefficients are recovered from r_m pivot a coordinates and have polynomial height.
+
+Summing the exact k equation with the beta coefficients cancels the diag(1/a_i) term. With gamma=s sum_j beta_j/q_j nonzero one obtains
+
+    f = gamma^(-1) [sum_j beta_j k_j - s sum_j (beta_j/q_j) m_j].
+
+Thus f is a rational linear combination of integer k and m rows, with coefficients determined by the at most r_m+1 actual q_j, their s and the r_m pivot denominator labels. After these data are fixed, every additional a label must divide a fixed polynomial-height common denominator P (take it also divisible by s), just as in section 5. Consequently the total clustered p-label aggregates of this full-k sector are at most X^epsilon times a polynomial whose exponent depends on r_0 but not on p: one can use the coarse bound
+
+    X^epsilon sum_{r_m<=r_0} B^(r_m+3) A^r_m,
+
+by counting s, the basis and extra actual q_j (at most O(B) choices each at fixed s), r_m pivot labels, divisor-many choices of each additional label, and O(B) total actual q for each final tuple. The high-tail factor of section 1 can therefore make this sector negligible by choosing p large. All basis data may depend on the occupied tuple; the bound is a union count.
+
+(B) Every rational row dependence annihilates the vector u_j=1/q_j. Equivalently u belongs to the column space of the m-row matrix. Choose a basis of r_m rows and r_m pivot columns and solve the square linear system expressing u on these pivot columns. The resulting rational coefficients alpha_i have polynomial height and, by the dependence condition, extend to all occupied rows:
+
+    sum_{i on pivots} alpha_i m_i(q)=1/q.
+
+A fixed positive common denominator P of these coefficients is divisible by every occupied q (multiply the identity by P). Thus the fixed-label common-neighbor count is subpower by divisor enumeration. This still includes a generic tuple occupied at a single q, so no aggregate high-degree bound follows merely from this alternative.
+
+In particular this dichotomy further enlarges the bounded-rank aggregate sector after the extra integer k condition, but it does NOT decide the generic nonspan, few-q tuples and does not prove the original endpoint.
+
+**Section 7 review:** independently reviewed and coordinating proof checked. The nonspan / few-q sector remains open.
