@@ -112,3 +112,37 @@ For h=e itself use the already proved diagonal equal-offset sum, not this argume
 
 
 Independent audit: PASS, including denominator-only coefficient separation, thin-strip derivative bounds, signed t curvature, anisotropic Fourier L1 and small-coordinate tails, effective gap and error scales. The stated N≥cK qualification is retained. External human peer review pending.
+
+
+## 7. Uniform angular Farey separation at the exact t saddle (including far offsets)
+
+This section improves the theta-coefficient estimate itself, not the full cross-offset count. It applies to comparable positive offsets H up to a fixed multiple of A, as long as the two positive dyadic pair denominators lie in the original smooth supports. Assume N grows faster than K by a fixed power (as in the high C3 dyads); this keeps the small-frequency exceptional intervals for Farey sums strictly smaller than the phase derivative separation. The earlier results likewise assume N≳K (the actual high dyads meet the stronger condition).
+
+The denominator-only Fourier separations of Sections 1–2 are unchanged. Use all exact centered pair stationary formulas and smooth coefficient expansions. Put
+ L=N/A, r0=q²/p², J_*=H|r0−1|, Delta=alpha−beta, M=p²alpha−q²beta,
+ B_actual=N H² |Delta|/A², eps_*=H² J_*/A², B_*=N eps_*.
+All p,q under consideration are positive and comparable to L H. We distinguish the low B_actual sector, which is handled by the previous weighted matching argument at cost O_epsilon(X^epsilon(1+K⁴/N)), from the large sector B_actual≫W, where W=X^eta is a fixed sufficiently small positive power. The following argument is uniform even when eps_* exceeds one.
+
+The exact stationary identity from the t-curvature proof is
+ Phi'(t)=−F_0(t)[M−Delta C(t)],
+ C(t)=X0² t² w_beta^4, F_0=(4 X0 t² D_alpha(w_alpha,w_beta))^(-1).
+Here F_0 and its fixed normalized t derivatives have scale A/(L H²), and C scale L² H⁴/A², with the exact logarithmic derivative
+ C'(t)/C(t)=−2/[t(3+beta w_beta)].
+This is negative and bounded away from zero, even H~A, since beta w_beta=O(1) on the fixed positive supports. These derivative estimates follow from the same implicit equations as before; the divided difference D_alpha is a positive polynomial in the w variables, comparable to H²/A⁴.
+
+If |M−Delta C(t)| is bounded below by a small fixed multiple of |Delta| C(t) throughout the t support, the phase is nonstationary: its derivative has magnitude at least a fixed multiple of B_actual and its higher derivatives are controlled by that first-derivative magnitude (or by the larger |M| term if M dominates). Repeated integration by parts therefore makes such large-B_actual terms negligible. Otherwise at some t, |w_alpha−w_beta|≪c |Delta| (H/A²)² with small c. The exact ratio identity
+ q²/p² = (alpha/beta) [w_beta³(1+beta w_beta/4)]/[w_alpha³(1+alpha w_alpha/4)]
+ then gives J_*~|Delta| and the same sign for r0−1 and Delta. To see this, replace w_alpha by w_beta in that ratio: the resulting ratio minus one is Delta/[beta(1+alpha w_beta/4)], of size |Delta|/H. The relative error from the replacement is O(c |Delta| H/A²), smaller by a fixed factor since H/A is bounded. Thus B_*~B_actual≫W.
+
+In this remaining case the near-saddle relation also implies alpha−r0 beta has sign sigma=sgn(r0−1), and magnitude comparable to eps_*: indeed M≈Delta C and M=p²(alpha−r0 beta), with C/p² comparable to H²/A². Insert a fixed smooth cutoff in sigma eta, where eta=(alpha−r0 beta)/eps_*, supported in a fixed positive interval away from zero and equal to one on the possible near-saddles. Terms removed in doing so are nonstationary as above. On the enlarged support,
+ beta_tilde=beta/H~1, alpha=r0 beta+eps_* eta,
+ Delta=J_*[sigma beta_tilde+(H²/A²)eta]~J_*,
+ with the same sign sigma. All normalized parameters have compact ranges.
+
+## Exact t saddle and stationary phase expansion
+
+There is a unique positive t saddle in a fixed enlarged interval whenever these parameters apply. Indeed at a saddle w_alpha=w_beta=w,
+ M=Delta X0² t² w⁴,
+ q²−p²=4 Delta X0² t² w³/(alpha
+
+Independent audit of Section 7: FULL PASS for the exact stationary value, uniform angular Fourier L1 bound, and high-frequency separation at the actual Farey resonances. Wide strip integrations gain powers of min(N,B*) as stated. Only the theta-coefficient component is controlled; the remaining far carrier sum is open.
