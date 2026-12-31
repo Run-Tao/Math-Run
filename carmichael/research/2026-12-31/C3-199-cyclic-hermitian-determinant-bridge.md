@@ -220,3 +220,72 @@ so squaring the rational part and subtracting \(4D^3\) gives
 This comparison gives a precise structural relation to real equal-diagonal determinants and common shifts, without asserting an arithmetic counting transfer.
 
 Independent mathematical audit of Section 5: PASS. The real normalization introduces algebraic square roots and is not a rational-label count.
+
+## 6. Obstruction to a short sum-zero congruence basis
+
+This subsection proves a deterministic obstruction in the near-Korselt hard boxes, not an equidistribution conjecture. In particular the rational quotient cannot generally be reduced while retaining complementary sums exactly \((1,0)\).
+
+Use the scales of Section 2. Write \(G_0=G-(e/S)\mathbf1\mathbf1^T\), so \(G_0\mathbf a=0\). On the sum-zero subspace its form is exactly \(R\) from (7). Its determinant satisfies \(\det R\asymp k^2 A^2 B^2\), since \(\Delta\asymp m^2\asymp k^2 A^2\), \(S\asymp B\), and \(|ekS|\ll k B^2\) is negligible. Also
+\[
+ R_{22}=h_a S-ka^2
+ =\frac{ka^2(b^2+bc+c^2)+S(S+e)}{Q}\asymp kA^2.
+\]
+Here the exact equality follows from \(h_a Q=ka^2(b+c)+S+e\), and the second term is \(O(1)\). All entries of \(R\) have magnitude \(O(kB^2)\). It follows from the determinant and positive diagonal entry that \(R\) is positive definite, and its smaller eigenvalue is \(\gg kA^2\). The integer vector \((0,1)\) has norm \(R_{22}\ll kA^2\). Thus the minimum on the sum-zero integer sublattice is
+\[
+ \min_{0\ne u\in \mathbb Z^3,\,\mathbf1^Tu=0} G[u]
+ \asymp kA^2\asymp mA. \tag{12}
+\]
+This already rules out a sum-zero primitive vector of norm \(O(m)\) at growing \(A\), uniformly over all such tuples. Since \(G_0\mathbf a=0\) and its restriction to the sum-zero plane is positive definite, \(G_0\) itself is PSD rank two for either sign of the near residual. Its real quotient form is exactly \(R_{\rm def}\), positive definite with determinant (8).
+
+There is a stronger obstruction for the special complementary basis with sums \((1,0)\) described in Section 3. Suppose the common gcd \(g\) is at most a sufficiently small fixed multiple of \(A\). Let \(u_2,u_3\in\mathbb Z^3\) be any complementary columns such that \((\mathbf a/g,u_2,u_3)\) is unimodular and their sums are \(1,0\). Let \(Y\) be the quotient norm of \(u_3\), equal to \(G[u_3]\) since its sum is zero.
+
+In this quotient basis \((\bar u_2,\bar u_3)\), the images \(v_b,v_c\) of the standard \(b,c\) coordinate vectors have integer first coordinates \(P_b,P_c\) satisfying
+\[
+ P_b\equiv P_c\equiv1\pmod{S/g}.
+\]
+This follows by applying the coordinate-sum functional to their representatives in the unimodular basis. Their quotient determinant is \(\pm a/g\), because it is the determinant of the three original integer columns \((\mathbf a/g,e_b,e_c)\). Their norms satisfy
+\[
+ Q_{\rm def}(v_b)=d_{ac}-e/S\ll mA,\qquad
+ Q_{\rm def}(v_c)=d_{ab}-e/S\ll mA,
+\]
+using the exact cyclic identities \(b d_{ac}=mac+a+c+e\) and \(c d_{ab}=mab+a+b+e\).
+
+If both first coordinates are one, then their difference in quotient coordinates is \((0,\pm a/g)\). Therefore
+\[
+ Y(a/g)^2=Q_{\rm def}(v_b-v_c)
+ =G[e_b-e_c]=R_{22}\ll mA.
+\]
+This would give \(Y\ll m g^2/A\), contradicting (12) for \(g\le c_* A\) with sufficiently small fixed \(c_*>0\). Hence at least one of \(P_b,P_c\) differs from one. By the residue condition its magnitude is at least \(S/g-1\ge S/(2g)\) (here \(S/g\ge2\), ensured by the small-g condition).
+
+A positive definite binary Gram of determinant \(\delta_0\), whose second diagonal entry is \(Y\), bounds the norm of a vector with first coordinate \(P\) below by \(\delta_0 P^2/Y\), by completing the square in the second coordinate. In the present quotient \(\delta_0\asymp m^2 g^2\) by (8). Applying this to the chosen image and using its upper norm \(O(mA)\) proves
+\[
+ Y\gg \frac{m^2g^2(S/g)^2}{mA}=\frac{m S^2}{A}\asymp kB^2. \tag{13}
+\]
+Thus for the generic small-common-gcd sector the basis with complementary sums exactly \((1,0)\) cannot attain even the shortest sum-zero norm scale \(mA\). Its sum-zero coefficient is necessarily at least the larger scale \(mS^2/A\), which is \(mS\) times a factor comparable to \(B/A\). Consequently the special congruence \(Y\equiv-kg^2\bmod S\) does not yield a short diagonal coefficient of size \(m\); using such a basis after reduction without tracking the cost would be invalid. This is a structural obstruction only, not a new count of all near residuals.
+
+## 7. Nonzero near residual necessarily changes the quadratic field
+
+This exact arithmetic obstruction was derived independently by the review lane. Let the integer discriminant corresponding to (7) be
+\[
+ \Delta'=\Delta S^2+4ekS>0.
+\]
+Its squarefree kernel is also that of the rational quotient discriminant, since the two positive quantities differ by a rational square \(S^2/g^2\). Suppose \(\Delta\) and \(\Delta'\) have the same squarefree kernel \(d_0>0\), and write \(\Delta=d_0 f^2,\ \Delta'=d_0 z^2\) with positive integers \(f,z\). If \(e\ne0\), the integer \(j=z-fS\) is nonzero. The discriminant identity gives
+\[
+ d_0 j(2fS+j)=4ekS.
+\]
+In particular \(S\mid d_0 j^2\), hence \(S\le d_0 j^2\). But
+\[
+ |j|=\frac{4|e|kS}{d_0(z+fS)}
+       \le\frac{4|e|k}{d_0f}.
+\]
+Combining the two bounds,
+\[
+ |e|\ge \frac{\sqrt{\Delta S}}{4k}\asymp A\sqrt B.
+\]
+At the near-Korselt scales \(|e|\ll B\ll A\sqrt B\) on the hard ray, this is impossible for every nonzero \(e\), with no restriction on the size of the squarefree kernel \(d_0\).
+
+Consequently the genuine quadratic field of the positive real quotient form at a nonzero near residual is different from the exact-common-Gram field \(\mathbb Q(\sqrt{-\Delta})\), despite the small rational determinant perturbation. This is an exact obstruction to keeping the same ideal class field in a perturbative proof; it is not an estimate for the near-Korselt number of solutions.
+
+
+
+Independent mathematical checks: PASS of the sum-zero minimum, special congruence-basis lower bound and the same-squarefree-field obstruction. These show why retaining the exact ideal field or a norm-O(m) basis in the nonzero residual is invalid, not a generic counting theorem.
