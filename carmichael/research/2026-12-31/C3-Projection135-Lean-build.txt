@@ -1,0 +1,4 @@
+C3-131 no-lattice 46/135 finite Lean verification, 31 December 2026.
+Lean 4.19.0, x86_64-unknown-linux-gnu, official release commit 6caaee842e94.
+C3Projection135Certificate.lean: 29 theorem declarations (normalizer reciprocal comparison and 28 selected-vertex inequalities), exit 0, no warnings; empty build log. SHA-256 50face12ae3712d7e2e9f2c6241bc8261109956f016ae6369bdeff58a06a74ea.
+No sorry/admit/native_decide; explicit integer-pair arithmetic and kernel decide. The Lean file checks the finite vertex budgets and local signs, NOT enumeration completeness or an end-to-end analytic number-theory proof; exact enumeration is checked by the independently run Python Fraction source.
