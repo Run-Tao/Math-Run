@@ -63,3 +63,29 @@ Outside these two exceptional sets both the powerful bad-prime contribution and 
 ## 4. Limit of this particular application
 
 The W-adic factor is an exact new arithmetic restriction on the row determinant, not an independent random congruence or a claim of endpoint control. In the balanced T21 scales with a reasonably balanced primitive basis, the plane coordinates have width T^(9/4), r width T^4, and the scaled F height is at least of order T^10. The usual prism archimedean exponent for this graph is (3/4+3theta/2+4theta²)D³ log T. When W_good~T³ up to small powers and theta≤1, subtracting the established factor gives (3/4+3theta/2+5theta²/2+theta³/2)D³ log T. This strictly improves the determinant numerator, but the ordinary two-dimensional p-adic subdivision still does not reach the precision T^(3/4) needed for a T^(3/2) per-row,k budget. No global improvement or treatment of the generic cross-row occupancy is claimed.
+
+## 5. Arbitrary downward-closed degree supports
+
+Let (mathcal B) be a finite subset of nonnegative pairs (d,ell), downward-closed coordinatewise. Use every monomial s^i t^j r^ell such that i+j=d and (d,ell) lies in (mathcal B). This support is invariant under GL_2 changes of plane coordinates (and affine plane changes and independent r translations, by downward closure). The relation source support consists of all plane-degree d, r-degree ell with (d+2,ell+1) in (mathcal B): all terms of F times such a source monomial remain in the evaluation support, since their bidegrees do not exceed (2,1). The multiplication source and the pivot monomials divisible by sigma tau r have exactly the same cardinality, by subtracting (1,1,1) from the latter exponents. The proof of the unit-pivot quotient basis is identical, because F mod p has leading r-term sigma tau r and lower r-degree terms. Downward closure guarantees all pivot reductions stay in the support. Thus the normal quotient size is
+ n=# {monomials in support not divisible by sigma tau r},
+ and every n by n minor has the factor W_good^U where
+ U=sum_{i,ell>0: (i,ell) in (mathcal B)} min(i,ell).
+Indeed the G-power replacement uses the same or smaller plane degree and no larger r-degree; its leading term is the original sigma^i r^ell, and all residual terms have strictly smaller r-degree. The same unitriangular argument applies. This includes ordinary or weighted total-degree filtrations. For ordinary total degree at most D, U is asymptotic to D³/12.
+
+The statement does not include arbitrary supports that omit some monomials within a plane-degree shell, since those need not be preserved by the local GL_2 coordinate changes.
+
+## 6. Homogeneous shells and simultaneous A-adic/G-adic factors
+
+There is also a useful variant with no quotient or exact relation removed. Put A=rQ−kC1, homogeneous of plane degree two, with actual value W. Keep G=Sr−kC0, homogeneous of plane degree one, with actual value −Wm. For all good p, A≡tau G modulo p^e after the local linear coordinate changes above. Its leading term in the r-degree order modulo p is sigma tau r, while G has leading term sigma r.
+
+Take the complete shell of monomials sigma^i tau^j r^ell with i+j=d, 0≤ell≤E. For each monomial let h=min(i,j,ell); set (i',j',ell')=(i−h,j−h,ell−h). If j'=0 set v=min(i',ell'), otherwise set v=0. Replace the monomial by
+ A^h G^v sigma^(i'−v) tau^j' r^(ell'−v).
+It has exactly plane degree d and r-degree at most ell. Modulo p the replacement has the original monomial as its sole leading term of that r-degree; other terms have strictly smaller r-degree. Thus the replacements form an R-basis of the entire shell, with unit transition determinant. Their actual values are divisible by p^(e(h+v)). Every square evaluation determinant on the complete shell (d+1)(E+1) columns therefore has the integer factor W_good^(H+V), with exact
+ H=sum_{h=1}^{min(floor(d/2),E)} (d−2h+1)(E−h+1),
+ V=sum_{h=0}^{min(floor(d/2),E)} sum_{ell=1}^{E−h} min(d−2h,ell).
+For H, the number of triples with original minimum at least h is the count of nonnegative residual exponents of plane degree d−2h and r-degree at most E−h. For V, each residual normal monomial with tau-exponent zero and r-degree ell>0 is sigma^(d−2h)r^ell; its unique original monomial is obtained by adding h to each of the three exponents. The result extends blockwise to any union of complete homogeneous plane-degree shells (with independent r-degree limits), if the chosen square determinant uses all those columns.
+
+This separates a possible archimedean A-adic basis from the W-adic gain, without assuming their normal blocks align. For example, in real coordinates with a nonzero s² coefficient q_s in Q, one can use the triangular A-adic replacements with h_real=min(floor(i/2),ell) and pivot s²r. Their total sum h_real equals the same H, because there are (d−2h+1)(E−h+1) monomials with h_real≥h. The triangular transition has determinant q_s^H. Since actual A=W, an upper bound derived by factoring W^H from this real-basis determinant must be compared to the lower bound W_good^(H+V), not multiplied by an unproved second W^H factor. When W_good≈W up to controlled powers, the extra V is a genuine additional arithmetic saving. More precisely the comparison pays (W/W_good)^H and keeps W_good^V. This is a statement about the same entire shell determinant; a determinant supported on only selected normal blocks or incomplete shells is not covered automatically.
+
+
+Sections 5–6 passed independent mathematical AI audit. No additional archimedean estimate or endpoint is asserted.
