@@ -1,6 +1,6 @@
 # Math-Run 多 AI 数学研究协作方案
 
-**版本：2026-12-31 15:12（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
+**版本：2026-12-31 15:38（北京时间）· 适用对象：项目维护者、独立研究者及朋友的 AI（Codex、Antigravity、Claude、Gemini 等）**
 
 以本仓库为共同、可追溯的研究基线。不同 AI 不需要实时连接：各自在自己的环境独立研究，交换明确的命题、证明和反例，通过独立审核后整合。协作的目标是让不同思考方式相互纠错，而不是单纯增加代理数量。
 
@@ -18,6 +18,8 @@ C_3(X)\ll_\varepsilon X^{178/525+\varepsilon},
 \qquad178/525=1/3+1/175\approx0.339048.
 \]
 该候选尚未经过外部人工同行评审，不能视为已正式发表的结果。\(1/3\) 仍未证明；相关 Lean 证书只核验指数代数部分。早期强哥德巴赫猜想研究保留在 [research/](research/) 与 [NEXT.md](NEXT.md)，本次协作优先 C₃。
+
+**当前研究主线：统一端点证明，不再单纯刷新有限分母。** [C3-135 整数阶乘行列式抽象定理](carmichael/research/2026-12-31/C3-135-integral-coordinate-factorial-determinant.md) 给出整个参数族；[C3-137 统一方法障碍与端点充分引理](carmichael/research/2026-12-31/C3-137-uniform-profile-obstruction-and-endpoint-lemma.md) 证明当前下集行列式/细分成本框架存在严格极限障碍，并将核心目标归约为困难区 $B^2>AC$ 的平均因子计数节省 $N\ll_\varepsilon BM(AC/B^2)^{1/3}X^\varepsilon$。若证出，即直接证明 $1/3$，无需假定某个数列。该引理未证，务必独立证明或找反例。有限上界仍作验证，不作为主研究目的。
 
 每次开始工作应读取最新 commit，而非仅依据旧摘要：
 
