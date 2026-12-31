@@ -142,3 +142,112 @@ with sufficiently small positive delta and epsilon. Indeed the middle term is \(
 The field cutoff leaves potentially large field discriminants in the generic complement. The theorem is a genuine restricted count, not an endpoint result.
 
 Independent audit: FULL PASS of the primary uniform conic bound, LLL/trace form determinant and minor gcd, irrational approximation and continued-fraction multiple count, reconstruction and Davenport–Heilbronn field summation, and hard endpoint scales. External human peer review pending. Generic large field discriminants remain open.
+
+
+## 5. An exact integral order and index constraint (structural remark)
+
+The following independent identity strengthens the description of the cubic field, but is not used to enlarge the cutoff above. Retain the monic root \(\alpha=2r\), and put
+\[
+ \beta=\alpha-2m,\quad L_0=H_0+6m=kS+3m,\quad E=kP-mQ.
+\]
+Since \(F(m)=k^2 E\), one computes
+\[
+ \beta^3+L_0\beta^2+4kmS\beta-4k^2E=0. \tag{10}
+\]
+In the irreducible sector \(E\ne0\) (raw homogeneous \(E=0\) would give the rational positive root \(r=m\)). Define
+\[
+ t_0=\frac{\beta^2+L_0\beta}{k}+4mS.
+\]
+Multiplying by \(\beta\) and using (10) gives \(\beta t_0=4kE\ne0\). Substituting \(\beta=4kE/t_0\) into the definition of \(t_0\) shows
+\[
+ t_0^3-4mS t_0^2-4L_0E t_0-16kE^2=0.
+\]
+In particular \(t_0\) is an algebraic integer, and there is also a factor-two refinement: \(T_0=t_0/2\) satisfies the monic integral equation
+\[
+ T_0^3-2mS T_0^2-L_0 E T_0-2k E^2=0.
+\]
+Thus \(T_0\in\mathcal O_L\). The multiplication rules are exactly
+\[
+ \beta^2=-L_0\beta+2kT_0-4kmS,\quad
+ \beta T_0=2kE,\quad
+ T_0^2=E\beta+2mS T_0+L_0 E.
+\]
+The last follows by dividing the monic equation of \(T_0\) by \(T_0\) and substituting \(\beta T_0=2kE\). Since \(T_0\) has coefficient \(1/(2k)\) on \(\beta^2\) in the rational basis \(1,\beta,\beta^2\), the three elements \(1,\beta,T_0\) are a basis of a full-rank cubic order, by the multiplication rules. They contain \(\mathbb Z[\beta]=\mathbb Z[\alpha]\) as an index-\(2k\) sublattice. Consequently
+\[
+ 2k\mid [\mathcal O_L:\mathbb Z[\alpha]],\qquad
+ \mathcal D\mid\frac{\operatorname{disc}(f)}{4k^2}.
+\]
+The latter quotient is the discriminant of the displayed order, not merely a formal rational expression.
+
+In the usual Delone–Faddeev multiplication-rule convention
+\(\omega_1\omega_2=-ad,\ 
+\omega_1^2=-ac+b\omega_1-a\omega_2,\ 
+\omega_2^2=-bd+d\omega_1-c\omega_2\),
+the chosen basis gives the integral binary cubic coefficients
+\((a,b,c,d)=(-2k,-L_0,-2mS,E)\). Thus, up to the global sign of its form, the associated binary cubic is
+\[
+ 2k X^3+(kS+3m)X^2Y+2mSXY^2-EY^3.
+\]
+These are exact order/index constraints. No extra field-discriminant cutoff is claimed on their basis: in particular one must not assume that this order has a further large index in \(\mathcal O_L\) without proving additional local divisibility.
+
+## 6. Ramification-weighted refinement of the field-discriminant cutoff
+
+Independently proposed by the review lane and cross-checked against the primary counting source. This strengthens the exponent of the small-field sector without any new Diophantine approximation hypothesis.
+
+Let \(D=D_L\) be the positive maximal discriminant of a totally real cubic field, and define \(f_{\rm tr}\) as the squarefree product of the rational primes different from \(3\) that are totally ramified in the field. The discriminant formula (McGown and Tucker, *Statistics of genus numbers of cubic fields*, Annales de l'Institut Fourier 73 (2023), §2, https://numdam.org/item/10.5802/aif.3558.pdf) writes the cubic discriminant as \(d_{\rm fund} f_{\rm tr}^2\), \(9d_{\rm fund} f_{\rm tr}^2\), or \(81d_{\rm fund} f_{\rm tr}^2\), with the conventional signed fundamental quadratic discriminant (also \(1\) in the cyclic case). The prime \(3\) is omitted from \(f_{\rm tr}\).
+
+For the integral trace-cone matrix \(A_0=t_0t_0^T-T_0\) in §2, let \(d_2\) be the gcd of its \(2\)-by-\(2\) minors and \(s_1\) its first Smith invariant. As above \(s_1\mid6\) and \(d_2^2\le s_1|\det A_0|\) in the stronger divisibility sense \(d_2^2\mid s_1|\det A_0|\). Here \(|\det A_0|=2D\). For \(p>3\) not dividing \(f_{\rm tr}\) the valuation of \(D\) is at most \(1\), so \(p\nmid d_2\). For \(p>3\) dividing \(f_{\rm tr}\) the valuation is at most \(3\), whence \(v_p(d_2)\le1\). The valuations at \(2,3\) are absolutely bounded by the same discriminant formula (fundamental discriminant exponents at \(2,3\) are bounded). Consequently
+\[
+ d_2\ll f_{\rm tr},\qquad f_{\rm tr}\ll D^{1/2}.
+\]
+The exact same Browning--Sofos conic count and LLL box now bound the primitive elements of height \(Z\) in the trace cone by
+\[
+ \ll X^\varepsilon(1+Z f_{\rm tr}^{1/2}D^{-1/2}).
+\]
+Multiplying by the already established continued-fraction multiplier count, the annulus contributes at most
+\[
+ X^\varepsilon(1+Z f_{\rm tr}^{1/2}D^{-1/2})
+       \min(R/Z,\eta_0R/Z+\sqrt{RZ}+1).
+\]
+Since \(Z\gg D^{1/6}\), \(f_{\rm tr}\ll D^{1/2}\), and
+\(\min(R/Z,\sqrt{RZ})\le R^{2/3}\), summing dyadic \(Z\) gives the improved per-field estimate
+\[
+ \ll X^\varepsilon
+ \left(\eta_0 R D^{-1/6}+R f_{\rm tr}^{1/2}D^{-1/2}+R^{2/3}\right). \tag{10}
+\]
+Here the term from multiplying \(\eta_0R/Z\) by \(Z f_{\rm tr}^{1/2}/\sqrt D\) is absorbed into the displayed \(\eta_0 R D^{-1/6}\).
+
+The same McGown--Tucker paper, proof of Proposition 3.1 (printed pp. 1370--1371), explicitly records the uniform upper bound
+\[
+ M_\pm(q;Y)\ll_\varepsilon q^{-2+\varepsilon}Y
+\]
+for the number of cubic fields of discriminant magnitude at most \(Y\) in which all primes dividing the squarefree \(q\), coprime to \(3\), are totally ramified, citing Taniguchi--Thorne, Lemma 3.4. It therefore gives
+\[
+ \sum_{D_L\le Y}f_{\rm tr}^{1/2}
+ \le \sum_{q\ {\rm sf},\, (q,3)=1}q^{1/2} M_+(q;Y)
+ \ll Y\sum_q q^{-3/2+\varepsilon}
+ \ll_\varepsilon Y
+\]
+for a fixed \(\varepsilon<1/2\). Dyadically,
+\[
+ \sum_{D_L\le D_*} f_{\rm tr}^{1/2}D_L^{-1/2}\ll D_*^{1/2}.
+\]
+The unweighted field counts and all recovery steps are unchanged. Thus equation (9) improves to the signed sector bound
+\[
+ \ll X^\varepsilon K B
+ \left[
+ \frac{1+B/J}{A}D_*^{5/6}
+ +D_*^{1/2}+R^{-1/3}D_*
+ \right]. \tag{11}
+\]
+On the adjacent ray \(R=KB=T^{4+4\delta/3}\), the linear term now imposes the strongest cutoff:
+\[
+ D_*\le T^{13/3-8\delta/9-\eta}.
+\]
+For sufficiently small fixed positive \(\delta\) and \(\eta\), the other two terms have strictly smaller exponents at this cutoff. Explicitly the three exponents at \(\eta=0\) are
+\(83/18+43\delta/27 <7\) (a conservative upper substitution for the first term is enough), \(37/6+8\delta/9<7\), and \(7\), respectively. Direct calculation of the first term using \(A=T^{3-\delta}\) gives the sharper \(83/18+43\delta/27\). The cutoff thus yields a strict saving from the linear term's \(T^{-\eta}\), and the fixed margins in the other terms, after absorbing \(X^\varepsilon\).
+
+This result uses a uniform established field count only after the hard arithmetic reconstruction; it is about the maximal discriminant and not the much larger exhibited order discriminant. It does not cover the generic complement.
+
+
+Independent audit: PASS of the integral order/index identities and ramification-weighted field summation, including primary McGown–Tucker uniform ramification upper bound. The enlarged field cutoff does not follow for the generic complement.
