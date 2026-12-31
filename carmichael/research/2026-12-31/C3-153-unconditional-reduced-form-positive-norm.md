@@ -94,4 +94,4 @@ The endpoint threshold is R≤M^(1/2)(BC/A²)^(1/6), up to strict power margin, 
 
 ## 5. Audit status
 
-Independent AI-assisted reviewers passed the elementary construction and absence of hidden ideal-class dependence; the root reviewer separately checked the norm identities and count. Symbolic Lean verification of the polynomial identities is in progress; number-theoretic norm counts and reduction are classical mathematical steps, not claimed formally verified here.
+Independent AI-assisted reviewers passed the elementary construction and absence of hidden ideal-class dependence; the root reviewer separately checked the norm identities and count. [C3ElementaryForm.lean](C3ElementaryForm.lean) contains eight universally quantified algebraic theorems (numerator, scaled discriminant, norm, pairing, basis determinant, norm transform, bilinear transform and discriminant transform), kernel-checked with Lean 4.19.0 using Std, exit code 0, without `sorry`. The number-theoretic norm counts and reduction are classical mathematical steps, not claimed formally verified here.
