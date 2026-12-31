@@ -99,3 +99,42 @@ the choice \(D_0=T^{7/2}\) gives a strict bound: the dominant term \(C D_0^2/J\)
 This removes the entire moderate-denominator portion of the full near-Korselt shell, not only exact homogeneous resonance or small integer residuals. It leaves the generic primitive separated triples, whose reduced denominator is often \(q=Q\asymp BC\), of order \(T^6\) on the ray. No estimate for that large-denominator complement is supplied, and no global endpoint claim is made.
 
 Independent audit: FULL PASS, including Heath-Brown's precise nonline-point theorem, primitive multiplicity, complete/partial q-block occupancy, endpoint sums and strict scale checks. External human peer review pending.
+
+
+## 4. Anisotropic refinement from the proof of Heath-Brown's theorem
+
+The same primary source gives a useful stronger dyadic estimate before summing the four coordinate sizes. In §6, pp. 26–28 of [arXiv:math/0210333](https://arxiv.org/pdf/math/0210333), the displayed estimate following (6.7), followed by the summation over the \(Z_{ij}\) ranges in (6.8), gives
+\[
+ N(X_1,X_2,X_3,X_4)
+ \ll (\log H)^6
+ \left[
+  (X_1X_2X_3X_4)^{1/4}(X_1/X_2)^{1/8}
+  +(X_1/X_2)^{1/4}X_3
+ \right], \tag{6}
+\]
+where the \(X_i\) are the dyadic absolute coordinate scales, ordered \(X_1\ge X_2\ge X_3\asymp X_4\) (the comparability of the smallest two is his (6.4)), and \(H=\max X_i\). This follows directly from the stated dyadic proof, not from an assertion of a new height theorem. Even replacing the logarithmic factor by one extra power of \(\log H\) would suffice here: his intermediate \(\sigma\) is \(O(1+\log H)\) because \(F^2\ll X_1X_2X_3X_4\), and there are logarithmically many \(Z_{ij}\) boxes.
+
+In the construction of Section 1, for each primitive height dyadic range \(H_v\asymp H\), the coordinate scales are, up to fixed factors,
+\[
+ X_1\asymp H,\quad X_2\asymp (B/C)H,\quad
+ X_3\asymp (A/C)H,\quad X_4\asymp (A/C)H,
+\]
+because \(p/q\asymp A\). Thus only boundedly many coordinate dyadic boxes arise for that range. In (6) the first term is
+\[
+ O\!\left(H\,A^{1/2}B^{1/8}C^{-5/8}\right).
+\]
+The second is smaller up to a fixed constant, since its ratio to the first is \(A^{1/2}B^{-3/8}C^{-1/8}\le1\). The fixed-vector weight in Section 1 remains \(O(X^\varepsilon C/H)\). Multiplying and summing the primitive height ranges therefore gives the stronger denominator moment
+\[
+ \sum_{a,b,c}\frac1q\ll_\varepsilon X^\varepsilon
+ {\cal D},\qquad {\cal D}:=A^{1/2}B^{1/8}C^{3/8}. \tag{7}
+\]
+For \(B\asymp C\), \({\cal D}\asymp\sqrt{AB}\). The prior interpolation with the elementary \(q^{-1/2}\) moment applies as before, replacing its \(s=1\) endpoint \(C\) by \({\cal D}\).
+
+In particular (2)–(5) hold with \({\cal D}\) replacing \(C\) on their right-hand sides. The same replacement in (3) and its optional radial suppression gives the stronger exact homogeneous count. On the adjacent ray,
+\[
+ {\cal D}=T^{3-\delta/2+o(1)},\qquad
+ {\cal D}D_0^2/J\le T^{7-2\eta+o(1)}
+\]
+for \(D_0\le T^{7/2+\delta/2-\eta}\), and the other terms of (5) have fixed margins to \(T^7\) for small positive delta and eta. In particular \(D_0=T^{7/2}\) now has a margin of order delta in the leading exponent. This is a modest additional anisotropic improvement of the same moderate-denominator sector, with the generic large reduced denominators still open.
+
+Independent audit of Section 4: FULL PASS against the primary Heath-Brown argument before summation over X_i (equations (6.7)–(6.8)); anisotropic scaling, dominance and endpoint cutoff verified.
