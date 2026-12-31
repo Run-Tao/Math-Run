@@ -73,3 +73,9 @@ Both runs of the submitted Python and Lean checks exited 0 with matching output 
 The independent AI review passed the conditional CRT averaging, the arbitrary original-index selections, the reduced-denominator multiplicity, the pointwise removal under $q>t$, and the witness transfer including the cutoff at one. The reviewer separately tested 827 conditional residues, 700 masked products and 10,632 pointwise samples. A second review passed the four-distinct-prime obstruction in §6 after checking aggregation before taking absolute values and the loss from shared primes.
 
 Both runs of the submitted Python and Lean checks exited 0 with matching output. The tests cover 3,074 conditional classes, 2,540 ordered products, 1,025 original-gcd splits and seven Lean declarations. There were 125 retained nonzero projections with $n=L>B$ and six more with $B<n<L$. These checks are finite. The signed estimate for the remainder in (3) is open.
+
+## 13 · Conductor and additive truncation · 31 December 2026
+
+The independent AI reviewer passed the full unit masks, fixed multiplier t, witness multiplicities after dropping z, the two weight cancellations, mixed projections and absorption of large original gcds. The text now spells out why the cutoff in (4) includes conductor one in the retained range. The optional estimate on separate conductor squares is only sufficient. The reviewer's independent finite checks covered 1,386 quotient projections, 4,158 orthogonality tests and 6,625 weight inequalities.
+
+Both runs of the submitted checks exited 0 with matching output for 2,533 projector entries, 6,510 inversions, 55,037 normalization tests and seven Lean declarations. The reduction leaves a signed residual sum whose sampled bound remains unproved.

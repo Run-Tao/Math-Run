@@ -1,0 +1,23 @@
+C3 Codex verification record | 13
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_conductor_sampling.py
+Exact projector entries: 2533
+Charts: 62 inversion checks: 6510
+Nonzero intermediate and longer terms (including repetitions): 1810 21755
+Mixed normalization checks: 55037
+exit 0
+
+$ lean C3ConductorSampling.lean
+'C3ConductorSampling.mixed_normalization' depends on axioms: [propext]
+'C3ConductorSampling.quadratic_step' depends on axioms: [propext, Quot.sound]
+'C3ConductorSampling.low_conductor' depends on axioms: [propext, Quot.sound]
+'C3ConductorSampling.fourth_budget' depends on axioms: [propext, Quot.sound]
+'C3ConductorSampling.sample_cost' depends on axioms: [propext, Quot.sound]
+'C3ConductorSampling.gcd_cost' depends on axioms: [propext, Quot.sound]
+'C3ConductorSampling.short_denominator' depends on axioms: [propext, Quot.sound]
+exit 0
+
+Finite unit and additive projections, auxiliary arithmetic and exponent checks. The analytic proof is in the note. The residual sampled variance is open.
