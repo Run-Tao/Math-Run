@@ -100,3 +100,65 @@ The equalities use \(L=N/A\), with no numerical fitting. The reflected \(h<e\) b
 
 
 Independent mathematical audit: FULL PASS of the homogeneous Taylor expansion, joint radial/shifted-grid Fourier estimate, geometric series and fixed-norm imaginary quadratic count, and stated scale margins. External human peer review pending. The general far-carrier problem remains open.
+
+
+## 4. Stronger refinement: a second signed radial saddle
+
+The bound of the first three sections can be improved on the same compact far-saddle support to
+\[
+ \boxed{\quad X^\epsilon\left(\frac{A R}{\sqrt L}+N R^3\right).\quad}
+\]
+This proves strict small-direction deletion for \(R\le (A^2/N)^{1/3}X^{-\eta}\), subject to \(D=A/R\gg L\), which holds in the stated balanced and adjacent strict ranges. At balance this is \(R\le T^{2/3-\eta}\); on the adjacent top it is \(R\le T^{2/3-23\delta/18-\eta}\). The new gain comes from retaining the sign in the radial multiplier sum, not from improving the unsigned carrier count.
+
+First, the coefficient \(c_0\) in the Taylor formula of Section 1 is bounded above and below by positive constants on the compact \(r>s\) far-saddle support. In fact, for the two positive linear forms \(L_1(H)=\alpha-\beta\), \(L_2(H)=p^2\alpha-q^2\beta\), differentiation of \(G=\sqrt{L_1L_2}\) gives
+\[
+ G_{HH}[z,z]=-\frac{G}{4}\left(\frac{L_1(z)}{L_1(H)}-\frac{L_2(z)}{L_2(H)}\right)^2.
+\]
+The phase \(F\) has H-Hessian \(-G_{HH}/2\). The difference of the ratios at a unit transverse vector is bounded away from zero at the normalized far saddle, because its numerator is \(\pm(p^2-q^2)\det(z,H)\), with \(|p^2-q^2|\asymp N^2\), and the denominator is \(L_1(H)L_2(H)\asymp N^2\) for \(H\) normalized to size one. Thus the normalized transverse curvature is \(\asymp1\) after extracting \(L=N/A\).
+
+Do not Fourier-expand in the radial variable. Instead apply exact Poisson summation to the integer \(d\)-sum with the retained smooth normalized cutoff in \(\tau=d/D\). The phase \(d F_0\), \(F_0=F(P,w_*)\), gives modes indexed by integers \(n\), with
+\[
+ B=D(F_0-n),\qquad
+ I_B(\theta)=D\int W(\tau,\theta)e\left(B\tau+c_0 L\eta(\theta)^2/\tau\right)d\tau .
+\]
+The factors \(e(\ell\cdot s_\theta-p\theta_3+q\theta_2)\) are outside this integral. The amplitude \(W\) includes the exact small Taylor remainder \(e(E)\) and all normalized smooth stationary factors, with bounded seminorms. The \(k\) separation is unchanged.
+
+The following uniform theta Fourier estimates are the key:
+\[
+ \|\widehat I_B\|_{L^1}\ll
+ D\begin{cases}
+ (1+|B|)^{-1/2},& |B|\le C L,\\
+ (1+|B|)^{-M},& |B|>C L
+ \end{cases}
+\]
+for any fixed \(M\), when \(C\) is a sufficiently large constant depending on compact support. For the first range, the Fourier mass is at frequencies \(O(L X^\eta)\) up to tails negligible to any prescribed polynomial order.
+
+Here is a direct proof that includes the stationary transitions. For \(|B|\le1\), set \(\eta=L^{-1/2}z\). On bounded \(z\) the integral and its normalized parameter derivatives are \(O(D)\). For large dyadic \(z\), the phase derivative in \(\tau\) is \(\asymp z^2\); repeated integration by parts gives arbitrarily rapid decay in that dyad, including its normalized derivatives in \(z\) and the other theta coordinates. The Fourier \(L^1\) bound follows by affine scaling and summing dyads.
+
+For \(1<|B|\le C L\), put \(\eta=\sqrt{|B|/L}\,z\). The phase becomes \(|B|(\operatorname{sgn}(B)\tau+c_0 z^2/\tau)\). If \(B<0\) it is nonstationary throughout; if \(B>0\) it is nonstationary when \(|z|\) is sufficiently small or large, and the same dyadic normalized integration-by-parts argument gives rapid decay in \(|B|\) and in the large-\(z\) dyads. On the remaining compact \(c\le|z|\le C\) with \(B>0\), split by the sign of \(z\) and use the exact identity
+\[
+ \tau+c_0z^2/\tau=2\sqrt{c_0}|z|+
+        (\tau-\sqrt{c_0}|z|)^2/\tau.
+\]
+Remove the first, linear phase. The change \(u=(\tau-\sqrt{c_0}|z|)/\sqrt\tau\) is strictly monotone, with derivative uniformly bounded above and below on compact positive \(\tau,z\). It gives a quadratic integral \(e(Bu^2)\) with smooth compact amplitude in \(u\), uniformly in the normalized parameters. Every fixed parameter derivative of the integral after removal of the linear phase is \(O(B^{-1/2})\) by the elementary quadratic oscillatory integral estimate. There is no sharp boundary at the saddle: the original smooth \(\tau\) cutoff is retained in the changed amplitude, so stationary points entering or leaving its support are included. Bounded normalized Sobolev seminorms give its Fourier \(L^1\) bound \(O(B^{-1/2})\), invariant under rescaling eta and the bounded linear theta coordinate change. The removed linear phase has frequency \(2\sqrt{B L c_0}\) in eta, at most \(O(L)\) on this range. Other Fourier scales are bounded by polynomially small tails outside \(O(L X^\eta)\), since the largest inverse normalized eta scale is \(O(\sqrt L)\).
+
+For \(|B|>C L\), the \(\tau\) derivative is uniformly \(\asymp |B|\) on all theta support. Integrating by parts sufficiently many times gives \(O(D|B|^{-M})\) for all fixed theta derivatives (each derivative of the phase costs at most \(O(L)\), compensated by further integrations by parts). This proves the rapid Fourier \(L^1\) estimate and arbitrarily small unnormalized Fourier tails.
+
+The four high-frequency linear Farey factors from Section 1 may therefore be summed after Fourier inversion in theta. Their frequencies are still comparable to \(N\) throughout the effective Fourier supports, since \(L X^\eta\ll N\). The actual shifted-grid estimate applies uniformly, and the polynomial Fourier tails are harmless using arbitrarily many derivatives and even trivial bounds on the four Farey masses. With \(D\gg L\), at most one nearest integer \(n\) has \(|B|\le C L\). All other Poisson modes have \(|B|\gg D\) and their total is negligible to any prescribed polynomial order. The nearest mode outside \(|B|\le C L\) retains its rapid \(B\)-decay.
+
+For the nearest mode put \(b=D\|F_0\|\). The uniform bound after theta summation is thus, apart from the common stationary amplitude \(A/(N\sqrt{AN})\),
+\[
+ X^\epsilon D\begin{cases}(1+b)^{-1/2},&b\le C L,\\
+ (1+b)^{-M},&b>C L.
+ \end{cases}
+\]
+Sum over \(p,q\asymp N\) using the same norm count in Section 2. The \(b\le1\) contribution is \(\ll X^\epsilon(ND+N^2R)\). A dyadic \(1\le b\le CL\) contributes at most \(X^\epsilon(ND/\sqrt b+N^2R\sqrt b)\). The dyadic complement past \(CL\), up to \(D/2\), is absorbed by rapid decay. Hence the total radial and theta contribution for a fixed primitive direction is at most \(X^\epsilon(ND+N^2R\sqrt L)\) before the common stationary amplitude. Multiplying by \(A/(N\sqrt{AN})\) and by the \(O(R^2)\) directions gives
+\[
+ X^\epsilon R^2\frac{A}{N\sqrt{AN}}
+      (NA/R+N^2R\sqrt L)
+ =X^\epsilon\left(\frac{AR}{\sqrt L}+NR^3\right).
+\]
+This stronger bound uses no growing-dilation distribution theorem, and retains the same actual hard-endpoint weights and compact interior restrictions as before. It still does not handle generic primitive directions.
+
+
+Independent audit of Section 4: FULL PASS, including the exact signed radial Morse change, actual shifted-grid Fourier frequencies and weighted norm count. The strict large-common-offset-divisor sector is extended; generic primitive ratios remain open.
