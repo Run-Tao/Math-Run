@@ -92,3 +92,58 @@ After both deletions, (1) still gives \(\gg Q^2P^2/\log B\) actual near intersec
 {\rm ht}(q_1/q_2)>B^{4/3-\eta},\qquad 1\le r_d(e_1,e_2)<(\log B)^2.
 \]
 The corresponding positive diagonal portion of the unsigned Gauss-dual primitive expansion has weight \(\gg B^6/\log B\). This is a rigorous actual-domain obstruction to bounding the remaining joint moment by unsigned diagonal intersection counting, even after removing all large-multiplicity pairs and a substantial low-ratio sector. It does not show that all surviving intersections have multiplicity one. It proves no lower bound on the signed primitive moment, since other signed W contributions even within the y-diagonal square (and primitive subtraction as applicable) may cancel this positive subset. It is neither a counterexample to the desired joint estimate nor a Carmichael-number lower bound. The genuine remaining problem is to bound that signed excess (or another sufficient actual-sampled statistic), not to bound the absolute count of these near incidences.
+
+
+## 6. Stronger deletion: the surviving actual near intersections can all have multiplicity one
+
+Internal addendum, 31 December 2026. This uses the phase alignment of the true inverse-square fractions, in addition to the rank-one direction. It upgrades the positive-diagonal obstruction of sections 1–5 to the actual single-intersection sector. It still proves no signed lower bound.
+
+Keep the prime conductors d in [B,2B], scales Q=B^2, L=B^{2/3}, P=B^{1/3}, and the high reduced product ratio threshold K=B^{4/3-eta} of section 3. Fix two surviving edges e_i=(b_i,c_i), with actual q_i=b_i c_i and f_i=[b_i^{-2}]_{s_i}/s_i, s_i=b_i+c_i.
+
+For any actual intersection y in Y_d(e_1) intersect Y_d(e_2), let k_i be the unique integer lifting y q_i^{-1} modulo d and satisfying
+
+    |k_i-d f_i| <= c_0 d/L << P.
+
+The lift is unique because the signed interval has length O(P)<d, and it exists by the circle-distance definition of Y. It may lie just below 0 or just above d; this causes no problem. Distinct y give distinct lifted k_i, since multiplication by q_i^{-1} permutes residues. Every intersection gives
+
+    q_1 k_1-q_2 k_2 congruent to 0 mod d.
+
+If there are r>=R>=2 intersections, all occupied pairs (k_1,k_2) lie in the rectangle of side O(P) and in the congruence lattice just displayed. As in section 4, P^2=o(d) forces the occupied points to be collinear. Choose the generator (u,v) of their line direction intersected with that congruence lattice. It is a nonzero integer vector satisfying
+
+    q_1 u-q_2 v congruent to 0 mod d,
+    max(|u|,|v|) << P/(R-1).
+
+Because d is prime and q_1,q_2 are units modulo d, both u and v are nonzero: if one vanished, the other would be divisible by d, yet its magnitude is o(d). Both vectors (u,v) and (k_1,k_2) belong modulo d to the same one-dimensional subspace of F_d^2. Hence
+
+    k_1 v-k_2 u congruent to 0 mod d.
+
+Divide this last congruence by d and use the signed lift error. It yields the actual phase-alignment constraint
+
+    ||v f_1-u f_2|| << P^2/[d(R-1)] << 1/[P(R-1)].       (6)
+
+We now count possible labeled edge pairs and conductors satisfying r>=R in the high-ratio sector. Fix edge e_1, a possible direction (u,v) above, and let delta_R=C/[P(R-1)] with a fixed large enough C. For sufficiently large B, delta_R<1/2. The admissible actual f_2 values in (6) occupy the inverse image of one circle arc of length O(delta_R) under multiplication by the nonzero integer u. This inverse image is a union of at most |u| arcs (or at most 2|u| ordinary intervals if split at 0), of total length O(delta_R).
+
+Each f_2 is a reduced fraction of denominator s_2 in [2B,4B], because gcd(b_2,s_2)=1. Distinct reduced fractions in this range have circle spacing at least 1/(16B^2). For each fixed fraction, the denominator s_2 is fixed, and b_2^{-2} is fixed modulo s_2. The number of unit square roots of a fixed unit modulo s_2 is at most 2^{omega(s_2)+1}; b_2 lies in an interval shorter than s_2, and c_2=s_2-b_2 is determined. Thus each fraction has at most B^{o(1)} ordered actual edge labels. The number of possible e_2 in (6) is therefore
+
+    <<_epsilon B^epsilon (Q delta_R+|u|)
+    <<_epsilon B^epsilon Q/[P(R-1)],
+
+uniformly for 2<=R<=CP; for R>CP there is no intersection that large. The last inequality uses |u|<<P/(R-1) and Q>>P^2. This count is over all actual labeled edges, and dropping the condition that e_2 survives d can only enlarge it.
+
+There are O((P/(R-1))^2) possible integer direction vectors (with a harmless constant if the quotient is of bounded size). For each fixed edge pair and vector, q_1 u-q_2 v is a nonzero integer: equality would force the reduced height of q_1/q_2 to be at most O(P), contrary to K>>P. Its magnitude is O(QP)=B^{O(1)}, so it has only O(1) prime divisors in [B,2B]. This bounds all possible d for this quadruple, even though the direction was chosen depending on d and on the shifts. Since there are O(Q) choices of e_1, the number of ordered labeled (e_1,e_2,d) in this sector with r_d(e_1,e_2)>=R is
+
+    <<_epsilon B^epsilon Q * (P/(R-1))^2 * Q/[P(R-1)]
+    = B^epsilon Q^2 P/(R-1)^3.                           (7)
+
+Summing dyadic multiplicities R>=2 gives
+
+    sum_{high ratio, prime d, r_d>=2} r_d
+        <<_epsilon B^epsilon Q^2 P.
+
+For any fixed epsilon<1/3 this is o(Q^2 P^2/log B). Section 3 already deleted the low-ratio mass at o(Q^2 P^2/log B), on choosing its divisor-loss epsilon appropriately relative to eta. Therefore the lower bound (1) remains, up to a constant, on actual high-ratio pairs with exactly one near intersection:
+
+    ht(q_1/q_2)>B^(4/3-eta),   r_d(e_1,e_2)=1.
+
+Their unsigned positive near-near diagonal weight is still >> B^6/log B. This is stronger than the logarithmic-multiplicity result, since no multiple intersections at all are required for the obstruction.
+
+The conclusion is only about a positive portion of the actual primitive expansion. Signed near/far and far/far terms of W, and primitive subtraction where applicable, remain part of the full moment; the bandpass W has exactly zero sum over the full y residue system when L<d. Thus there is no claimed lower bound on the signed joint moment, no counterexample to (Joint), and no C3 lower bound. This identifies true single-intersection signed arithmetic as indispensable.
