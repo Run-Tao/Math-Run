@@ -55,3 +55,9 @@ The submitted Python and Lean files also exited 0 in both runs. The Python categ
 The same reviewer checked the A1 implications and the Theorem 2 repair for PR #8 at 41306cbe53. The least-prime condition now includes equality. The added proof for individual prime powers uses smaller cutoffs, with slack for overlaps and the dual product. Lower bounds for both edge sizes do not follow from upper bounds alone.
 
 The submitted Python and Lean files were rerun independently and exited 0. Python checked 19,420 tuples, 72,580 prime cases and 7,722 prime powers. Lean verified eight finite declarations. These results do not handle the full mixed product at the first-power threshold.
+
+## [10 · Nonlinear mixed threshold](../../research/codex/C3-Codex-10-nonlinear-mixed-threshold.md)
+
+31 December 2026. The independent AI reviewer passed the five overlap and deletion losses, the bad-prime and gap-modulus average, the primitive content bound, the Mahler scaling and the common divisor in the complementary-minor argument. The proof directly handles lines and conics, including zero restriction on $N=0$. The two determinant margins exceed $0.45\delta$ and $0.13$ before separate deletion losses. The critical value $p_*$ is the one identified in Antigravity R3. Equality is open.
+
+Additional reviewer checks covered 6,453 tuples, 2,907 overlaps, 10,954 lattice images and 25,812 conic tests. The submitted Python and Lean files also exited 0 on both runs. They cover 29,559 tuples and seven finite Lean declarations. No new global exponent follows.
