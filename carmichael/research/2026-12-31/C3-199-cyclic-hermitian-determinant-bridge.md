@@ -1,0 +1,167 @@
+# Cyclic Hermitian determinant bridge for the exact and near Korselt equations
+
+Independently AI-audited structural note, 31 December 2026. This is an exact algebraic reformulation, not a new counting bound. It identifies a deformation of the previously established rank-two common Gram geometry that retains the corrected integer residual.
+
+## 1. Universal cyclic matrix identities
+
+Let \(a,b,c,k,m\) be positive integers, and define
+\[
+ P=abc,\quad Q=ab+bc+ca,\quad S=a+b+c,\quad
+ e=kP-mQ-S,\quad D=m^2+k,\quad \Delta=3m^2+4k.
+\]
+Put \(\tau=\sqrt{\Delta}/2\), \(\omega=(m+i\sqrt{\Delta})/2\), so
+\[
+ \omega+\bar\omega=m,\quad \omega\bar\omega=D,\quad
+ \omega^2=m\omega-D,\quad \omega^3=-k\omega-mD.
+\]
+In the quadratic order \(\mathbb Z[\omega]\) form the Hermitian cyclic matrix
+\[
+ {\cal T}=\begin{pmatrix}
+ h_a&\omega&\bar\omega\\
+ \bar\omega&h_b&\omega\\
+ \omega&\bar\omega&h_c
+ \end{pmatrix},\qquad h_u=ku-m.
+\]
+Then, universally,
+\[
+ \det{\cal T}=k^2e. \tag{1}
+\]
+Indeed
+\[
+ \det{\cal T}=h_a h_b h_c-D(h_a+h_b+h_c)+\omega^3+\bar\omega^3,
+\]
+and \(\omega^3+\bar\omega^3=-km-2mD=-2m^3-3mk\). Expanding the three diagonal products gives (1).
+
+The base \({\cal T}-k\,\mathrm{diag}(a,b,c)\) has row sums zero and other eigenvalues \((-3m\pm\sqrt{3\Delta})/2\). Thus it has rank two, one positive and one negative eigenvalue. If \(\mathbf a=(a,b,c)^T\), then
+\[
+ {\cal T}\mathbf 1=k\mathbf a. \tag{2}
+\]
+
+Define \(d_{ab}=kab-m(a+b)-1\), and cyclically. The adjugate divided by \(k\) is again an integral Hermitian matrix:
+\[
+ {\cal V}=\frac{\operatorname{adj}{\cal T}}{k}
+ =\begin{pmatrix}
+ d_{bc}&-(1+c\omega)&-(1+b\bar\omega)\\
+ -(1+c\bar\omega)&d_{ac}&-(1+a\omega)\\
+ -(1+b\omega)&-(1+a\bar\omega)&d_{ab}
+ \end{pmatrix}. \tag{3}
+\]
+For example the first diagonal cofactor is
+\(h_bh_c-D=k d_{bc}\), and the (1,2) adjugate entry is
+\(\bar\omega^2-h_c\omega=-k(1+c\omega)\), using
+\(\omega+\bar\omega=m\). The other cofactors follow cyclically and by conjugation.
+
+The adjugate identities in dimension three give, including the singular cases,
+\[
+ {\cal T}{\cal V}=k e I,\quad
+ \det{\cal V}=k e^2,\quad
+ \operatorname{adj}{\cal V}=e{\cal T},\quad
+ {\cal V}\mathbf a=e\mathbf 1. \tag{4}
+\]
+Here the last equality follows from (2) and the first identity (or directly by multiplying the explicit matrix (3)). No division by \(e\) is required for these formulas.
+
+In particular its principal minors obey the deformed norm identities
+\[
+ d_{ab}d_{ac}-N(1+a\omega)=e h_a,\qquad
+ N(1+a\omega)=1+am+D a^2, \tag{5}
+\]
+and the analogous cyclic formulas. This is exactly the old divisor-product identity at \(e=0\), with an explicit defect for nonzero \(e\).
+
+## 2. Positivity and spectra in the near-Korselt scales
+
+The purely algebraic identities do not require positivity. For the counting interpretation assume \(a\asymp A,b\asymp B,c\asymp C\), \(A\lesssim B\asymp C\), \(m\asymp kA\), and \(|e|\ll B\) in the endpoint boxes, where \(mA\) tends to infinity. Then
+\[
+ h_a bc=ma(b+c)+S+e,\qquad
+ d_{ab}c=mab+a+b+e
+\]
+and their cyclic analogues. If the fixed bound on \(|e|/B\) is arbitrary, the terms containing \(m\) dominate it on these boxes. All \(h_u,d_{uv}\) are therefore positive. The leading principal minors of \({\cal T}\) are positive, except possibly its determinant. Accordingly it is positive definite for \(e>0\), positive semidefinite rank two for \(e=0\), and has signature \((2,1)\) for \(e<0\).
+
+In these scales the two larger eigenvalues of \({\cal T}\) are \(\asymp kB\). For instance its principal \(b,c\) block has entries \(O(kB)\), positive trace \(\asymp kB\), and determinant \(k d_{bc}\asymp k^2 B^2\), since \(a d_{bc}=mbc+b+c+e\). Thus both eigenvalues of that block are \(\asymp kB\). Cauchy interlacing and the norm bound \(O(kB)\) for the full matrix yield the assertion. Its third eigenvalue has sign \(e\) and magnitude \(\asymp |e|/B^2\) when \(e\ne0\), by (1), and is zero at \(e=0\).
+
+For \(e\ne0\), (4) gives the eigenvalues of \({\cal V}\) as \(ke\) divided by those of \({\cal T}\). Hence \({\cal V}\) has one positive large eigenvalue \(\asymp kB^2\) and two small eigenvalues of sign \(e\), of magnitude \(\asymp |e|/B\). For \(e=0\) it is PSD rank one, with the same large eigenvalue scale by the adjugate formula. Small corrected residual is therefore exactly a thin Hermitian rank-one deformation, rather than a heuristic small determinant.
+
+## 3. Real common Gram and its rational deformation
+
+Write
+\[
+ {\cal V}=G+i\tau[\mathbf a]_\times,\quad
+ [\mathbf a]_\times=\begin{pmatrix}0&-c&b\\c&0&-a\\-b&a&0\end{pmatrix}.
+\]
+Here \(G\) is the real symmetric matrix with diagonals \(d_{bc},d_{ac},d_{ab}\) and off-diagonals \(G_{12}=-1-mc/2\), \(G_{23}=-1-ma/2\), \(G_{31}=-1-mb/2\). Since \([\mathbf a]_\times\mathbf a=0\), equation (4) gives
+\[
+ G\mathbf a=e\mathbf1.
+\]
+For any real symmetric \(3\times3\) matrix \(G\), the determinant identity
+\[
+ \det(G+i\tau[\mathbf a]_\times)=\det G-\tau^2\mathbf a^T G\mathbf a
+\]
+follows by orthogonal diagonalization of \(G\) (the cross-product matrix transforms equivariantly, with an immaterial orientation sign) and expansion of the diagonal case. Hence
+\[
+ \det G=k e^2+\frac{\Delta}{4}eS. \tag{6}
+\]
+
+At \(e=0\), \(G\) is positive semidefinite of rank two: it is the real part of a Hermitian rank-one PSD matrix, and its imaginary skew part has rank two, forcing the real and imaginary vectors of a rank-one Gram factorization to be independent over \(\mathbb R\). Its kernel is exactly \(\mathbb R\mathbf a\). Thus it descends to the quotient lattice \(\mathbb Z^3/\mathbb Z(\mathbf a/g)\), where \(g=\gcd(a,b,c)\). Its three cyclic \(2\times2\) real minors have Gram determinants \(\tau^2 a^2,\tau^2 b^2,\tau^2 c^2\) by (5), matching the determinant-area structure of the old common triangle. A direct quotient determinant is computed below.
+
+For all \(e\), restrict to the sum-zero sublattice with basis \(p=(1,0,-1)^T\), \(q=(0,1,-1)^T\). Its real form is
+\[
+ R_{11}=kb(a+c)-mS,\quad
+ R_{22}=ka(b+c)-mS,\quad
+ R_{12}=kab-mS/2.
+\]
+Since \(p\times q=\mathbf1\), Cauchy-Binet and (4) give the determinant of the Hermitian restriction as
+\[
+ \mathbf1^T\operatorname{adj}({\cal V})\mathbf1
+ =e\mathbf1^T{\cal T}\mathbf1=ekS.
+\]
+Its imaginary off-diagonal is \(-i\tau S\), so
+\[
+ \det R=\frac{\Delta S^2}{4}+ekS,\quad
+ R[x,y]=-k(bx-ay)^2+
+ S\{(kb-m)x^2+(ka-m)y^2-mxy\}. \tag{7}
+\]
+The latter identity also shows the exact rank-one congruence \(R[x,y]\equiv-k(bx-ay)^2\bmod S\), interpreting the form with its integer polynomial coefficients.
+
+Choose a unimodular integer basis \(U\) with first column \(\mathbf a/g\), possible since that vector is primitive. Write \(\ell_i=\mathbf1^T u_i\) for its two complementary columns, and \(\ell=(\ell_1,\ell_2)^T\). Then \(g\mid e\) directly from the definition of \(e\), and the first column of \(U^T{\cal V}U\) is
+\[
+ (eS/g^2,\ (e/g)\ell_1,\ (e/g)\ell_2)^T.
+\]
+Its lower block has real symmetric part \(R_{\rm comp}\) and imaginary skew off-diagonal of magnitude \(\tau g\), because the scalar triple product of \(\mathbf a\) with the two complementary columns is \(\pm g\).
+
+When \(e=0\), the first row and column vanish and the lower Hermitian block has determinant zero. Consequently the quotient real Gram determinant is exactly \(\Delta g^2/4\). The sum-zero sublattice maps injectively to this quotient, with index \(S/g\), because the coordinate-sum homomorphism modulo \(S/g\) is surjective and its kernel is exactly the image of the sum-zero sublattice. This reconciles the two determinants in (7).
+
+When \(e\ne0\), take the Schur complement of the first diagonal entry. Its real part is the rational binary form
+\[
+ R_{\rm def}=R_{\rm comp}-(e/S)\ell\ell^T.
+\]
+The imaginary skew part remains of magnitude \(\tau g\). Since \(\det{\cal V}=k e^2\), the Hermitian Schur determinant is \(k e g^2/S\). Hence
+\[
+ \det R_{\rm def}=g^2\left(\frac\Delta4+\frac{k e}{S}\right). \tag{8}
+\]
+This is an exact rational deformation of the real quotient form of the common Gram geometry. Its denominator and the residue vector \(\ell\) must be retained; merely replacing it by an integral binary form of determinant \(\Delta g^2/4\) is not justified.
+
+For completeness one may choose the complementary basis with \(\ell=(1,0)\). Since \(U\) is unimodular, \(\gcd(S/g,\ell_1,\ell_2)=1\). A primitive row vector modulo \(S/g\) can be transformed to \((1,0)\) by a matrix of \(\mathrm{SL}_2(\mathbb Z/(S/g)\mathbb Z)\), which lifts to \(\mathrm{SL}_2(\mathbb Z)\). Adding integer multiples of the first basis column to the transformed complementary columns then sets the sums exactly to 1 and 0. If their real lower block is \(\begin{pmatrix}R_0&X_0\\X_0&Y_0\end{pmatrix}\), (8) becomes
+\[
+ S\left(R_0Y_0-X_0^2-\frac{\Delta g^2}{4}\right)
+ =e(Y_0+kg^2).
+\]
+This identity is not an independent saving: the residue \(Y_0\equiv-kg^2\bmod S\) is already forced by the basis and the rank-one congruence in (7). Indeed the sum-zero column has coordinates \((p_0,q_0,-p_0-q_0)\), and unimodularity with the sum-one column implies \(bp_0-aq_0\equiv\pm g\bmod S\), by expanding the determinant modulo \(S/g\). Apply (7).
+
+## 4. Exact angular formulation
+
+The same order gives the scalar identity
+\[
+ (1+a\omega)(1+b\omega)(1+c\omega)
+ =1-DQ-mDP-e\omega. \tag{9}
+\]
+It follows by expanding and substituting the quadratic and cubic powers of \(\omega\). At \(e=0\) the right side is negative real. Each factor on the left has strictly positive real and imaginary parts, so the sum of their arguments lies in \((0,3\pi/2)\). It equals \(\pi\) precisely for the exact homogeneous corrected equation \(e=0\), and conversely equality of the argument sum to \(\pi\) forces \(e=0\) by the imaginary part of (9). For the nearby regime in Section 2, the real part remains negative and the imaginary part is \(-e\tau\). In particular the angular defect from \(\pi\) has the same sign as \(e\) and magnitude
+\[
+ \left|\sum_{u=a,b,c}\arg(1+u\omega)-\pi\right|
+ \asymp \frac{|e|}{m^2P}
+\]
+when \(e\ne0\), since the real part has magnitude \(\asymp mDP\), and the ratio of imaginary part to real part tends to zero in those boxes.
+
+## Scope
+
+The exact \(e=0\) real quotient is the common triangle Gram structure already present in the C3 lattice/ideal calculations, and (5) is their norm-product identity. The cyclic Hermitian matrix packages these facts and gives an exact deformation, (1)-(8), for the nonzero corrected residual of the mixed B-process. This is different from the real ternary matrix \(k\,\mathrm{diag}(a,b,c)-m\mathbf1\mathbf1^T\), whose determinant is the raw residual \(k^2(kP-mQ)\). No uniform count of the Hermitian or rational binary deformations is proved. In particular the small determinant \(ke^2\) alone does not yield a count: reduction must control the residue-dependent rational form and the actual three vectors, not only its determinant or abstract class.
+
+Independent audit: FULL PASS of the determinant, adjugate, positivity/spectral bounds, real Gram and rational Schur deformation, and angular identity. External human peer review pending. No analytic counting theorem is asserted.
