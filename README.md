@@ -31,7 +31,7 @@ See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot
 | Math-Run, manuscript V2.1 | $58/169\approx0.343195$ | Earlier internally reviewed candidate |
 | Math-Run, determinant subdivision (C3-38) | $12/35\approx0.342857$ | Prior internally cross-reviewed candidate |
 | Math-Run, adaptive recentered prism (C3-123) | $119/348\approx0.341954$ | Prior independently AI-reviewed candidate |
-| Math-Run, projected Mahler height (C3-136) | **$178/525\approx0.339048$** | Latest independently AI-reviewed proof candidate; external review pending |
+| Math-Run, integral factorial and center rarity (C3-136) | **$178/525\approx0.339048$** | Latest independently AI-reviewed proof candidate; external review pending |
 | Research objective | $1/3\approx0.333333$ | Open |
 
 The approach combines an exact Korselt parametrization, affine lattice counting, geometry of numbers, a switched-modulus square sieve, and finite-field Fourier estimates. The new improvement uses a composite-modulus determinant, uniform affine point counting, and lattice subdivision; it does not assume the proposed short-arc estimate. The exponent optimization is checked separately with exact rational arithmetic and Lean. No RH or GRH is assumed in the manuscript.
@@ -39,6 +39,8 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 ### Latest research update · 31 December 2026
 
 **15:32 Beijing update: $C_3(X)\ll_\varepsilon X^{178/525+\varepsilon}=X^{1/3+1/175+\varepsilon}$.** The direct no-affine-lattice proof combines the [integral factorial determinant](carmichael/research/2026-12-31/C3-135-integral-coordinate-factorial-determinant.md), two birational projections and the uniform exceptional-center bound; it depends on the earlier analytic divisor, determinant-moment and switched-modulus square-sieve inputs, not an unproved energy estimate. [C3-136 full proof](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md) · [exact rational checker](carmichael/research/2026-12-31/C3NoLattice175Certificate.py) · [compiled finite Lean checks](carmichael/research/2026-12-31/C3Factorial175Certificate.lean). Multiple independent AI reviewers reproduced the strict margin. External human peer review is still pending. The earlier n=116 records below remain useful for proof history.
+
+**Endpoint research direction (abstract, not exponent fitting).** [C3-137: uniform obstruction and endpoint lemma](carmichael/research/2026-12-31/C3-137-uniform-profile-obstruction-and-endpoint-lemma.md) proves that even optimally chosen lower-set profiles in the present factorial-determinant/refinement architecture cannot reach $1/3$, including at genuinely live nearby boxes and with idealized zero persistent-curve cost. It does **not** rule out new counting methods. The precise next objective is a uniform averaged divisor incidence saving $N(A,B,C,M)\ll_\varepsilon BM(AC/B^2)^{1/3}X^\varepsilon$ when $B^2>AC$; this would prove the conjecture directly. That lemma remains open.
 
 **Earlier same-day improvement candidate: $C_3(X)\ll_\varepsilon X^{119/348+\varepsilon}$, where $119/348=1/3+1/116$.** The prior $12/35=1/3+1/105$ candidate has been superseded internally. The new proof uses the recentered integer graph prism and height-sensitive persistent curve estimates, with an exact adaptive-width global certificate. This is an unconditional proof candidate based on the previously reviewed analytic chain, not an externally peer-reviewed theorem. The $1/3$ endpoint remains open.
 
