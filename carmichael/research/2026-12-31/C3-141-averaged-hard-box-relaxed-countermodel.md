@@ -44,3 +44,22 @@ The quadruple (a,k,h,s) determines (a,m,k,s,q) bijectively on the constructed se
 whereas the construction gives ≫T¹²(log T)^7. Choose ε<1/105: contradiction.
 
 **Scope:** this is a hard-power-scale, genuinely averaged countermodel to the exact congruence plus all coprimality masks and canonical inverse/real-root conditions **with the discriminant-square and N-primality conditions omitted**. It is not a counterexample once N=am+1 is required prime, nor a counterexample to any true Carmichael bound. In the true problem the square condition and prime structure may both be essential. The logarithmic enlargement of s leaves all limiting T35 exponents unchanged, so it rules out a uniform positive-power saving from these relaxed conditions in any fixed open logarithmic neighborhood of the T35 box.
+
+
+## 3. Appendix: survival under arbitrary fixed polylogarithmic roughness filters
+
+Independently AI-cross-audited appendix extending section 2. N=am+1 is still not required prime, and square integrality is omitted. This strengthens only the stated relaxation: for every fixed B>0, N may be required to have no prime divisor ≤(log T)^B without changing its lower exponent.
+
+Put z0=(log T)^B. Let R=2⌈(log log T)^2⌉+1 (odd), D0=⌈z0^R⌉, G=⌈D0²(log T)^3⌉, L=D0^4(log T)^(B+10). All are T^{o(1)}. Repeat the hard-box construction with A=T⁴,K=T³,H=T⁶,S=T⁵ L, h prime in [H,2H]. Let C(d) count quadruples with gcd(a,s)=1 and d|N, for squarefree d composed of primes ≤z0 and ω(d)≤R; N=a²k−ah+1. Every d≤D0.
+
+Count first with g|a,s for g≤G. If gcd(g,d)>1 it is impossible, because N≡1 mod every prime dividing a. Otherwise write a=g a',s=g s'. The congruence becomes (g² a'² k+1)s'≡−a' mod h. The d|N condition implies a' unit mod d and for each such a' residue specifies exactly one k mod d, since gcd(g²a'²,d)=1. There are φ(d) residue classes for a'. Split a',k into these progressions modulo d. Weil completion for each fixed k and each a' progression is O(√h log h): h prime >d,g, and substitution a'=r+d u retains the two distinct simple poles of −a'/(g² k a'²+1). Summing over allowed k in the φ(d) classes costs O(φ(d)(K/d+1))=O(K), as d=T^{o(1)}≪K. Fourier expansion of s' costs O(log h). Uniform count per h:
+    A K S φ(d)/(g² d² h) + O(K√h(log h)²).
+Endpoint errors in counting a',k progressions are O(S/h·(A+K+d)), absorbed since S/h=T^−1+o(1). This also absorbs at most two invalid poles per fixed k/class.
+
+Truncate μ(g) at G to impose gcd(a,s)=1. For all g>G, drop d|N: after averaging h the integer (g² a'² k+1)s'+a' has O(1) prime divisors h~H, so tail per d is ≪AKS/G. There are at most D0 relevant d; total absolute tail ≪AKS D0/G. Sum the small-g analytic errors across h prime, d≤D0, g≤G: ≪D0 G H K√H log H. This is o(AKS/(log H·z0)) by the choice of L. Truncating the Euler sum over g adds ≪AKS D0/(G log H), also negligible. Thus for all these d, with errors summable to o(AKS/(log H·z0)),
+    C(d)= [AKS∑_{h prime~H}1/h] · [1/ζ(2)] · ∏_{ℓ|d}1/(ℓ+1) + error.
+Indeed φ(d)/d² · Σ_{(g,d)=1}μ(g)/g² = ζ(2)^{-1} ∏_{ℓ|d}[(ℓ−1)/ℓ²/(1−ℓ^{-2})] = ζ(2)^{-1}∏1/(ℓ+1).
+
+Bonferroni: the sum over d with ω(d)≤R of μ(d)1_{d|N} is at most 1_{gcd(N,P(z0))=1}, since R odd. In the multiplicative main term, the full ideal inclusion-exclusion product is ∏_{ℓ≤z0}(1−1/(ℓ+1))≥2/(⌊z0⌋+1), by extending the product to all integers 2,...,⌊z0⌋. The difference from truncation is bounded by Σ_{j>R} W^j/j!, where W=Σ_{ℓ≤z0}1/(ℓ+1)≤log(z0+1). Since R≫(log log T)^2 and W≪log log T, this tail is o(1/z0). Hence the lower count is ≫AKS/(log H·z0)=T^{12−o(1)}.
+
+All prior algebra/root/gcd checks are unchanged. S=T^{5+o(1)}≪H; q≈T^{10+o(1)}<N≈T¹¹; q/s²≈1/L→0; real b≈T⁵,c≈S; m≈T⁷; volume X=T^{35+o(1)}. Thus even imposing avoidance of every prescribed fixed polylog-range of small prime factors of N cannot yield a uniform T^{35/3+o(1)} averaged relaxed bound. This does not prove any obstruction when N is actually prime or when the discriminant is an integer square.
