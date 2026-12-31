@@ -1,0 +1,4 @@
+C3-132 weighted-height 16/47 finite Lean verification, 31 December 2026.
+Lean 4.19.0 x86_64-unknown-linux-gnu (official release commit 6caaee842e94).
+C3Mahler141Certificate.lean: 29 theorem declarations (normalizer reciprocal and 28 selected-vertex rational budget/margin inequalities); exit 0, no warnings; empty build log. SHA-256 d4cc615630bd08fc9566a77b06898c13ebbbf2777a54745febbc28504fefcf07.
+No sorry/admit/native_decide; explicit integer-pair rational operations/kernel decide. This is finite verification of chosen vertex inequalities, not a proof of enumeration completeness, convex analytic argument, or analytic counting chain. Separate Python Fraction source ran with all exact enumeration assertions passing.
