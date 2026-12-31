@@ -55,3 +55,7 @@ In balanced hard neighborhoods with \(AB/C\) and \(AC/B\) growing by positive po
 At the historical T35 scales \(A=T^4,B=C=T^5,M=T^7\), the feasible common-class range has \(r\gg T^3\). The theorem now gives strict power saving for \(r\le T^{4-\delta}\), a **nonvacuous** scale window (unlike the previous \(T^2\) cutoff). At balanced T21 endpoint scales \(A=B=C=T^3,M=T^4\), it gives strict endpoint count for \(r\le T^{2-\delta}\) above the necessary order-\(T\) threshold. The remaining large-minimum and other discriminant/norm sectors are not handled by this argument.
 
 All algebra, representation counting, gcd summation, and recovery were independently cross-checked by the review and coordinating agents. No complete endpoint estimate is asserted.
+
+The general endpoint cutoff from this contribution is \(R\ll M^{1/2}(BC/A^2)^{1/6}\), up to strict power margin, since \(AR^2\le M(ABC)^{1/3}\). Thus in the T35 historical box the stronger **endpoint-level** threshold is \(R\le T^{23/6-\delta}\), whereas \(T^{4-\delta}\) only ensures strict saving over the previous \(T^{12}\) box bound. Both are above the feasibility threshold \(T^3\). 
+
+The [Lean symbolic verification](C3PositiveNormCompletion.lean) proves the determinant-square and positive norm completion algebra for universally quantified integer variables. Both declarations compiled successfully in Lean 4.19.0 (exit 0); the number-theoretic representation count and recovery argument are not formalized there.
