@@ -89,3 +89,18 @@ At the balanced T21 scales A=B=C=T³,M=T⁴,K=T, V_i≤T^(9/2): ℓ=3 would give
 The graph formulation gives an explicit structural endpoint target: prove sufficiently strong arithmetic short-path multiplicity, not merely a pair-codegree or link-forest statement. In particular a degree bound of size (ABC)^(1/4) only gives the known square-root-per-row scale. The exact determinant/gcd condition on three consecutive triples and the shared-row reciprocal congruence for varying m are candidate inputs. Current arguments do not control the generic sequence of distinct large coprime proportionality moduli.
 
 A tiny CRT example with primitive cross normals and common k can produce cross-plane triangles for the normalized equation alone, but it does not enforce primality or hard scale; it is not a counterexample to the actual path hypothesis and is deliberately omitted from the theorem.
+
+## 6. Labeled three-path reduction by affine-line resultants
+
+Normalize each numerical row sign once and use this choice for both sides. The path hypothesis's no-repeated-numerical-label condition then ensures distinct endpoint labels are nonproportional: two primitive integral vectors proportional over Q differ only by sign. Fix independent endpoint rows n_0,n_3, the color k, and two nonzero signed integers d_1,d_2 (the determinants of consecutive three-row blocks, with orientation signs allowed).
+
+The central actual normal B of a length-three path satisfies n_0·B=±d_1 and n_3·B=±d_2, with a bounded choice of signs. Thus B lies on one of finitely many affine rational lines, none through zero. Integer points on such a line, if nonempty, form an affine progression B_0+t e (t∈Z, e primitive integral). We can take B_0 an occupied box point and e the primitive cross product of the endpoints, so all polynomial heights are controlled.
+
+Along this line let Q(t)=ab+bc+ca and G(t)=kabc−a−b−c. If it contains a positive actual point B_0, Q(B_0)>0. The nonzero direction e is not parallel to B_0 since the line does not contain zero. Decompose e into its component parallel to B_0 and its Q-bilinear orthogonal component; the latter is nonzero and strictly negative for Q because Q has signature (1,2). Consequently the discriminant of Q(B_0+t e) is strictly positive whenever it is quadratic. If the leading quadratic coefficient is zero, the parallel component is nonzero, making Q(t) nonconstant linear. All roots of Q are therefore real and represent nonzero null-cone vectors. At each such root, G≠0: if a coordinate vanishes the null condition forces another to vanish and the sum is nonzero; otherwise abc and a+b+c have opposite signs, as seen by writing c=−ab/(a+b) for two same-sign coordinates. Hence Res_t(Q,G) is a fixed nonzero integer of polynomial height. Every positive divisor value Q(t) at an actual point divides it, so there are X^ε choices, each with at most two t.
+
+Given a central normal B, the fixed k determines its m, and the canonical graph construction determines its unique edge (the middle two row labels). The fixed endpoints then determine at most a bounded number of length-three paths. Thus the number of such paths is O_ε(X^ε) for fixed (n_0,n_3,k,d_1,d_2). In particular restricting both determinant magnitudes to ≤D gives at most O_ε(X^ε D²) paths per endpoint pair.
+
+This is an exact divisor bound for determinant-labeled paths, not a bound after summing arbitrary labels: generic determinants can be of size √ABC and independent. The required uniform unlabeled path hypothesis remains open.
+
+
+Independent mathematical AI audit: PASS. The unlabeled path hypothesis remains open.
