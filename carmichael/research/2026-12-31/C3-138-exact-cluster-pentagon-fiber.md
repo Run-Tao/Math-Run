@@ -93,3 +93,11 @@ In fact the arithmetic obstructs the cyclic descent more strongly than period fi
 The [symbolic Lean Plücker verification](C3ClusterPlucker.lean) proves all ten displayed integer minor identities for universally quantified parameters satisfying the full fixed-fiber equation and definitions of \(d,v\), compiled under Lean 4.19.0 (exit 0).
 
 An elementary improvement to the fiber bound of section 5 is \(F(a,m)\ll_\varepsilon N^\varepsilon(1+\min(N/a^2,\sqrt{N/a}))\). Indeed split at \(b=\sqrt{N/a}\). Below it each fixed \(b\) gives divisor-many \(c\mid Nb+a\); above it the \(h\)-range and congruence give \(O(1+\sqrt{N/a})\) choices for \(h\), then divisor-many factor pairs. This is still far short of the uniform subpower fiber target.
+
+## 9. A weaker, imbalance-adaptive sufficient cluster estimate
+
+The uniform subpower fixed-fiber conjecture in section 5 is stronger than necessary. Let \(F_{a,m}(B,C)\) count the constrained fiber with \(b\asymp B,c\asymp C\). A weaker sufficient target, either pointwise or after averaging over \(a\asymp A,m\asymp M\), is
+\[
+ F_{a,m}(B,C)\ll_\varepsilon X^\varepsilon(BC/A^2)^{1/3}.
+\]
+Indeed, summing over the \(O(AM)\) choices of \(a,m\) gives exactly \(M(ABC)^{1/3}X^\varepsilon\le X^{1/3+\varepsilon}\). This automatically adjusts the permitted fiber size to the imbalance of the three normalized factors. The equivalently sufficient averaged divisor incidence in C3-137 uses fixed \(a,b\) instead of fixed \(a,m\), so the two forms offer distinct arithmetic routes to the same endpoint. Neither is established in the generic region.
