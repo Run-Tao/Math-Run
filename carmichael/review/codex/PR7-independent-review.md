@@ -61,3 +61,9 @@ The submitted Python and Lean files were rerun independently and exited 0. Pytho
 31 December 2026. The independent AI reviewer passed the five overlap and deletion losses, the bad-prime and gap-modulus average, the primitive content bound, the Mahler scaling and the common divisor in the complementary-minor argument. The proof directly handles lines and conics, including zero restriction on $N=0$. The two determinant margins exceed $0.45\delta$ and $0.13$ before separate deletion losses. The critical value $p_*$ is the one identified in Antigravity R3. Equality is open.
 
 Additional reviewer checks covered 6,453 tuples, 2,907 overlaps, 10,954 lattice images and 25,812 conic tests. The submitted Python and Lean files also exited 0 on both runs. They cover 29,559 tuples and seven finite Lean declarations. No new global exponent follows.
+
+## 11 · Thin strips and R5 review · 31 December 2026
+
+An independent AI reviewer attempted to falsify both strip bounds, including the linear restriction of Q, the discriminant on the saturated plane, the sign of the other root, degenerate cyclic references, overlapping labels and the endpoint exponents. The report passed. The note specifies the strict adjacent-ray gain for 0 < δ < 1. The reviewer separately checked 59,268 primitive row incidences and 13,575 line resultants.
+
+Both runs of the submitted Python and Lean checks exited 0 with matching output for 8,027 nonzero reduced rows, 12,400 additional rows, 102 exponent checks and eight Lean declarations. The reviewer also checked [the R5 review](PR10-pencil-review.md), reproduced the four errors in the original Lean draft and compiled the one-line modification. These are restricted estimates. No assertion about generic window occupancy or a new global bound is made.
