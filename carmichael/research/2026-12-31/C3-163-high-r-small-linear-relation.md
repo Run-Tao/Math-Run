@@ -102,3 +102,20 @@ tuples per form outside the exceptional norm sector. There are O(L^4) primitive 
     N_rel <<_epsilon X^epsilon (MK L^4+K A^2 L^5+AK L^4)
            <<_epsilon X^epsilon (MK L^4+MA L^5).
 This gives the claimed endpoint restricted saving. It does not constrain the complementary high-r region where every nondegenerate primitive integer relation has large coefficients, nor the d=0 or e=0 relation sectors. A generic Dirichlet/Siegel relation may have coefficients of order M^(1/3), far beyond L=T^eta with eta<2delta/15; hence no global cover follows.
+
+## 8. Independent audits and dyadic reduced-minimum extension
+
+The theorem in Sections 1–7 was independently hostile-audited with full PASS by two mathematical review lanes and the coordinating reviewer. Both reviewers checked the nonzero centered constant, quotient covolume, trace-zero nilpotent criterion, exceptional Pell count, split-line recovery, and restricted scope.
+
+The same theorem and bound hold without the assumption r~M, for a dyadic viable reduced minimum r~R<=O(M), provided the original balanced hard-box norm estimates Q(u),Q(w)~MA hold. This extension was independently audited with PASS. Indeed reduced positivity gives
+    Q(z) >= (r/2) z1^2 +(C0/2) z2^2,
+    C0~M^2/R
+by the discriminant and reduced inequalities. Hence
+    |u1|,|w1| << sqrt(MA/R), |u2|,|w2| << sqrt(AR/M).
+The V widths in Section 4 are O(MA/R, AR/M, A, A). The two-dimensional orthogonal projection of the box to the plane n^perp intersect ell^perp has area O(MA^2/R): project the largest coordinate axis (length O(MA/R)), and the perpendicular width supplied by the other three axes is O(A); if that largest axis projects to zero, the area is just O(A^2). The kernel covolume is now ||n_prim||~M^2/R, since C0~M^2/R dominates up to constants. Quotient covolume is therefore ~M^2/(R ||ell||), and their ratio remains O(A^2 ||ell||/M). Thus the rank-two bound is unchanged.
+
+For fixed primitive u, use the actual norm lower bound Q(u)>>MA and the anisotropic vector bound to obtain
+    ||H^T u|| >= Q(u)/||u|| >> sqrt(M A R).
+The companion diameter is O(sqrt(MA/R)), so their ratio is bounded below by a constant times R>=1, and there are O(1) companion vectors on the affine lattice line (the corresponding fixed-w argument is the same). The trivial number of primitive u choices for the exceptional Pell sector is O(A): if the second-coordinate width is at least a constant of order one, the product of the two widths is O(A); otherwise u2=0 and primitivity leaves only u1=+/-1. Floors and boundary constants are harmless. The affine form norm count, rank-one determinant restriction, Pell exceptional case, and split-line geometry remain exactly as above.
+
+Consequently the same uniform bound MK L^4+MA L^5 holds throughout viable dyadic R under these balanced norm assumptions; summing a dyadic logarithm is absorbed in X^epsilon. This does not alter the lack of a generic small-relation covering theorem.
