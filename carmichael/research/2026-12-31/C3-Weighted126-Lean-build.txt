@@ -1,0 +1,5 @@
+C3-129 weighted vertex arithmetic Lean verification, 31 December 2026
+Lean 4.19.0 x86_64-unknown-linux-gnu (official release commit 6caaee842e94).
+C3Weighted126Certificate.lean: 29 theorem declarations (1 reciprocal comparison and 28 exact finite vertex inequalities including margins); exit 0, no warnings, empty build log.
+SHA-256 e9dd342ca376c44a8672575adb2266785884e8ebd86110dcb6ef55cdb70c9504.
+No sorry/admit/native_decide. Integer-pair rational operations and kernel decide check budget and margin at selected vertices, not completeness of vertex enumeration, convex analytic reasoning or the number-theoretic theorem. Independently executed Python Fraction certificate separately covers enumeration.
