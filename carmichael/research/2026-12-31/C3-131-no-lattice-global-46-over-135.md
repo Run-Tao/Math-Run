@@ -75,3 +75,5 @@ The gap to \(z=46/135\approx0.3407407407\) is
 A worst vertex is \((38/315,1/7,1/7,187/945)\) with width \(u=12747/125000\). Uniform graph/refinement/curve slacks \(10^{-6}\) each fit well inside the exact margin; the usual dyadic and divisor losses are absorbed in \(\varepsilon\).
 
 A completely separate rational optimization by another independent reviewer, with \(\theta=4/5\) and a different affine envelope for some higher-degree factors, also certified \(46/135\). The current script and analytic argument therefore give the claimed full actual global count relying only on the original analytic divisor/moment/sieve estimates and the new generic graph-prism determinant. No claim of a proof of \(1/3\), full Lean formalization of analytic estimates or external peer-reviewed publication is made.
+
+The accompanying [C3Projection135Certificate.lean](C3Projection135Certificate.lean) also compiled successfully, with 29 exact finite rational vertex-check declarations (see [build log](C3-Projection135-Lean-build.txt)). This checks arithmetic at the selected vertices only; the Python enumerator and analytic proof are separate.
