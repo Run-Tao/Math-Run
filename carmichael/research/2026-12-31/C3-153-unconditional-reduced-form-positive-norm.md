@@ -95,3 +95,6 @@ The endpoint threshold is R≤M^(1/2)(BC/A²)^(1/6), up to strict power margin, 
 ## 5. Audit status
 
 Independent AI-assisted reviewers passed the elementary construction and absence of hidden ideal-class dependence; the root reviewer separately checked the norm identities and count. [C3ElementaryForm.lean](C3ElementaryForm.lean) contains eight universally quantified algebraic theorems (numerator, scaled discriminant, norm, pairing, basis determinant, norm transform, bilinear transform and discriminant transform), kernel-checked with Lean 4.19.0 using Std, exit code 0, without `sorry`. The number-theoretic norm counts and reduction are classical mathematical steps, not claimed formally verified here.
+## Subsequent strengthening
+
+[C3-155](C3-155-universal-common-lattice-triangle.md) supplies the universal third vector and proves that all three vertex charts have exactly the same reduced minimum. [C3-156](C3-156-rational-minimum-pell-sectors.md) removes the gcd(P,r) recovery weight entirely by solving the determinant equation first, and applies Pell norm counting to certain high-minimum rational-ratio sectors. Neither establishes the generic endpoint.
