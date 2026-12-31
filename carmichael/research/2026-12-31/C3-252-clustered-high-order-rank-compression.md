@@ -83,3 +83,89 @@ for all occupied tuples. Including the s coefficient v_0=sum v_i gives an embedd
 These facts provide a genuine rank/entropy structure, but the needed aggregate across denominator labels and subspaces is not established. In particular there is no claim that high rank-deficiency alone gives a subpower common-neighbor count, that all normals have full support, or that every high-degree fiber lies in a single D cell. The actual high-L endpoint and a useful high-order moment estimate remain open.
 
 **Internal review:** the tuple count, all-bin integer wedge rank compression and fixed-label projection count passed independent review and coordinating mathematical checks. No human peer review. The required global aggregate is still open; no exponent iteration is established.
+
+
+## 4. Uniform bounded rank via support-minor divisibility (all denominator supports)
+
+In fact the rank r of section 2 is bounded independently of p, on the clustered hard scales, even when the lcm is large and the a labels have overlapping prime factors. This uses full support factors, not only private singleton factors.
+
+Write x_i=a_i for i=1,...,p, x_0=s. The prime-level support factors d_S (nonempty subsets of {0,...,p}) are defined by putting one prime at each exponent level into the factor whose index set records which x_i contain that level. Then L=prod_S d_S and x_i=prod_{S containing i} d_S.
+
+Let N=S^perp intersect Z^p be the saturated annihilator lattice of rank h=p-r. Extend each normal v=(v_1,...,v_p) by v_0=sum_i v_i. The resulting integer lattice in Z^(p+1) has covolume within a fixed p-dependent factor of D_S, because the linear embedding v -> (v_0,v_1,...,v_p) has singular values between 1 and sqrt(p+1). Its rows satisfy
+
+    sum_{i=0}^p (L/x_i) v_i=0.
+
+Choose any nonzero h by h coordinate minor I of an integral basis of the extended normal lattice (if h=0 use the empty minor convention). Then this minor is divisible by
+
+    D_I=prod_{nonempty S subset I} d_S.
+
+Proof prime by prime: let E=max_i v_p(x_i) and E_out=max_{i outside I} v_p(x_i), with zero if there is no outside valuation. The terms outside I in the exact reciprocal relation are all divisible by p^(E-E_out). If this exponent is positive, some coordinate in I has exponent E and its coefficient L/x_i is a unit modulo p. Thus all restricted rows satisfy one linear congruence modulo p^(E-E_out) with a unit coefficient. Replace that coefficient's column in the h by h minor by the indicated linear combination of columns; this multiplies the determinant by a p-adic unit and makes an entire column divisible by p^(E-E_out). Hence the determinant is divisible by that prime power. The exponent of p in D_I is exactly E-E_out from the prime-level support definition. The statement is trivial if that exponent is zero.
+
+The outside set has size r+1, and every support factor not contained in I occurs in at least one outside label. Hence
+
+    D_I >= L / prod_{i outside I} x_i
+        >>_p L/(A^r B)
+
+using A≲B, since the outside labels are at most r of scale A and one of scale B (or r+1 of scale A). Since an integral coordinate minor has size at most the covolume of its basis lattice, the extended covolume and hence D_S are at least a p-dependent constant times L/(A^r B).
+
+Combine this lower bound with the occupied wedge upper bound from section 2:
+
+    L/(A^r B) <<_p D_S <<_p (L/A) Delta_H^(r-1),
+
+where Delta_H<<_p 1/(A X^theta), theta=eta/2 in the single-D-bin version of section 1. Canceling L/A^r gives
+
+    X^(theta(r-1)) <<_p B
+
+with constants allowed to depend on fixed p. Consequently for fixed eta and polynomial upper exponent of B, the occupied rank r is at most 1+O(log_X B/eta) asymptotically, independently of the chosen p. This is stronger than merely r<p for sufficiently large p. The support-minor bound also improves the fixed-label codegree of section 3 to
+
+    <<_{p,epsilon} X^epsilon (1+Q/L) B J X^(-theta(r-1)).
+
+This uses the same Delta_H and Lambda=Q/M. It is still a fixed-label bound, not the desired aggregate.
+
+## 5. A bounded-rank aggregate dichotomy: remove the c-in-span sector
+
+Fix a denominator tuple of p labels and s and consider only clustered actual q fibers for these labels (bins may vary between q). Let S_R be their common real span of c and all m(q) row vectors; this is the same span as c and the occupied z vectors by m=n c-qz. Its dimension r has the uniform bound in section 4. There are two exact alternatives.
+
+(A) If c is NOT in the real span of the occupied m rows, there is an integer vector lambda of polynomial height, orthogonal to all these rows and not to c. Indeed select a basis of at most r actual integer m rows and use rational nullspace elimination; p is fixed and every coordinate has polynomial height. For every occupied q, m=n c-q z and gcd(n,q)=1 (because Ln=qt-1) show that q divides the same nonzero integer lambda dot c. Therefore the fixed-label common-neighbor count in case (A) is subpower by the divisor bound, including actual factor labels. This by itself is not enough to bound the p-tuple aggregate.
+
+(B) If c IS in the span of the occupied m rows, then one obtains a much stronger aggregate over all denominator labels, independent of p in its power exponent. Choose r actual occupied q_j whose m rows span S_R, and r pivot coordinates where their evaluation matrix is invertible. This case has r equal to the rank of the m rows. Fix s, the q_j, and the r pivot a labels. Actual m_{ij} for these data are unique in the short interval and have polynomial height. There are unique rational coefficients alpha_j expressing f=c/L in that row basis, recovered from the invertible pivot matrix. They too have polynomial height. Every remaining admissible a label in this p-tuple must satisfy
+
+    1/a+1/s = sum_j alpha_j m_j(a),
+
+where m_j(a) is its actual neighbor value at q_j. Clear denominators by one positive integer P of polynomial height divisible by s and all coefficient denominators. Then P/a is an integer, so a divides P. Hence, once the pivot data are fixed, each additional coordinate has only X^epsilon possible values by the divisor bound. This remains true for ordered distinct labels and all cluster restrictions.
+
+There are O(B) choices of s. For fixed s, each q_j is an actual product b(s-b) with b in its comparable interval, so it has O(B) possibilities (including ordered factor labels if desired), NOT O(Q). There are O(A^r) ordered pivot label choices and only O_p(1) choices of pivot positions. Since the rank upper bound r_0 in section 4 is independent of p, the total number of denominator tuples of type (B) is at most
+
+    X^epsilon sum_{r<=r_0} B^(r+1) A^r.
+
+Each such tuple occurs in at most O(B) actual factor labels for its fixed s, so the aggregate clustered p-tuple mass from this entire case is
+
+    <<_{p,epsilon} X^epsilon sum_{r<=r_0} B^(r+2) A^r.
+
+Its power exponent is bounded independently of p (for fixed eta and hard scales). Choosing p sufficiently large, the high-tail transfer factor X^{-(eta/2)(p-1)} from section 1 makes this portion negligible. This is a genuine bounded-rank aggregate deletion, not merely a fixed-label count.
+
+Case (A), in contrast, still only has a subpower fixed-label codegree; the number of unique denominator tuples in that case remains uncontrolled. In particular generic tuples occupied at a single q can fall in case (A), and summing A^p is insufficient. No overall high-degree or endpoint theorem follows from this dichotomy.
+
+## 6. Short additive relations preserved inside clustered actual fibers
+
+There is also a direct arithmetic consequence at the fiber level. For a neighbor put A_i'=a_i+s and B_i'=a_i m_i. The exact m-only congruence is
+
+    s B_i'+A_i' congruent to 0 mod q.
+
+Inside one D bin of width O(AM/H), the ratios B_i'/A_i'=D_i/s have spread O(AM/(BH)). Let u be any integer coefficient vector with sum_i u_i A_i'=0 and |u|_1<=c H/J for a sufficiently small fixed c. Then sum_i u_i B_i' is divisible by q. Subtract one common slope times the vanished A'-relation: its absolute value is O(|u|_1 AM/H)<q by the cutoff and J=AM/Q. Thus
+
+    sum_i u_i B_i'=0.
+
+This is an exact bounded-length additive-relation preservation statement on the actual clustered graph; no coprimality between distinct a labels is needed. It is not a random concentration assertion.
+
+One can additionally partition a into H_a=ceil(X^theta) equal bins, and D into H_D=ceil(J X^theta), with theta=eta/4 in place of the single-bin choice. High fibers R>=J X^eta still contain >>_p R^p/(H_a H_D)^(p-1) ordered distinct tuples in a common double cell by the same argument as section 1. Their a spread is U_a=O(A X^-theta). For integer coefficients of norm |u|_1<=c min(H_D/J,B/U_a), a relation sum u_i A_i'=0 also forces sum u_i=0 (write A_i'=A_0'+small error, with A_0'~B), hence sum u_i a_i=0. Conversely an integer relation annihilating both 1 and a annihilates A', and by the preceding arithmetic argument it annihilates B' if short enough.
+
+For p distinct a labels in the small a cell, the saturated lattice of relations orthogonal to 1 and a has rank p-2 and covolume <=O_p(U_a), by the wedge of 1 and the vector a after subtracting a common translate. Fixed-dimensional successive minima have product bounded by a p-dependent constant times this covolume and every nonzero integer vector has length at least one. Consequently all but O(log_X A/theta) independent relation vectors can be chosen with norm below a fixed constant times X^theta (use a smaller power slack if necessary to satisfy the |u|_1 cutoff). These vectors annihilate B'. Thus the vector B' lies in a real subspace of bounded dimension O(log_X A/theta), independently of p. This is another exact rank compression for clustered full or m-only neighbors. Bounding the number of actual large clusters from these additive relations and a divides B' is not established.
+
+For actual full-k solutions one additionally has t_i=h_i/(a_i+s)=(D_i+1)/q in an interval of width O(J/H_D), and the exact quadratic reciprocal identity
+
+    k_i=t_i [1+(s+q/s)/a_i+q/a_i^2] - 1/(a_i s)-1/a_i^2.
+
+This follows from m_i=(q t_i-1)(1/a_i+1/s) and k_i=(m_i+h_i)/a_i. It supplies further integer values close to a fixed quadratic in 1/a on each t cluster, but no counting theorem for these values is asserted.
+
+**Addendum review:** Sections 4–6 passed independent review and coordinating checks. The uniform bounded rank is independent of p at fixed positive clustering margin; the c-in-span sector is aggregate-controlled, but the complementary nonspan incidence sector remains open. No global exponent change.
