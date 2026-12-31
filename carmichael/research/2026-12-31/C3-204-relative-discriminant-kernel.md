@@ -68,3 +68,28 @@ Independent audits: FULL PASS (two separate mathematical checks of the Pell norm
 
 
 [Lean algebra certificate](C3NearRelativeKernel.lean): three universal polynomial identities for the Pell completion, h-resultant, and same-kernel remainder. Actual Lean 4.19.0 compilation exited 0 without output/warnings and no `sorry`. The Pell counting theorem and analytic transfer are not formalized by this certificate.
+
+
+## 4. Complementary small absolute deformation kernel with a bounded squarepart of S
+
+There is also a direct count if the absolute kernel sf(Δ') is small, without requiring the relative kernel sf(ΔΔ') to be small. This uses a bound on the squarepart of the sum S, and the generic unrestricted sector remains open.
+
+Write
+    S=s0 f², Δ'=D' z²,
+where s0,D' are positive squarefree integers, and let g=gcd(s0,D'). Since S|Δ'=D'z², prime-by-prime valuations show f(s0/g)|z. Indeed if v_p(S)=2u+v with v∈{0,1}, and v_p(D')=w∈{0,1}, then v_p(z)≥ceil((2u+v−w)/2)=u+1 precisely when v=1,w=0, and at least u otherwise. Thus write z=f(s0/g) u1 with positive integer u1. Substitution into Δ'=Δ S²+4ekS yields
+    s0(D' u1²−g² f² Δ)=4 e k g².
+For fixed nonzero e,k,D', the possible g|D' are divisor-many, and the nonzero fixed integer on the right gives divisor-many positive s0. Now fix a possible f. S=s0 f² is determined, and the quadratic equation becomes
+    D' u1²−3 g² f² m²=4 g² f² k+4 e k g²/s0.
+This is an integer equation for the occupied labels; divisibility not giving an integer discards the choice. Its right side is nonzero exactly when e≠−S, since k,g,f are positive. Multiply by D' and write 3D'=D'' d² with D'' squarefree. The resulting equation
+    (D' u1)²−D'' (d g f m)²
+        = D'[4 g² f² k+4 e k g²/s0]
+has fixed nonzero polynomial-height norm. If D''=1 factor the difference of squares; otherwise use the same uniform bounded-height ideal/unit argument as in Section 2. Thus for each fixed e,k,D',g,s0,f we have divisor-many m and u1, hence m,S, and by the same positive h-divisor resultant of Section 2 divisor-many a,b,c.
+
+For E≥1, D_*,F_*≥1, count the actual labels in the same near hard boxes, with
+    0<|e|≤E, e≠−S, sf(Δ')≤D_*, and f=sqrt(S/sf(S))≤F_*.
+Summing e,D',f, the divisor-many g,s0 labels, and k with weight 1/k yields
+    M_abs(E,D_*,F_*) ≪_epsilon X^epsilon E D_* F_*.
+No coprimality or primality is assumed. The degenerate e=−S corresponds to the raw homogeneous resonance kP=mQ, already separately bounded by X^epsilon C in C3-201 (and no larger than X^epsilon A^1/2 B^1/8 C^3/8 by its anisotropic refinement). The case e=0 is outside this nonzero residual count. The same W≤X^ν endpoint truncation from Section 3 applies unchanged; its principal contribution is at most D_* F_* K BC/J, with strict saving relative to the sufficient full target ABC K/J whenever D_* F_*≤A X^(−η). This covers, for example, squarefree or subpower-squarepart S with a small absolute deformation kernel. It makes no assertion on generic S or generic large absolute kernel.
+
+
+Independent audit: FULL PASS of Section 4, including prime-power valuations, nonzero Pell/split norm, and the endpoint transfer. Generic absolute kernel and unrestricted squarepart remain open.
