@@ -79,3 +79,24 @@ but both D and the nonzero right side vary, and fixing p,q,ell and D separately 
 
 
 Independent audit: PASS of the nonzero nearest-square factorization, weighted twist multiplicity, compact stationary transfer, and small individual-kernel imaginary norm estimate. External human peer review pending.
+
+
+## 5. Small squarefree kernel of the product itself
+
+One can control a subpower squarefree kernel of UV without any bound on the individual kernels. This is different from Section 3. Write UV=D r² with D>0 squarefree and r>0. Fix q,u,v,D. The exact quadratic completion is
+    [uv(4p−q(u+v))]²−4uv D r²=(uv)² q²(u−v)².
+To check it, use
+    4(2p−qu)(2p−qv)=(4p−q(u+v))²−q²(u−v)²
+and UV=uv(2p−qu)(2p−qv).
+
+When u≠v the right side is a fixed nonzero polynomial-height integer. Replace uvD by its positive squarefree kernel, absorbing twice its square factor into r. If this kernel is one, factor the difference of squares. Otherwise the resulting real quadratic norm equation has divisor-many principal ideals of that norm in the maximal order, uniformly in the quadratic field, because each rational prime has at most two prime ideals above it. The polynomial-height bounds on both embeddings, together with the nonzero integer norm, bound their logarithms by O(log X). Generators of a fixed ideal differ by units, whose infinite-order absolute log-step is at least log((1+sqrt(5))/2), uniformly in real quadratic fields by the integral trace and norm. Thus there are only X^epsilon possible integer solutions to this completion. In particular p,r have divisor-many choices for fixed q,u,v,D. On the compact near determinant branch the number of possible w is again O(1+W/N).
+
+Sum q≤O(K) with weight O(1/q), u,v of scale A, and squarefree D≤Dcut to obtain
+    weighted mass with u≠v and sf(UV)≤Dcut
+    ≪_epsilon X^epsilon A² Dcut (1+W/N).
+If u=v then UV=U² is a square, so the degenerate zero norm is covered by Section 2. Consequently the full small-product-kernel mass, allowing u=v, is
+    ≪_epsilon X^epsilon [A² Dcut (1+W/N)+A+W K A³/N].
+At balanced N≈AK this controls sf(UV)≤X^epsilon (absorbing a subpower loss), even when both individual squarefree kernels are large due to a large common squarefree part. It does not control a genuinely power-large kernel D. The same dyadic stationary-shell integration applies, with tails harmless as stated before.
+
+
+Independent audit of Section 5: PASS, including the exact product-kernel Pell identity and nonzero norm for u≠v. Generic power-large product kernel remains open.
