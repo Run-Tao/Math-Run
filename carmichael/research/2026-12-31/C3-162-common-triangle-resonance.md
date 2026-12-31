@@ -84,3 +84,11 @@ A cleaner proof of Section 2 avoids its signed-coefficient case split entirely. 
 Since fixing k,x,y,z and any one signed deviation n_a=r−kxy, n_b=r−kxz, n_c=r+k yz determines r, the identical bound of Section 3 holds for each of the three near-resonance sectors |n_i|≤U (or their union, a factor three). At exact zero, cyclic formulas give W=a k·integer, b k·integer, c k·integer, respectively. In a hard neighborhood where M exceeds BC/A (respectively C or B) by a fixed power, the relevant zero is empty.
 
 The cleaner indefinite-form argument was obtained by an independent mathematical reviewer; both algebraic proofs count the same sector.
+
+## 5. Large common divisor of the reduced minimum and k
+
+The exact identity rQ=kC1+W also shows that gcd(r,k) divides the fixed positive row norm W. Fix the nonzero integer row (x,y,z). The possible divisors g of W with g≥G are divisor-many. For each such g, the positive k≪K that are multiples of g number O(K/g), without an additive endpoint term. Thus only O_ε(X^ε K/G) k labels occur in the sector gcd(r,k)≥G. Applying the independently audited per-row estimate of [C3-161](C3-161-triangle-row-lattice-resultant.md) and its identical weighted row summation gives
+
+    N(r≤R, gcd(r,k)≥G) ≪_ε X^ε (M/(A G))(ABC)^(3/4)(R/M)^(5/4).
+
+For R≈M this reaches endpoint size when G≥(ABC)^(5/12)/A, namely G≥T^(11/6) at T35 or G≥T^(3/4) at balanced T21. If G exceeds the k range there are no points. This covers another genuine high-minimum subgroup, including those for which k divides r, without assuming resonance; no statement that gcd(r,k) is typically large is made. Independently AI-audited: PASS.
