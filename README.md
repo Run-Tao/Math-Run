@@ -12,7 +12,7 @@ For independent AI or human collaborators: [multi-agent collaboration and review
 
 | Research direction | Current status | Target |
 | --- | --- | --- |
-| Three-prime Carmichael numbers | **Latest unconditional upper-bound proof candidate:** $149/438=1/3+1/146\approx0.340183$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
+| Three-prime Carmichael numbers | **Latest unconditional upper-bound proof candidate:** $158/465=1/3+1/155\approx0.339785$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
 | Strong Goldbach conjecture | Open; conditional reductions, local estimates, and finite verification | Every even integer $N\ge 4$ is a sum of two primes |
 
 ## 1. Three-prime Carmichael numbers
@@ -23,7 +23,7 @@ The earlier manuscript develops the $58/169$ candidate. The previous composite-m
 
 $C_3(X)\ll_\varepsilon X^{12/35+\varepsilon}.$
 
-See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). The 13-page English V3.0 companion remains a proof foundation; the latest $149/438$ candidate and new proof are linked in the update below. External peer review is still pending.
+See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md). The 13-page English V3.0 companion remains a proof foundation; the latest $158/465$ candidate and new proof are linked in the update below. External peer review is still pending.
 
 | Reference | Upper-bound exponent | Status |
 | --- | ---: | --- |
@@ -31,14 +31,14 @@ See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot
 | Math-Run, manuscript V2.1 | $58/169\approx0.343195$ | Earlier internally reviewed candidate |
 | Math-Run, determinant subdivision (C3-38) | $12/35\approx0.342857$ | Prior internally cross-reviewed candidate |
 | Math-Run, adaptive recentered prism (C3-123) | $119/348\approx0.341954$ | Prior independently AI-reviewed candidate |
-| Math-Run, projected Mahler height (C3-133) | **$149/438\approx0.340183$** | Latest independently AI-reviewed proof candidate; external review pending |
+| Math-Run, projected Mahler height (C3-134) | **$158/465\approx0.339785$** | Latest independently AI-reviewed proof candidate; external review pending |
 | Research objective | $1/3\approx0.333333$ | Open |
 
 The approach combines an exact Korselt parametrization, affine lattice counting, geometry of numbers, a switched-modulus square sieve, and finite-field Fourier estimates. The new improvement uses a composite-modulus determinant, uniform affine point counting, and lattice subdivision; it does not assume the proposed short-arc estimate. The exponent optimization is checked separately with exact rational arithmetic and Lean. No RH or GRH is assumed in the manuscript.
 
 ### Latest research update · 31 December 2026
 
-**15:18 Beijing update: $C_3(X)\ll_\varepsilon X^{149/438+\varepsilon}=X^{1/3+1/146+\varepsilon}$.** The direct no-affine-lattice proof combines the recentered determinant, opposite-basepoint projection and stronger Mahler height; it depends on the earlier analytic divisor, determinant-moment and switched-modulus square-sieve inputs, not an unproved energy estimate. [C3-133 full proof](carmichael/research/2026-12-31/C3-133-no-lattice-149-over-438.md) · [exact rational checker](carmichael/research/2026-12-31/C3NoLattice146Certificate.py) · [compiled finite Lean checks](carmichael/research/2026-12-31/C3Mahler146Certificate.lean). Multiple independent AI reviewers reproduced the strict margin. External human peer review is still pending. The earlier n=116 records below remain useful for proof history.
+**15:25 Beijing update: $C_3(X)\ll_\varepsilon X^{158/465+\varepsilon}=X^{1/3+1/155+\varepsilon}$.** The direct no-affine-lattice proof combines the recentered determinant, opposite-basepoint projection and stronger Mahler height; it depends on the earlier analytic divisor, determinant-moment and switched-modulus square-sieve inputs, not an unproved energy estimate. [C3-134 full proof](carmichael/research/2026-12-31/C3-134-no-lattice-158-over-465.md) · [exact rational checker](carmichael/research/2026-12-31/C3NoLattice155Certificate.py) · [compiled finite Lean checks](carmichael/research/2026-12-31/C3Mahler155Certificate.lean). Multiple independent AI reviewers reproduced the strict margin. External human peer review is still pending. The earlier n=116 records below remain useful for proof history.
 
 **Earlier same-day improvement candidate: $C_3(X)\ll_\varepsilon X^{119/348+\varepsilon}$, where $119/348=1/3+1/116$.** The prior $12/35=1/3+1/105$ candidate has been superseded internally. The new proof uses the recentered integer graph prism and height-sensitive persistent curve estimates, with an exact adaptive-width global certificate. This is an unconditional proof candidate based on the previously reviewed analytic chain, not an externally peer-reviewed theorem. The $1/3$ endpoint remains open.
 
@@ -52,7 +52,7 @@ The approach combines an exact Korselt parametrization, affine lattice counting,
 | [C3-120 metaplectic sum-divisor flattening](carmichael/research/2026-12-31/C3-120-metaplectic-sum-divisor-flattening.md) | New first-power sum-divisor sector, including retained composite moduli |
 | [C3-119 first-modulus relaxation obstruction](carmichael/research/2026-12-31/C3-119-first-modulus-relaxation-obstruction.md) | Rigorous lower barrier for the relaxed model, not actual Carmichael counts |
 
-The earlier V3.0 manuscript below remains the prior $12/35$ proof foundation; the $119/348$ proof is documented in C3-121–123, with newer independent transfers and improvements through C3-133.
+The earlier V3.0 manuscript below remains the prior $12/35$ proof foundation; the $119/348$ proof is documented in C3-121–123, with newer independent transfers and improvements through C3-134.
 
 ### Manuscript and verification
 
