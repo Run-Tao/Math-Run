@@ -43,7 +43,7 @@ Multiplying these powers p^j gives q with k'/162≤q≤k', no other omitted prim
 
 Write α'=d'β with d' its positive integer coordinate content in O_L and β primitive. At p|q, the simple component α'_1≡−m' is a unit, so p∤d'. Thus gcd(q,d')=1. Since [O_L:Z[α']]=(d')³[O_L:Z[β]] (integral bases 1,β,β² and their scaled counterparts), q|[O_L:Z[β]]. In particular D_L q²|disc(β). Each nonzero trace-cone β has degree three, because q_L(n)=6n² for rational integers n. Hence disc(β)≠0 of polynomial height.
 
-For fixed β, enumerate q as a divisor of disc(β), and k' as one of the bounded possibilities q≤k'≤162q (or the exact 2,3 correction factors). For each p^j||q, choose one degree-one local component as the simple component. Its value determines μ_p=−β_1 mod p^j since the actual tuple obeys α'_1=d'β_1≡−m'. The other rank-two factor has β_2≡2μ_p mod p^j O_{E_p}; discard labels failing this condition. Combining μ_p by CRT gives μ mod q with
+For fixed β, enumerate q as a divisor of disc(β), and k' via the explicit bounded correction factors k'/q ∈ {1,2}·{1,3,9,27,81}. The inequality q≤k'≤162q alone would not suffice; the exact construction in Section 2 supplies the finite list. For each p^j||q, choose one degree-one local component as the simple component. Its value determines μ_p=−β_1 mod p^j since the actual tuple obeys α'_1=d'β_1≡−m'. The other rank-two factor has β_2≡2μ_p mod p^j O_{E_p}; discard labels failing this condition. Combining μ_p by CRT gives μ mod q with
     m'≡d' μ (mod q).
 These are at most 3^{ω(q)} choices, divisor-many. The same labels are valid across all admissible d',t,m'. In particular one must not sum over K possible k' before fixing β.
 
