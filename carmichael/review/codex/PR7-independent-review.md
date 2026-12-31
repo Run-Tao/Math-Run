@@ -47,3 +47,11 @@ Both submitted scripts were also rerun independently and exited 0. The nine Lean
 31 December 2026. The same independent AI reviewer found no required mathematical correction. The audit checked the signed CRT classes, residual prime powers, factorial and modular divisibility without double counting, polynomial persistence, both cubic and quartic exceptions, first-moment absorption and stability in a neighborhood. It reproduced the eight rational maxima in §4 and the minimum margin $1/168$. Its additional checks covered 3,407 mixed pairs including 665 requiring mixed signs, 1,481 square lifts and 16 nonzero determinants of degrees 3–9.
 
 The submitted Python and Lean files also exited 0 in both runs. The Python categories of 1,476 mixed and 1,496 split-sign pairs can overlap. An initial synthetic test anchor in development failed the unit condition on $Q$ and was replaced by a valid one before the reruns. The seven Lean statements cover finite algebra and inequalities. The separated-moment bound and a global improvement are open.
+
+## [09 · Polynomial single-edge divisors](../../research/codex/C3-Codex-09-polynomial-edge-witnesses.md) and [review of PR #8](PR8-edge-and-energy-audit.md)
+
+31 December 2026. The independent AI reviewer passed the proof including the polynomial-height uniformity, excluded zero resultants, common support in $K(-2a)$ before summing over $k$, the two rank-one cases and the quantitative $T^4$ split for $0<\eta\le2$. Its extra checks used 6,106 tuples and 190,320 modulus cases, including 8,731 simultaneous bad-support cases.
+
+The same reviewer checked the A1 implications and the Theorem 2 repair for PR #8 at 41306cbe53. The least-prime condition now includes equality. The added proof for individual prime powers uses smaller cutoffs, with slack for overlaps and the dual product. Lower bounds for both edge sizes do not follow from upper bounds alone.
+
+The submitted Python and Lean files were rerun independently and exited 0. Python checked 19,420 tuples, 72,580 prime cases and 7,722 prime powers. Lean verified eight finite declarations. These results do not handle the full mixed product at the first-power threshold.

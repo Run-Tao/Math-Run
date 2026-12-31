@@ -1,0 +1,25 @@
+C3 Codex verification record | 09
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_polynomial_edges.py
+Tuples, edge tests with r>1, nonlinear r>1, F=0, e>1: 19420 64652 25885 459 3884
+Prime tests, simultaneous bad primes, K degree drops, good b roots: 72580 1117 3420 55755
+Prime-power tests, ramified tests with roots: 7722 430
+Endpoint budgets including eta=2 passed
+PASS (finite checks only)
+exit 0
+
+$ lean C3PolynomialEdges.lean
+'C3PolynomialEdges.exact_edge' depends on axioms: [propext, Quot.sound]
+'C3PolynomialEdges.line_identity' depends on axioms: [propext, Quot.sound]
+'C3PolynomialEdges.line_remainder' depends on axioms: [propext, Quot.sound]
+'C3PolynomialEdges.bad_support' depends on axioms: [propext, Quot.sound]
+'C3PolynomialEdges.line_divisor' depends on axioms: [propext, Quot.sound]
+'C3PolynomialEdges.delta_linear' depends on axioms: [propext, Quot.sound]
+'C3PolynomialEdges.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3PolynomialEdges.perturbed_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+The eight Lean statements concern integer identities and exponent arithmetic. The line count, resultant exclusion and weighted summation rely on the paper proof.
