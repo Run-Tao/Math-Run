@@ -79,3 +79,17 @@ Study the pentagon with adjacent-coprime coordinates, fixed a,N, h congruence. T
 ## 7. Symbolic Lean verification
 
 [C3ClusterPentagon.lean](C3ClusterPentagon.lean) proves the integer factorization, general coefficient exchange, and all five integer pentagon identities from the full fixed-fiber equation, for universally quantified integer parameters. Lean 4.19.0 compiled these three symbolic theorem declarations successfully. This formalizes the polynomial identities only; it does not formalize the positivity and denominator arguments, period-five rational dynamics, or conjectural subpower estimate.
+
+## 8. Positive Plücker geometry and a stronger arithmetic obstruction
+
+The five variables are also the diagonal minors of the two-by-five matrix
+\[
+ \begin{pmatrix}1&0&-N&-d&-h\\0&1&b&c&1\end{pmatrix}.
+\]
+For columns in increasing order, the five boundary minors \(P_{12},P_{23},P_{34},P_{45},P_{15}\) are \(1,N,a,N,1\), and the five diagonal minors \(P_{13},P_{14},P_{24},P_{25},P_{35}\) are \(b,c,d,h,v\). For example \(P_{34}=bd-Nc=a\), \(P_{45}=ch-d=N\), \(P_{35}=bh-N=v\). Hence all ten minors are positive; the Ptolemy/Plücker relations are precisely the five pentagon identities. This places the fixed-parameter integer fibers in a positive pentagonal frieze with fixed boundary coefficients, together with the additional order, divisibility and coprimality constraints of section 2. The [friezes-with-coefficients literature](https://www.numdam.org/articles/10.5802/alco.180/) gives related structural classifications; the classical boundary-all-one classification cannot be invoked for these varying boundary coefficients. We do not assert that the known classification supplies the required uniform count.
+
+In fact the arithmetic obstructs the cyclic descent more strongly than period five alone. In lowest terms the denominators of \(u_0,u_1\) are both \(a\); those of \(u_2,u_4\) are both \(N\), and that of \(u_3\) is \(N^2\), by the coprimalities of section 3. Here \(N>a\), \(N>1\). In a canonical normalized pair \((N'b'/a',N'c'/a')\) satisfying the original coprimalities and \(N'=a'm'+1\), both reduced denominators are exactly \(a'\). Every different adjacent pair in the old pentagon has *unequal* reduced denominators and so cannot be a new canonical pair at all. Even dropping coprimality and merely demanding integral rescaling to a new pair forces \(N\mid a'\) for every nontrivial rotation, hence \(N'\ge N+1\). Thus these rotations do not offer a height-decreasing induction.
+
+The [symbolic Lean Plücker verification](C3ClusterPlucker.lean) proves all ten displayed integer minor identities for universally quantified parameters satisfying the full fixed-fiber equation and definitions of \(d,v\), compiled under Lean 4.19.0 (exit 0).
+
+An elementary improvement to the fiber bound of section 5 is \(F(a,m)\ll_\varepsilon N^\varepsilon(1+\min(N/a^2,\sqrt{N/a}))\). Indeed split at \(b=\sqrt{N/a}\). Below it each fixed \(b\) gives divisor-many \(c\mid Nb+a\); above it the \(h\)-range and congruence give \(O(1+\sqrt{N/a})\) choices for \(h\), then divisor-many factor pairs. This is still far short of the uniform subpower fiber target.
