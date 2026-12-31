@@ -65,3 +65,7 @@ The exact strict margin is
 A worst vertex is \((5/42,1/7,1/7,25/126)\) with \(u=104363/10^6\), and the minimum evaluated \(H_0\) is positive. All certificate assertions passed on an independent actual Python Fraction run; other AI reviewers also obtained independent exact global candidates at this same \(z\) with different admissible parameters. The positive margin allows the same fixed \(10^{-6}\) determinant/refinement/curve slacks and all arbitrary \(X^\varepsilon\) divisor and dyadic losses.
 
 This produces the displayed global candidate over all actual dyadic boxes without an auxiliary affine-lattice restriction or a signed-energy conjecture. The finite arithmetic checks do not formalize the analytic proof, and the conjectured \(1/3\) endpoint remains open.
+
+### Additional Lean arithmetic verification
+
+The Std-only [C3Weighted126Certificate.lean](C3Weighted126Certificate.lean) checks the reciprocal normalizer and the 28 selected-vertex budget and strict-margin inequalities using explicit integer-pair rational operations and kernel `decide`. All 29 declarations compiled with Lean 4.19.0, exit 0 with no warnings ([build log](C3-Weighted126-Lean-build.txt)). This does not formalize enumeration completeness, the analytic determinant, or the full theorem; the independent Python Fraction certificate above checks enumeration.
