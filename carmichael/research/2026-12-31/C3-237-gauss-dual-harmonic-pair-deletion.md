@@ -55,3 +55,19 @@ If the reduced ratio q_1/q_2 has height >C P, the integer q_1 u−q_2 v is nonze
 Summing dyadic R≥2 gives Σ_{d:r_d≥2} r_d≪X^ε P² and also Σ_{d:r_d≥2} r_d²≪X^ε P² (log absorbed). This is sharper than a raw multiple-intersection enumeration with arbitrary shifts, but does not handle a single intersection. Even just using the full-residue y diagonal weight L², summing Q² labeled nonharmonic pairs gives O(X^ε Q² L² P²)≈B^6 in the hardest block, above the desired B^5. Nor does it by itself handle the additional primitive-subtraction congruences modulo smaller d' in greater detail.
 
 Thus a genuine harmonic-low deletion is proved, and nonharmonic repeated intersections have an explicit tail; the generic single-intersection signed contribution still needs new arithmetic. These are not a proof of the actual Joint estimate, F4, C3 endpoint, or an obstruction to their truth.
+
+## 4. Enlarged low-reduced-ratio deletion via the rank-one tail
+
+The nonharmonic tail also bounds the sum of *absolute primitive projection* contributions per fixed product pair, after averaging d, as follows. This broadens the ratio threshold of §2 but still does not control the generic product pairs.
+
+Fix a shell with containing progression lengths ≤P=C(1+D H/L), and a fixed q pair whose reduced ratio height exceeds C' P. For each divisor d' of d, let r(d,d') be the number of (progression-parameter) pairs satisfying the congruence modulo d'. The progression shifts may vary arbitrarily with d; only invertibility of their steps is used. The Möbius coefficient in primitive orthogonality has absolute value φ(d')/d≤d'/D. There are at most O(D/d') multiples d≈D for each d'≤2D, so these weights cancel in an upper bound with the maximum possible r over progression shifts.
+
+For d'>C_2 P², the same rank-one difference argument as §3 applies at modulus d'. If any shifts permit r≥R≥2, the congruence lattice has a nonzero line-direction vector of size O(P/(R−1)), and hence d' divides q_1 u−q_2 v≠0 (by the stated nonharmonic ratio). This is uniform in all shifts. Thus summing the maximal r over such d'≤2D costs O(X^ε(D+P²)): account for the r≤1 baseline, then use the divisor tail bound and dyadic R. For smaller d' use the progression bound r≤O(P(1+P/d')), giving total O(P³+P² log(2D)). Consequently for this fixed nonharmonic product pair, even the absolute primitive projection, summed over all d≈D, is at most
+    X^ε L² H_1^(−N)H_2^(−N) (D+P³).
+At the hard balanced scales D≤B,L≈B^(2/3), P³≪H³(1+D³/L³)≪H³ D for D≥1. The smooth kernel decay absorbs this polynomial shell factor. This proves an O(X^ε D L²) bound per fixed nonharmonic pair in the complete shell sum (with the pair classification allowed separately in each shell).
+
+Combining with the harmonic deletion of §2, we may now restrict attention in the joint target to pairs of reduced ratio height >K_0, where
+    Q K_0 D L² ≲ B⁵.
+Indeed each shell's pairs of reduced height ≤K_0 but >C'P are counted by O(X^ε Q K_0), and the preceding per-pair bound applies; pairs ≤C'P were already deleted within B⁵. At the largest conductor dyad D≈B this permits K_0≈B^(2/3)≈(D/L)^2, a larger range than the basic harmonic cutoff ≈D/L. Smaller conductor dyads permit the analogous threshold from the displayed inequality. This uses absolute values only within the deleted low-ratio classes and preserves the true q,f pairing. All q, ordered factorization multiplicities, and primitive conductor terms are as in §2.
+
+For pairs of generic height comparable to Q≈B² this upper bound per pair is far too large when summed over all Q² possible pairs. In particular the generic signed single-intersection contribution is still missing.
