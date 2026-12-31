@@ -1,0 +1,11 @@
+C3-121/122 finite arithmetic verification — 31 December 2026
+Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release (official Lean release)
+
+C3RecenteredCertificate.lean: 16 theorem declarations; exit 0; no warnings or errors after integer cross-multiplication revision.
+SHA-256 cbab2ed9da939bbf7170a987865c80754027cabcf9f9929abff9b0394be05a84
+C3WingLocalization.lean (existing C3-45): 16 theorem declarations; rerun exit 0; existing syntax deprecation warning only.
+SHA-256 4472f9b1854a7eeae2be57ea5d3cfb8570b511f834e411ee13974d757cdc96d3
+C3WingParametric.lean (existing C3-40): 29 theorem declarations; rerun exit 0; existing unused-variable warnings only.
+SHA-256 709e1d56e8d37360bc92cdaad5d0cffba89b5757e2fba62e5031109d4c532ffe
+
+All three final sources completed with exit code 0; grep of logs found no errors. The previous attempt to use Rat numerals with Std alone was replaced by exact integer cross-products; no sorry, admit or native_decide used in the new file. Scope: finite exponent inequalities and previously supplied linear localization; not an end-to-end formal proof of the analytic counting theorem.
