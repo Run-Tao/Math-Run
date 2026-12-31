@@ -12,7 +12,7 @@ For independent AI or human collaborators: [multi-agent collaboration and review
 
 | Research direction | Current status | Target |
 | --- | --- | --- |
-| Three-prime Carmichael numbers | **New unconditional upper-bound candidate:** $12/35\approx0.342857$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
+| Three-prime Carmichael numbers | **Latest unconditional upper-bound proof candidate:** $119/348=1/3+1/116\approx0.341954$; independently audited by AI agents | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
 | Strong Goldbach conjecture | Open; conditional reductions, local estimates, and finite verification | Every even integer $N\ge 4$ is a sum of two primes |
 
 ## 1. Three-prime Carmichael numbers
@@ -29,10 +29,27 @@ See [the global proof-development note C3-38](carmichael/research/2026-12-30/Dot
 | --- | ---: | --- |
 | [Heath-Brown (2007)](https://hrj.episciences.org/156) | $7/20=0.350000$ | Published result |
 | Math-Run, manuscript V2.1 | $58/169\approx0.343195$ | Earlier internally reviewed candidate |
-| Math-Run, determinant subdivision (C3-38) | **$12/35\approx0.342857$** | New internally cross-reviewed candidate; external review pending |
+| Math-Run, determinant subdivision (C3-38) | $12/35\approx0.342857$ | Prior internally cross-reviewed candidate |
+| Math-Run, adaptive recentered prism (C3-123) | **$119/348\approx0.341954$** | Latest independently AI-reviewed proof candidate; external review pending |
 | Research objective | $1/3\approx0.333333$ | Open |
 
 The approach combines an exact Korselt parametrization, affine lattice counting, geometry of numbers, a switched-modulus square sieve, and finite-field Fourier estimates. The new improvement uses a composite-modulus determinant, uniform affine point counting, and lattice subdivision; it does not assume the proposed short-arc estimate. The exponent optimization is checked separately with exact rational arithmetic and Lean. No RH or GRH is assumed in the manuscript.
+
+### Latest research update · 31 December 2026
+
+**Strict global improvement candidate: $C_3(X)\ll_\varepsilon X^{119/348+\varepsilon}$, where $119/348=1/3+1/116$.** The prior $12/35=1/3+1/105$ candidate has been superseded internally. The new proof uses the recentered integer graph prism and height-sensitive persistent curve estimates, with an exact adaptive-width global certificate. This is an unconditional proof candidate based on the previously reviewed analytic chain, not an externally peer-reviewed theorem. The $1/3$ endpoint remains open.
+
+| Latest proof records | Result |
+| --- | --- |
+| [C3-121 generic critical-box prism](carmichael/research/2026-12-31/C3-121-recentered-generic-critical-prism.md) | Strict count for the full critical box, no norm witness or factorability premise |
+| [C3-122 localized global transfer](carmichael/research/2026-12-31/C3-122-strict-global-localized-transfer.md) | First conservative global improvement; [Lean arithmetic certificate](carmichael/research/2026-12-31/C3RecenteredCertificate.lean), [build log](carmichael/research/2026-12-31/C3-Recentered-Lean-build.txt) |
+| **[C3-123 adaptive global proof](carmichael/research/2026-12-31/C3-123-adaptive-global-119-over-348.md)** · [Exact rational certificate](carmichael/research/2026-12-31/C3Direct116Certificate.py) | **$119/348=1/3+1/116$**; exact 26-vertex optimization reproduced independently, strictly below target |
+| [C3-116 nonlinear residue-root prisms](carmichael/research/2026-12-31/C3-116-nonlinear-residue-root-prisms.md) | Every fixed mixed-witness positive-power threshold removed in its restricted sector |
+| [C3-114 Dirichlet-averaged high-gcd energy](carmichael/research/2026-12-31/C3-114-dirichlet-averaged-high-gcd-energy.md) · [C3-117 near-rational carries](carmichael/research/2026-12-31/C3-117-near-rational-carry-pruning.md) | Strict restricted Fourier and actual-count savings |
+| [C3-120 metaplectic sum-divisor flattening](carmichael/research/2026-12-31/C3-120-metaplectic-sum-divisor-flattening.md) | New first-power sum-divisor sector, including retained composite moduli |
+| [C3-119 first-modulus relaxation obstruction](carmichael/research/2026-12-31/C3-119-first-modulus-relaxation-obstruction.md) | Rigorous lower barrier for the relaxed model, not actual Carmichael counts |
+
+The earlier V3.0 manuscript below remains the prior $12/35$ proof foundation; the latest $119/348$ proof is documented in C3-121–123 pending a new integrated manuscript.
 
 ### Manuscript and verification
 
