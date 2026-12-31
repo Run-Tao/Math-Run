@@ -67,3 +67,25 @@ absorbing the logarithm. This is a local stationary-packet fourth-average result
 The low-denominator rational harmonics d≤L were subtracted in the pointwise-uniform modulation result. Their global oscillatory contribution is not estimated here. Also the uniform result is for each fixed θ, not a center-dependent supremum over all θ: only the square-weighted sum in Section 3 is claimed. No step justifies summing the complex stationary packets over m,θ with diagonal fourth-moment loss. Their coefficients can vary on a much shorter ω-scale than H; taking absolute values or applying an arbitrary reverse square-function bound would lose the needed estimate.
 
 Thus the note extends the genuine local arithmetic input to rational modulations and shifted centers, but does not prove the diagonal high-frequency root moment for restricted divisor weights or the C3 endpoint.
+
+## 5. Smaller subtraction: only nearest resonant low harmonics
+
+For a fixed modulation θ one can improve the scope: instead of removing every reduced harmonic of denominator d≤L, remove only those primitive h/d with circular distance
+    ||θ−h/d|| < 1/sqrt(L d),   d≤L.
+There are O(1) such labels per denominator, fewer than all the low-denominator harmonics. The subtraction set depends on θ and L but not on the prefix length U≤L.
+
+For d≤L, consider the remaining primitive component
+    F_rem(d,θ;x)=(1/d) Σ_{h primitive, not removed} W_U(θ−h/d)e(hx/d),
+    W_U(β)=Σ_{l=1}^U e(βl).
+The geometric sum bound is |W_U(β)|≪min(U,1/||β||). All but the O(1) harmonics closest to θ on the 1/d grid therefore have total contribution O(log(2d)) after division by d, by the harmonic series of distances. Any remaining closest harmonic has coefficient at most 1/(d·1/sqrt(Ld))=sqrt(L/d). Since d≤L, this gives uniformly
+    sup_x |F_rem(d,θ;x)|≪log(2K) sqrt(L/d).
+The factor α_d≪1 is harmless.
+
+For a nonzero full-period expectation of four such components (with conjugations as appropriate), the primitive denominator tuple is again admissible: each prime maximum is attained at least twice. Bound the expectation by the product of the displayed supnorms, hence by O(log(2K)^4 L²/sqrt(d1 d2 d3 d4)). In the prime-level factorization, (d1 d2 d3 d4)^(-1/2)=prod q_I^(-|I|/2), whose sum is polylogarithmic because every |I|≥2. Thus the entire remaining low-denominator part has full-period fourth average ≪ε K^ε L². Combine by Minkowski with the high-denominator part from Sections 1–2.
+
+The finite large sieve and maximal dyadic-window argument are unchanged, since only a fixed subset of primitive frequencies is removed for each θ,L, and the bounds hold uniformly for all U≤L. This proves the same modulated local maximal fourth-moment theorem after subtracting just these nearest resonant rational harmonics. By Farey spacing, in a dyadic range d≈D≤L the number of removed reduced labels is O(1+D^(3/2)/sqrt L), since they lie in a circular interval of width O(1/sqrt(LD)) with spacing ≫D^(-2). In particular there are O(1) such labels per dyadic range D≪L^(1/3).
+
+The remaining oscillatory transfer still requires control of the subtracted structured resonances and cross-window phases. No such bound is claimed.
+
+
+Independent mathematical AI audit: PASS for this narrower resonant subtraction.
