@@ -65,3 +65,6 @@ This proof only establishes a restricted arithmetic count and its stated station
 
 
 Independent audits: FULL PASS (two separate mathematical checks of the Pell norm, divisor recovery, uniform positivity and hard endpoint shell truncation). External human peer review pending. The generic large-relative-kernel sector remains open.
+
+
+[Lean algebra certificate](C3NearRelativeKernel.lean): three universal polynomial identities for the Pell completion, h-resultant, and same-kernel remainder. Actual Lean 4.19.0 compilation exited 0 without output/warnings and no `sorry`. The Pell counting theorem and analytic transfer are not formalized by this certificate.
