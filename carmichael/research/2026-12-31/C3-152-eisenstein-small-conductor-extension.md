@@ -103,3 +103,24 @@ The positive norm count actually applies in every conductor range on the retaine
 If the adjusted vector has zero second coordinate, its first coordinate d divides F by the integral pairing F; also (d) divides G_a J_edge, with the minimum rational-prime valuation supplied entirely by the stable G_a (the J edge has one orientation only). Thus d²≤Norm G_a=g_a², i.e. |d|≤g_a. If the adjusted vector is u, its norm is comparable to M A (B_box/C_box) g_a g_c/g_b, while r d²≪(M/F) min(F²,g_a²). Cancel M g_a and deduce A(B_box/C_box)g_c/g_b≪min(F/g_a,g_a/F)≤1, impossible by g_b≪A in the same hard neighborhoods. If the adjusted vector is w, swap b,c in this argument. Therefore P!=0 irrespective of conductor. Extra-unit fields Q(i) or Q(sqrt(-3)) cause no difficulty even for large F: when the pair generators yield A_a up to a unit, absorb that unit into z_u. Multiplication by any unit preserves I⁻¹, ideal and norm; only this one pair identity is needed, so the assumption of units ±1 in Section 1 is unnecessary.
 
 Consequently the exact positive norm completion estimate in a DYADIC conductor range F0≤F<2F0 is X^epsilon F0³ A R²: the factor F0³ comes from summing O(F0) possible conductors and the P-width factor F². It holds on the g_t caps (and near-balanced hard ranges), without assuming F0 subpower. For the genuinely small conductor regime F=X^{o(1)} this gives the stronger AR², but large conductor cannot be absorbed as subpower, nor does the reduced bound r≪M/F itself close the generic count (plugging R≈M/F gives F A M²). Combining with the separate squarepart pruning gives only restricted-sector gains. No global high-r coverage is claimed.
+
+## Medium-conductor hybrid with the independent squarepart count
+
+There is a useful second bound when F is dyadic between F0 and 2F0 and F≪M (with a fixed power margin, so F²r≪FM<D). For fixed m,k the conductor F is fixed. Enumerate the divisor-many G_t and two class orientations. Each reduced form of minimum r has at most X^epsilon A F² r/M pairs of u2,w2: both are nonzero by the all-conductor exclusion, hence the product of widths gives this bound without additive ones. The nonsymmetric pairing has the direct identity
+
+    (2F r u1+(F B+m)u2)(2F r w1+(F B−m)w2)=4(F² r−D u2w2).
+
+Its RHS is nonzero in F≪M because u2w2 is a nonzero integer and F²r<D. Thus divisor-many first coordinates for each second-coordinate pair. For each r, the fundamental discriminant −Delta_K gives divisor-many reduced B modulo 2r (the ramified odd prime exponent is at most one, and the 2-adic factor is bounded). Sum reduced forms r<=R to obtain X^epsilon A F² R²/M tuples per fixed m,k.
+
+The separate Delta squarepart count, before multiplying A completions, bounds all such base pairs (m,k) with some conductor F~F0 by K(M/F0+F0) X^epsilon, or by K M²/F0² X^epsilon through the Pell switch. Multiply the per-base count to obtain the hybrid
+
+    N_F(R) <<_epsilon X^epsilon min{
+        F0³ A R²,
+        (M F0+F0³) R²,
+        M² R²,
+        M²/F0+M^(5/3)
+    }.
+
+The first term is the Eisenstein completion; the second and third are the new base-pair hybrid; the last is the independent squarepart deletion. The per-base hybrid needs F≪M, satisfied on the hard retained conductor ranges. This is a meaningful medium-conductor improvement: in the T35 balanced box retained conductor exponent phi≤2, the Eisenstein cutoff for strict savings is rho<4−1.5phi for R=T^rho, while the hybrid gives rho<(5−phi)/2 and is better for phi>1.5. In the T21 balanced box retained phi≤1, the cutoffs are rho<2−1.5phi and rho<(3−phi)/2, with the hybrid better for phi>.5. The generic upper r≈M/F remains far above; these are strictly sectional gains, not a new global exponent or an endpoint proof.
+
+Newmethod independently cross-audited the medium-conductor hybrid: PASS. In particular f, the squarepart root of Delta, is F or 2F, so base-pair dyadic conductor bounds follow directly from squarepart divisor/Pell counting. For the actual conjectural target L=M(ABC)^{1/3}, the first term A F³ R² is within L when R≤[M(ABC)^{1/3}/(A F³)]^{1/2}; when F²≤M the hybrid term MF R² is within L for R≤[(ABC)^{1/3}/F]^{1/2}. The whole conductor sector is covered by the squarepart deletion when F≥M/(ABC)^{1/3} and M²≤ABC. In T35 units the true target is T^(35/3), not the historical T^12: the cutoffs become rho≤23/6−3phi/2 and rho≤7/3−phi/2 (F=T^phi,R=T^rho), with crossover phi=3/2. The conductor sector phi≥7/3 is at most target+epsilon by squarepart pruning (M^(5/3) ties target, not a strict saving). At T21 target T^7, cutoffs remain 2−3phi/2 and 3/2−phi/2, crossover phi=1/2, and phi≥1 covered. These are scale-specific illustrations of the exact general formulas; high reduced minima comparable to M/F remain open. All hypotheses of the retained-sector theorem (g_t caps, near-balanced ranges) are still required.
