@@ -72,3 +72,34 @@ and reaches the same endpoint cutoff D≤(ABC)^(1/3) in the normalized K≈M/A b
 
 
 Independent audit: PASS of fixed-base relative norm, edge numerator recovery, and the abstract nonzero-discriminant quadratic criterion, with the real/split/imaginary norm cases and the stated prior-work distinction. External human peer review pending.
+
+
+## Moving relative polynomial: squarefree-overlap resultant sieve
+
+There is a useful extension when the second factor is prescribed as a polynomial in m rather than a value fixed on (a,k). It uses the norm-gcd/resultant idea of C3-104 and the ordinary C3-81 Pell count. The shared kernel is itself squarefree, so the stronger direct half-power modulus split applies here without any discriminant-squarepart hypothesis or projected-root loss.
+
+Let f(a,k,m) be a fixed integer polynomial, relatively prime to
+    P(a,k,m)=(m²+k)a²+am+1
+over the rational function field Q(a,k)[m]. Its resultant R(a,k)=Res_m(P,f) is a prescribed nonzero polynomial. On bases where R(a,k)≠0 the integral resultant identity implies gcd(P,f) | R(a,k). On a zero base, use the elementary estimate O_f(A+K+1) for the number of integer (a,k) in the dyadic ranges: view R as a polynomial in k, with finitely many a for which all its coefficients vanish; otherwise there are at most its fixed degree many k roots. Fixed a,k has O_epsilon(C X^epsilon) actual completions by fixing c and using the edge divisor identity above. Thus all zero-resultant bases cost
+    O_epsilon,f(X^epsilon (A+K+1) C).
+Tuples with f=0 are outside the positive squarefree-kernel definition and can be bounded in the same way: on a nonzero resultant base, the specialization f is not identically zero and has fixed-degree many m roots, each with divisor-many completions.
+
+For f≠0 put D=sf(P |f|), D_P=sf(P), D_f=sf(|f|), and g=gcd(D_P,D_f). Then D_P/g and D_f/g are coprime and have product D, so D_P≤gD. Crucially g is a squarefree positive integer.
+
+Fix 1≤Dcut≤C and G≥1. On the sector D≤Dcut, g≤G, the ordinary first-norm Pell theorem gives
+    N_small ≪_epsilon X^epsilon AK G Dcut.
+
+For g>G, on each nonzero resultant base (a,k), enumerate r=g as a divisor of R(a,k), divisor-many choices. Because r is squarefree, the monic quadratic root condition p0²−p0+t=0 modulo r has at most 2^omega(r) classes, by at most two roots over each prime field and CRT. This bound is uniform even at primes dividing the discriminant. Also gcd(a,r)=1 since P≡1 mod a, so each such class fixes m,h,N modulo r. We have gcd(h,P)=1, since hbc=N(b+c)+a makes gcd(h,N)=1 and P≡N² mod h. Split r=r1 r2 with r1|U,r2|V, possible primewise, with divisor-many choices. The larger split factor is ≥sqrt(r)>sqrt(G), and fixes b or c in one residue class modulo it by U=hb−N, V=hc−N. The number of that factor label is O(1+C/sqrt(G)), and fixing a,k,b or a,k,c leaves divisor-many actual completions. Hence
+    N_large ≪_epsilon,f X^epsilon AK(1+C/G^(1/2))
+on the nonzero resultant bases. No discriminant-root projection or separate deletion is needed here, precisely because g was a squarefree overlap rather than an arbitrary divisor with prime powers.
+
+Choose G=(C/Dcut)^(2/3), valid for Dcut≤C. The combined bound is
+    N(sf(P |f|)≤Dcut)
+       ≪_epsilon,f X^epsilon [AK(1+C^(2/3) Dcut^(1/3))
+                               +(A+K+1)C].
+At endpoint K≈M/A, this reaches M(ABC)^(1/3) when Dcut≤AB/C and the zero-base term is within that target. In the balanced or nearby B≈C boxes this is the natural cutoff Dcut≤A, with a fixed power-smaller cutoff giving a strict saving. On the historical and adjacent critical boxes the zero-base term is strictly smaller by explicit exponents. This does not require a generic squarepart bound for D_t, nor does it apply to arbitrary moving functions with unproved resultants.
+
+One concrete example is f=Delta_m=3m²+4k, the real common-form discriminant. It does not share a factor with P: their linear combination 3P−a² Delta_m=3am+3−a²k forces a hypothetical common root to m=(a²k−3)/(3a), where Delta_m=(a²k+3)²/(3a²)≠0 over Q(a,k). Even directly, gcd(P,Delta_m) divides 3(a²k+3)² by multiplying Delta_m by 9a² and substituting the linear congruence. Thus one may use this explicit positive prescribed integer in place of the general resultant, with no zero bases for positive a,k. The estimate controls small relative kernels of the actual first norm and real discriminant even if their individual kernels are large. It does not assert that such relative kernels are mandatory or typical.
+
+
+Independent coordinating mathematical audit: PASS of the squarefree overlap, fixed nonzero resultant, divisor recovery and optimized endpoint cutoff. No generic relative-kernel assumption is made.
