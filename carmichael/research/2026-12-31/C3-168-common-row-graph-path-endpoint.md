@@ -104,3 +104,24 @@ This is an exact divisor bound for determinant-labeled paths, not a bound after 
 
 
 Independent mathematical AI audit: PASS. The unlabeled path hypothesis remains open.
+
+## 7. Shear-expanded graph: conditional all-shell improvement
+
+The additive first-row term in Section 4 can be reduced without any new arithmetic. For a fixed shell R≤r<2R, let L_0=max(1,floor(M/R)), so L_0≈M/R (the ratio is bounded below by an absolute positive constant because r≪M). Keep each tuple's canonical short row n_2, but include all edges between n_2 and n_1+t n_2 for integers 0≤t<L_0, where n_1 is its canonical long row. Normalize row signs at each graph vertex if desired. All L_0 long rows remain in the same enlarged-by-constant first-row box, since L_0 H_2≪H_1; they remain primitive and distinct even up to sign, since n_1,n_2 are independent. Their cross normals equal ±(a,b,c). Distinct tuples cannot share any edge, since the positive normal plus k fixes m. Color every edge by its tuple. Each color consists of exactly L_0 edges at one short vertex, and at most one at each long vertex. The expanded graph has E'=L_0 E edges and the same order of vertex bounds V_1,V_2.
+
+Now posit the short-path hypothesis for this expanded graph, counting only paths with no repeated numerical label and no repeated tuple color. This is a stronger arithmetic hypothesis than the canonical-graph one; it has not been proved. Remove low degree vertices using the same thresholds E'/(4V_i). If either long-side degree threshold is O_ℓ(1) or short-side threshold is O_ℓ(L_0), retain E≪_ℓ V_1/L_0+V_2. Otherwise at a long vertex each previously used tuple color excludes at most one neighbor, and at a short vertex at most L_0 neighbors; excluding the O(ℓ) already used numerical labels costs at most O(ℓ) further neighbors. Minimum-degree pruning therefore gives the same lower counts of distinct-color simple paths as before, with E' replacing E. The arithmetic hypothesis yields
+    E'≪_ε X^ε (V_1 V_2)^((ℓ+1)/(2ℓ)).
+Combining both possibilities and dividing by L_0,
+    E≪_ε X^ε[
+      (R/M)(ABC)^(1/2+1/(2ℓ))
+      + √(ABC)(M/R)^(1/2)
+      + √(ABC)(R/M)^(3/2)
+    ].
+The second term is below the desired per-k allowance A(ABC)^(1/3) once R≥M(ABC)^(1/3)/A². The third term is harmless whenever A≥(ABC)^(1/6), as in the relevant hard boxes. The main term decreases with R. In particular at T35 the additive threshold is R≥T^(11/3), much below the already unconditional row-lattice small-minimum cutoff T^(83/15), and at T21 it is R≥T¹, below cutoff T^(17/5). Thus, combined with the existing small-minimum theorem, a suitable expanded-graph path estimate with ℓ=5 at T35 or ℓ=3 at exact T21 balance would cover the intermediate shells too. Slight imbalance needs the earlier exponent threshold or a longer path.
+
+The determinant identities in Section 2 remain valid for paths in the expanded graph with distinct colors: adjacent distinct colors cannot have coplanar numerical rows, because then their primitive normals coincide. Also, a prescribed sequence of tuple colors fixes the canonical short rows. An interior long row belongs to two affine shear lines, one parallel to each adjacent short row; the two short labels are distinct primitive sign-normalized vectors and therefore independent, so the two lines have at most one common point. Thus expanding a tuple color does not add arbitrary multiplicity to a path once all its colors are known.
+
+The determinant-labeled three-path bound of Section 6 also extends to this graph. Orient a length-three path from long endpoint n_0 to short endpoint n_3, with intermediate short n_1 and long n_2. Fixed nonzero signed determinant labels and endpoints still give divisor-many central normalized normals B by the same affine-line resultant. A central normal fixes its color and canonical short n_1, but leaves the long middle row n_2=N_B+t n_1. The terminal normal C=n_2×n_3 is affine linear in t with nonzero direction (n_1,n_3 are independent). Its line cannot contain zero, since that would make the determinant det(n_1,n_2,n_3) vanish identically, whereas the path's second label is nonzero. An occupied positive C gives the same Lorentzian nonzero resultant for its normalized equation, so divisor-many t. Therefore even in the expanded graph, fixed endpoints and (d_1,d_2) yield O_ε(X^ε) paths. The generic unlabeled count remains open.
+
+
+The shear-expanded conditional implication passed independent mathematical AI audit; the stronger unlabeled path bound has not been proved.
