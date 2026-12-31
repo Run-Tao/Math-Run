@@ -109,4 +109,34 @@ Multiply the counts by the stationary amplitude A²(B/A)³/(JN), include divisor
 
 All are strictly less than 7 for 0<δ≤1/100 (or the smaller δ required for the stationary phase error estimate). The same bounds after dyadic defect tails follow because the displayed counts grow at most linearly in Δ_l and the kernel has arbitrary Schwartz decay. Thus every algebraically dependent squareclass pattern can be removed from the signed dual target with an absolute power saving.
 
-This theorem does not reduce the generic independent-squareclass near-cone count. In particular it provides no sign cancellation for the remaining quartets, no assumption that dependence is typical, and no global C3(X) exponent improvement. 
+This theorem does not reduce the generic independent-squareclass near-cone count. In particular it provides no sign cancellation for the remaining quartets, no assumption that dependence is typical, and no global C3(X) exponent improvement.
+
+## Appendix: near-diagonal s,t (including independent squareclasses)
+
+This is a separate local pruning with no squareclass condition. Independent mathematical AI audit: PASS.
+
+Use their notation n,r≈N, s,t≈S=Nλ², λ=A/B≈A/C, ξ=(√n−√s−√t)²−r, and dyadic radial shell |ξ|≪W0=(1+j/B)/A. Let d=n−r, η=(√s+√t)². Then exactly
+    ξ=d+η−2√(nη),
+    n0(d,η)=(d+η)²/(4η),
+    n−n0=−(d+η)ξ/(2η)+ξ²/(4η).
+Since d≈√(NS) on the small radial shell, |n−n0|≪W0/λ.
+
+Suppose |u|=|s−t|≤L≤S and let v=s+t≈S. Then η=v+√(v²−u²)=2v+O(L²/S). For η≈S, the derivative ∂n0/∂η=(1−d²/η²)/4 has size O(N/S), so replacing η by 2v costs O(N L²/S²). Define the integer
+    w=8v n−(d+2v)².
+It follows that
+    |w|≪E0=(N/S)L²+S W0/λ.
+For fixed v,u,w, put z=d+2v. We have z²≡−w mod8v, with |z|≪√(NS), so each residue lifts at most O(1+√(N/S))≪λ^−1 times. Then n,r,s,t are determined (keeping only integral valid choices). The nonzero w root-count average gives Oε(X^ε E0) residue classes summed over 0<|w|≪E0 for each v, by the same square-root gcd bound and divisor expansion used in the dependent-squareclass note.
+
+For w=0, the number of roots modulo 8v is the squarepart root f(8v), with f(8v)≪f(v), and
+    sum_{v≈S} f(v) ≤sum_{d0≤√(O(S))} d0 floor(O(S)/d0²)≪S log(2S).
+Thus all near-diagonal quadruples, without any primality/squareclass assumption, number
+    ≪ε X^ε S L λ^−1 (1+E0)
+for L≥1. This includes u=0 when allowed.
+
+Multiply by the stationary weight A²/(J N λ³) and divisor-many n=jk factorizations. The three resulting terms are bounded by
+    X^ε [ (A²/J) λ^−2 L
+           + (A²/J) λ^−4 L³
+           + (A/J) λ^−1 L N (1+j/B) ].
+On the adjacent ray, A=T^(3−δ), λ≈T^(-δ), J≈T^(3+δ/2), N≤T^(4+11δ/6). Taking L=min(S,T^(4/3−δ)), the exponents are at most 13/3−3δ/2, 7−3δ/2, and 16/3+5δ/6. All are strictly below 7. Dyadic defect tails enlarge only W0, linearly; the arbitrary Schwartz decay absorbs this. Outside a fixed small |ξ| window the leading integral is negligible as in the dependent-squareclass note.
+
+This is a strict absolute pruning in a restricted near-diagonal region, including otherwise independent squareclasses. It provides no generic cover of s,t and no endpoint proof.
