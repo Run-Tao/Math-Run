@@ -34,7 +34,14 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-327](carmichael/research/2027-01-01/C3-327-dual-x-spectral-gap-near-m-covariance.md): unconditional smooth x spectral gap and near-dual-index covariance at the target scale; generic separated covariance unproved.
 
-All six additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-328](carmichael/research/2027-01-01/C3-328-centered-x-small-a-gap-fourier-covariance.md): centered x near-label Fourier covariance and all-gap small Fourier product-kernel pairs.
+- [C3-329](carmichael/research/2027-01-01/C3-329-dual-x-low-t-integral-resonance.md): low-t exact integral resonance.
+- [C3-330](carmichael/research/2027-01-01/C3-330-dual-x-far-m-small-reconstructed-denominator.md): far-m shared-residual small-denominator sector.
+- [C3-331](carmichael/research/2027-01-01/C3-331-centered-x-signed-quadratic-a-gap.md): signed quadratic averaging extends the controlled a-gap.
+- [C3-332](carmichael/research/2027-01-01/C3-332-x-rational-fourier-comb-covariance.md): exact dual-frequency coincidences and nonresonant signed progressions.
+- [C3-333](carmichael/research/2027-01-01/C3-333-actual-x-major-arc-peak.md): genuine pointwise coherent peaks; no obstruction to the integrated variance.
+
+All twelve additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
