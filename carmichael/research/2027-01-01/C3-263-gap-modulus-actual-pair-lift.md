@@ -35,3 +35,16 @@ For generic large, relatively prime gaps with P' of order A³, the bound is of o
 
 Finite sanity check only: enumerating 4≤b≤35, b<c≤60, gcd(b,c)=1, 2≤a<b, gcd(a,bc)=1, 1≤k<min(1000,q+as), and positive integral m=(aqk−a−s)/(q+as)<q, produced 253 ordered-by-size triples, 233 noncollinear. All 233 satisfied the two gap lifts and complementary q-divisibility, including 150 with z>1. Four had P'>q. This checks identities on genuine normalized integer incidences, not primality of reconstructed factors, asymptotic saving, or the C₃ theorem.
 **Independent review:** Review15 and coordinating mathematical checks passed the exact gap lift, selected modulus, complementary nonzero divisor, and true factor-pair reconstruction. Finite checks are not a proof of the asymptotic aggregate. No human peer review.
+
+
+## 3. One projected slope across all integer scales
+
+The fixed-pair estimate does not automatically persist if r and W vary proportionally. Nevertheless there is a separate uniform true-factor estimate for an entire rational slope class. Fix t=W/r=u/v with v>0 and gcd(u,v)=1, and write (r,W)=λ(v,u), λ a nonzero signed integer. Group rows by the divisor g=gcd(λ,P₀). Once g is fixed, v(q+βs)≡βu mod P₀/g. For any nonempty class the common divisor gcd(v,P₀/g) divides βu, hence q+βs has one fixed residue V modulo
+    P'=(P₀/g)/gcd(v,P₀/g)=P₀/gcd(P₀,r).
+Thus the modulus and residue depend only on the denominator triple, the rational slope, and the divisor class, not on the magnitude or sign of λ.
+
+Write M₁=hx(x+y), M₂=hxy, M₃=hy(x+y). We have β≡aᵢ mod Mᵢ for each i: for i=3, both hy and h(x+y) divide β−a₃, and their least common multiple is h y(x+y). Let Uᵢ=gcd(Mᵢ,P'). Then ∏ Uᵢ≥(P')² because x,y,x+y are pairwise coprime, and the full valuation at any prime in P=hxy(x+y) occurs in at least two Mᵢ (including primes of h). Choose Uᵢ≥(P')^{2/3}. The strictly positive integer (b+aᵢ)(c+aᵢ), of size O(B²), is in the single residue class V+aᵢ² modulo Uᵢ. There are O(1+B²/Uᵢ) such integers, each supplying divisor-many ordered actual (b,c). Summing over the divisor-many g with P'≥P_min, the number of actual edges at the given denominator triple and given projected **rational slope**, across **all** integer scales λ, is
+    ≪_ε X^ε (1+B²/P_min^{2/3}).
+The proof never uses a zero shifted product and needs no additional gcd deletion. At unrestricted effective gap size P_min≈A³ this is O_ε(X^ε(1+(B/A)²)), below the ordinary recurrent triple threshold (B/A)³ when A/B is power-small on the adjacent ray. This forces many distinct complete-k projected slopes in that sector. A collection with many distinct slopes is not addressed, and small effective gap moduli can still occur.
+
+**Addendum review:** the ratio-uniform residue classes, three gap moduli, actual positive shifted-product count and scope passed independent Review15 and coordinating checks. Many distinct projected slopes remain uncontrolled.
