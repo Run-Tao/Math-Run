@@ -164,3 +164,40 @@ The genuine outer multiplier Bcal remains as before. On the adjacent top dyad, e
 
 Independent mathematical cross-check passed the sampled Parseval and integrated derivative-mass estimates. Internal AI review only. It does not change the generic small-internal-gcd obstruction.
 
+
+
+## 7. Separate actual pulse/shift scales: conditional theorem and moderate-gap application
+
+The forward/reverse proofs do not require the physical product modulation scale to equal the ordinary real shift scale. Let W_p≥1 be an ACTUAL bound on the product pulse derivatives and width TW_p, as in (1),(14), and let V≥W_p bound the normalized derivatives of all other smooth multipliers and the ordinary shifts by |θ_i|≲V/Y. Assume H/V≫1 by a fixed power in the chosen orientation and that the stationary comb representation with these seminorms, including its total replacement error, has separately been justified. These are hypotheses on the actual separated factors; no automatic global bound W_p=D_0 is assumed.
+
+In the weighted derivative-mass proof of §6, use V^(-j) in the integrated scalar derivative norm M_r and discrete sampled derivatives. Since V≥W_p, (14) still holds; the physical product shift degree is O(1+TW_p/D), not O(1+TV/D). Other amplitudes have the assumed V derivative bounds. Thus (15) has width V/H, and β_sh−β=O(V/X_0), paid in that widened positive kernel after the SIGNED Poisson step. The positive rational period averaging is (6) with V replacing W. The arithmetic reciprocal-denominator mean is unchanged. In the forward orientation (first product gcd D, remaining ordinary gcd E, same E≳D/K² and E<cT), the normalized ratio is consequently
+    ≪_eps X^eps [ W_p V T²K²/(Y D²E) + W_p/D ].           (19)
+Here D≲T and H≈YD/K² must satisfy H/V≫1. In the reversed orientation, the ordinary real shift is exactly absorbed in its smooth amplitude with derivative scale V, and its one-harmonic physical width remains T. The remaining product coefficients also meet the V derivative bounds. The same argument yields
+    ≪_eps X^eps [ V T²K²/(Y D²E) + 1/D ],                 (20)
+with first ordinary gcd D, remaining product gcd E≳D K² and E<cT, H≈YD, again H/V≫1. No arbitrary first-product numerator mask is allowed. This separate-scale statement is conditional only on the actual stationary representation/seminorm hypotheses just spelled out.
+
+IMPORTANT correction for the actual global smooth gap separation: its Fourier modulation scale |m|≲D_0 X^ζ/e_0 can occur on BOTH product labels and ordinary labels. A product modulation e(m r k/N) cannot generically be transported to a harmless ordinary shift of the physical comb. In the exact first Poisson in k, it replaces j by j−m r/N, with stationary action x r/(j−m r/N). Its expansion begins
+    x r/j + x m r²/(N j²) + higher terms.
+Since x≈A²N, r≈R, j≈AR, the second term is a genuine quadratic r modulation of size |m|, not a constant phase and not necessarily of size D_0. Thus W_p=D_0 independently of e_0 has NOT been justified. The earlier proposed worst-all-gap application with that width is withdrawn; (19)–(20) themselves remain valid conditional statements.
+
+A corrected ACTUAL moderate-gap application does follow. Assume
+    W_p=V=W≈max(1,D_0 X^ζ/e_0) ≤ K^(1/3)
+(with an arbitrarily small power margin where needed). Then all product and ordinary smooth modulation derivatives are bounded by W. The independently reviewed growing-seminorm comb transfer applies with this actual W: its product replacement errors are
+    E_1 ≪ W^(5/2) sqrt(R/(AK)),   E_2 ≪ W²/R sqrt(N/A),
+and the ordinary replacement error is O((AN)^(-1/2)). The product stationary Fourier L1 and freezing proofs there require W≪K,R and a power-large AN/W; these all hold here. The separated product physical pulse representation and (1),(14) are therefore valid with actual width TW. The ordinary shift is |m|/N≲W/Y and its exact phase is retained. We explicitly verify also that the prior TOTAL replacement error remains below the outer target with this larger derivative bound.
+
+At the highest adjacent dyad T=A=Z^(3−δ), R≈B=Z³, K=Z^(1+4δ/3), Y=N=RK, ρ=Z^(−δ), 0≤δ≤0.1, the true normalized outer multiplier is
+    Bcal=max(1,D_0^(5/2)ρ^(-2/3)P'/P)≲ρ^(-19/6).
+The fourth-integral replacement bound from the reviewed seminorm transfer, using the conservative actual root fourth norm N^(1/2)(1+N/A)^(1/4), incurs relative error
+    X^eps Bcal (E_1+E_2+(AN)^(-1/2))/sqrt(N) · (1+N/A)^(3/4)
+plus smaller multi-error terms by the same L4 triangle bound. At the maximum W=K^(1/3), E_1 has Z exponent 1/3+17δ/18; the displayed E_1 relative-error exponent is
+    -11/12 + (187/36)δ < 0
+uniformly for δ≤0.1. E_2 has exponent -11/6+(37/18)δ and is power-smaller; the ordinary error is smaller again. Thus the previously separate full stationary replacement stays negligible, not merely the selected fraction of it.
+
+For this actual moderate-gap range, the forward normalized selected main-term condition is
+    Bcal [ W² T²K²/(Y D²E) + W/D ] ≲1,
+with the same genuine mask conditions and H/W≫1. At the maximal W=K^(1/3) on the top adjacent dyad, equal shares
+    D≈E ≳ Z^(14/9+61δ/54+O(ζ))
+suffice. Indeed T²K²/Y has exponent 4−2δ/3, W² exponent 2/3+8δ/9, and Bcal exponent at most 19δ/6; their sum divided by three gives the stated threshold. The second relative ratio Bcal W/D is at most Z^(−11/9+67δ/27+O(ζ)), power-small, while H/W≥Z^(29/9−35δ/54−O(ζ)) is power-large. The equal-share threshold is strictly below T uniformly for δ≤0.1, so E<cT is possible. In terms of the gap separation parameter, this actual extension requires e_0≳D_0 X^ζ/K^(1/3); it does NOT cover arbitrarily small e_0 or the worst global modulation. The genuinely far case W≈D_0 already proved in §§1–6 is unchanged. The reversed-pair theorem (20) may also be used in this moderate-gap range when its explicit E≳D K² and budget conditions hold.
+
+Independent mathematical cross-check passed the corrected moderate-gap derivative bounds, total stationary replacement and all stated exponent comparisons. The hypothesized all-gap transport is expressly excluded. The separate-scale theorem is mathematically valid under actual derivative/representation hypotheses, but there is no unconditional worst-all-gap realization with W_p=D_0. No generic small-share or full fourth moment follows.
