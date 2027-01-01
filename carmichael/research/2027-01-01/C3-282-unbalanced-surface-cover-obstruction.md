@@ -26,3 +26,23 @@ $$
 The argument is uniform in their coefficients. It rules out a low-complexity cover on the entire relaxed small-first-residue locus. These sample shapes have $c\asymp (ab)^2$, in a region already directly countable at endpoint; they cannot rule out such a cover after deleting unbalanced or nonsquarefree shapes. No claim about a hard-box cover follows.
 
 Independent audit PASS: arithmetic construction, m/k integrality, positivity, explicit nonsquarefree exclusion, lower cardinality, and uniform covering bound. This is not an obstruction on the critical comparable boxes or actual Carmichael numbers.
+
+## A relaxed, nonsquarefree example at the balanced hard dimensions
+
+The following explicitly checks that the balanced box is not empty for the normalized **prime-free** integer equation. Its shapes lie on a single affine plane; it is not evidence against a low-number cover there.
+
+For even integers $s\ge2$, define positive integers $B,g$ by
+$$
+(s+\sqrt{s^2-1})^6=B+g\sqrt{s^2-1}.
+$$
+Equivalently $B=T_6(s)$ and $g=U_5(s)$ for the Chebyshev polynomials of the first and second kinds. Conjugation gives $B^2-(s^2-1)g^2=1$. Binomial expansion gives $B\asymp s^6$, $g\asymp s^5$, with $B$ odd and $g$ even (equivalently use the polynomials). In particular $B>g$, $(B,g)=1$, and the three positive odd labels $B-g,B,B+g$ are pairwise coprime: the gcd of the outer pair divides $2g$ and is odd and coprime to $g$.
+
+Take $v=3(s^2-2)/2$, $m=Bv$, $k=3v+3$. On these three labels the normalized core reduces exactly to
+$$
+(k-3v)(B^2-g^2)=2g^2v+3 .
+$$
+This follows by substituting $e_1=3B$, $e_2=3B^2-g^2$, $P=B(B^2-g^2)$ and cancelling $B$. The asserted equality holds since $B^2-g^2=(s^2-2)g^2+1$. For all such $s$, the lift is positive and strictly less than $P$ (because $v<B^2-g^2$; here $g\ge2$).
+
+With $T=s^2$ the three label sizes are all $\asymp T^3$, while $m\asymp T^4$, $k\asymp T$, $q=bc\asymp T^6$, $b+c\asymp T^3$, and $n\asymp T^{21}$. The gap has size $g\asymp T^{5/2}$. Since $s$ is even, $v$ and $m$ are odd. All three raw factors $1+(B-g)m$, $1+Bm$, $1+(B+g)m$ are even: $8\mid n$, so these numbers are definitely not Carmichael. The family occupies only the plane $a+c=2b$ and is sparse. It is a check on homogeneity and arithmetic feasibility, not a critical counting obstruction.
+
+Independent mathematical review PASS for the explicit AP construction and balanced scales. It is deliberately nonsquarefree, on one plane, and is not an obstruction to a controlled cover.
