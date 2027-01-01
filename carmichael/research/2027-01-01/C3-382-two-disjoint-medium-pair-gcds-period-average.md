@@ -77,3 +77,29 @@ This proves (2)--(3).
 The pointwise positive enlargement in §2 is limited to the true signed progression remainder. It does not assume any random offsets or independent numerator distributions, and does not complete the original x interval. Arbitrary first-pair numerator masks remain excluded. If a pair gcd is already ≳T, the earlier large-pair theorem may instead be used at Y≳K⁴. The generic all-small disjoint-pair sector and generic one-strong singleton tuples not satisfying (3) remain open.
 
 Independent mathematical cross-check passed the nonzero rational center, period enlargement following signed summation, exact pair-mass divisor count, small-denominator contribution and scale comparison. Internal AI review, not human peer review.
+
+
+## 5. Stronger reciprocal-denominator average removes the H²/T term
+
+The exact pair-mass estimate in §4 is not needed for the small denominator loss. In fact a stronger weighted reciprocal-denominator average holds on the entire nonzero remaining-pair sector. Fix its exact gcd h=(q_3,q_4)≈E and write q_i=h n_i, with (n_3,n_4)=1 and n_i≈Q/E. The numerator
+    s=b_3 n_4 ± b_4 n_3
+is NONZERO by the same weak-pair argument, and independent of h. The reduced denominator of β=s/(h n_3 n_4) satisfies
+    1/e = gcd(s,h n_3 n_4)/(h n_3 n_4)
+        ≤ gcd(s,h) gcd(b_3,n_3) gcd(b_4,n_4)/(h n_3 n_4).    (9)
+Indeed gcd(s,n_3)=gcd(b_3,n_3), since n_4 is coprime to n_3, and similarly for n_4; gcd with a product is bounded by the product of the separate gcds prime by prime, even when h shares primes with n_i.
+
+For fixed n_i,b_i with s≠0, divisor expansion gives
+    sum_{h≈E} gcd(s,h)/h ≪_eps X^eps.
+To see this use gcd(s,h)=sum_{l|s,l|h} φ(l). A nonempty divisor l is at most O(E), and the sum of l/h over multiples h≈E is bounded by an absolute constant. There are divisor-many l|s since |s| is nonzero of polynomial height. All exact h conditions may be discarded in this positive upper bound. Also for each fixed nonzero b≈K and any nonempty N_0≈Q/E,
+    sum_{n≈N_0} gcd(b,n)/n ≪_eps X^eps,
+by the identical divisor expansion over l|b. After (9) has been established on the coprime actual n_i, the remaining positive n_i sums may be enlarged to independent ranges. Multiplying these estimates and summing O(K²) signed numerator tuples cancels the coefficient K^-2. Consequently
+    sum_{q_3,q_4:(q_3,q_4)≈E} sum_{b_3,b_4} K^(-2) / e ≪_eps X^eps, (10)
+with β=0 excluded. This is a uniform genuinely arithmetic mean, not a spacing assumption.
+
+Use (10) directly in (6), over ALL remaining rational denominators. Together with the unchanged raw mass Q²/E this strengthens (1) to
+    ≪_eps X^eps T(1+T/D) L_* [ Q²/E + H ].                 (11)
+Its ratio to X_0T² for D≤cT is
+    ≪_eps X^eps [T² K⁴/(Y D² E)+1/D].                     (12)
+In particular the side condition Y≲T K² in (3) can be REMOVED altogether. The other hypotheses and masks are unchanged, and the first term's genuine divisibility threshold is still needed. This proof supersedes the small-denominator mass estimate of §4 for this particular application.
+
+Independent mathematical cross-check passed the nonzero numerator, gcd separation, divisor expansion and resulting removal of the upper Y condition. Internal AI review.
