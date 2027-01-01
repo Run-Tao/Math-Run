@@ -367,3 +367,133 @@ global endpoint. No sharp determinant t boundaries or arbitrary
 post-Poisson arithmetic masks have been transferred.
 
 Independent mathematical arithmetic cross-check completed: localized spacing derivatives, Fejér average, local stationary weights, block multiplicities, and all nine skew products passed within the stated scope. This is an internal AI mathematical review, not human peer review.
+
+
+## 6. Asymmetric subblocks sharpen the covered gap band
+
+The short-box Fourier argument need not use the same box widths on
+both sides, nor boxes as large as the stationary difference scale
+\(L=Ne\). This gives a further restricted extension at the SAME
+far-product cutoff, now
+\[
+ \boxed{\quad G\lesssim A^{3/4}y_*^{1/8}
+       =A^{3/4}K^{1/12}\rho^{13/72}C_0^{-5/24},\qquad
+ y_* =K^{2/3}\rho^{13/9}C_0^{-5/3}.\quad}                    \tag{7}
+\]
+At balance this is \(G\lesssim T^{7/3}\); a uniform worst-outer
+adjacent cutoff is \(T^{7/3-8\delta/9}\).
+The base block width in §§2--5 and the actual stationary difference
+scale must be distinguished in this refinement.
+
+For any two smaller width fractions \(b_p,b_o\) with
+\(1/A\lesssim b_p,b_o\le e\), partition the four product coordinates
+into intervals of lengths \(N b_p\) (actual products) and \(N b_o\)
+(ordinary labels). The normalized coefficient derivatives in §2
+do not increase on these subboxes: differentiating its product
+coordinates rescales the earlier derivatives by \(b_p/e\le1\) or
+\(b_o/e\le1\); all stationary angular/radial scale formulas still
+use the original e from \(|N_1-N_2|,|N_3-N_4|\asymp Ne\).
+The smooth cutoffs to the subboxes have uniformly bounded derivatives
+in their own normalized coordinates. Hence the identical
+\(D_0^{5/2}C_0\) separated Fourier bound holds, with the root phases
+unchanged. Use §§3--4 with the box-width parameter \(b_p\) or \(b_o\)
+in place of e, including the ordinary τ partition at length \(b_o\).
+In the high-product range the same stationary parameter and modulation
+conditions hold, since each width is at least \(1/A\).
+Denote their moment factors by \(Q_p(b_p)\), \(Q_o(b_o)\).
+
+For each subinterval of the first label on a side the other label
+can now lie in \(O(1+e/b)\) intervals, because their actual difference
+has scale \(Ne\). This factor, not just O(1), must be included.
+The sum over paired boxes on that side is bounded by
+\[
+ \sum_{(i,i')\ {\rm near\ at\ scale}\ Ne}
+       (E_i E_{i'})^{1/4}
+ \ll (e/b)\sum_i E_i^{1/2}
+ \ll X^\epsilon (e/b) N\sqrt{Q(b)}.
+\]
+The first inequality follows by applying \(2rs\le r^2+s^2\) to
+the two fourth roots and noting each index has \(O(e/b)\) neighbors;
+the second follows by Cauchy over \(O(1/b)\) intervals and their
+block-summed fourth bounds. These estimates are valid for the
+uniform positive upper bounds of §§3--4, regardless of the
+factorizations and Fourier modes of each box. The total mixed
+integral factor is consequently bounded by
+\[
+ N^2\,\frac{e^2}{b_p b_o}\sqrt{Q_p(b_p)Q_o(b_o)} .           \tag{8}
+\]
+This keeps the full loss from extra neighboring boxes.
+
+It remains only to consider \(e>A^{-4/17}\rho^{1/10}\), because
+§5 already covers smaller gaps at the stated far product cutoff.
+In this range \(e>A^{-1/4}\) by a fixed power uniformly in the
+adjacent boxes, since \(A^{1/68}\rho^{1/10}\) grows.
+Choose
+\[
+ b_p=A^{-1/4},\qquad b_o=\min\left(e,z_o\right),
+ \qquad z_o=(W/(Ay))^{1/5}=(W/N)^{1/5}.
+\]
+Both fractions are at least \(1/A\) in the present high-product
+range; \(b_p\le e\) as just checked. Formula (3) gives
+\[
+ Q_p(b_p)\ll \sqrt y,\qquad
+ \sqrt{Q_p(b_p)}/b_p\ll A^{1/4} y^{1/4}.
+\]
+Indeed the second-derivative term \(A\sqrt y\,b_p^4=\sqrt y\),
+and \(yb_p\le\sqrt y\) since \(y\lesssim y_*\le K^{2/3}\ll \sqrt A\).
+
+Throughout the high-product range ending at \(y_*\), one has
+\(y\ll W A^{1/4}\) by a fixed power: for \(W\ge C_0/\rho\) the ratio
+at \(y_*\) is at most
+\(K^{2/3}A^{-1/4}\rho^{22/9}\), whose T exponent is strictly negative.
+Thus \(z_o\ge A^{-1/4}\) up to fixed constants and
+\(\sqrt A\,z_o^2\gtrsim1\).
+At \(b_o=z_o\), the two second-derivative terms in (4) coincide:
+\[
+ A\sqrt{y/W}\,z_o^{9/2}
+    =\sqrt{W/(yz_o)}=\sqrt A\,z_o^2.
+\]
+Also \(W/(Nz_o^2)=z_o^3\) and \(W/y\ll1\).
+It follows that \(\sqrt{Q_o(z_o)}/z_o\ll A^{1/4}\).
+If \(e\ge z_o\), (8) therefore has loss relative to \(N^2\) at most
+\[
+ e^2 A^{1/2}y^{1/4}.
+\]
+In (5) the normalized ratio with this loss is monotone in y,
+so evaluating at \(y_*\) suffices; for
+\(e\lesssim A^{-1/4}y_*^{1/8}\) the loss is at most \(\sqrt{y_*}\),
+as required by the far-product budget.
+
+If \(A^{-4/17}\rho^{1/10}<e<z_o\), the ordinary side uses \(b_o=e\)
+with no extra neighboring-box factor. Here \(W/(Ne^2)\ll1\)
+because \(e>A^{-1/3}\) by a fixed power and \(y\gg W\).
+Its second-derivative term \(A\sqrt{y/W}\,e^{9/2}\)
+is smaller than \(\sqrt{W/(ye)}\) because \(e<z_o\), and the
+latter is at least one by the preceding comparison at \(z_o\).
+Thus \(Q_o(e)\ll\sqrt{W/(ye)}\), and (8) has loss at most
+\[
+ A^{1/4}W^{1/4} e^{3/4}
+ \le A^{1/10}W^{2/5} y^{-3/20}\ll \sqrt y.
+\]
+The last inequality follows from
+\(y\gg A^{2/13}W^{8/13}\).
+Indeed above the old all-gap lower cutoff
+\(y\gtrsim K^{1/2}\rho^{1/3}\); hence
+\[
+ \frac{A^{2/13}W^{8/13}}{K^{1/2}\rho^{1/3}}
+ \ \lesssim X^{8\zeta/13} A^{2/13} K^{-1/2}\rho^{-15/13}
+ =O(X^{8\zeta/13}T^{-1/26+\delta/3}),
+\]
+uniformly a strict power saving for \(\delta\le1/10\) and small
+enough fixed \(\zeta\). This bridges the smaller observed gap case
+without assuming the optimal ordinary block width lies inside the
+stationary difference interval.
+
+Combining with §5 proves (7); its gap cutoff is strictly larger
+than \(A^{13/17}\rho^{1/10}\) by a fixed power (use
+\(y_*\ge K^{2/3}\rho^2\)).
+All actual factorization coefficients and stationary weight derivatives
+remain within the already verified short-box hypotheses; only positive
+block-count and neighbor multiplicities have changed. This is not a
+new all-gap result and still gives the far-product cutoff, not generic
+top-product control. Independent mathematical arithmetic cross-check passed the asymmetric neighbor multiplicities, both block optimizations and the bridge inequality uniformly in the stated adjacent boxes. This is an internal AI review.
