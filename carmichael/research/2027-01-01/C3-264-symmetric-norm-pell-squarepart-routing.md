@@ -43,3 +43,15 @@ Take R=max(1,M/(Bρ^(1/3))) and U=Bρ^(1/3). Whenever R≤U, all three terms are
 
 These two mechanisms constrain the norm kernel and interior square-divisor spectrum. They do not bound all F(a) whose square part has no divisor in [R,U], or whose squarefree kernel is above the small-kernel threshold. They do not establish a generic dual k triple incidence bound or a new global exponent. In particular the interval between medium-large square-divisor sizes and the very-large square part forced by a sufficiently small kernel can be nonempty; it must not be declared covered. The symmetric squarefree factors shared among F(a), F(b), F(c) may connect these two results to a separate large-sharing estimate only after verifying that that estimate uses this same norm and actual sector, with no missing ranges.
 **Independent review:** Review14 and energy independently checked the symmetric norm identities, uniform quadratic ideal/unit count, prime-power compression and all endpoint scales; coordinating review passed. No human peer review or global proof.
+
+
+## Improved symmetric discriminant average (extension)
+
+For t in any dyadic label box of length L (t=a,b,c), keep the preceding m-root modulus compression. Define N_l=#{(t,k): t~L,k~K,gcd(t,l)=1,l²|4kt²+3} for odd l. Fix k instead of t. For p≠3 dividing l, k is a p-unit and the completed quadratic t²≡−3/(4k) has at most two simple roots modulo p^(2e). For p=3 dividing l, the unit condition on t and divisibility modulo 9 force v_3(k)=1; divide by 3 to obtain at most two simple unit roots modulo 3^(2e−1). This costs at most a factor three in residue count mod l². Therefore N_l≪X^ε K(1+L/l²). By switching the order of summation, the root-length part of the count is
+    M Σ_{R≤r≤U} r^(−2) Σ_{l|r,l odd} l N_l
+      ≪ X^ε(MK+MLK/R),
+using ∑_{r≤U}σ(r)/r²≪1+log U and ∑_{r≥R}τ(r)/r²≪X^ε/R. The +1 term in the compressed root count costs LKU. Fixed t,k,m has divisor-many remaining labels by symmetry. Thus the improved symmetric medium-square divisor bound is
+    ≪ X^ε(LKU+MLK/R+MK).
+For L=A it improves the previous last term without changing the useful R,U thresholds. For L=B take R=max(1,Kρ^(−1/3)), U=Aρ^(1/3), and assume K≪Bρ^(1/3) and R≤U; all three costs are then within the actual endpoint budget M Bρ^(1/3). This handles the F(b),F(c) intermediate divisor sector as well. Independent review passed for this addendum.
+
+**Addendum review:** Review14 independently checked the fixed-k discriminant average including p=3, its summation and b/c threshold; coordinating review passed. The global candidate remains unchanged.
