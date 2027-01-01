@@ -105,7 +105,12 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-382](carmichael/research/2027-01-01/C3-382-two-disjoint-medium-pair-gcds-period-average.md): actual finite signed period average controls selected all-weak configurations with two medium disjoint pair gcds; reciprocal-denominator mean removes the upper frequency side condition.
 - [C3-383](carmichael/research/2027-01-01/C3-383-shifted-reciprocal-spacing-all-gap.md): uniform common real shift reciprocal four-spacing via ordinary root spacing, removing the additional gap-bridge restriction.
 
-- [C3-384](carmichael/research/2027-01-01/C3-384-x-cross-q-reciprocal-carrier-stationary.md): exact reciprocal completion and signed average over the actual smooth q dyad, obtaining a further broad separated-sector gain.
+- [C3-384](carmichael/research/2027-01-01/C3-384-x-cross-q-reciprocal-carrier-stationary.md): exact reciprocal completion and signed average over the actual smooth q dyad, obtaining a further broad separated-sector gain via q-Gaussian and two-dimensional dual-carrier stationary differences.
+
+- [C3-385](carmichael/research/2027-01-01/C3-385-x-cross-q-nonunit-d-extension.md): exact nonunit d congruence-lattice completion, cancelling the trace multiplicity and preserving the selected signed bound.
+- [C3-386](carmichael/research/2027-01-01/C3-386-mixed-ordinary-product-two-pair-period-average.md): forward/reverse selected mixed period estimates and integrated compatible derivative mass by sampled Parseval.
+- [C3-387](carmichael/research/2027-01-01/C3-387-comb-near-quotient-rotation-sector.md): weighted rational shift rotation controls selected mixed reciprocal near-quotient sectors with true adjacent seminorm costs.
+- [C3-388](carmichael/research/2027-01-01/C3-388-symmetric-jet-cover-obstruction.md): exhaustive rectangular downward-jet budget obstruction in the exact symmetric chart; not an obstruction to economical occupied-cell or other methods.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
