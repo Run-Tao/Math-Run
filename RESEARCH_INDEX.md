@@ -52,7 +52,14 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-341](carmichael/research/2027-01-01/C3-341-x-affine-hecke-joining-obstruction.md): affine Hecke joining, cover and arbitrary-test mixing obstruction, not a specific-test counterexample.
 - [C3-342](carmichael/research/2027-01-01/C3-342-x-homogeneous-diagonal-small-pair-squareclass.md): homogeneous exact center and small pair squareclass sectors.
 
-All twenty-one additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-343](carmichael/research/2027-01-01/C3-343-centered-x-far-gap-mixed-radical-fourth.md): lower product dyads of the mixed far-gap fourth moment; generic weighted fourth moment open.
+- [C3-344](carmichael/research/2027-01-01/C3-344-affine-x-joining-exact-haar-mean.md): exact all-gcd Haar covariance mean, not the finite horocycle-to-Haar transfer.
+- [C3-345](carmichael/research/2027-01-01/C3-345-product-radical-y-low-mid-variance.md): unconditional product-radical low/intermediate centered Fourier variance.
+- [C3-346](carmichael/research/2027-01-01/C3-346-x-quartic-weil-narrow-rational-arcs.md): signed quartic-Weil cancellation on selected narrow rational arcs.
+- [C3-347](carmichael/research/2027-01-01/C3-347-x-center-small-primitive-denominator-ratio.md): direct centered large denominator gcd sector, restricted nonzero residuals and exact center equality.
+- [C3-348](carmichael/research/2027-01-01/C3-348-thin-siegel-zero-frequency-gap-character.md): actual thin Siegel exact Fourier resonance, inverse-square trace character; nonzero near gaps open.
+
+All twenty-seven additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
