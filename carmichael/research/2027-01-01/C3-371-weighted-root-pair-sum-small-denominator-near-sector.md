@@ -83,3 +83,47 @@ because QA/X_*=1/R. At balance this reaches A^(4/3). The approximate-center low 
 For a smooth ordinary-root Fourier modulation m/N in the preceding mixed radial theorem, the exact ordinary B-process uses the shifted reciprocal 1/(v−m/N) rather than 1/v. Its difference from 1/v is O(|m|/(A²N))=O(|m|/X_*). If pair sectors are defined using **unshifted** rational denominators in the resulting actual expansion, any near shifted pair constraint implies the corresponding unshifted condition with radius (Y+O(|m_1|+|m_2|))/X_*. The same argument then applies as an upper count with this explicitly enlarged tolerance; it is not a silent replacement of the shifted phase. In particular at balance the retained smooth modulation sizes are subpower, and the enlargement is absorbed in X^ε. Away from balance one must retain that factor in the second term of (3) and in the approximate-center bound, or reduce the cutoff accordingly. This statement is conditional on the product comb representation with smooth coefficient derivatives; the root/short-product chart proves it for fixed uniform smooth weights. Any use with growing modulation seminorms must preserve their actual losses. No improved bound for the unrestricted mixed covariance follows from this selected denominator estimate alone.
 
 Independent internal mathematical cross-check passed the exact signed divisor factorization, local coefficient mass, low-to-arbitrary cross bound, approximate-center and mixed cutoffs. The generic large-denominator correlation is still open. The main remaining obstruction in this rational chart is the signed correlation of pairs with large reduced denominators not captured near a small rational center, rather than the exact additive diagonal or the cross low-denominator interactions controlled here.
+
+
+## 6. Small raw signed pair numerators, even at large reduced denominator
+
+There is another distinct actual cross sector, not contained in the low-denominator estimate. It uses the numerator *before reducing the pair sum*, which can be very small even when its reduced denominator is of order Q². The true comb frequencies satisfy not only the previous upper bound but also |p|/d ≍ 1/A: this follows from the exact support |ell|≍K and q≍Q prior to reduction, and reduction preserves that ratio. We use this lower bound in this section. The same is true for an ordinary reciprocal with v≍A and fixed signed numerator ±1.
+
+Fix four denominator dyads d_1≍L_1,d_2≍L_2,d_3≍M_1,d_4≍M_2, where every denominator is ≥cA and ≤CQ. Put C=L_1L_2 and C′=M_1M_2 (thus C,C′ are products of dyadic scales, not reduced denominators). Write the two signed pair sums as
+
+  β=(p_1 d_2+p_2 d_1)/(d_1d_2)=s/(d_1d_2),
+  β′=(p_3 d_4+p_4 d_3)/(d_3d_4)=s′/(d_3d_4).
+
+Consider a nonzero dyad |s|≍S≥1 with S≪C/A. Its two input signs must be opposite: if they were equal, the lower bound |p_i|/d_i ≍1/A would force |s|≫C/A. For each fixed p_1,p_2 and s, the equation p_2d_1+p_1d_2=s has solutions only if g=gcd(p_1,p_2) divides s. The solutions lie in one arithmetic progression in (d_1,d_2) with component step sizes |p_1|/g≍L_1/(Ag) and |p_2|/g≍L_2/(Ag). There are O(Ag) possible points in the denominator box, and O(S/g) nonzero s-values in the dyad when it is occupied (g≲S, so the additive constant is harmless). The O(L_1L_2/A²) possible numerator pairs cancel the weight O(A²/(L_1L_2)). Therefore the total weighted mass of the first-pair dyad is
+
+  O(A S).                                                        (5)
+
+Now fix such a realized β and allow the second pair to be completely unrestricted within its denominator dyads. Impose |β−β′|≤Y/X_* with Y/X_* sufficiently smaller than 1/Q², for instance Y≤c X_*/Q² with small fixed c. Then the radius is smaller than a small constant times |β|, since β≠0 and its denominator is at most O(Q²). Hence β′≠0, with the same sign and comparable magnitude. Necessarily |s′|≍S′:=S C′/C, so the second pair has opposite signs too, and no points exist if this dyad is inconsistent with |s′|≥1. For fixed p_3,p_4 and such an s′, put g′=gcd(p_3,p_4). One must have g′|s′, and since the signs are opposite we may orient the integer progression parameter so both d_3,d_4 strictly increase. Their component steps have sizes ≍M_1/(Ag′), ≍M_2/(Ag′), respectively; the derivative of their product, throughout the real portion of this denominator box, is therefore ≍C′/(Ag′), positive.
+
+The condition on β′=s′/(d_3d_4), with β′ comparable in magnitude to β, restricts the positive product d_3d_4 to an interval of length O((Y/X_*) C′²/S′), by the mean-value theorem applied to s′/β′. The number of progression points in this interval is at most
+
+  O(1+Y A g′ C′/(X_*S′))=O(1+Y A g′ C/(X_*S)).
+
+For fixed numerator pair there are O(S′/g′) permitted nonzero signed s′ in the relevant comparable range; as before this includes the integer +1 on all nonempty ranges. Multiply by the dyadic coefficient bound A²/C′, then sum over O(C′/A²) possible signed numerator pairs. The resulting local second-pair coefficient mass is
+
+  O(S′+Y A C′/X_*).
+
+No square-root spacing, randomness, or uniform distribution of fractions in the short progression is used. Multiply by (5): the weighted near interaction of the full two denominator dyads, with the restricted first numerator, is at most
+
+  **O(A S² C′/C + Y A² S C′/X_*).**                       (6)
+
+Let S_*≥1 and select the actual original frequency tuples for which one nonzero pair obeys the homogeneous small-raw-numerator constraint
+
+  |p_1d_2+p_2d_1| ≲ S_*√(d_1d_2)/Q .                    (7)
+
+Here the numerator is computed using the two actual reduced input frequencies, not a freely rescaled representation. In each denominator-product dyad this restricts S≲S_*√C/Q. Since C,C′≲Q², the first term of (6) is O(A S_*²). The second is O(Y A² S_* Q²/X_*). Provided S_*≤√A, the smallness assumption S≪C/A used above holds automatically for sufficiently large X: the ratio (S_*√C/Q)/(C/A) ≤S_*/Q≪1 because √C≳A. The near-distance shells with Y/X_* larger than the stipulated small multiple of 1/Q² start at Y≫X_*/Q²=R/K, and are negligible with arbitrary smooth integration decay since all mass is polynomial. Thus summing all dyads and smooth x near-distance shells gives a diagonal-scale contribution whenever
+
+  **S_* ≲ min(√A, R/K).**                                      (8)
+
+On the high adjacent dyads R/K exceeds √A by a fixed power, so the √A threshold is available uniformly. In particular at balance, for all four denominators genuinely of size Q, this removes the cross sector in which at least one raw signed numerator has magnitude between 1 and O(√A), permitting the other pair's labels to be unrestricted. The reduced pair denominator may still be as large as Q², as is already possible when s=1 and the two input denominators are coprime. Thus this mechanism is not a subcase of the low reduced denominator cutoff (4). It is a genuine near-unequal bound in that high-denominator sector, not merely an exact diagonal condition.
+
+The same proof works for any re-pairing of the four frequencies that represents the fourth-frequency difference as β−β′, by negating the appropriate input signs. A finite union of such explicitly selected sectors is still removable absolutely; there is no assumption that the unrestricted tuples satisfy one of these constraints. If either pair sum is exactly zero, use the separate zero/zero and zero/nonzero argument of §3, which also holds for any such re-pairing.
+
+For two mixed product/ordinary pairs the maximum denominator product can be taken as O(AQ) rather than O(Q²). Replace Q by √(AQ) in the right side of (7) and Q² by AQ in the final ratio; the corresponding cutoff is S_*≲min(√A,R)=√A. This is for unshifted mixed reciprocal frequencies. With the actual ordinary-root modulation shifts from §5 the near condition on unshifted pair sums holds after replacing Y by Y+O(|m_1|+|m_2|); if this enlargement is still small relative to X_*/Q² (or X_*/(AQ) for two mixed pairs), use the same proof and retain the enlargement in (6). In the high adjacent regime these small-shift conditions hold for the previously bounded modulation sizes with a sufficiently small subpower margin. The conclusions remain scoped counts with the exact phases retained; any Fourier-mode seminorm loss must be separately accounted for in a transfer.
+
+This is a second complementary local sector in the high-product fourth problem. The generic large raw numerators with large reduced denominators are not controlled. Independent mathematical cross-check passed after correction of the second pair product C′ in the local mass and near interaction; the cutoff is unchanged. Internal AI review only.
