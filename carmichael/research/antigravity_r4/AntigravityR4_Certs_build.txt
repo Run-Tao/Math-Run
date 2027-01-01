@@ -1,0 +1,34 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Command: lean carmichael/research\antigravity_r4\AntigravityR4_Certs.lean
+EXIT=0
+Duration: 46s
+Warnings: 0
+Errors: 0
+
+'AntigravityR4Certs.TrackB.mod_a2_decoupling_id' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.hensel_shift_mod_a2_div' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.kfree_U_identity' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.kfree_V_identity' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.gcd_a_G_six_mb' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.gcd_a_G_dvd_3' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.thm2_fiber_lift_id' depends on axioms: [propext]
+'AntigravityR4Certs.TrackB.thm3_det_M_eq_D' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.thm3_W_char_poly' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.thm3_cyclic_pairings' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackB.thm1_budget_all_alpha_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityR4Certs.TrackB.thm1_open_nbhd_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityR4Certs.TrackB.cor1a_pigeonhole_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityR4Certs.TrackB.thm2_all_cases_all_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityR4Certs.TrackB.barrier3_prism_bound' does not depend on any axioms
+'AntigravityR4Certs.TrackA.tri_chart_reciprocity_id1' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackA.tri_chart_reciprocity_id2' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackA.d4_quartic_vanishing_expansion' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackA.d4_cy4_expansion' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackA.thmA4_hensel_mk_div' depends on axioms: [propext, Quot.sound]
+'AntigravityR4Certs.TrackA.thmA1_resonant_and_sawtooth_margins' does not depend on any axioms
+'AntigravityR4Certs.TrackA.thmA3_beats_r3_and_walls' does not depend on any axioms
+'AntigravityR4Certs.TrackA.thmA4_exponent_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityR4Certs.TrackA.thmA5_s_roughness_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Axiom audit: 24/24 theorems use standard axioms only (propext, Quot.sound, Classical.choice, or none).
+Zero sorryAx, zero ofReduceBool, zero trustCompiler.
