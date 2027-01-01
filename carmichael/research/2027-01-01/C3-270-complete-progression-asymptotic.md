@@ -61,3 +61,19 @@ $$
 $$
 Geometric summation gives $\ll X^{2/9}Z^{10/9}(1+\log X)^4$. At $Z=X^{1/13}$, both $X^{2/9}Z^{10/9}$ and $X^{1/3}Z^{-1/3}$ equal $X^{4/13}$. This proves the stated estimate. No optimality or literature priority is asserted.
 **Independent review:** arithmetic independently checked the irreducibility, curvature/convexity lattice count and error truncation; coordinating review passed. The distinct-value extension remains prime-free, not the prime-filtered Carmichael count.
+
+## Prime-free full-cycle asymptotic extends to m≥P^θ
+
+1 January 2027. Exact corollary of the prime-free full-cycle count and distinct-integer collision theorem. No novelty claim, no primality assertion, and no estimate for the remaining hard first-residue sector.
+
+For sorted positive pairwise coprime a<b<c, put P=abc, Q=ab+ac+bc and S=a+b+c. The full integer condition kP=mQ+S gives one residue class of m modulo P. Count only normalized prime-free tuples with n=(am+1)(bm+1)(cm+1)≤X and m≥P^θ, for fixed 2/3<θ≤1.
+
+The extra sector relative to m≥P is P^θ≤m<P. Each fixed denominator shape contributes at most one positive m in this interval. Since n≥P m³≥P^{1+3θ}, all these shapes satisfy P≤Y=X^{1/(1+3θ)}. The number of denominator shapes is at most ∑_{P≤Y}d₃(P)≪Y log²(2Y). Thus the difference between the two tuple counts, or between their two distinct-integer counts, is at most O(Y log²(2Y)); possible collisions only reduce the latter increment. No new collision calculation is needed.
+
+Consequently the previously established asymptotics for m≥P imply for m≥P^θ:
+- Tuple count C X^{1/3}+Oε(X^{1/(1+3θ)+ε}).
+- Distinct-integer count C X^{1/3}+Oε(X^{max(4/13,1/(1+3θ))+ε}).
+
+Here C=[∏_p(1+3/(p^{4/3}−1))−3ζ(4/3)+2]/6 is the same constant. Since θ>2/3, the errors are lower order, and θ≥3/4 preserves the 4/13 distinct-integer error even though some m<P are included. At θ=2/3 the additional sector can still be bounded by O(X^{1/3}log²(2X)) but does not yield the same asymptotic by this argument.
+
+The corollary is independently checked by the inspiration and coordinating lanes. It does not address the prime-free supercritical sector m<P^{2/3}, nor does it show that the generated factors am+1,bm+1,cm+1 are prime.
