@@ -52,3 +52,27 @@ On a whole plane \(a=a_0\) the earlier elementary caps are \(O_\epsilon(X^\epsil
 The box proof is entirely fiberwise in a. If for each a all relevant (b,c) shapes lie in at most J fixed-degree curves, chosen arbitrarily as a varies but independent of k, their count is O_{d,ε}(X^ε J A(K+C^{1/3})). No polynomial dependence on a is required. In the adjacent boxes where K≫C^{1/3}, this permits J up to (ABC)^{1/3} at the target budget. The existence of such a cover remains unproved.
 
 Independent mathematical review PASS: the arithmetic and coordinating lanes checked the base-pair divisor identity, coefficient recovery, exceptional k, conics (including the parabolic case), uniform fixed-degree curve estimate, and both global exponents with the vertical-component distinction. No human review or global exponent improvement is asserted.
+
+## Transposed covers and completely independent cellwise conics
+
+Use the notation of the quadratic-base-pair theorem. Two additional ways of varying covers follow from its proof; they are distinct from merely choosing one global list of surfaces.
+
+**Transposition.** For each k allow up to J different real shape polynomials \(S_k(a,b,c)\) of fixed degree at most d. Require each to have no full a-vertical plane component and not to contain the complex curve
+\[
+       \mathcal B_k:\quad ab+bc+ca=0,\qquad kabc=a+b+c.
+\]
+Then the number of actual tuples in these covers in the dyadic box is
+\[
+ O_{d,\epsilon}(X^\epsilon J K(A+C^{1/3})),\qquad K=M/A.
+\]
+Thus the cost is again \(O_{d,\epsilon}(X^\epsilon J M)\) if \(A\gg C^{1/3}\), as on the adjacent boxes. The chosen surfaces may vary with k, unlike the earlier fiberwise cover which varied arbitrarily with a. This statement does *not* cover a nonempty surface containing \(\mathcal B_k\); a whole a-plane at fixed k separately costs \(O_\epsilon(BX^\epsilon)\).
+
+To prove the assertion, symmetrize S in b,c to obtain the polynomial \(G_k(a,s,q)=S_k(a,b,c)S_k(a,c,b)\). With \(D=1+ka^2\), substitute \((s,q)=(-a/D,a^2/D)\) and clear the denominator \(D^{2d}\). The resulting polynomial in a has bounded degree and is not identically zero. Indeed \(\mathcal B_k\) is irreducible over the complex numbers: away from \(a=0\) it has the two conjugate coordinates which are roots of \(D z^2+a z+a^2\); the discriminant \(a^2(-3-4ka^2)\) is nonsquare in \(\mathbb C(a)\) as \(k>0\). There is no component at \(D=0\) (the sum equation would require \(a=0\)), while \(a=0\) gives only the origin, which is approached on the generic branch. Thus the symmetrized evaluation vanishes identically precisely if S contains this base curve. It follows that at all but \(O_d(1)\) integer a's, no component of the sliced S vanishes at either member of the ordered conjugate base pair. At each good a, the polynomial-height curve recovery and divisor argument from the main theorem give \(O_{d,\epsilon}(X^\epsilon)\) points. At each bad a the section is still a nonzero plane curve. The exceptional-level argument (lines, conics, Bombieri–Pila for degrees at least three) gives \(O_{d,\epsilon}(X^\epsilon C^{1/3})\). Summing establishes the estimate. No claim is made that naturally produced determinant-method surfaces avoid the base curve.
+
+**Degree-two cell covers.** For each cell (a,k), one can choose an entirely independent list of at most J arbitrary real conics or lines in the (b,c)-plane. Even a curve *through* the conjugate base pair contributes \(O_\epsilon(X^\epsilon)\), by the line theorem and the norm-form or integral-parametrized parabola cases of the main theorem. Reducible conics are covered by the line cases, and components not definable over \(\mathbb Q\) with too few grid points are harmless by the coefficient-recovery lemma. Hence at most \(O_\epsilon(X^\epsilon J A K)\) actual tuples lie in these cellwise covers, without any compatibility across either a or k. The same fixed-cell proof applies to polynomially parametrized curves when admissible integral points admit integer parameters, both coordinates are nonconstant rational polynomials of uniformly bounded degree and polynomial height, and no unbounded-denominator lifts are being assumed. This is a sufficient criterion for a potentially adaptive cover, not a construction of one.
+
+Review14 independently verified the transposed argument, including irreducibility and vertical exceptions.
+
+**Fixed-surface qualification.** If the polynomial itself is fixed as X varies and the constant may depend on it, there are only finitely many positive integer vertical plane locations. Each costs O_ε(X^ε a_0 M) = O_{S,ε}(X^(1/4+ε)), so every single fixed surface has the 1/4 bound with coefficient-dependent constants. The 2/7 statement is the uniform one allowing the plane position to grow with X.
+
+Independent audit PASS (arithmetic and review14) for both added cover criteria. Standard clearing of m=(kP−e1)/E in an auxiliary polynomial of positive m-degree automatically produces a polynomial vanishing on the base curve before any saturation; the transposed nonvanishing requirement cannot be assumed from ordinary elimination.
