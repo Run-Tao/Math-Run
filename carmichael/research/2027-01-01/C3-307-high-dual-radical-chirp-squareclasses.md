@@ -104,3 +104,96 @@ The pairwise squareclass coincidences among n=rk,u,v in the exact stationary exp
 ## Independent audit
 
 The inspiration and arithmetic reviewers independently passed the exact stationary transform and uniform remainder, phase-correction control, absolute n-u/n-v overlaps, large-d second derivative estimate, small-d Fejér/vdC square-mean estimate, Möbius weights, and scale transfer. The coordinator independently checked those steps. The estimated sector includes all pairwise squareclass coincidences, not the all-distinct generic contribution. No global exponent change or external human review is claimed.
+
+## Addendum: Large-gcd sectors of the exact high-dual radical phase
+
+January 1, 2027. Restricted aggregate deletion for the actual stationary dual sum of C3-307 (including its finite-D correction), extending beyond equal-squareclass coincidences. No estimate for the generic all-distinct, small-gcd dual triples, and no global exponent claim.
+
+## 1. Setting and uniform amplitude
+
+Use the adjacent hard boxes
+    A=T^(3-delta), B=C=T^3, M=T^(4+delta/3),
+    K~M/A, rho=A/B<=1, J=K rho^2, 0<=delta<=0.1.
+The Fejer bandwidth is L~B rho^(-1/3). Consider a positive Fourier dyad r~R with R>=c B and R<=C L (negative frequencies are conjugate). Put N=R K, P=N rho^2. For a~A,k~K, D=1+k a^2, C3-307 gives the exact main stationary phase
+    Phi=2 sqrt(rD)(sqrt(u)+sqrt(v)) - a(sqrt(u)+sqrt(v))^2,
+with integers u,v~P_r=rD/B^2~P, a leading amplitude B/P_r~B/P, and a uniformly smooth weight W_{a,k,r}(u/P_r,v/P_r) compactly supported on the stationary rectangle. This weight includes exp(2 pi i r a/E_*) and the normalized determinant. The nonzero Fourier coefficient is O(1/L); stationary remainder handled in C3-307 separately is negligible.
+
+On every occupied stationary point
+    Q0=sqrt(rD)-a(sqrt(u)+sqrt(v))~sqrt(rD)~B sqrt(P)>0.
+This support information will be used before applying one-dimensional estimates. All constants in the comparable ranges are fixed. Masks below group the positive integer n=r k~N, and each n has divisor-many representatives (r,k). We never treat that divisor weight as smooth: the one-dimensional sums in u,v,d are bounded at each actual a,r,k first, then regrouped.
+
+The normalized endpoint budget for an R-dyad is O(X^epsilon M B rho^(1/3)), and there are only logarithmically many dyads.
+
+## 2. Large gcd between n and u, or n and v
+
+Set
+    G1=sqrt(B P) rho^(-1/3)
+up to a fixed constant factor. Consider the spectral tuples with gcd(n,u)>=G1. This mask is independent of v, so we may retain exact signed cancellation in v.
+
+For each fixed a,r,k,u, integer phases -a(u+v) may be suppressed. The v phase is, up to a v-independent constant,
+    2 (sqrt(rD)-a sqrt(u)) sqrt(v).
+If the stationary weight is nonempty for these parameters, the coefficient sqrt(rD)-a sqrt(u) is positive and comparable to B sqrt(P), because its difference from Q0 is the nonnegative a sqrt(v), while Q0~sqrt(rD). If no support is occupied the sum is zero. Therefore the second derivative in v on the comparable P interval has absolute size ~B/P.
+
+The classical second derivative bound for a v-subinterval of length O(P) gives
+    O(P sqrt(B/P)+(B/P)^(-1/2)) = O(sqrt(BP)).
+The normalized W as a function of v along each fixed u has uniformly bounded total variation (v/P_r ranges in a fixed interval, derivatives normalized in C3-307). Partial summation gives the same bound for the actual weighted v sum, including the true finite-D phase.
+
+Number of (n,u) pairs with gcd>=G1:
+    <= sum_{d>=G1} O(N/d) O(P/d)
+    <= O(NP/G1).
+Use only positive multiples in their dyadic ranges; d<=O(P) gives no extra boundary loss, and when a range cannot contain a positive multiple it contributes zero. Grouping (r,k) for each n costs X^epsilon.
+
+Consequently the signed contribution across a,r,k and u,v, including B/P and 1/L, is
+    <= X^epsilon A (B/P) L^(-1) (NP/G1) sqrt(BP)
+     = X^epsilon A B N/L * sqrt(BP)/G1
+     <= X^epsilon MB rho^(1/3),
+as N=R K and R<=C L.
+
+The sector gcd(n,v)>=G1 is identical with u,v interchanged. No pointwise phase estimate is claimed for a further restriction involving the free summation variable.
+
+## 3. Large gcd between u and v
+
+Set
+    G2=P^(3/4) B^(1/4) rho^(-1/6)
+up to fixed constants. In this sector write uniquely u=d p,v=d q with d=gcd(u,v)>=G2, gcd(p,q)=1. To keep this sector disjoint from the already bounded u-v equal-squareclass sector, require p/q not a rational square. This restriction depends only on p,q, not on d, and hence does not interfere with the signed d summation. One may also bound the full large-gcd u-v sector by the following argument if no disjointness is needed.
+
+In each dyadic d~D0>=c G2, fix a,r,k,p,q. Here p,q~P/D0. The exact phase after discarding the integer -a d(p+q) is
+    2 sqrt(rD)(sqrt(p)+sqrt(q)) sqrt(d) - 2a sqrt(pq) d .
+Its second derivative in d has absolute size ~B P/D0^2: the second term is linear, and sqrt(rD)(sqrt(p)+sqrt(q))~BP/sqrt(D0). Thus the classical second derivative bound on any d-subinterval of length O(D0) is
+    O(D0 sqrt(BP/D0^2)+(BP/D0^2)^(-1/2))=O(sqrt(BP)),
+since D0<=O(P). The normalized weight W(d p/P_r,d q/P_r) has bounded total variation along this d interval (chain-rule derivatives O(1/D0)). This bound holds with the full actual weight and without smoothing or varying the coprime/nonsquare p,q mask in d.
+
+The number of p,q is O((P/D0)^2). Hence the whole weighted inner contribution per a,r,k in this d-bin is
+    <= X^epsilon (P/D0)^2 sqrt(BP)
+    <= X^epsilon P rho^(1/3)
+by D0>=c G2. Summing dyadic d (logarithmic), then a,r,k, and multiplying by B/P and 1/L costs
+    <= X^epsilon A B N rho^(1/3)/L
+    <= X^epsilon MB rho^(1/3).
+
+The thresholds G1 and G2 are nontrivial in the named high R interval: P/B>=c J, J=T^(1-2delta/3)>>rho^(-2/3). Thus G1<P and G2<P by powers, and G2>=c G1 because
+    G2/G1=(P/B)^(1/4) rho^(1/6).
+
+## 4. Overlaps: legitimate union of spectral deletions
+
+Having a bound for the signed sum on each sector does not alone permit arbitrary overlapping masks. We check the intersections using positive tuple counts.
+
+The intersection gcd(n,u)>=G1 and gcd(n,v)>=G1 has at most
+    X^epsilon N P^2/G1^2
+triples (fix n, choose a large divisor for each gcd, and count positive multiples u,v). The intersection of the n-u sector and u-v sector has at most
+    X^epsilon N P^2/(G1 G2)
+triples (fix u, choose divisors of u and count n and v). The n-v version is symmetric. Since G2>=c G1, their ratios to NP rho^(1/3) are at most O(rho^(1/3)/B), using G1^2=B P rho^(-2/3). Triple intersections are included. All counts allow divisor-many (r,k) reps. Thus every intersection is negligible even absolutely after the B/P amplitude and 1/L coefficient. This justifies inclusion-exclusion of the three new signed sectors.
+
+For combining with C3-307's prior squareclass deletions:
+* The n-u and n-v equal-squareclass sectors were already bounded absolutely, so any of their intersections with a new sector is controlled by the same absolute bound.
+* The new u-v large-gcd sector is disjoint from the old u-v equal-squareclass sector by the fixed nonsquare p/q mask in Section 3.
+* For the intersection of the old u-v same-squareclass sector and the new n-u large-gcd sector, fix (n,u) with gcd>=G1 (O(NP/G1) choices). At most O(sqrt(P)) positive v~P share the squareclass of u, even ignoring gcd and other masks. Hence the triple count is O(X^epsilon NP sqrt(P)/G1), whose ratio to NP rho^(1/3) is O(B^(-1/2)). The n-v version is the same.
+
+All required intersections are therefore bounded by positive counts and no oscillatory bound is silently used after imposing a new varying free-variable mask. The union of the old squareclass sectors and these three new large-gcd sectors is endpoint-compatible in the stationary dual sum.
+
+## Scope
+
+These estimates address a named arithmetic part of the signed high-dual phase, not a positive subset of actual Carmichael shapes. In particular they do not force a generic actual contribution into the deleted sectors. The complement permits all distinct squareclasses with gcd(n,u),gcd(n,v)<G1 and gcd(u,v)<G2, and is still unresolved.
+
+For an individual sector and variable R one can weaken the thresholds by using min(P,sqrt(BP)) in Section 2 and min(D0,sqrt(BP)) in Section 3, and keeping the factor R/L. For example the n-u bound suffices at G1(R)>=(R/B)min(P,sqrt(BP)). This optional single-sector scaling is not used in the union proof at low R, where its sharper intersection bounds would need rechecking. The rigorous simultaneous union above is restricted to R>=c B. There is no full endpoint transfer or global C3 exponent improvement.
+
+The arithmetic and geometry reviewers independently passed the one-dimensional derivative estimates, amplitude variation, thresholds, and every intersection estimate. The coordinator independently checked all steps. This is a signed dual-sector estimate, not a positive actual-shape counting bound.
