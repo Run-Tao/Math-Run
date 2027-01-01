@@ -102,8 +102,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-380](carmichael/research/2027-01-01/C3-380-mixed-root-comb-seminorm-sector-transfer.md): actual weighted mixed root stationary transfer for selected rational sectors with growing modulation seminorms.
 - [C3-381](carmichael/research/2027-01-01/C3-381-local-congruence-cover-obstruction.md): obstruction to economical covers of relaxed row-adaptive congruence survivors; not an obstruction to covering exact solutions.
 
-- [C3-382](carmichael/research/2027-01-01/C3-382-two-disjoint-medium-pair-gcds-period-average.md): actual finite signed period average controls selected all-weak configurations with two medium disjoint pair gcds.
+- [C3-382](carmichael/research/2027-01-01/C3-382-two-disjoint-medium-pair-gcds-period-average.md): actual finite signed period average controls selected all-weak configurations with two medium disjoint pair gcds; reciprocal-denominator mean removes the upper frequency side condition.
 - [C3-383](carmichael/research/2027-01-01/C3-383-shifted-reciprocal-spacing-all-gap.md): uniform common real shift reciprocal four-spacing via ordinary root spacing, removing the additional gap-bridge restriction.
+
+- [C3-384](carmichael/research/2027-01-01/C3-384-x-cross-q-reciprocal-carrier-stationary.md): exact reciprocal completion and signed average over the actual smooth q dyad, obtaining a further broad separated-sector gain.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
