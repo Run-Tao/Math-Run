@@ -79,3 +79,35 @@ The short-cycle balance and local C4 statement are exact structural constraints 
 ## Independent audit
 
 The inspiration reviewer independently passed the exact lower-digit parity identity, local derivative scales, short-cycle h and k balance, prime-factor C4 exclusion and divisor completion. The coordinator independently checked these steps. This is a local graph constraint; neither global high girth nor an improved global exponent is claimed.
+
+## 5. Larger C4 boxes from the mixed real derivative (follow-up)
+
+There is a stronger rectangle condition when a has an odd prime factor p and all distinct b vertices and distinct c vertices in the patch remain distinct modulo p. This only requires b and c interval diameters less than p, not a bound on the total h range. The proof also avoids the adjacent same-h uniqueness argument.
+
+For L_a=a²s/E, the exact first derivative is ∂_b L_a=−a²c²/E². Differentiating in c gives
+
+    ∂_c∂_b L_a
+      = 2a² c[c(b+a)−E]/E³
+      = −2a³ b c/E³,
+
+hence |∂_c∂_b L_a|≪a³/B⁴ on the comparable boxes. For a rectangle with side lengths at most L_b,L_c, the alternating mixed L_a difference is bounded by this supremum times L_b L_c, by integration over the real rectangle. Fix a central k_0 in the k band. For the actual four edge labels h_i=k_i L_a(b_i,c_i)+η_a(b_i,c_i), their alternating sum obeys
+
+    |ΔS|=|Δh|
+      ≪ K a³ L_b L_c/B⁴ + W a²/B +1/B.                      (4)
+
+Here the k_0 part uses the mixed derivative, the four terms (k_i−k_0)L_a are bounded individually by O(W a²/B), and |η_a|≪1/B suffices for the last term. Thus if
+
+    L_b L_c ≤ c B⁴/(K a²),    W≤c/ρ,                        (5)
+
+with c a sufficiently small fixed constant, then |ΔS|<a. The exact mod-a² additive separation, as before, gives ΔS≡0 mod a (including even a and its required parity), so ΔS=0. It then gives a|Δ(h²)=2(h11−h21)(h11−h12).
+
+Reduce modulo the odd prime divisor p. On actual edges h≡inv_p(b)+inv_p(c) mod p from the first lower digit. Therefore the adjacent h differences on a nontrivial rectangle are, modulo p,
+
+    h11−h21 ≡ inv_p(b1)−inv_p(b2),
+    h11−h12 ≡ inv_p(c1)−inv_p(c2),
+
+both nonzero units because the respective vertex residues are distinct and the labels are coprime to a. This contradicts p dividing their product. So the larger patch (5) is C4-free, with the additional condition that distinct vertices in each part have distinct residues modulo p (sufficient: L_b,L_c<p). At balance and prime a this allows symmetric side length O(B^(5/6)), larger than B/K≈B^(2/3). The k band still has width O(1/ρ); the partition into these patches still does not give a new global count.
+
+For a rectangle already known to have exact alternating k sum zero, one may replace the middle term of (4) by W ρ²(L_b+L_c): subtract a fixed L_a reference from the terms k_i−k_0, since their alternating sum vanishes, and use |∂_b L_a|+|∂_c L_a|≪ρ². This additional observation requires the prior k-balance; it does not infer k-balance in an arbitrary larger patch. No C6 exclusion or inter-patch cycle estimate is asserted.
+
+Review: the original local proof §§1–4 independently PASSed inspiration and coordinator. Section 5 is the mixed-derivative sharpening; independently passed by the inspiration reviewer and the coordinator; this remains a patch theorem only.
