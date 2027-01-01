@@ -27,3 +27,16 @@ The only case with P identically zero is γ=0, αq=δq', β=δs'−αs, giving t
 
 Conclusion: for two actual fibers with sufficiently small product gcd, a fixed common baseline triple and a fixed matching rational projectivity admit only divisor-many fourth extensions with three matched finite colors in generic four-tuples. For a non-intrinsic projectivity the small-gcd requirement is unnecessary. In particular the identity transformation between genuinely distinct unordered fibers is non-intrinsic. The projectivity can vary with the fourth label; the result alone gives no bound on all non-coherent overlaps. It is not legitimate to assume independent colors or force matching colors from common denominator labels.
 **Independent review:** Review15 passed the fixed-projectivity extension theorem and its exact small-product-gcd hypothesis; Review14 independently checked the quadratic rational-graph lemma. Coordinating review passed. The intrinsic map exception requires the stated stronger product-gcd condition, not merely every previously surviving row. No general color-matching or aggregate claim.
+
+
+## Stronger polynomial-graph corollary using both integer levels
+
+The graph lemma above actually holds for any fixed rational graph with numerator and denominator degrees at most **four**. More generally a fixed polynomial m=P(a) of any fixed degree d≥1 gives at most O_{d,ε}(X^ε(1+A/q^{2/d})) neighbors; a rational function with nonconstant denominator after cancellation remains subject to the stronger divisor bound regardless of the fixed degree. These statements are only for polynomial-height rational graphs, not arbitrary implicit curves.
+
+Only the exceptional case P(0)=−s/q needs strengthening. In it the exact second digit is also polynomial in the same argument:
+    K(a)=(P(a)+s/q)/a+(s/q)P(a)+1/q,
+with degree at most d, taking integral values k at the neighbors. If p₁ denotes the coefficient of a in P, then K(0)=p₁−s²/q²+1/q. For every prime ℓ^e||q the quantity −s²/q² has valuation −2e. Either p₁ already has denominator exponent at least 2e, or the other two terms cannot cancel that valuation in K(0). Therefore the joint denominator H of *all* coefficients of P and K is divisible by q². For each ℓ^h||H, one of HP and HK is an integer-coefficient polynomial with an ℓ-unit coefficient. Every admissible a is its root modulo ℓ^h. If d+1 such inputs represented distinct classes modulo ℓ^{ceil(h/d)}, then every Lagrange denominator, a product of d differences, would have valuation at most d(ceil(h/d)−1)<h. Interpolation would make all coefficients ℓ-divisible, a contradiction. The permitted a occupy at most d^{ω(H)} CRT classes modulo ∏ℓ^{ceil(h/d)}≥H^{1/d}≥q^{2/d}. Counting in an interval of size O(A) proves the claim, and for d≤4 we have A≲sqrt(q)≤q^{2/d}. Degree zero is already covered by injectivity. This corollary is not needed for the cross-fiber quadratic elimination above.
+
+Independent internal audit: the cross-fiber projectivity argument (including the intrinsic-map exception) and the quartic-graph extension were each independently checked. No claim of external peer review or literature novelty.
+
+**Addendum review:** Review15 and coordinating review verified the joint denominator q² and degree-d root class estimate. The result remains restricted to a prescribed rational graph.
