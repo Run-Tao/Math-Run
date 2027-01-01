@@ -32,7 +32,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-325](carmichael/research/2027-01-01/C3-325-dual-x-center-diagonal-pair-sectors.md): equal, same-label, close-label and tiny rational target x-center pair bounds; no full centered estimate.
 - [C3-326](carmichael/research/2027-01-01/C3-326-radial-small-slope-denominator.md): adaptive exact slope denominator count.
 
-All five additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-327](carmichael/research/2027-01-01/C3-327-dual-x-spectral-gap-near-m-covariance.md): unconditional smooth x spectral gap and near-dual-index covariance at the target scale; generic separated covariance unproved.
+
+All six additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
