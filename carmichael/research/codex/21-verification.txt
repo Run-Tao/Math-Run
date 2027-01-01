@@ -1,0 +1,6 @@
+C3-Codex-21 · Python 3.13.9 · finite algebra and exponent checks
+
+$ python -I -B check_mixed_gap_mean.py
+Stationary and coefficient identities: 720
+Exact exponent checks: 113
+exit 0
