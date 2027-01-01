@@ -106,3 +106,18 @@ No global C3 exponent change is claimed.
 
 
 Independent mathematical cross-check: two independent reviewers and the coordinating reviewer verified the integer determinant, nonnear-tail control, exact ray restoration, multiplier Poisson expansion, large-multiple condition, and restricted high-frequency scope. This is genuine signed cancellation on the stated whole-cell sector, not a full global bound.
+
+## 5. Coherence of isolated exact rays (limitation of pointwise cancellation)
+
+Suppose in the same power-high setting a cell contains an original exact carrier \(t=a\) at multiplier \(d_*\), with \(\kappa_k(d_*/D_0)\ge c_1>0\), and assume \(\kappa_r\) is nonnegative with integral at least \(c_2>0\). The smooth mean of that cell is, up to the negligible nonnear tail in §1, exactly
+\[
+ \frac{R}{L}
+ \sum_{d\in\mathbb Z}\kappa_k(d/D_0)
+       \widehat\kappa_r\!\left(\frac{R\ell}{E}(d-d_*)\right).
+\]
+Indeed \(d_*\ell=s+a\) and the full ray carrier is \(a-t=(d_*-d)\ell\). Set \(\Theta=R\ell/E\asymp C_0/D_0\). If \(D_0\le c_* C_0\) for a sufficiently small fixed \(c_*>0\), then \(\Theta\) is larger than any chosen fixed constant (by choosing \(c_*\) smaller). The \(d_*\)-summand has real part at least \(c_1c_2\), while all \(d\ne d_*\) summands together have magnitude \(O_J(\Theta^{-J})\), by bounding the weight and summing powers of \(1+\Theta|d-d_*|\). Thus for such cells, after taking \(c_*\) sufficiently small relative to the uniform weight bounds, the real part of the smooth carrier mean is \(\gg R/L\) for large \(X\).
+
+This is a conditional pointwise diagnostic, not an assertion that prime exact solutions occur in this power-high sector. It identifies the opposite behavior to the cancellation on large rays: an isolated exact small multiplier can make its entire cell coherent. Therefore the same-cell signed progression argument cannot establish pointwise cancellation on every remaining cell. Counting actual incidences or proving cancellation between different cells is still necessary. No arbitrary discontinuous mask on the ray is used, and this observation gives no lower bound for the full signed global mean because other cells can have other signs.
+
+
+The isolated-cell diagnostic received independent mathematical cross-check and coordinating review. No occurrence claim at high adjacent scales or global lower bound follows.
