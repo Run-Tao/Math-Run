@@ -70,7 +70,13 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-356](carmichael/research/2027-01-01/C3-356-product-y-mixed-moment-equivalence.md): two-sided Fresnel equivalence to a separated mixed root moment, not a bound for that moment.
 - [C3-357](carmichael/research/2027-01-01/C3-357-x-sharp-cone-broadened-arcs.md): conic homogeneity and modulated tangent patches widen sharp and smooth rational arcs by up to T^(1/2−2δ/3) over natural width, still far from full Dirichlet width.
 
-All thirty-six additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-358](carmichael/research/2027-01-01/C3-358-x-centered-determinant-zero-arc.md): exact common centered determinant-frequency partition and negligible zero arc.
+- [C3-359](carmichael/research/2027-01-01/C3-359-mixed-short-product-crt-centered-pairs.md): per-displacement zero mean and exact mixed CRT pair-train correlation.
+- [C3-360](carmichael/research/2027-01-01/C3-360-thin-affine-determinant-spectral-twist.md): exact geometric determinant twist, uniform Haar Riemann formula for selected frequency masks.
+- [C3-361](carmichael/research/2027-01-01/C3-361-product-y-exact-reduced-farey-diagonal.md): full-period reduced-Farey fourth diagonal for actual weighted rational combs.
+- [C3-362](carmichael/research/2027-01-01/C3-362-x-cone-fourier-l1-sharpness.md): sharpness of the absolute conormal Fourier norm loss for admissible weights; no arithmetic counterexample.
+
+All forty-one additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
