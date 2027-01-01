@@ -1,0 +1,30 @@
+C3 Codex verification record | 17
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_shape_sections.py
+First residues and vertical completions: 6095
+Symmetric norm tests: 656 ordinary/exceptional: 492 164
+Constructed exceptional conics: 164
+Signed factor reconstructions: 41
+Ordered exponent grid tests: 1060 vertical tie: 2/7
+Mixed monomial reductions and leading divisibility: 6000
+exit 0
+
+$ lean C3ShapeSections.lean
+'C3ShapeSections.level_digit' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.product_shift' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.pole_sum' depends on axioms: [propext]
+'C3ShapeSections.pole_product' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.conic_divisor' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.signed_factorization' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.fixed_minimum' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.fixed_level' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.nonvertical_cap' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.first_cap' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.fixed_minimum_cap' depends on axioms: [propext, Quot.sound]
+'C3ShapeSections.cap_tie' does not depend on any axioms
+exit 0
+
+Finite checks only. The full shape counts, height inequality and determinant argument are not formalized.

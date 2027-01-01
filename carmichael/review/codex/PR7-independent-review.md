@@ -99,3 +99,9 @@ The initial Python and Lean runs matched the record independently. After §7 the
 **PASS for the single term and the polynomially restricted pair energies.** The independent mathematical AI reviewer checked the sign and lifts, the use of the same multiplier throughout, the two orders of summation, the determinant argument, both basepoint tests and the replacement of real coefficients by small integral coefficients. The estimate allowing outer-label dependence reaches the specified pair budget at $d=1/2$.
 
 The Python and Lean runs independently exited 0 with matching output, including 12 finite Lean results. Additional independent tests checked 180 determinants for the asserted divisibility. Of these, 70 attained the valuation lower bound and one vanished. The checks do not formalize the energy proof. A cover of generic unequal pairs is missing, and a common-frequency mask cannot be inserted before separating the two sums.
+
+## 17 · Conics and moving sections · 1 January 2027
+
+**PASS after specifying the coordinates for the height estimate.** The first-residue $1/4$ and $2/7$ estimates reproduce C3-289. The independent AI reviewer passed the alternative conic proof by the divisor $h$, signed factor recovery, and the height and complementary-minor estimates for moving sections. The reviewer flagged the ambiguity of a box specified only by side lengths in (11). The statement now explicitly uses $|b|,|c|\ll B$, as required by the proof, and gives the translated-parabola counterexample. The applications already meet the restriction.
+
+Both verification programs independently exited 0 with matching output. The 12 finite Lean results include the corrected sign in the fixed-minimum identity. Neither the determinant argument nor any sufficient covering theorem is formally verified.
