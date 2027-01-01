@@ -1,0 +1,25 @@
+C3 Codex verification record | 12
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_centered_pairs.py
+Boxes: 5
+Conditional residue classes: 3074
+Ordered high-mode products: 2540
+Nonzero projections above B retained (n = L, n < L): 125 6
+Nonzero remaining projections with original gcd < t: 1160
+Original-gcd splits with explicit divisor majorants: 1025
+exit 0
+
+$ lean C3CenteredPairs.lean
+'C3CenteredPairs.squares_le' depends on axioms: [propext]
+'C3CenteredPairs.conditional_sum' depends on axioms: [propext]
+'C3CenteredPairs.quadratic_absorption' depends on axioms: [propext, Quot.sound]
+'C3CenteredPairs.sieve_budget' depends on axioms: [propext, Quot.sound]
+'C3CenteredPairs.holder_transfer' depends on axioms: [propext, Quot.sound]
+'C3CenteredPairs.original_cutoff' depends on axioms: [propext, Quot.sound]
+'C3CenteredPairs.endpoint_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+Finite period projections, bounds and auxiliary inequalities only. The finite-interval large sieve and the conditional transfer require the mathematical arguments. The residual estimate (9) remains open.

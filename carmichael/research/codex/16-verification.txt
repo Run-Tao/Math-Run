@@ -1,0 +1,28 @@
+C3 Codex verification record | 16
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_first_residue_pairs.py
+Phase/digit tests: 9544 nonunits: 4102 negative/zero digits: 4872 1 lift changes: 23
+Three-way counts: 703 hits: 1148 empty: 179
+Fiber points: 5955 ordered pairs: 74775 polynomial specialization tests: 224325
+Endpoint and monomial exponent checks: 196
+exit 0
+
+$ lean C3FirstResiduePairs.lean
+'C3FirstResiduePairs.signed_lift' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.first_congruence' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.second_congruence' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.inverse_free' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.full_resultant' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.reconstruction' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.signed_shift' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.resultant_shift' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.pole_substitution' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.moment_one' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.moment_pair' depends on axioms: [propext, Quot.sound]
+'C3FirstResiduePairs.moment_pole' depends on axioms: [propext, Quot.sound]
+exit 0
+
+Finite checks of signed lifts, centered and nonunit cases, polynomial specializations, and exponents. The p-adic determinant, divisor estimates, and energy bounds are not formalized.

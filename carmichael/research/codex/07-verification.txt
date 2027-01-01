@@ -1,0 +1,20 @@
+C3 Codex verification record | 07
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_mixed_threshold.py
+p 214997/100000 margins 82501/100000 42407843/25000000000 21377098529/150000000000
+p 151/50 margins 77999/200000 11779286549/25000000000 34836984647/150000000000
+tuples, nontrivial lcm, combined lcm 14142 12087 6297
+leading monomial cases 23
+exit 0
+
+$ lean C3MixedThreshold.lean
+'C3MixedThreshold.lift_row' depends on axioms: [propext, Quot.sound]
+'C3MixedThreshold.dual_identity' depends on axioms: [propext, Quot.sound]
+'C3MixedThreshold.rational_majorant' does not depend on any axioms
+'C3MixedThreshold.three_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+The six Lean declarations concern polynomial identities, a rational comparison and integer-scaled budgets. Python checks the affine endpoints with exact fractions. Neither proves the analytic count.

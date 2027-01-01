@@ -1,0 +1,27 @@
+C3 Codex verification record | 14
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_curve_occupancy.py
+Primitive cubics, content > 1, even, full s^2: 6454 4483 1906 1738
+Explicit full-content examples: 20
+Coefficient recovery: 378
+Actual factor-pair incidences, no primality filter: 1118
+Root-class tests and occupied nonunit lifts: 78770 4386
+Monomial bounds: 300, adjacent boxes: 101
+exit 0
+
+$ lean C3CurveOccupancy.lean
+'C3CurveOccupancy.divisor_transition' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.specialized' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.curve_lift' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.projection' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.expanded' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.uniform_weight' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.weight_gap' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.projected_margin' depends on axioms: [propext, Quot.sound]
+'C3CurveOccupancy.monomial_gap' depends on axioms: [propext, Quot.sound]
+exit 0
+
+These are finite checks and algebraic certificates. The curve determinant, parametrization, content and exceptional-set estimates require the proofs in the text.

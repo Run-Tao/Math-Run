@@ -1,0 +1,25 @@
+C3 Codex verification record | 11
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_row_strips.py
+Reduced rows, c <= 52 and k <= 1800, no primality filter
+nonzero rows: 8027 excluded zero coordinates: 6123
+SP < 0: 2391 degenerate references: 2797 overlaps: 2049
+Additional primitive rows (total, SP < 0, degenerate, overlap): 12400 6400 526 2512
+Exact exponent checks: 102 boxes
+exit 0
+
+$ lean C3RowStrips.lean
+'C3RowStrips.split_disc' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.gap_identity' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.root_identity' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.inertia' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.ref_a' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.ref_b' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.ref_c' depends on axioms: [propext, Quot.sound]
+'C3RowStrips.exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+Finite row checks and algebraic identities only. The line count and the asymptotic estimates are proved in the note.

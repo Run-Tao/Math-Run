@@ -1,0 +1,25 @@
+C3 Codex verification record | 10
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_nonlinear_mixed.py
+12530035/10^7 < p_* < 12530036/10^7 < 627/500
+First margin per delta, second absolute margin, lower bounds: 57526299/125000000 10451987647/75000000000
+Dimension and weight identities D=3..500 passed
+Actual tuples, mixed lcm, coprime two-edge splits, (1,2), overlaps: 29559 5947 543 15502 4694
+Assigned coprime weights v*d*e passed for Y=9,30,120,512
+PASS (finite checks only)
+exit 0
+
+$ lean C3NonlinearMixed.lean
+'C3NonlinearMixed.conic_division' depends on axioms: [propext, Quot.sound]
+'C3NonlinearMixed.conic_base' depends on axioms: [propext, Quot.sound]
+'C3NonlinearMixed.multiplier_count' depends on axioms: [propext, Quot.sound]
+'C3NonlinearMixed.simplex_weight' depends on axioms: [propext, Quot.sound]
+'C3NonlinearMixed.delta_coefficient' does not depend on any axioms
+'C3NonlinearMixed.explicit_threshold' does not depend on any axioms
+'C3NonlinearMixed.persistent_budget' depends on axioms: [propext, Quot.sound]
+exit 0
+
+The finite checks concern overlaps, conic division, dimensions and budgets. They do not formalize the global determinant, deletion arguments or the C3 count.

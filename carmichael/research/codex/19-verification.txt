@@ -1,0 +1,31 @@
+C3 Codex verification record | 19
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_center_lists.py
+Unfiltered centers: 4433 first moment: 33129
+Ordered near pairs: 136509 same/distinct: 13157 123352
+Both scales > B/A, distinct: 16380 line groups/steps: 128871 3619
+Actual tuples: 3901 d/d-star sums: 30100 40196 strict: 470
+Exact adjacent-scale tests: 101
+Product approximations: 21000 returns: 52685 negative steps: 9124
+exit 0
+
+$ lean C3CenterLists.lean
+'C3CenterLists.scale_factor' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.common_divisors' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.actual_reduction' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.actual_sum' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.scale_divisor' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.determinant' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.determinant_line' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.near_step' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.equal_slope' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.short_product' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.actual_budget' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.list_budget' depends on axioms: [propext, Quot.sound]
+'C3CenterLists.anchor_budget' depends on axioms: [propext, Quot.sound]
+exit 0
+
+These are finite identity, line spacing, short-product and exponent checks only. The asymptotic estimates and the missing centered variance bound have not been formally verified.

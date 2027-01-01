@@ -1,0 +1,19 @@
+C3 Codex verification record | 01
+
+Python 3.13.9 | Lean 4.19.0 (Std, x86_64-w64-windows-gnu, 6caaee842e94)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_affine.py
+{'degenerate slope': 2467, 'line': 12310, 'primitive': 2462, 'regular Z': 4924, 'square': 113, 'zero Z': 2462}
+Exact scale identities and finite arithmetic checks passed.
+exit 0
+
+$ lean C3Affine.lean
+'C3CodexAffine.fixed_sum_divides' depends on axioms: [propext, Quot.sound]
+'C3CodexAffine.separated_identity' depends on axioms: [propext, Quot.sound]
+'C3CodexAffine.plane_equation' depends on axioms: [propext, Quot.sound]
+'C3CodexAffine.zero_v_divides' depends on axioms: [propext, Quot.sound]
+'C3CodexAffine.degenerate_slope' depends on axioms: [propext, Quot.sound]
+exit 0
+
+The Lean file proves nine integer identities and implications, including the plane elimination and the degenerate slope relation. Python forces the exceptional cases in small examples. Neither check proves the asymptotic bounds.

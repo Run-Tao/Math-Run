@@ -1,0 +1,19 @@
+C3 Codex verification record | 06
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_gap_products.py
+actual {'tuples': 16076, 'overlap': 3426, 'several entries': 3082, 'even W': 7578, 'lifts': 45225}
+exceptional prime-power samples 1848
+boundary, persistent-component and overlap budgets passed
+exit 0
+
+$ lean C3GapProducts.lean
+'C3GapProducts.exact_gap' depends on axioms: [propext, Quot.sound]
+'C3GapProducts.residue_polynomial' depends on axioms: [propext, Quot.sound]
+'C3GapProducts.overlap_projection' depends on axioms: [propext, Quot.sound]
+'C3GapProducts.lift_identity' depends on axioms: [propext, Quot.sound]
+exit 0
+
+Python checks the actual tuples, low residues and prime powers. Lean verifies nine arithmetic statements. The global determinant and point-counting arguments are not formalized.

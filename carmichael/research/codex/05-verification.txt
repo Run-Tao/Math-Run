@@ -1,0 +1,19 @@
+C3 Codex verification record | 05
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_global_graph.py
+actual {'tuples': 809, 'witnesses': 1999, 'nontrivial b': 204, 'nontrivial c': 177}
+local {'nonzero minors': 216, 'bad rows': 144, 'exact valuations': 40}
+Hilbert coefficients 5406 margin discriminant -11732421239
+exit 0
+
+$ lean C3GlobalGraph.lean
+'C3GlobalGraph.common_edge_gap' depends on axioms: [propext, Quot.sound]
+'C3GlobalGraph.quotient_relations' depends on axioms: [propext, Quot.sound]
+'C3GlobalGraph.conic_elimination' depends on axioms: [propext]
+'C3GlobalGraph.positive_margin' depends on axioms: [propext, Quot.sound]
+exit 0
+
+Python checks include actual integer witnesses and local valuations on rational graph samples. Lean verifies nine finite integer statements. These are not formal proofs of the determinant count, of the analytic estimates or of a global exponent.
