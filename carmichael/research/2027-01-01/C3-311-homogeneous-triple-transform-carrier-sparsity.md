@@ -136,3 +136,56 @@ All variables have polynomial height; the nonzero-multiple bound remains valid w
 ## Independent audit
 
 The independent reviewer passed the arithmetic zero-carrier and common-divisor completion, smooth r Poisson and angular stationary expansions, scale of the radial carrier window, stationary error estimates, and combined gcd sector. The coordinator independently checked the factorization and scale transfer. The auxiliary homogeneous carrier does not replace the original inhomogeneous equation; the new representation is limited to smooth dyads and does not prove the endpoint.
+
+## 5. Exact closure of the smooth three-stage stationary transform (diagnostic)
+
+There is a useful identity for the leading radial integral itself. It shows why the preceding change of representation alone cannot solve the generic signed carrier problem. This is an explicit calculation for the same smooth dyad, not an obstruction to arbitrary other analytical methods.
+
+Return to unscaled positive dual variables \(u=z\cos^2\theta,\ v=z\sin^2\theta\), \(z>0\). Abbreviate \(c_\theta=\cos\theta,\ s_\theta=\sin\theta,\ f=(c_\theta+s_\theta)^2\). At the positive angular eigendirection set \(\eta=\eta_+\), \(\Gamma=\eta_+-\eta_-\). The eigenvector equation and \(\lambda>0\) give
+\[
+ c_\theta s_\theta=\lambda/\Gamma,\qquad
+ b_*=b+\eta=\lambda(1+\tan\theta),\qquad
+ c_*=c+\eta=\lambda(1+\cot\theta).
+\]
+Here \(b_*,c_*\) are precisely the stationary coordinates of the original first transform after the \(r\)-stationary substitution \(r_*=Dz f/h^2\). Write \(s_*=b_*+c_*=s+2\eta\), \(E_*=b_* c_*+a s_*\). Then \(b_*c_*=\lambda s_*\), \(E_*=(D/h)s_*\), \(\Gamma=s_*-2\lambda>0\), and \(f=s_*/\Gamma\).
+
+The exact leading first-transform amplitude, after removing its signature and smooth weight, is
+\[
+ \frac{(r_*D)^{1/4}(\sqrt{r_*D}-a(\sqrt u+\sqrt v))^{1/2}}{2(uv)^{3/4}}
+ = \frac{\sqrt{D\lambda/h}\,\sqrt z(c_\theta+s_\theta)}
+ {2 z^{3/2}(c_\theta s_\theta)^{3/2}}.
+\]
+The \(r\)-stationary amplitude is \(\sqrt{2r_*/h}\), the polar Jacobian is \(2z c_\theta s_\theta\), and the angular stationary amplitude is \((2z\Gamma)^{-1/2}\). Their product simplifies **exactly** to
+\[
+ \frac{D f}{h^2}\sqrt{\frac{\lambda}{c_\theta s_\theta\Gamma}}
+ =\frac{D f}{h^2}=\frac{dr_*}{dz}.
+\]
+The signatures multiply to one. Thus changing the remaining radial integration variable from \(z\) to \(r_*\) recovers the original \(r\)-measure, without an additional gain in the size of individual modes.
+
+The determinant relation \(\eta(\eta-\Gamma)=t/h\) yields an exact phase identity
+\[
+ z\eta=\frac{r_*}{E_*}(h\eta^2-t).
+\]
+Including the correction \(e(r_* a/E_*)\) retained from the first transform, the combined leading mode therefore has the form
+\[
+ \frac1L\int_{\mathbb R_+}
+ \kappa(r/R)\,\omega((b+\eta)/B,(c+\eta)/B)
+ e\!\left(r\,\frac{a-t+h\eta^2}{E_*}\right)\,dr ,
+\]
+where \(\omega\) is the original smooth weight, and smooth cutoffs for the uniform stationary expansions may be chosen identically one on its contributing support. This expression is for positive central modes with an admissible angular stationary direction; outside these ranges the previous rapid-decay estimates apply.
+
+For comparison, applying Poisson summation *only* in the original \(r\)-variable at the original labels \(b,c\) produces the exact leading carrier integral
+\[
+ \frac1L\int_{\mathbb R_+}
+ \kappa(r/R)\,\omega(b/B,c/B)
+ e\!\left(r\,\frac{a-t}{E}\right)\,dr ,
+\]
+since \((Ds+a)/E-h=(a-t)/E\). The two integrals in these representations differ by an endpoint-negligible aggregate. Indeed fix a small \(\zeta>0\) and restrict \(|t|\le X^\zeta U\); both integrals outside this window decay as prescribed powers of \(X^{-\zeta}\), by radial integration by parts (here \(a\lesssim U\), since \(A=B\rho\) and \(U\gtrsim B\rho^{1/3}\)). For reverse support, any direct positive mode with \(b,c\asymp B\) and \(|t|\le X^\zeta U\) has \(\lambda=bc/s+O(|t|/(hB))\le s/4+o(B)\). Thus the trace of the angular matrix is \(2\lambda-s\ll-B\), so \(\eta_-\asymp-B\) and the small determinant forces \(|\eta_+|\ll X^\zeta/P\). The positive shifted coordinates lie in the enlarged support; evaluating the weights there is therefore legitimate even at the original support boundary. In the window \(|\eta|\ll X^\zeta/P\), \(E_*-E=O(B|\eta|)\), and the normalized weight difference is \(O(X^\zeta/(BP))\). The phase difference on \(r\asymp R\) is at most
+\[
+ O\!\left(X^{2\zeta}\left(\frac{R}{B^2P}+\frac1{RH}\right)\right);
+\]
+this uses \(P/H\asymp R/B\), \(|a-t|\ll X^\zeta B\), and \(E,E_*\asymp B^2\). For small fixed \(\zeta\), \(X^\zeta U\ll B^2\). For each positive central \(b,c\) there are consequently only \(O(1)\) admissible \(h\) in the window, as \(t=hE-Ds\) has step \(E\asymp B^2\). There are \(O(B^2)\) such triples per fixed \(a,k\), not \(O(B^2H)\). Multiplying the differences by \(R/L\) and this sharper near-mode count gives a quantity \(O_\epsilon(X^\epsilon B^2/L)\) or smaller, after reducing \(\zeta\) relative to \(\epsilon\). The previously established stationary errors are also \(O_\epsilon(X^\epsilon B^2/L)\).
+
+This proves a smooth-dyad closure at the endpoint error scale: the triple-transformed generic signed carrier mean is, to that precision, the original \(r\)-Poisson signed carrier mean. The identity explains why the new representation is useful for the restricted divisor sectors above but does not, by itself, bound the small-\(w\), small-\(G_*\), nonzero carriers. No conclusion is drawn for arbitrary nonsmooth masks or for other determinant/spectral strategies.
+
+The exact closure calculation and error scale have been independently checked and verified by the coordinating reviewer. This is a structural diagnostic only.
