@@ -24,6 +24,16 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-315 · filtered discrepancy](carmichael/research/2027-01-01/C3-315-centered-filtered-discrepancy-criterion.md): exact signed reduction and explicit excluded resonance; the needed estimate is conditional.
 - [C3-321 · corrected fixed-s energy](carmichael/research/2027-01-01/C3-321-h-first-dual-fixed-s-spacing.md): only the named fixed-s top-frequency sector; no inter-s transfer.
 
+### New reviewed branch results · after the main consolidation
+
+- [C3-322](carmichael/research/2027-01-01/C3-322-radial-mixed-shifted-gcd-lattice.md): fixed-family shifted gcd lattice and resonant-line deletion.
+- [C3-323](carmichael/research/2027-01-01/C3-323-centered-bilinear-transfer-y-variance.md): centered bilinear transfer with the y-side variance unconditionally bounded; the weighted x variance is the precise remaining hypothesis.
+- [C3-324](carmichael/research/2027-01-01/C3-324-variable-offset-radial-carrier-deletion.md): growing-offset exact divisor sector.
+- [C3-325](carmichael/research/2027-01-01/C3-325-dual-x-center-diagonal-pair-sectors.md): equal, same-label, close-label and tiny rational target x-center pair bounds; no full centered estimate.
+- [C3-326](carmichael/research/2027-01-01/C3-326-radial-small-slope-denominator.md): adaptive exact slope denominator count.
+
+All five additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
 - [Independent AI review record](carmichael/review/codex/PR7-independent-review.md) describes the review of all nineteen notes. [Research notes and finite verification files](carmichael/research/codex/) retain original filenames and provenance. Note 04 is explicitly conditional; all other restricted conclusions retain their hypotheses. Note 19 does not prove the full centered variance. Merged into main on 1 January 2027; original commits and independent review record preserved.
