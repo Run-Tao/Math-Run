@@ -105,3 +105,48 @@ This extends the exact four-product-square sector to every small squarefree kern
 The remaining generic high-dual sector with four large independent kernels and large product kernel is not controlled. No global C3 exponent or conjecture proof is claimed.
 
 Independent audit: the geometry and harmonic reviewers passed the translated norm spacing, large-g quadratic near-integer count, divisor recovery and scale transfer; the coordinator independently checked the same steps. This estimate includes some fully independent four-kernel tuples, but not the generic large-product-kernel sector.
+
+## 5. Complementary small kernels of three-factor products
+
+The preceding four-product bound treats its near-integer coupling. For a three-factor product one can obtain broad separate sectors by an elementary harmonic count, strengthening the earlier exact three-product-square deletions.
+
+Consider any three positive integer labels of sizes Y1,Y2,Y3, with squarefree parts d1,d2,d3 and product squarefree kernel σ=sf(d1d2d3). Split the primes appearing in the d_i according to their nonempty support among the three labels, and write
+
+    d1=λ κ1 αβ0,   d2=λ κ2 αγ,   d3=λ κ3 β0γ,
+
+where all seven factors are pairwise coprime squarefree. The common factor λ consists of primes appearing in all three labels, the κ_i are the primes appearing only in one, and α,β0,γ consist of the three pair-support patterns. Thus
+
+    σ=λ κ1 κ2 κ3.
+
+For fixed factors the three square multipliers have at most
+
+    O(sqrt(Y1Y2Y3)/(λ sqrtσ αβ0γ))
+
+choices; any empty range gives zero. For fixed σ there are only divisor-many allocations of its prime factors among λ,κ1,κ2,κ3, while the sum of the reciprocal pair factors is harmonic and bounded by X^ε. Hence the total number at fixed σ is
+
+    ≪_ε X^ε sqrt(Y1Y2Y3)/sqrtσ.
+
+Summing σ≤S, including σ=1, yields the useful uniform estimate
+
+    ≪_ε X^ε sqrt(Y1Y2Y3 S).                                    (8)
+
+For the product of the original three labels n,u,v, use (8) with scales N,P,P. The count is at most X^ε P sqrt(N S). This sector is independent of a, so absolute summation directly in the original stationary expansion, with divisor-many representations of n=rk, costs
+
+    ≪_ε X^ε A B sqrt(N S)/L.
+
+Since N≲K L, it is endpoint-compatible for the uniform cutoff S≤K L ρ^(2/3) (the more precise per-dyad cutoff is S≤(K L)²ρ^(2/3)/N). In the adjacent scales the uniform cutoff has exponent T^(4+δ). This is an absolute estimate, so it does not pay the extra Q of the a-completed bound.
+
+For a triple product involving the auxiliary nearest integer w, use the exact near relation
+    |√n−√u−√v−√w|≪η/√N
+throughout the stationary support, with η≤1/2. Any specified three labels determine the missing square root to an interval of width O(1/√N). Since the missing label is O(N), its integer value lies in an interval of bounded length. Thus there are O(1) possibilities for that missing label, uniformly, and (8) bounds the number of original masked triples.
+
+For n u w (or n v w) the three factor scales are N,P,N. The crude positive completed-a weight A gives
+    W_sector ≪_ε X^ε A N sqrt(P S),
+so the sufficient endpoint cutoff is S≤P ρ^(4/3). For u v w the scales are P,P,N, giving
+    W_sector ≪_ε X^ε A P sqrt(N S),
+and the sufficient cutoff is S≤N ρ^(4/3). Both statements use the positive normalization (1), and the nearest integer w and all kernel choices are independent of a. For a common uniform high-dyad threshold these can respectively be replaced by BK ρ^(10/3)=T^(4−2δ) and BK ρ^(4/3)=T⁴.
+
+These are merely counting estimates on small product-kernel sectors; they allow all four individual kernels to be large. They do not show that an arbitrary triple product has small squarefree kernel, or control the generic high-dual signed sum.
+
+
+Independent mathematical cross-check: two separate reviewers and the coordinating reviewer verified the harmonic count, missing-label multiplicity, and all scale cutoffs. No claim of a full endpoint estimate.
