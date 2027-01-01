@@ -93,3 +93,9 @@ Independent stress tests covered 27,742 primitive projections including 4,984 ev
 A separate second pass covered §7, in particular the completion with a real linear phase in (5), the order of the two thresholds, taking minima of whole count bounds and the interpolation at small $N$. The reviewer confirmed the stronger full-product cutoff $T^{32/11-20\delta/33-\eta}$ for the stated range of parameters.
 
 The initial Python and Lean runs matched the record independently. After §7 the expanded Python script again matched, including 192 endpoint inequalities and 42,540 hits in 147,456 simultaneous tests. The Lean source stayed unchanged with nine finite results. The simultaneous tests check necessary conditions only. Neither the analytic estimates nor the signed complement have been formally verified. The signed complement remains open.
+
+## 16 · First-residue pair surfaces · 1 January 2027
+
+**PASS for the single term and the polynomially restricted pair energies.** The independent mathematical AI reviewer checked the sign and lifts, the use of the same multiplier throughout, the two orders of summation, the determinant argument, both basepoint tests and the replacement of real coefficients by small integral coefficients. The estimate allowing outer-label dependence reaches the specified pair budget at $d=1/2$.
+
+The Python and Lean runs independently exited 0 with matching output, including 12 finite Lean results. Additional independent tests checked 180 determinants for the asserted divisibility. Of these, 70 attained the valuation lower bound and one vanished. The checks do not formalize the energy proof. A cover of generic unequal pairs is missing, and a common-frequency mask cannot be inserted before separating the two sums.
