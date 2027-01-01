@@ -153,3 +153,85 @@ The omitted \(d=0\) part of the original unmasked normalized complete trace cons
 The preceding dual geometry note shows an exact real parabola (3 there) in the angular dual variables at fixed carrier dual \(v,w\), with real quadratic coefficient involving \(\sqrt{vwk'/k}\). After a linear change of angular coordinates it has the same formal graph type as the finite-field parabola studied here. But for generic integer \(v,w,k,k'\), this coefficient is not a rational of denominator \(q\), and the rounding error necessary to preserve a strip of width \(H/A\) on angular ranges \(\asymp q\) is much smaller than \(1/q\). We do not substitute finite-field square roots for real radicals. Transferring (3) or (4) to the actual thick real parabolas, or obtaining a substitute signed estimate there, is the essential additional problem. Moreover even the savings displayed here on exact modular parabolas would need a scale check in the full broad-arc transfer. No global centered covariance bound is claimed.
 
 Two independent mathematical cross-checks passed the cubic shear sums, parabolic projection, triple Gauss algebra, Newton-face nondegeneracy and scope of the twisted toric bound. The real conormal graph transfer is not proved.
+
+## 5. Full linear-twist pointwise bound by a Salié reduction to a curve
+
+The toric Newton degeneracy in the generic twisted case has an elementary resolution by changing variables and using a Salié sum. This gives the complete pointwise graph estimate for every linear twist, not just the special case \(T=0\) of section 5. In particular no generic coefficient condition \(C\ne0\) is needed for the \(d\ne0\) trace in the following stronger result.
+
+With the notation of (5)–(7) and the twist \(e_q(\lambda u)\), let \(\Gamma=-\lambda/(4\alpha)\) and \(C_\lambda'=C'-\lambda^2/(4\alpha)\). Inserting the twist replaces the square \((a+\beta d)^2\) in (5) by \((a+\beta d+\lambda)^2\). Its extra terms shift the coefficient of 1/d and b_0 as indicated, plus a constant independent of a,d. The first two Gaussian steps in section 3 give the exact sum with \(b_0\)-coefficient \(T+\Gamma/d\) and a constant phase of modulus one. At \(t=0\) the third Gaussian branch is zero unless \(T+\Gamma/d=0\). If \(\lambda\ne0\), this determines at most one \(d\), and its total contribution is \(O(1)\). If \(\lambda=0,T\ne0\), the branch vanishes. If \(\lambda=0,T=0\), it is an ordinary Kloosterman sum in \(d\), \(O(\sqrt q)\) except when \(U=C'=0\), in which case its magnitude is \(q-1\). This last case is at most one offset, and occurs only for the zero twist.
+
+For \(t\ne0\), the third Gauss sum gives, up to the usual unit-modulus Gaussian factors,
+\[
+ q^{-1/2}\sum_{d,t\in\mathbb F_q^\times}\chi(t)e_q(P_\lambda(d,t)),
+\quad
+ P_\lambda=\frac{d t^2}{4A}-\frac{t d^2}{4}
+     +U d-R_0t+\frac{C_\lambda'}d-\frac{(T+\Gamma/d)^2}{t}.
+\tag{10}
+\]
+Set \(u_*=dt\) (a bijective torus coordinate change). Then **exactly**
+\[
+ P_\lambda=d\,\mathcal A(u_*)+\frac{\mathcal B(u_*)}{d}
+                 -\frac{2T\Gamma}{u_*},\qquad
+ \mathcal A(u)=U-u/4-T^2/u,\quad
+ \mathcal B(u)=u^2/(4A)-R_0u+C_\lambda'-\Gamma^2/u.
+\tag{11}
+\]
+Moreover \(\chi(t)=\chi(u_*)\chi(d)\). The \(d\)-sum in (10) is therefore a Salié sum
+\[
+ \mathfrak S(a,b)=\sum_{d\ne0}\chi(d)e_q(ad+b/d).
+\]
+For \(b\ne0\) its exact evaluation is
+\[
+ \mathfrak S(a,b)=G(\chi)\chi(b)\sum_{z^2=4ab}e_q(z),\qquad
+ G(\chi)=\sum_x\chi(x)e_q(x),\quad |G(\chi)|=\sqrt q.
+\tag{12}
+\]
+For completeness, this identity follows by taking its additive Fourier transform in \(a\) at \(y\bmod q\). The left transform is \(q\chi(y)e_q(b/y)\) if \(y\ne0\), zero otherwise. The transform of the right at \(y\ne0\) is \(G(\chi)\chi(b)\sum_z e_q(z-y z^2/(4b))\). Completing this ordinary quadratic Gauss square gives \(G(\chi)^2\chi(-y)e_q(b/y)=q\chi(y)e_q(b/y)\), the same value. At \(y=0\) it vanishes by orthogonality in \(z\). For \(b=0\) the Salié sum is an ordinary quadratic-character Gauss sum, bounded by \(\sqrt q\), including \(a=0\) when it is zero.
+
+Write the two polynomials
+\[
+ P_2(u)=u\mathcal A(u)=-u^2/4+Uu-T^2,\qquad
+ P_3(u)=u\mathcal B(u)=u^3/(4A)-R_0u^2+C_\lambda' u-\Gamma^2 .
+\]
+The values \(P_3(u)=0\) have at most three possibilities and cost \(O(1)\) in (10) after the factor \(q^{-1/2}\). On the remainder, (11)-(12) cancel that square-root prefactor and give the following one-dimensional algebraic-curve sum up to a unit-modulus factor:
+\[
+ \sum_{\substack{u\ne0,\ P_3(u)\ne0\\ y^2=4P_2(u)P_3(u)}}
+       \chi(P_3(u))\,e_q\!\left(\frac{y-2T\Gamma}{u}\right).
+ \tag{13}
+\]
+Here \(y=u z\), and \(\chi(u\mathcal B(u))=\chi(P_3(u))\). This includes the cases \(\mathcal A(u)=0\), where the square-root equation has only \(z=0\). Such finitely many roots may be removed at an \(O(1)\) cost if desired.
+
+### The curve is always geometrically nontrivial at infinity
+
+Let \(Q(u)=4P_2(u)P_3(u)\). It has degree exactly five and nonzero leading coefficient \(-1/(4A)\) for *all* choices of the remaining coefficients. In particular \(Q\) is not a square in \(\overline{\mathbb F}_q(u)\) (its pole at infinity has odd order). The curve \(y^2=Q(u)\) is therefore geometrically integral with a smooth projective normalization of genus at most two: dividing out square factors gives a squarefree defining polynomial of odd degree at most five. Its degree-two map to the \(u\)-line has a unique point above infinity, ramified of index two because the order of \(Q\) is odd. At this point \(u\) has pole order two, \(y\) has pole order five by the original equation, and hence
+\[
+                  (y-2T\Gamma)/u\ \text{has pole order three}. \tag{14}
+\]
+This assertion is valid with repeated roots of \(Q\); it concerns the smooth normalization, not smoothness of the original affine model.
+
+Delete the point at infinity, points over \(u=0\), and the roots of \(Q\) from the normalization. There are at most \(1+2(1+5)\) deleted geometric points. Away from these points the affine model maps bijectively to the normalization, and the discarded terms of (13) cost only \(O(1)\). On this smooth connected open curve consider the rank-one sheaf
+\[
+ \mathcal L_\psi\big((y-2T\Gamma)/u\big)\otimes
+                 \mathcal K_\chi(P_3(u)).
+\]
+It is pure of weight zero. The Artin–Schreier factor is geometrically nontrivial: its local pole of order three in (14) is prime to the characteristic \(q\ge7\), so it has positive Swan conductor (indeed three) there. The Kummer factor is tame and cannot cancel this wild inertia. Equivalently, a simple Artin–Schreier coboundary cannot have prime-to-characteristic highest pole order three at this place. Thus the rank-one tensor product has no trivial geometric quotient. The Swan conductors are uniformly bounded: the Artin–Schreier rational function has pole order three at infinity, and at finite points it can have a pole only over \(u=0\), of order at most two per point from the degree-two map; the Kummer factor is everywhere tame. All other points removed for normalization or zeros of \(P_3\) only contribute bounded tame data.
+
+Consequently \(H_c^0,H_c^2\) vanish, and the Grothendieck–Ogg–Shafarevich formula gives an absolute bound on \(\dim H_c^1\) using the genus and the bounded removed points and Swan conductors. By Deligne, *La conjecture de Weil II*, Theorem 3.3.1, https://www.numdam.org/item/PMIHES_1980__52__137_0/, the Frobenius eigenvalues on this weight-zero sheaf's \(H_c^1\) have complex absolute values at most \(\sqrt q\). The trace formula therefore bounds (13) by \(O(\sqrt q)\), uniformly in all coefficients including all vanishing or coincident roots of the polynomials. There is no Newton-face restriction; the exact odd pole at infinity is the source of the cancellation.
+
+### Consequences
+
+This proves for the same normalized \(d\ne0\) angular trace
+\[
+ \boxed{\left|\sum_{u\bmod q}F(u,\alpha u^2+\beta u+s)e_q(\lambda u)\right|
+ \ll \sqrt q
+ \quad\text{unless }\lambda=0,\ T=0,\ C'=0,\ U=0.}
+ \tag{15}
+\]
+The exceptional case costs \(O(q)\), and occurs for at most one offset (and only one twist). This supersedes the generic coefficient and limited-twist bounds of sections 3 and 5 when only their magnitude conclusion is needed. In particular an actual interval of length \(U_*\le q\) in \(u\) and a bounded offset weight supported on \(\Delta\) residues yield
+\[
+ O(\Delta\sqrt q\log q+U_*),
+\tag{16}
+\]
+by normalized Fourier expansion of the interval, using its \(O(\log q)\) absolute coefficient sum and \(O(U_*/q)\) coefficient at the unique possible exceptional twist. If the exceptional simultaneous conditions are absent, the \(U_*\) term is not needed.
+
+The \(d=0\) branch of the unmasked complete trace remains explicit from the two orthogonality equations in section 3; for a twist it can be retained separately. No estimate for a real rather than modular parabola follows automatically from (15) or (16). Two independent mathematical cross-checks passed the full twisted identity, Salié formula, normalization at infinity, conductor bound, and exceptional offset count. Internal AI review only; real conormal transfer remains unproved.
