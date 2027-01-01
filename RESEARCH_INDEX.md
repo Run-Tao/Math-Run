@@ -65,7 +65,12 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-352](carmichael/research/2027-01-01/C3-352-x-kloosterman-sheaf-squarefree-natural-arcs.md): four-variable Kloosterman sheaf cancellation, strict saving on all squarefree natural-width arcs without gcd masks.
 - [C3-353](carmichael/research/2027-01-01/C3-353-thin-siegel-determinant-hecke-disjoint-lifts.md): exact determinant-level Hecke lift factorization and disjoint support norm, not a short-path restriction theorem.
 
-All thirty-two additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-354](carmichael/research/2027-01-01/C3-354-polynomial-prime-power-linear-twist-average.md): fixed-degree stationary-tree average of additive linear twists at arbitrary prime powers.
+- [C3-355](carmichael/research/2027-01-01/C3-355-x-all-denominator-broadened-sheaf-arcs.md): all denominator and label masks removed, with integrated submersion power widening of sharp rational arcs.
+- [C3-356](carmichael/research/2027-01-01/C3-356-product-y-mixed-moment-equivalence.md): two-sided Fresnel equivalence to a separated mixed root moment, not a bound for that moment.
+- [C3-357](carmichael/research/2027-01-01/C3-357-x-sharp-cone-broadened-arcs.md): conic homogeneity and modulated tangent patches widen sharp and smooth rational arcs by up to T^(1/2−2δ/3) over natural width, still far from full Dirichlet width.
+
+All thirty-six additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
