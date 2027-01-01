@@ -104,3 +104,14 @@ The fixed-d floor loss and fixed-dimensional box/shear losses are absorbed in th
 
 
 **Independent review on 1 January 2027:** the vertical quotient, index and determinant gain passed arithmetic and coordinating mathematical review. The common-gcd restriction is removed in the fixed-label conclusion; no point count or aggregate is claimed.
+
+
+## 5. An actual support-sensitive incidence count (full-span fibers only)
+
+Let L range in [U,2U) with R/h≫Q and Gh≥E≥1. For fixed labels whose actual w vectors span rank three, the number of w in the box is ≪L/(Λ³Gh) by the same lattice-coordinate widths. For every occupied w, T(w) is a unit modulo R/h, so the congruence fixes q modulo R/h. If R/h≫Q this gives O(1) q in the prescribed dyadic range; each fixed q and s admits at most two ordered positive pairs b,c with b+c=s and bc=q. The m_i are unique by q w_i=L m_i+c_i. For each fixed L there are at most τ(L)^4 label choices since every a_i and s divides L. Summing over O(U) integers L proves a genuine (not merely algebraic) aggregate O_ε(X^ε U²/(Λ³ E)). If p|h then all c_i vanish mod p. If v_p(s)<v_p(L), some maximal a_i has L/a_i a p-unit and L/s divisible by p, contradiction. Thus h|s, so R/h≥L²/s²≫Q throughout the high-L parameter boxes in question. In particular Gh≳U²/(A Q²) puts these *full-span* fibers at the target triple mass A M³/Q, since Λ=Q/M. At balance the support criterion is Gh≳B^(2ell−5), where U=B^ell. This is a sufficient conditional-on-support deletion, not a bound on complementary low support or lower span.
+
+Size limitation: h divides every a_i as well as s. If p|h and any a_i has p-valuation below v_p(L)=v_p(s), that c_i would be a p-unit. Hence at every such prime all four maximal valuations coincide with e=v_p(L); the overlap ratio J=(a_1 a_2 a_3 s)/L then has exponent 3e. At a prime of G not in h the common valuations of its selected a_i and s give v_p(J)≥d_p. Therefore G h² divides J. At balance Gh≲B^4/U, so the support criterion above cannot address ell>3 by a fixed positive power. For the remaining ell≤3 it might overlap previous pruning, and it does not assert existence of survivors.
+
+Separately each D_i² divides s+a_i. At a selected p^d with d>0 the exponents of L,a_i,s all equal e≥d and v_p(c_i)=v_p(a_i+s)−e, giving that divisibility. In particular D_i≤O(B^(1/2)) for A≪B. This support restriction can be used separately but is not needed for the aggregate just proved.
+
+**Independent review:** the support-weighted full-span aggregate and exact support limitation passed arithmetic and coordinating review. Generic low-overlap, large-lcm samples remain open.
