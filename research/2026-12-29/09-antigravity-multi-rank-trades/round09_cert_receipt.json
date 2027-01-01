@@ -1,0 +1,159 @@
+{
+  "check1_theorem1_3to2_exact_ceiling": {
+    "grid_N": 2000,
+    "F12_A_476_1000": {
+      "D": "524/1000",
+      "A": "476/1000",
+      "mu3_certified_lo": "0.503096326524",
+      "mu3_certified_hi": "0.504198135436",
+      "2_mu3_certified_lo": "1.006192653048",
+      "2_mu3_certified_hi": "1.008396270871",
+      "consistent_with_F12_and_C19": true
+    },
+    "sharp_lower_feasible_D": {
+      "D": "5243/10000",
+      "A": "4757/10000",
+      "2_mu3_certified_lo": "1.000699032724",
+      "2_mu3_certified_hi": "1.002883334680",
+      "strictly_above_1": true
+    },
+    "sharp_upper_impossible_D": {
+      "D": "5245/10000",
+      "A": "4755/10000",
+      "2_mu3_certified_lo": "0.997053739828",
+      "2_mu3_certified_hi": "0.999225298453",
+      "strictly_below_1_proves_all_3to2_impossible": true
+    }
+  },
+  "check2_theorem2_universal_Pr_hierarchy": {
+    "orders_verified_exact_BigInt": "1..15",
+    "all_subset_cancellations_exact": true,
+    "all_unsigned_rough_invariances_exact": true,
+    "first_five_packets": [
+      {
+        "r": 1,
+        "odd_rank_2r_plus_1": 3,
+        "primes_deleted_C_2r_r": 2,
+        "nonempty_D_upper_limit": "2/3",
+        "inner_coeffs_c_rm_m0_to_r": [
+          2,
+          -1
+        ]
+      },
+      {
+        "r": 2,
+        "odd_rank_2r_plus_1": 5,
+        "primes_deleted_C_2r_r": 6,
+        "nonempty_D_upper_limit": "3/5",
+        "inner_coeffs_c_rm_m0_to_r": [
+          -6,
+          3,
+          -1
+        ]
+      },
+      {
+        "r": 3,
+        "odd_rank_2r_plus_1": 7,
+        "primes_deleted_C_2r_r": 20,
+        "nonempty_D_upper_limit": "4/7",
+        "inner_coeffs_c_rm_m0_to_r": [
+          20,
+          -10,
+          4,
+          -1
+        ]
+      },
+      {
+        "r": 4,
+        "odd_rank_2r_plus_1": 9,
+        "primes_deleted_C_2r_r": 70,
+        "nonempty_D_upper_limit": "5/9",
+        "inner_coeffs_c_rm_m0_to_r": [
+          -70,
+          35,
+          -15,
+          5,
+          -1
+        ]
+      },
+      {
+        "r": 5,
+        "odd_rank_2r_plus_1": 11,
+        "primes_deleted_C_2r_r": 252,
+        "nonempty_D_upper_limit": "6/11",
+        "inner_coeffs_c_rm_m0_to_r": [
+          252,
+          -126,
+          56,
+          -21,
+          6,
+          -1
+        ]
+      }
+    ]
+  },
+  "check3_theorem3_shatter_3to2_F12_plus_P2": {
+    "D_525_1000": {
+      "D": "21/40",
+      "A_1_minus_D": "19/40",
+      "x_min_compact_floor": "1/20",
+      "unsigned_rough_invariance_up_to_D_over_3": "7/40",
+      "diag_subintervals": 120,
+      "interior_cb_boxes": 580,
+      "F12_2mu3_certified_lo": "0.985510478756",
+      "F12_2mu3_certified_hi": "0.992644372430",
+      "P2_mu5_certified_lo": "0.002233127082",
+      "P2_I3_max_certified_hi": "0.378513061299",
+      "P2_constant_h5_certified": "2.641916758613",
+      "P2_6mu5_h5_certified_lo": "0.035398415184",
+      "TOTAL_prime_deleted_certified_lo": "1.020908893940",
+      "strictly_exceeds_1_shattering_3to2_ceiling": true,
+      "layer5_density_cap_1_plus_h5": "3.641916758614",
+      "layer2_density_elementary_cap": "23.239433389799"
+    },
+    "D_526_1000": {
+      "D": "263/500",
+      "A_1_minus_D": "237/500",
+      "x_min_compact_floor": "13/250",
+      "unsigned_rough_invariance_up_to_D_over_3": "263/1500",
+      "diag_subintervals": 160,
+      "interior_cb_boxes": 1066,
+      "F12_2mu3_certified_lo": "0.967721032094",
+      "F12_2mu3_certified_hi": "0.974651845044",
+      "P2_mu5_certified_lo": "0.002422579001",
+      "P2_I3_max_certified_hi": "0.351912500097",
+      "P2_constant_h5_certified": "2.841615457604",
+      "P2_6mu5_h5_certified_lo": "0.041304227627",
+      "TOTAL_prime_deleted_certified_lo": "1.009025259721",
+      "strictly_exceeds_1_shattering_3to2_ceiling": true,
+      "layer5_density_cap_1_plus_h5": "3.841615457605",
+      "layer2_density_elementary_cap": "23.043235630293"
+    }
+  },
+  "check4_theorem4_c21_breakthrough_gamma_6_25": {
+    "half_level_D": "1/2",
+    "odd_tail_annihilated_from_gamma": "6/25",
+    "compact_floor_y_min": "1/25",
+    "exact_unsigned_rough_invariance_up_to_r0": "1/5",
+    "max_unsigned_rough_drop_on_r0_to_1_over_4_hi": "0.003277986290",
+    "mu3_Tin_certified_hi": "0.185181785386",
+    "mu3_Tout_certified_hi": "0.003277986290",
+    "forced_prime_budget_2Tin_6Tout_hi": "0.390031488512",
+    "B3_subchamber_A48_2mu3_certified_lo": "1.071484921311",
+    "J3_1D_c_subintervals": 50,
+    "J3_y1_subintervals": 120,
+    "J3_min_certified_lo": "0.311836455728",
+    "h5_uniform_cap_1_over_J3min": "3.206809151501",
+    "case1_raw_exact_fraction": "23/576",
+    "case1_Delta3_continuum_hi": "0.128049670981",
+    "case2_grid_Nu_Nv_Nw": [
+      24,
+      8,
+      8
+    ],
+    "case2_Delta3_continuum_hi": "0.916162321250",
+    "all_layers_nonnegative_proved": true,
+    "layer5_density_cap_1_plus_h5": "4.206809151501",
+    "layer2_density_elementary_cap": "42.998078211619"
+  }
+}
