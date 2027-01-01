@@ -137,3 +137,20 @@ on the named adjacent rays \(A=T^{3-\delta}, B=T^3,K=T^{1+4\delta/3},\rho=T^{-\d
 Indeed \(C_0\lesssim\rho^{-1/3}\) implies \(z\lesssim1\) and the bracket in (5) is \(O(\sqrt z)\). Thus it is at most \(O(C_0\rho^{2/3})\), precisely the required compensating factor. All gap comparability and \(L/N\ll1\) requirements hold by a fixed power at this cutoff. In particular, at exact balance the highest determinant scale \(U_{\rm outer}\asymp B\) now includes *every* actual gap dyad \(G\lesssim K^2\) (equivalently \(G\lesssim T^2\)). Uniformly for all \(0\le\delta\le1/10\) and \(C_0\gtrsim1\), (6) at the highest dyad includes \(G\lesssim T^{2-17\delta/3}\). It is strictly larger than the previously overlooked localized and continuous modulation small-gap conclusions at that dyad. It is not a claim for \(G\asymp A\); at exact balance a power gap between \(K^2\) and \(A=K^3\) remains. No generic endpoint or global C3 upper bound is asserted.
 
 Three independent mathematical cross-checks passed the previous localized corollary, global comparable-gap count, actual pair transfer and direct radial-shell normalization; strongest adjacent extension is valid in the stated smooth chart. Internal AI review only; larger gaps remain open.
+
+
+## 6. Why the positive pair-density boundary is scale-natural (a diagnostic)
+
+This count has a sharp structural obstruction to removing its \(N^2L/R\) term by *positive self-pair spacing* alone, even for true smooth rectangular product labels. Consider a fixed interior rectangular positive factor weight on \(k\asymp K,n\asymp U\), with \(N=UK\), nonnegative and bounded below on smaller interior intervals. Choose one still smaller interior product range, with fixed margins from all factor-window boundaries for short factors in a fixed subinterval of their interior range. When \(C K\le L\le c N\), with \(C\) sufficiently large and \(c\) sufficiently small fixed constants, each of \(\asymp N\) first factor labels in the smaller interior rectangle has \(\asymp L\) possible second factor labels in the enlarged rectangle such that their positive product difference lies in a fixed subinterval of \([L,2L]\): each of \(\asymp K\) chosen short factors has an interval of \(\asymp L/K\) admissible positive integer long labels, by solving the product window. The fixed interior margins guarantee these intervals remain within the long-factor window. Thus the actual positive weighted pair mass (counting all true factorization labels, not artificial integer coefficients) is \(\asymp NL\).
+
+Their root differences lie in one interval of length \(O(L/\sqrt N)\). Partition this interval into \(O(RL)\) bins of width at most \(1/(R\sqrt N)\). Cauchy--Schwarz on the nonnegative weighted bin masses gives the actual near-difference self-count lower bound
+\[
+ \sum_{\substack{\text{two such actual positive product pairs}\\
+                 |\text{root difference}_1-\text{root difference}_2|
+                     \le 1/(R\sqrt N)}}
+        \text{product of their positive weights}
+       \gg \frac{(NL)^2}{RL}=\frac{N^2L}{R}.
+\]
+This is not a lower bound for a high-frequency signed covariance, and does not assert overlap with an arbitrary different ordinary-pair support. It demonstrates why a uniformly diagonal positive self-pair count for these genuine rectangular factors cannot hold for \(L/R\) power-large. It also explains the scale-natural balance limit \(G\asymp K^2\) of the new diagonal sector, since \(R=A\), \(N=AK\), and \(L=NG/A=KG\) there. Going materially beyond that boundary at top scale calls for genuinely signed cancellation or a stronger mixed transfer, not merely a sharper absolute root-spacing estimate.
+
+The upper bound in §§1–5 was independently cross-checked. The positive-density lower bound was also independently recovered in review. The diagnostic above is kept separate from the signed upper bound.
