@@ -82,7 +82,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-366](carmichael/research/2027-01-01/C3-366-x-low-determinant-frequency-signed-t-stationary.md): uniform off-diagonal low determinant frequency signed t integration.
 - [C3-367](carmichael/research/2027-01-01/C3-367-x-larger-denominator-selected-arcs.md): selected larger-denominator arcs and the absolute-completion coverage limitation.
 
-All forty-six additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-368](carmichael/research/2027-01-01/C3-368-x-intermediate-self-dual-transfer.md): verified exact smooth intermediate self-duality and weight transfer; all-gap U≤T^(5/2−2δ), larger far-gap scale; generic highest-frequency covariance remains open.
+- [C3-369](carmichael/research/2027-01-01/C3-369-strong-shared-crt-fourth-finite-period-sector.md): finite-interval mixed fourth bound under strong singleton shared-modulus conditions, not a weak-cut bound.
+
+All forty-eight additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
