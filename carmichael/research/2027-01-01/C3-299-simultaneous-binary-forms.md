@@ -29,3 +29,9 @@ Generic uniqueness for a balanced reduced F basis: if h is squarefree and F modu
 ## Audit and limitations
 
 The independent fourth-digit reviewer passed the exact simultaneous form chart, rank-one identity, reconstruction and divisor completion, and the coordinator independently checked them. The bounded-basis/squarefree uniqueness argument retains its explicit prerequisites. This does not bound the number of occupied form classes, establish a global saving, or claim external human review.
+
+## Strengthening: matrix kernel removes the squarefree hypothesis
+
+For actual coprime b,c, define u=D−ah=am+1. Then hq−us=a and gcd(a,u)=1 imply gcd(h,u)=1. In the natural basis F has entries hb−u, hc−u, −u; its content therefore divides gcd(u,hb,hc)=1 because gcd(b,c)=1. Integral unimodular changes of basis preserve content and determinant, so the Smith normal form of F is diag(1,ah). For z=(j₂,−j₁)ᵀ, the determinant of the lattice basis gives y z=±s and j z=0, hence the exact matrix equation Fz=±h yᵀ. Thus every actual z is in the matrix kernel of F modulo h. The Smith decomposition shows that this kernel is an invertible linear transform modulo h of the single coordinate ray; for any two kernel vectors z,z′, h divides det(z,z′), without any squarefree condition. In a balanced reduced basis the earlier bound |z|²≪B sqrt(M/B)=o(h) makes this determinant strictly smaller than h in absolute value. By primitivity, all actual z have the same direction up to sign. Consequently the shape uniqueness for fixed a,F in a balanced reduced basis holds for every actual h, without the earlier squarefree or prime-rank mask. It remains conditional on the balanced-basis size, and does not itself count occupied forms.
+
+Independent review: the fourth-digit reviewer derived the strengthening, the geometry reviewer independently passed all steps, and the coordinator independently checked the content/SNF, determinant and size arguments. No global exponent change.
