@@ -95,3 +95,25 @@ The genuinely generic high-dual region can now be restricted away from simultane
 ## Independent audit
 
 The independent reviewer passed the exact linear-bilinear phase, quadratic norm spacing, dyadic truncated reciprocal sum, summations in a and squarefree kernels, and every intersection estimate. The coordinator independently verified the same steps. This is a restricted signed spectral estimate, not control of the generic all-distinct sector or a global exponent change.
+
+## 5. Strengthened kernel threshold by continued-fraction block discrepancy
+The spacing bound of section 2 can be upgraded uniformly in the same quadratic coefficient \(\xi=2\sqrt{de}\). For any integer \(q\ge1\), the elementary norm gives \(\|q\xi\|\gg1/(\sqrt{de}\,q)\). If \(q_i\) are the continued-fraction convergent denominators, the inequality \(\|q_i\xi\|<1/q_{i+1}\) therefore gives \(q_{i+1}\ll\sqrt{de}\,q_i\); all partial quotients are \(O(\sqrt{de})\). For any consecutive block of \(q_i\) integers, compare the fractional parts of their multiples of \(\xi\) to a translated grid with spacing \(1/q_i\) arising from the convergent \(p_i/q_i\). The circular errors relative to that translated grid are at most \(q_i|\xi-p_i/q_i|\le1/q_i\), since the common initial translation is kept exact. Hence the discrepancy of this block in any circular interval is \(O(1)\). Greedy decomposition of the first \(M_0\) integers into such consecutive blocks uses \(O(\sqrt{de})\) blocks per denominator level (by the next-denominator bound) and \(O(\log(2M_0))\) levels (by at least Fibonacci growth). Consequently the number of \(m\le M_0\) with \(\|\xi m\|\le\eta\) is
+\[
+ O\bigl(\eta M_0+\sqrt{de}\log(2M_0)\bigr).
+\]
+Taking \(M_0\asymp AV\) and using divisor multiplicity for \(m=ah\), the dyadic truncated reciprocal sum from section 2 is strengthened to
+\[
+ \sum_{a\asymp A}\sum_{1\le h\ll V}
+ \min(U,\|2a\sqrt{de}\,h\|^{-1})
+ \ll_\epsilon X^\epsilon(AV+U\sqrt{de}).
+\]
+The Cauchy bound is consequently
+\[
+ \sum_a |S_a(d,e)|\ll_\epsilon X^\epsilon A
+   \sqrt{UV(U+V+U\sqrt{de}/A)}.
+\]
+For \(d,e\le D_1=P^{1/5}\rho^{4/15}\) we have \(\sqrt{de}\le D_1\ll A\) uniformly in the adjacent high dyads. Hence \(U\sqrt{de}/A\) is absorbed in \(U\). Summing \(U\sqrt V+\sqrt U\,V\) over these \(d,e\) gives \(O(P^{3/4}D_1^{5/4})\), so the same normalization leads to \(X^\epsilon MB P^{-1/4}D_1^{5/4}=X^\epsilon MB\rho^{1/3}\).
+
+All absolute intersection arguments of section 3 continue to apply with \(D_1\): \(D_1/G_1\ll\rho^{1/3}\) and \(\sqrt{PD_1}/(G_2\rho^{1/3})=P^{-3/20}B^{-1/4}\rho^{-1/30}\ll1\). Thus the strengthened endpoint-compatible restriction is **both distinct squarefree kernels at most \(P^{1/5}\rho^{4/15}\)**. This is still a restricted sector and supplies no generic large-kernel estimate.
+
+Independent review: the continued-fraction block strengthening was derived by the harmonic reviewer, written by the arithmetic reviewer, and independently passed by the inspiration reviewer and coordinator. The preceding restricted scope is retained.
