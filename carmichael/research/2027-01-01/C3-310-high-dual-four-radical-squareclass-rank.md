@@ -80,3 +80,37 @@ For each a-independent subset controlled by the positive completed-a majorant, t
 ## Independent audit
 
 The independent geometry reviewer passed the product-four, pair, triple and small-kernel estimates; the arithmetic reviewer independently passed the product-four norm and dyadic count. The coordinator independently checked all subset relations, near-integer estimates including exact integer degeneracies, the scale and the fixed-mask union. This is a high-frequency spectral-sector result, not a new global bound.
+
+## Addendum: Rank-four radical geometry and an obstruction for absolute completion
+January 1, 2027. Restricted observations in the already reviewed high-dual stationary expansion (C3-307). Nothing here bounds the generic signed mean.
+
+At balance, choose \(A\asymp B\), \(R\asymp B\), \(K\asymp B^{1/3}\), \(N=RK\asymp P=N\rho^2\asymp BK\), \(L\asymp B\). Choose a sufficiently small fixed interior subbox for \(a,r,k\), and one fixed positive rectangle of normalized dual coordinates \(u/P,v/P\) so the exact stationary points \(b_*,c_*\) are in the interior of the chosen original smooth majorant's occupied comparable-label box for all parameters. This is possible by the smooth explicit stationary map and its strictly positive Jacobian. The normalized stationary amplitude there has magnitude comparable to one. Thus on that rectangle there are \(\gg NP^2\) actual ordered \((r,k,u,v)\) tuples, where \(n=rk\). Divisor multiplicity when passing to \(n\) is at most \(O_\epsilon(X^\epsilon)\).
+
+The \(n,u,v\) membership masks of the reviewed sectors, such as a small kernel \(\le D_*=B^{5/18}\), two equal squareclasses, the threefold product square, and the large pair gcd thresholds \(G_1=\sqrt{BP}\), \(G_2=P^{3/4}B^{1/4}\), occupy \(o(NP^2)\) of these tuples. This follows directly from the positive counts: at most \(O(\sqrt{ND_*})\) possible small-kernel values of \(n\), \(O(\sqrt{PD_*})\) of \(u\) or \(v\); pair coincidence counts \(O_\epsilon(X^\epsilon \sqrt{NP}\,P)\) or \(O_\epsilon(X^\epsilon NP)\); product-square count \(O_\epsilon(X^\epsilon P\sqrt N)\); and large pair gcd counts \(O_\epsilon(X^\epsilon NP^2/G_i)\) after grouping \(n=rk\). Choose the divisor-loss exponent sufficiently small to preserve the power savings.
+
+The positive geometric-series majorant for the \(a\)-sum is a multiple of \(\min(A,\|\beta\|^{-1})\), \(\beta=(\sqrt n-\sqrt u-\sqrt v)^2\), with finite-\(D\) variation factor \(Q=1+R/B\asymp1\). On every remaining tuple this majorant is \(\ge1\). Consequently its total normalized size is at least
+\[
+ \gg (B/(PL))NP^2 \asymp KBP,
+\]
+whereas the desired adjacent scale is \(MB=AKB\) and \(P/A\asymp K\to\infty\). Even an ideal near-integer counting estimate cannot overcome this elementary unweighted mass if used only to sum this particular all-term positive majorant. This is NOT a lower bound for the actual chirp sum. It highlights the need for signed average cancellation on the still generic region.
+
+For a more exact reformulation, let \(w\) be a nearest integer to \(\beta\). On stationary support \(w\asymp N\), \(\sqrt n-\sqrt w=\sqrt u+\sqrt v+O(\eta/\sqrt N)\) when \(|\beta-w|\le\eta\). Set
+\[
+ x=n+w-u-v,\quad p=nw,\quad q=uv.
+\]
+Then \(x-2\sqrt p-2\sqrt q=O(\eta\rho)\). The exact symmetric quartic
+\[
+ F=(x^2-4(p+q))^2-64pq
+ =\left(\sum_{i=1}^4 z_i^2-2\sum_{i<j}z_iz_j\right)^2-64\prod_{i=1}^4z_i,\quad
+ (z_1,z_2,z_3,z_4)=(n,u,v,w)
+\]
+also factors as \(\prod_{\sigma,\tau=\pm1}(x+2\sigma\sqrt p+2\tau\sqrt q)\). The three factors other than the near-zero one have positive scales \(P,N,N\), so the sign of \(F\) equals the sign of \(x-2\sqrt p-2\sqrt q\), hence the sign of \(\beta-w\): since \(\sqrt n-\sqrt w-\sqrt u-\sqrt v\) has the same sign as \(\beta-w\), and \(x-2\sqrt p-2\sqrt q\) is this difference times a positive sum. We have
+\[
+ |F|\ll \eta \rho N^2P=\eta(NP)^{3/2}.
+\]
+If the four squarefree kernels are independent in the \(\mathbb F_2\) vector space of rational squareclasses, then \(F\ne0\). Indeed \(x=2\sqrt p+2\sqrt q\) or any three other sign choices would express a rational number as a sum/difference of two independent irrational quadratic radicals, impossible by the sign automorphisms. Thus the general problem after the independently reviewed dependent-squareclass strata can be viewed as a signed average over genuinely nonzero thin shells of this quartic. Its integrality bound is much too weak on its own. Mere absolute bounds on shell population would also not produce the needed cancellation, for the reason above. No signed shell estimate is claimed.
+
+The same obstruction remains after excluding the additional \(w\)-dependent sectors of the independent four-radical audit. At balance, the positive weighted \(a\)-completed bound for these sectors before the common \(B/(PL)\) normalization is \(O_\epsilon(X^\epsilon ANP)\). Since its geometric kernel is at least one, this bounds their raw triple mass, after the divisor loss, by \(O_\epsilon(X^\epsilon ANP)=o(NP^2)\). More directly the new pair-overlap counts at \(\eta\asymp1\) are \(O_\epsilon(X^\epsilon P^2\sqrt P)\), the triple-product relations have harmonic count \(O_\epsilon(X^\epsilon P^{3/2})\), and the fourfold product relation costs at most \(O_\epsilon(X^\epsilon P^{5/2})\). The small \(w\)-kernel bound is the reviewed small-\(n\) estimate with signs reversed. This leaves a full positive-density stationary-support box of rank-four, all-large-kernel tuples for the barrier argument. In particular the restriction to independent squareclasses does not by itself reduce cardinality to the target.
+
+
+Independent review: the harmonic reviewer and coordinator passed the stationary-support mass, normalized geometric-majorant obstruction and exact quartic sign calculation. This is a lower bound on the specified positive majorant only, not a lower bound on the actual signed chirp or Carmichael count.
