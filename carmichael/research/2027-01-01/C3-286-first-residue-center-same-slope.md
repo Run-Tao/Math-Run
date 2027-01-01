@@ -74,3 +74,10 @@ This is at ideal diagonal scale rather than merely the endpoint budget Lρ^(−1
 
 
 Independent review PASS (review15 and coordinator) for the initial capped estimate and stronger uncapped/unmasked result, including exact positivity, divisor-summed first moment and pair multiplicities. The stronger O(X^ε L) is a diagonal-scale partial pair estimate only, not the distinct-slope centered variance.
+
+## Direct actual removal of large approximate-slope scale
+For each actual center datum (a,m,k), the integer determinant equation qh−sn=a has at most one (q,s) in range q≈Q because gcd(h,n)=1 and n≈AM≫Q. The actual factor pair is then determined up to ordering. Thus the unfiltered estimate Σd≪X^ε L also bounds the number of actual tuples with d≥D_* by O_ε(X^ε L/D_*). Taking
+    D_* = L/[M A^(1/3) B^(2/3)] = K ρ^(5/3)
+removes all such actual tuples at the desired endpoint budget, while allowing harmless fixed constants. On the adjacent ray D_*=T^(1−δ/3), substantial. This direct removal does not require a moment estimate, a gcd(m,k) cap, or a probabilistic assumption. The remaining center data have d≲D_*, hence reduced approximate denominator v=am/d ≳ A^(1/3) B^(5/3)=B²ρ^(1/3). In a fine bin, coincident approximate slopes then have at most X^ε(1+ρD_*)=X^ε(1+Jρ^(2/3)) possible center data near any one datum. Here J=AM/B², so this particular multiplicity is at most O_ε(X^ε(1+J)). These claims do not bound the number of *distinct* approximate slopes in a bin. Shape tuple counts include only first residues.
+
+Independent review15 and coordinator PASS for the removal, denominator scale and same-slope cap. Distinct-slope multiplicity is not bounded.
