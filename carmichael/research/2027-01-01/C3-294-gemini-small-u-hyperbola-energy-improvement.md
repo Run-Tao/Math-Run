@@ -91,3 +91,68 @@ for gcd(n,a²)=1. This unit-n argument uses only (5), so it does not need the sm
 ## Review and attribution
 
 The initial compact (a,u,n) hyperbola and the total UB² over u≤U originate in Gemini Wave 14–15. The Dirichlet/divisor bound for unit and nonunit n, the extension to small gcd(a,s)>1 using the exact unreduced carry congruence, and the convergent weighted overlap sum are this refinement. It uses elementary rational approximation, not unverified prime/composite modular hyperbola bounds. Both independent arithmetic and review14 have PASSed the gcd(a,s)=1 core, and coordinating review passed the first thresholds. Full-overlap extension and weighting independently PASS (arithmetic and review14); coordinating full-proof check PASS. No external human review, no generic signed estimate and no proof of 1/3.
+
+## 4. Stronger averaged small-u bound from the actual factor shape (supersedes the first thresholds)
+
+Follow-up on January 1, 2027. The preceding pointwise/overlap proof is valid and independently checked, but one can improve its aggregate by retaining the true b,c factors in the mass calculation, and by binning gcd(n,a²) before multiplying by a pointwise bound. This gives a strict improvement even at δ=0; it is not merely a rho-dependent numerical adjustment.
+
+Write d=d_s and let R be a dyadic gcd bin R≤g<2R, where g=gcd(n,a²). On every label retained in the proof, the exact polynomial-height quantities t=(u q−a)/s and y=t+a u satisfy y>1, y≈uB and
+
+    (u b−t)(u c−t)=t²+a u>0.                                                       (10)
+
+Indeed u q=t s+a, and both factors are positive since t<u min(b,c). Given a,u,y (hence t), the nonzero integer on the right of (10) has only X^ε divisor pairs. This counts actual b,c labels, not arbitrary q,s. Recall y≡1 mod g/r0 and r0=gcd(u,g)≤d². For each fixed a,u,g,d, the possible y contribute at most X^ε(1+uB d²/g) rows; if there is any row, y>1 forces g≪uB d², so the +1 is absorbed. Counting all g in the bin R costs only X^ε since g|a². Each row determines one canonical n. Hence the total at fixed a,u,d and gcd bin is ≪X^ε uB d²/R.
+
+A second, complementary mass estimate retains the actual square relation q≡−b² mod s. For fixed a,u,s with gcd(a,s)=gcd(u,s)=d, the reduced congruence
+
+    (u/d)b² ≡ −a/d mod s/d
+
+has unit coefficient and unit right side modulo s/d. It has at most X^ε roots by the elementary unit square-root count, including the factor at 2. Because b ranges over length O(B)≈s, those roots have at most O(d X^ε) lifts. There are O(B/d) possible s multiples of d, giving ≪X^ε B rows at fixed a,u,d, with or without a gcd bin. Since a,u are positive multiples of d, summing the two mass bounds gives
+
+    N_{d,R}:=Σ_{a,n:g~R} Σ_{1≤u≤U} C_{a,u,d}(n)
+        ≪ X^ε (A U B/d²) min(1,U d²/R).                                         (11)
+
+In particular without gcd binning the total bound AUB/d² improves the earlier UB²/d² by rho, so (9) alone would already improve the general threshold to U≤T^(2/3+2δ/3). The following argument improves even that.
+
+For the labels with g≤a²/B, use the audited Dirichlet divisor step (5), not the pointwise crossing (7). Its divisor nonzero check and interval length bound apply unchanged. Summing u multiples of d gives
+
+    max_{a,n:g~R, g≤a²/B} Σ_{u≤U} C_{a,u,d}(n)
+        ≪ X^ε U² sqrt(BR)/(ρ d) .
+
+Here and below a sector is empty if U<d. Multiply by (11):
+
+    E_{d,R}^{low}
+       ≪ X^ε (A U³ B^(3/2)/(ρ d³)) sqrt(R) min(1,U d²/R)
+       ≪ X^ε B^(5/2) U^(7/2)/d².                                                (12)
+
+The last step uses the maximum of sqrt(R) min(1,U d²/R), which occurs at R=U d² and equals sqrt(U)d, and A/ρ=B.
+
+For g>a²/B use only the first mass estimate from (10), which also bounds a single n's occupancy. Necessarily R≳A²/B≈Bρ², and
+
+    max_{a,n:g~R, g>a²/B} Σ_{u≤U} C_{a,u,d}(n) ≪ X^ε U² B d/R,
+    N_{d,R} ≪ X^ε A U² B/R .
+
+Consequently
+
+    E_{d,R}^{high} ≪ X^ε A U⁴ B² d/R² ≪ X^ε B U⁴ d ρ^(−3).
+
+Compared with the RHS of (12), this is smaller by at most the factor sqrt(U) d³ ρ^(−3)/B^(3/2), bounded by sqrt(U) ρ^(−4)/B^(3/2) for d≤G. This is o(1) on all adjacent scales under consideration (even U≤T^.8, δ≤.1 suffices). The bound also allows n=0, without needing its earlier exclusion. A bin intersecting the threshold is split by the actual g≤a²/B condition; the corresponding indices (a,n) are disjoint.
+
+The gcd bins are disjoint in the energy index for fixed overlap d, and there are O(log X) bins. Thus (12) and its high-g counterpart yield E_d≪X^ε B^(5/2) U^(7/2)/d². The square roots sum by Minkowski over overlaps, now with a harmonic rather than convergent sum, which costs only X^ε. The strengthened all-retained-overlap estimate is therefore
+
+    E_total(small u) ≪_ε X^ε B^(5/2) U^(7/2).                                     (13)
+
+At the C3-284 carry-energy budget M B² rho^(−4/3)=T^(10+5δ/3), (13) is endpoint-compatible for
+
+    U≤T^(5/7+10δ/21),     0≤δ≤.1.
+
+This lies inside U≤T^.8 as needed above, and is strictly larger than the original C3-294 range even at δ=0 (5/7 versus 2/3). No pointwise estimate for all u was used.
+
+For the disjoint unit-n sector g=1 use (8) and the improved unconditional mass AUB/d² directly. The resulting E_d≪X^ε B^(5/2) U³/d³ sums convergently after square roots, giving
+
+    E_unit≪_ε X^ε B^(5/2) U³,  U≤T^(5/6+5δ/9)
+
+at the same budget. The two thresholds may be applied to the unit and nonunit sectors separately. All of these are statements on the positive complete first-residue label sample with d_s≤G, after the earlier deletion of large-overlap actual tuples. Neither (13) nor the unit refinement controls generic large u≈B.
+
+Review update: the arithmetic and review14 subagents independently passed the full original overlap extension §§1–3, as did the coordinator. The arithmetic and coordinator independently passed §4, including (10), reduced unit-square congruence, positive y progression and gcd binning, energy multiplication, disjoint bins, harmonic overlap sum and both new endpoint exponents. No external human review or whole endpoint claim.
+
+Independent second review of Section 4: review14 also passed the actual factor identity, reduced congruence, gcd-bin mass and energy inequalities, and the exponent conversion; the result remains restricted to the small-u sector.
