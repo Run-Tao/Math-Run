@@ -108,9 +108,12 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-384](carmichael/research/2027-01-01/C3-384-x-cross-q-reciprocal-carrier-stationary.md): exact reciprocal completion and signed average over the actual smooth q dyad, obtaining a further broad separated-sector gain via q-Gaussian and two-dimensional dual-carrier stationary differences.
 
 - [C3-385](carmichael/research/2027-01-01/C3-385-x-cross-q-nonunit-d-extension.md): exact nonunit d congruence-lattice completion, cancelling the trace multiplicity and preserving the selected signed bound.
-- [C3-386](carmichael/research/2027-01-01/C3-386-mixed-ordinary-product-two-pair-period-average.md): forward/reverse selected mixed period estimates and integrated compatible derivative mass by sampled Parseval.
+- [C3-386](carmichael/research/2027-01-01/C3-386-mixed-ordinary-product-two-pair-period-average.md): forward/reverse selected mixed period estimates and integrated compatible derivative mass by sampled Parseval; corrected actual moderate-gap extension with true product modulation cost.
 - [C3-387](carmichael/research/2027-01-01/C3-387-comb-near-quotient-rotation-sector.md): weighted rational shift rotation controls selected mixed reciprocal near-quotient sectors with true adjacent seminorm costs.
 - [C3-388](carmichael/research/2027-01-01/C3-388-symmetric-jet-cover-obstruction.md): exhaustive rectangular downward-jet budget obstruction in the exact symmetric chart; not an obstruction to economical occupied-cell or other methods.
+
+- [C3-389](carmichael/research/2027-01-01/C3-389-square-character-local-l1-sharpness.md): exact local square-character Kloosterman pullback, sharp Fourier L1 and complete shift autocorrelation; signed mixed-modulus correlation still open.
+- [C3-390](carmichael/research/2027-01-01/C3-390-x-zero-q-mode-outer-ad-divisor-average.md): independent actual a,d divisor mean in the zero q-Poisson mode, relative T^-3 saving on that selected mode only.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
