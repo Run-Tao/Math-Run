@@ -87,10 +87,13 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-370](carmichael/research/2027-01-01/C3-370-x-affine-shear-all-linear-twist.md): uniform modular affine shear correlation for nonzero linear twists.
 - [C3-371](carmichael/research/2027-01-01/C3-371-weighted-root-pair-sum-small-denominator-near-sector.md): divisor completion of selected near-frequency rational pair sums, including small raw numerator at large reduced denominator.
-- [C3-372](carmichael/research/2027-01-01/C3-372-localized-mixed-radical-spacing.md): localized aggregate spacing and ordinary B-process at smaller gap dyads; extends the far-gap product cutoff to a specified small-gap band, refined using asymmetric subblocks.
+- [C3-372](carmichael/research/2027-01-01/C3-372-localized-mixed-radical-spacing.md): localized aggregate spacing and ordinary B-process at smaller gap dyads; extends the far-gap product cutoff to a specified small-gap band, refined using asymmetric and phase-compatible subblocks.
 
 - [C3-373](carmichael/research/2027-01-01/C3-373-one-weak-singleton-signed-average.md): signed finite-progression average of one weak shared modulus, uniform in its size in the top sector.
 - [C3-374](carmichael/research/2027-01-01/C3-374-short-product-large-pair-gcd-signed-finite-sector.md): signed large-pair gcd sector controlled by a divisor-averaged second moment, with actual finite interval retained.
+
+- [C3-375](carmichael/research/2027-01-01/C3-375-x-real-conormal-signed-carrier-averages.md): signed real-parabola double carrier-stationary transform, strict selected broad-branch saving.
+- [C3-376](carmichael/research/2027-01-01/C3-376-x-shared-k-gcd-carrier-bessel.md): integer carrier shift and real quadratic chirp Gram estimate for the large shared-k gcd sector.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
