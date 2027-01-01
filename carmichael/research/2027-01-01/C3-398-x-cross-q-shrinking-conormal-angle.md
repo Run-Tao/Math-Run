@@ -1,0 +1,97 @@
+# Shrinking conormal-separation patches in the broad signed cross-q theorem
+
+January 1, 2027. Extend the all-d, all-sign separated broad theorem to dyads of conormal separation
+    θ=|√(vwk'/k)−v|/B,   T^(-1/2) ≲ θ ≲ 1 ,
+with v,w~B and the same actual smooth positive compact cone patches. In particular the separation need not be a fixed constant. This is a polynomially smaller unhandled carrier-diagonal neighborhood, not the full broad-arc estimate. Retain the original angular patch assumptions L=c x²−ρ(x−y)≍1, cx−ρ bounded away from zero positively in normalized coordinates, and x,y,r in fixed positive compact ranges, as in the preceding conormal theorem. These guarantee the angular two-dimensional stationary Hessian is uniformly nondegenerate. We do not infer a statement near cx−ρ=0. The sign variants and centered nonzero d are as in their independent proofs.
+
+The exact nonunit-d completion has an extra simplification: once the physical carriers have been completed over the reciprocal modulus, **every factor and the entire Fourier expression are independent of g=(q,d)**. Hence summing the g classes exactly before any signed q estimate yields the expression over gcd(p,q)=1 alone; Möbius expansion uses only progression steps r0|p, independent of d. We use this simplification here, although the earlier g r0 bounds suffice. The q dyad stays smooth, not prime-only or arbitrary arithmetic masks.
+
+## 1. Exact wider normal strip with a shorter tangential coordinate
+
+We first justify the actual Fourier weight in the shrinking angle chart, rather than simply inserting θ into an existing fixed-separation estimate.
+
+Use the angular stationary expansion for the broad conic Fourier weight of the preceding theorem. In normalized coordinates the homogeneous cone graph is f(x,y)=M(y)/L(x,y), with L=c x²−ρ(x−y), M=b y² and b,c≍1. The stationary defect is φ=f−xf_x−yf_y=bc x²y²/L², and S=xy/L=√(φ/(bc)). The angular gradient Hessian determinant is −4b²c y² [c x²−ρx]²/L^5, bounded away from zero by the retained compact patch conditions. Thus a fixed finite small-patch partition has smooth inverse gradient coordinates with all fixed derivatives uniformly bounded; the usual angular stationary expansion at carrier scale B gives the same extracted factor 1/B² and normalized radial Schwartz mismatch symbol in
+    η=ξ_3+ξ_1 x_*+ξ_2 y_*+ξ_4 f(x_*,y_*).
+Its remaining arguments are smooth with bounded derivatives in the original full-scale normalized dual variables. The finite +1 digit perturbation remains in the weight and in the exact modular phase, as previously proved.
+
+At fixed signed physical carrier magnitudes v,w, the exact mismatch level is η=ε (H/q)(w φ−v), ε=±1. Thus replacing v by v_tilde=v+ε(q/H)η gives the exact zero-mismatch conormal level for that angular critical point, and |v_tilde−v|≲|η|. The explicit raw level formulas (with X=h/a in raw coordinates) of the conormal dual parabola are
+    u_a=2 v_tilde X−v_tilde X²/k,
+    u'=2X√(v_tilde w k'/k)−v_tilde X²/k.
+In the (a,d) angular dual coordinates u=ε(u_a−u') and ℓ=ε u', this gives the exact graph
+    ℓ=P_{v_tilde}(u)=ε α_{v_tilde} u²+β_{v_tilde}u,
+    α_v=−v/(4k g_v²), β_v=−√(v w k'/k)/g_v,
+    g_v=√(v w k'/k)−v.
+For |η|≤c_1 B θ² with sufficiently small fixed c_1, g_{v_tilde} remains comparable to g_v with the same sign (we may enlarge any smooth θ band by fixed constants). Since X~H/A on the original compact physical chart, this implies |u|~ U_θ=θ B q/A, with the correct sign on each patch. Also
+    |ℓ−P_v(u)| ≲ (q/(A θ)) |η|.
+To verify the latter, differentiate the explicit polynomial in v_tilde keeping u fixed. On its near-level range g~θB, |∂_v α|≲1/(K B² θ³), |∂_v β|≲1/(B θ²), and u~θ Bq/A. Thus the alpha contribution to |∂_v P| is O(q/(Bθ)), and the beta contribution O(q/(Aθ)); use A≤B and q~A²K/B. This proves the claimed near-strip inclusion without approximating any real coefficient by a residue.
+
+Set Δ_θ=q/(Aθ), z=(ℓ−P_v(u))/Δ_θ. On the exact zero level z=0, the compressed angular coordinates depend smoothly on u/U_θ and on carrier radial scale and carrier ratio in the θ dyad (angle differences measured on the scale θ). Indeed the raw X=−ε u/(2g_v) gives normalized x directly as a smooth compact expression because g_v/(Bθ) is bounded away from zero. Solve for y from S=xy/L using ∂_y S=x(c x²−ρx)/L² uniformly bounded below. In particular
+    (x−y)/θ = −(cS−1)L/[θ(cx−ρ)]
+is smooth with bounded derivatives in those parameters: |cS−1|~θ since cS=√(cv/(bw)) and g_v/v=√(bw/(cv))−1. The sign and lower bound of this normalized x−y are fixed on an enlarged patch. This establishes true compressed-coordinate derivatives of the critical shape, not merely the size of its difference.
+
+At fixed u,v,w away from the parabola, smooth inverse gradient coordinates have ∂_ℓ x_*, ∂_ℓ y_* = O(A/(Bq)), and the perturbation ℓ−P_v(u)=Δ_θ z of these coordinates is O(|z|/(Bθ)). This follows by applying the bounded inverse normalized gradient map to its angular frequency shift after division by carrier scale B. The same mean-value formula in these smooth coordinates controls every fixed derivative in the compressed variables: the perturbation parameter is simply z/(Bθ) times a bounded vector. Hence for |z|≤c_2 B θ² on the enlarged chart,
+    Δ_θ ∂_ℓ η = (x_*-y_*)/θ
+and the difference from its z=0 value is O(|z|/(Bθ²)), with the analogous bounded derivative statements. Choose c_2 sufficiently small; the transverse factor stays separated from zero. Thus
+    η = z ∫_0^1 Δ_θ (∂_ℓ η)(u,P_v(u)+s Δ_θ z) ds
+has |η|~|z| and uniformly bounded smooth normalized derivatives of the factor, with at worst fixed polynomial powers of |z| (absorbed by the radial Schwartz symbol). The actual center and nearby supports remain in a fixed enlarged compact inverse-gradient patch; a finite partition of the original compact region suffices. If a critical shape at z=0 lies outside a given patch but a near-mismatch one lies inside, use the enlarged gradient patch for its cutoff; the original smooth weight vanishes outside its support. This choice costs only a bounded partition.
+
+Conversely, outside this c_2 Bθ² range on the physical angular patches, the exact level inclusion above implies |η|≳B θ² (choosing the smaller c_1 if necessary); hence those symbols and all needed derivatives are arbitrarily power-small. Since θ≥T^-1/2, Bθ²≥T². No additional distant near-zero mismatch component is discarded. Smoothly extend the compressed-coordinate symbol with Schwartz tails, using sufficiently many derivatives of the original radial transform. We have proved the same real-strip representation as before but now
+    B^(-2) W(u/U_θ, (ℓ−P_v(u))/Δ_θ),
+with uniformly bounded fixed derivatives in the first two variables, radial carrier scale, compressed carrier angle (scale θ), and normalized q/H. The fixed sign dyads in θ and carrier angular cutoffs are smooth, with derivative losses θ^(-j) only before compression. The initial angular stationary remainders remain power-small: before this smooth reparametrization the normalized inverse Hessian and phase derivatives were uniformly bounded, and the additional compression factors and tail truncations have polynomial height. Retain enough fixed expansion terms with the same structure and smaller powers. This is the exact normal patch statement.
+
+## 2. Normal and u Poisson and the small labels
+
+Apply exact normal ℓ-Poisson to this strip. Since Δ_θ=q/(Aθ) grows by a power, remote modes are negligible, and its factor is Δ_θ/q=1/(Aθ). The remaining actual centered residue d has Schwartz weight in d/(Aθ); all d with |d|≫Aθ X^η1 are power-negligible for arbitrarily small fixed η1 by normal Fourier derivative bounds. We leave d=0 separate. Dyadic |d| up to Aθ X^η1 incur only subpower slack; for notation d_*=|d|~Aθ ζ with ζ≲1 (or X^η1, absorbed). The original selection is the actual modular centered residue, whose height ≪q. No artificial nonzero-d count is inferred.
+
+The u-Poisson phase has the same exact quadratic and Gaussian compensation as before. Now |α| U_θ ~ρ/θ, λ_d=|dα|U_θ²/q~d_*. The occupied stationary shape satisfies a/d=x/(x−y), a'/d=y/(x−y) as before, with |a|,|a'|~d_*/θ. Thus # (a,d) in this dyad ≲d_*²/θ ~ A² θ ζ². Because |a/d+β|≲ρ/θ and β's derivative in normalized uncompressed carrier ratio is ~θ^(-2), for each fixed a,d the stationary carrier-angle support has width O(ρθ); all fixed normalized derivative losses are now (ρθ)^(-j), radial and normalized q derivatives bounded. This follows also directly from the compressed u argument (a/d+β)/(α U_θ); radial common carrier dilation keeps β fixed and makes the normalized critical u argument linear in the radial scale. The normal Fourier argument dΔ_θ/q=d/(Aθ) is independent of the carriers and q, and all normalized shape factors were audited above. For d_*≥T^η the u-exact Gaussian expansion is power-uniform since λ_d~d_*; its scalar is U_θ/√d_*.
+
+For 1≤d_*≤T^η use exact u integrals. Their normalized phase derivative outside |a|≤O(T^(2η)/θ) is ≫θ|a|/ρ with higher derivatives controlled by d_*, so the remote lift tails are negligible. This leaves T^{Oη}/θ possible (a,d) pairs. For each fixed such pair the carrier θ-band alone has at most O((1+B/g)(1+θB/g))=O(θ B²/g²) physical grid pairs under the exact h orthogonality congruences, since g=(q,d)≤T^η and θB≫1. The trace extra factor g is harmless. The θ from the carrier band cancels the extra θ^(-1) possible lifts. Restoring normal Poisson and u amplitude U_θ (the opposite θ factors cancel), all selected small labels contribute T^{Oη} H K²B, ratio T^{Oη}/H to raw broad scale, just as in the all-d note. This bound includes either sign without a saddle assumption.
+
+For larger d_* the actual outside scalar after normal/u factors is again 1/(C0 B√d_*), since U_θ is θ times and Δ_θ/q θ^(-1) times their former values. The exact physical carrier completion including signed m and all g applies without change: neither large shifts pD,pD' relative to B nor the new θ cutoffs alter that algebra. Continuous weight depends smoothly on them exactly as proved in §1. The sole q mask after union is gcd(p,q)=1.
+
+## 3. Uniform reciprocal Fourier and the possible zero dual mode
+
+Set F=pBζ², λ=Bζ/(ρθ), L_θ=L0 θ/ζ, ε_abs=B²/(p d_* q)~1/(p L0 θ ζ), L0=Kρ³. These are the exact analogues from the carrier Fourier transform: a,a'~Aζ, |τ_*(q)|~ζ/(ρθ), so the modular dual stationary coordinate target is
+    −p√(kk')aa'/q·√(y/x)−ε B y/q−p/q
+with first magnitude ~F, and ε the carrier orientation sign. For either orientation, if ζ≤T^(-7/4) and d_*≥T^η we can first use the raw signed-sector absolute estimate of the all-sign note: for fixed a,d, each carrier strip has grid count O(ρθ B²/g²) up to subpowers since g≤d_*≤Aθ X^η1. Restoring g, the outside scalar 1/(C0 B√d_*), #a,d=O(d_*²/θ), all q,p,k,k' choices, gives O_ε(X^ε ρ B H K² d_*^(3/2)). Relative raw ratio is ζ^(3/2) θ^(3/2)√A/K≤T^(-17/8−11δ/6) (times θ^(3/2)≤O(1)), strictly better than the desired selected ratio. This raw deletion handles potential cancellation for opposite signs when F~B/q. Otherwise ζ>T^(-7/4) implies F/(B/q)~pHζ²≫T^(1/2−2δ/3); the target is negative of magnitude ~F for either sign. For sufficiently small F it cannot be any integer, including zero, and all dual carrier modes have nonstationary decay. The original proof is uniform with derivative cost (ρθ)^(-j): λρ θ~Bζ=d_*/(ρθ)≫T^η; for nonzero remote integer modes (B/m_*)ρθ~1/(pζ) when F is small, again power-large. The opposing quadratic term is negligible in this case, so its derivatives remain controlled by the same phase scales. Thus small-F modes are power-negligible.
+
+For F≳1 the same gradient argument restricts the signed central dual carriers to U,V (positive negatives of the original Fourier coordinates) of size F, at most O(F²) pairs. All remote/nonstationary modes are summable in infinite tails, as before; the derivative parameter λρ θ is power-large. The exact angular Fourier quadraticization has parameter λ~Bζ/(ρθ) and width ρθ, hence λ(ρθ)²~d_*≫T^η. Retained angular factors have amplitude λ^(-1/2) times the smooth radial symbol, with additional fixed powers (λ(ρθ)²)^(-j). Their radial derivative norms are uniform after extracting the exact remaining phase
+    s_d ( ε r z(q)−ε_abs(q) r²),
+where z(q)=B(τ_*(q)+2√((U−p/q)(V−p/q))/(p d_*)). Its derivative is dominated by τ_*' so that z'(q)~1/L_θ (the relative finite-shift error is O(p/(Fq))). The angular ratio support and all derivative losses in the resulting weights are at most (ρθ)^(-j) with the precise width O(ρθ) (deduced in §2 and preserved by the exact angular change). All signs remain exact and only change phase signs or Gaussian unit constants.
+
+## 4. Smaller remaining ζ: absolute q-window
+
+For ζ≤(L0 θ)^(-1/2) use only the exact radial factor and its uniform compact radial amplitude. Integration by parts gives arbitrary decay off |z(q)|≲1+ε_abs(q), and monotonic z localizes the integer q count, with rapidly decaying layers, to
+    O(1+ L_θ (1+ε_abs)) = O(1+L0 θ/ζ+1/(pζ²)).
+No q smoothness from large ε_abs is assumed. One may discard the sole coprimality only in this absolute bound. Relative to the former fixed-separated top-d estimate (8), the carrier completion scalar, angular scalar, carrier-pair count, u+ell restoration and (a,d)-pair count have factors respectively
+    θ^(-1)ζ^(-1), θ^(1/2)ζ^(-1/2), ζ^4, θ^(-1/2)ζ^(-1/2), θ ζ² .
+Their combined power is θ^0 ζ^4. Replace the former q scalar √(pL0) by the above integer count: the ratio is bounded by
+    ζ³ θ √(L0/p)+ζ²/(p^(3/2)√L0) ≲ L0^(-1) θ^(-1/2)/√p .
+Here L0θ≫T^c in the named range, so the second term is smaller. Comparing this ratio to the extra fixed-separated §7 signed gain 
+    s(p)=K^(1/5)ρ^(1/5)B^(-1/4)p^(-9/20)
+gives at most
+    K^(-6/5)ρ^(-16/5)B^(1/4)θ^(-1/2)p^(-1/20)
+    ≤ T^(-9/20+(8/5)δ+1/4) ≤ T^(-1/25)
+for 0≤δ≤.1, θ≥T^-1/2. Thus these dyads already meet the improved selected scale uniformly. Power-small cutoffs and subpower losses can be chosen below this fixed margin.
+
+## 5. Larger ζ: same signed q Gaussian and dual difference theorem
+
+For ζ≥(L0 θ)^(-1/2), F is polynomially large and ε_abs≪1. The exact q phase in the unified progressions r0|p has the same signed form (6) as before. Its second derivative magnitude is ~pζ³/(L0 θ), and the radial q-window length L_θ still carries uniform Schwartz weight. Poisson on q=r0 n, absorb sign s_d by indexing ν=s_d j/r0, and put N=UV+p d_*ν. The stationary point q*=p√(DD'/N)~H and exact q-change give curvature parameter
+    λ*=N L_θ²/(p d_* q*)~p L0 θ ζ≫T^c .
+The only stationary ν range is |ν|≲pζ² X^η2 with rapid tails, as before: f'(q)=O(pζ²(1+|z(q)|)); the finite +1 and p/q shifts give relative errors O(1/(B L0 θ ζ)+1/(ρ θ H ζ)), power-small here. Noncentral IBP on L_θ scale has large parameter p L0 θ ζ. The ratio p d_*ν/(UV)=O(X^η2 ρ θ/(Bζ)) is small. At q*, the difference-of-roots formula for z has uniformly controlled normalized derivatives and fast decay on scale |ν|/(pζ²). The finite shifts have size O(1/(ρ θ H ζ)+1/(B L0 θ ζ)). The stationary angular and previous u normalized arguments remain smooth, with derivative cost at most (ρθ)^(-j) from their thin angular cutoff. The q*/H derivatives of the finite carrier ratio t* are small compared with ρθ, since p/(q F) is much smaller than ρθ here. The exact quadraticized q-coordinates have Jacobian ~L_θ and all radial/Schwartz derivative bounds uniform as before (normalized z derivative ~1, L_θ/H small). Thus the q stationary expansion has amplitude
+    √(L0 θ/p) ζ^(-3/2)/r0
+times smooth coefficients at the exact q action. Their mode weights sum divided by r0 to O(pζ²+1/r0)≲p times subpowers, including when pζ²<1. This yields total q factor O_ε(X^ε √(pL0 θ)ζ^(-3/2)) before signed dual estimates. Since r0|p, divisor cost is independent of the lifted labels; the older separate g r0 grouping would give the same upper bound. 
+
+The final exact phase is s_d times [D V+D'U−2√(DD'(UV+p d_*ν))]/d_*. Apply the audited two-dimensional stationary difference theorem of canonical §7 using X_c=F and C~BKρζ/θ. Its derivative proofs still hold with angular width/derivative scale ρθ in place of ρ: the normalized angular support lies in a width O(ρθ) ratio interval, the ratio derivative of the perturbed inverse gradient remains bounded away from zero, thus the dual coefficient BV obtains the same uniform constant. At fixed V etc the input derivatives arising from the shrinking sign/angle patch have losses at most (ρθ)^(-j). The difference Hessian is still uniformly nondegenerate (same limiting −√(x/y)/2), and its exact stationary Morse coordinates and finite action derivatives do not depend on θ except through the extracted scalar C. The normalized Fourier-moment remainder uses (ρθ)^(-4)(Λ_h(ρθ)²)^(-J), arbitrary small because Λ_h=C h and C(ρθ)²~B L0 ζ θ≫T^c. The optimal short difference length
+    H*=F^(9/10) C^(-2/5)~p^(9/10)B^(1/2)(Kρ)^(-2/5) θ^(2/5) ζ^(7/5)
+grows by a fixed power: at the lower ζ bound it is at least the old minimum T^.4 times θ^(-3/10), so even larger for small θ. Also H*/F≪ρθ, C/F~Kρ/(pθζ) power-large, and C H*/F≪F². These follow directly on F≥B/(L0θ), θ≥T^-1/2 and ζ≥(L0θ)^(-1/2), p≤ρ^-1/3; for example C H*/F=C^.6 F^(-.1) while C≤O(BKρ/θ) and F≥B/(L0θ), their ratio to F² is power-small on the adjacent scales. Thus all small h, stationary remainder, and signed third derivative conditions of that theorem remain uniform.
+
+The resulting dual carrier saving relative to F² is C^(1/5)F^(-9/20)=s(p) θ^(-1/5) ζ^(-7/10). Combining the θ^0 ζ^4 non-q factors of §4 with q factor θ^(1/2) ζ^(-3/2) relative to √(pL0), and the additional signed saving, gives total relative θ^(3/10) ζ^(9/5) to the previously proved top-d fixed-separated §7 bound. This is ≤O(1), allowing subpower slacks. Sign changes only change the sign of the exact q and higher stationary actions or Gaussian unit factors, not the derivative estimates.
+
+## 6. Coverage and conclusion
+
+All d dyads are treated: d=0 remains excluded, very small d_*≤T^η directly bounded, then raw small ζ handles possible opposing-sign zero Fourier modes, then small central F is nonstationary, and F≳1 with ζ below or above (L0θ)^(-1/2) uses §4 or §5 respectively. The d upper truncation came from exact normal Poisson and actual smooth radial cutoffs; θ dyads are part of a smooth partition in the actual discrete carrier labels and the Fourier support, with normalized derivative bounds as proved. All tails are summed absolutely with sufficiently many fixed expansion/integration orders, and all polynomial-height counts and log-many dyads cost X^ε. The only q arithmetic mask after exact completion is gcd(p,q)=1, not an arbitrary subsequence.
+
+The resulting signed selected smooth broad-arc contribution is bounded by the same ratio as the original §7:
+    C0^(21/20) K^(-13/10) ρ^(-13/10) B^(-1/4) ≤ T^(-41/20−δ/12)
+relative to raw broad area, now summed over either sign and over all dyadic θ≥T^(-1/2) on the indicated compact cone patches. This enlarges the covered branch to an actually shrinking angular separation; θ<T^(-1/2), the centered d=0 branch, other cone degeneracies, different frequency or sharp arc widths, arbitrary masks and the full global C3 estimate are not decided. Independent mathematical cross-check passed the exact scale/sign geometry, stationary and nonstationary cases and outer normalization. Internal AI review; scope restricted as stated.
