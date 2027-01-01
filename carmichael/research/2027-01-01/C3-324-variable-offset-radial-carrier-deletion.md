@@ -1,0 +1,57 @@
+# C3-324: Variable-offset carrier sparsity at the \(\boldsymbol{H/B}\) scale
+
+January 1, 2027. A restricted absolute bound in the smooth homogeneous radial representation of C3-311. Unlike a fixed list of offsets, the allowed offset grows as a power of the box scale. No distribution of generic larger offsets is assumed.
+
+Use the reviewed adjacent boxes, \(D=1+a^2k\), \(s=b+c,E=bc+as,t=hE-Ds\), \(h\asymp H=BK\rho^2\), \(U\asymp B^2/R\), \(B\ll R\lesssim L=B\rho^{-1/3}\), \(0\le\delta\le.1\). The normalized carrier weights obey arbitrary fixed power decay in \((1+|t|/U)\), with amplitude \(O(R/L)\), in the smooth radial representation. Here \(H/B\asymp K\rho^2\ll U\) on the named scales. Fix any nonzero integer \(e\) of bounded height independent of \(X\), and a fixed constant \(C>0\).
+
+**Proposition.** The modes for which there exists an integer offset \(c\) with
+\[
+ 0<|c|\le C H/B,\qquad h\mid eD-c
+\]
+have an endpoint-compatible absolute contribution to the smooth radial sum. The count for fixed \(a,k\) in any dyadic near window \(|t|\le U_0\), \(U_0\ge U\), is
+\[
+ \ll_{\epsilon,e,C} X^\epsilon U_0(1+U_0/H).
+\]
+This includes the signed least residue of \(D\) modulo \(h\) whenever its magnitude is at most a fixed multiple of \(H/B\) and it is nonzero. The zero offset \(eD\equiv0\pmod h\) is already covered by the earlier common-divisor argument: \(h\mid eD\) implies \((h,D)\ge h/|e|\), so the C3-311 combined gcd criterion holds (with the prior exact zero carrier treated separately).
+
+**Proof.** For a fixed \(a,k\) enumerate the integers \(0<|c|\le C H/B\). Since \(e\ne0\) is fixed and \(D\gg H/B\), the integer \(eD-c\) is nonzero and of polynomial height. Hence there are divisor-many possible positive \(h\asymp H\) dividing it.
+
+For an actual carrier put \(w=(E,s)\), \(s=w S,E=w Q,t=w T\), where \((Q,S)=1\), as in C3-311. In particular \(S\ll B/w\) and \(|T|\le U_0/w\). Put \(d_h=(h,w)\), which is one of divisor-many divisors of \(h\), and \(r_h=h/d_h\). We do not enumerate all possible \(w\). The congruence \(h\mid eD-c\) and \(t=hE-Ds\) give
+\[
+ h\mid e t+c s,\qquad r_h\mid eT+cS.
+\]
+Thus for an integer \(j\) we have \(eT+cS=r_h j\). From \(w\ge d_h\),
+\[
+ |j|\ll_{e,C}\frac{U_0+|c|B}{w r_h}
+ \le \frac{U_0+|c|B}{h}
+ \ll 1+U_0/H.
+\]
+There are \(O_{e,C}(1+U_0/H)\) possible \(j\), including zero. Once \(a,k,c,h,d_h,j\) are fixed,
+\[
+ |r_h j-cS|=|eT|\ll_e U_0/d_h .
+\]
+Since \(c\ne0\), this restricts the integer \(S\) to an interval with
+\(O_e(1+U_0/(d_h|c|))\) possible values. The integer \(T=(r_hj-cS)/e\) is then determined if integral.
+
+For each \(S,T\), the exact C3-311 reconstruction from
+\(hQ=DS+T\) and \(Q-aS=d_1 b_0c_0\) gives divisor-many possible positive actual labels, including the recovered \(w\), without an additional enumeration of \(w\). All quantities have polynomial height. Thus summing over the fixed divisor choices and \(j\), and enlarging by dropping the \(d_h\) denominator inside the count, yields
+\[
+ \begin{aligned}
+ \#\text{modes}
+ &\ll_\epsilon X^\epsilon(1+U_0/H)
+    \sum_{1\le |c|\ll H/B}(1+U_0/|c|)\\
+ &\ll_\epsilon X^\epsilon(1+U_0/H)(H/B+U_0\log(2H))\\
+ &\ll_\epsilon X^\epsilon U_0(1+U_0/H).
+ \end{aligned}
+\]
+The bounded offsets of either sign, and the possible exact line \(eT+cS=0\), are included in this estimate; no additive-one loss has been dropped from a nonempty integer interval.
+
+Finally apply the dyadic near bounds with \(U_0=2^jU\), multiply by the reviewed radial upper weights \(O_J((R/L)(1+|t|/U)^{-J})\), and sum with \(J>3\). The innermost window is included. Since \(U\ll H\) on the named scales, the resulting bound is
+\[
+ O_\epsilon(X^\epsilon (R/L)U)
+\]
+per \(a,k\). Sum \(O(M)\) choices of \(a,k\) and use \((R/L)U\asymp B\rho^{1/3}\). This is the asserted endpoint-compatible restricted sector.
+
+This extends the admissible offset set for a full divisor \(h\mid eD-c\), using a harmonic sum over variable nonzero offsets rather than claiming arbitrary many fixed shifts with uniform constants. It gives no cover of carriers whose least such residue is larger, or of the generic signed mean. All weights and scope are those of the smooth homogeneous radial representation; no arbitrary nonsmooth mask or old-dual/new-dual identification is used.
+
+Independent mathematical cross-check: independent review and coordinating review verified the normalized congruence, reconstruction without listing w, harmonic offset sum and endpoint normalization. No claim for generic larger offsets.
