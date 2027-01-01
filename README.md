@@ -42,7 +42,7 @@ All these are scoped results with independent AI mathematical cross-checks. They
 | --- | --- |
 | [`carmichael/paper/`](carmichael/paper/) | Historical manuscripts and proof certificates |
 | [`carmichael/research/`](carmichael/research/) | Dated proof-development and verification records |
-| [`carmichael/research/codex/`](carmichael/research/codex/) | Reviewed independent Codex notes and verification |
+| [`carmichael/research/codex/`](https://github.com/Run-Tao/Math-Run/tree/3f524b20f25f715513f61667020a2a4a627434de/carmichael/research/codex/) | Reviewed independent Codex notes (separate draft) and verification |
 | [`carmichael/review/`](carmichael/review/) | Independent review and correction records |
 | [`research/`](research/) · [`reviews/`](reviews/) | Earlier Goldbach research and audits |
 | [`NEXT.md`](NEXT.md) | Earlier Goldbach research frontier |
