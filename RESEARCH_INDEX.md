@@ -117,7 +117,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-391](carmichael/research/2027-01-01/C3-391-x-all-gcd-union-general-q-mode-ad-average.md): exact gcd-class union and signed independent a,d mean for every fixed q-Poisson mode, actual separated broad sector only.
 - [C3-392](carmichael/research/2027-01-01/C3-392-real-conormal-carrier-averaged-shear.md): modular coefficient relation and signed carrier-averaged real strip lemma under joint smoothness hypotheses.
-- [C3-393](carmichael/research/2027-01-01/C3-393-continuous-gap-modulation-diagonal-mixed-fourth.md): actual continuous gap Fourier modulation and two-coordinate spacing give diagonal mixed root bound, reaching the highest product scale on small-gap balanced dyads.
+- [C3-393](carmichael/research/2027-01-01/C3-393-continuous-gap-modulation-diagonal-mixed-fourth.md): actual continuous gap Fourier modulation and two-coordinate spacing give diagonal mixed root bound, reaching the highest product scale on small-gap balanced dyads; reciprocal curvature refines the gap bound.
+
+- [C3-394](carmichael/research/2027-01-01/C3-394-global-gap-pair-spacing-top-medium.md): global comparable-gap pair spacing and direct radial-shell transfer reaches the highest product scale through G≤K² at balance and the stated uniform adjacent gap sector.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
