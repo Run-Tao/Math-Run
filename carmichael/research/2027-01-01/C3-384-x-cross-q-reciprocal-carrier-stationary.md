@@ -168,3 +168,114 @@ Completing the four label variables, the centered representative of a modular re
 
 For a fixed \(d,p\) the only denominator congruence conditions just listed are exactly \((q,pd)=1\). All subsequent smooth \(q\)-dependent conormal, stationary and radial support factors stay inside the amplitude of the progression sum; none becomes an additional arithmetic restriction on \(q\). In particular the \(q\)-window is a monotone real Schwartz cutoff in \(z(q)\) from (5), not a selection of primes or remainders violating the progression argument. The modulus may be any composite coprime to \(pd\): \(h'\)-orthogonality uses the unit \(pd\), reciprocity uses exactly \(\gcd(q,m)=1\), and the reciprocal complete bilinear sum uses the unit \(\bar q\bmod m\). These are the only modular inversions in the proof. The final signed cross-\(q\) estimate refers to this actual smooth dyad contribution without claiming that an arbitrary differently signed selection of rational arcs is bounded by it.
 The arc centers here have \(|t|hh'\gtrsim H\) (positive nonzero p and q~H; residual width \(O(H^{-2})\) is negligible). As in the original high-frequency chart, the smooth continuous-reference terms are negligible collectively in their original Fourier variable or by continuous k integration on the common unmasked t partition. We do not impose the discrete \((d,q)=1\) selection on continuous density integrals, nor assert a termwise cancellation with them. The theorem is a bound on the selected discrete-discrete contribution that remains in this high-frequency regime.
+
+## 6. Retain the q-Gaussian action: further signed dual-carrier cancellation
+
+The previous \(q\)-average used absolute values after its second derivative bound. Its stationary dual action can instead be retained and summed in one of the two **dual** carriers. This gives a third derivative saving in the same selected broad smooth separated branch. As before, it requires the complete smooth \(q\)-dyad with the coprimality to \(pd\), not a prime-only subsequence.
+
+Write the negative dual frequencies in (3) as \(u=-U,\ v_1=-V\), with \(U,V>0\), \(U,V\asymp pB\); thus \(n=UV\). Retain one angular stationary term of section 3; its normalized radial weight is a Schwartz function of
+\[
+ z(q)=\frac{2B}{m}
+       \left(\sqrt{(U-p/q)(V-p/q)}
+                    -\frac{p\sqrt{kk'}\,aa'}{q}\right).
+\]
+The other scalar factors and normalized derivatives have the bounds already proved there. We spell out their needed behavior through the new stationary transform.
+
+### Exact q quadraticization
+
+Insert the same Möbius expansion of \((q,m)=1\); for each \(r_0\mid m\) apply Poisson to the \(q=r_0\mathbb Z\) sum. For its mode \(j\in\mathbb Z\), write \(\nu=j/r_0\) and \(N=UV+m\nu\). Since \(m/r_0\) is an integer, \(N\) is an integer (though this is not needed for the derivative bound). The phase of the \(q\) integral is exactly
+\[
+ f(q)-\nu q=-\frac{Nq}{m}-\frac{pDD'}{dq}.
+\]
+On the support of the \(z\)-window we have
+\[
+ \left|UV-\frac{p^2kk'a^2a'^2}{q^2}\right|
+       \ll p m(1+|z(q)|),
+\qquad
+ |f'(q)|\ll p(1+|z(q)|).
+\]
+The first follows by multiplying the difference of the two square roots in \(z(q)\) by their sum \(\asymp pB\), with the finite \(p/q\) shifts negligible. The second also uses \(DD'-kk'a^2a'^2=O(KA^2)\). Hence after the rapidly decaying radial window, potentially stationary modes have \(|\nu|\lesssim pX^\epsilon\), with rapid symbol tails as \(|\nu|/p\) increases. More explicitly one may truncate first to \(|z(q)|\le X^{\epsilon_1}\) with negligible total error, and integrate the noncentral \(|\nu|\gg p(1+X^{\epsilon_1})\) terms by parts arbitrarily often in the \(L\)-scaled \(q\) variable; its derivative is then \(\gg L|\nu|\), whereas amplitude derivatives at that scale are bounded. The count of retained modes is polynomial, and noncentral tails are summable. In the retained range \(N>0,\ N\asymp p^2 B^2\).
+
+The positive stationary point and action are
+\[
+ q_* = p\sqrt{DD'/N},\qquad f(q_*)-\nu q_*=-2\sqrt{DD'N}/d .
+\]
+In fact the entire phase has an exact quadratic change:
+\[
+ f(q)-\nu q+\frac{2N q_*}{m}
+         =-\frac N m \frac{(q-q_*)^2}{q}.
+\]
+Set \(y=(q-q_*)/\sqrt{q q_*}\) and scale \(s_q=(q_*/L)y\). On the relevant \(q\asymp H\) dyad, \(q_*\asymp H\) for all the retained parameters, and this is a smooth monotone change whose Jacobian is \(dq/ds_q\asymp L\), with uniformly bounded normalized derivatives. It makes the phase exactly
+\[
+           -\lambda_*s_q^2,\qquad
+             \lambda_*=\frac{N L^2}{m q_*}\asymp pL .
+\]
+This exact change is used instead of treating the q phase as an approximately quadratic Taylor polynomial. The smooth amplitude in the new \(s_q\) coordinate (after extracting its factor \(L\)) is bounded, with integrable derivatives of every fixed order, uniformly in the location of the \(z(q)\) window. Indeed \(z'(q)\asymp1/L\) there, \(dq/ds_q\asymp L\), and \(z(q)\) is monotone, so a Schwartz profile in \(z\) has \(O(1)\) weighted support in \(s_q\) even when the window center differs from \(q_*\). The fixed smooth \(q\)-cutoff and the already established \(q/H\)-smooth factors preserve these derivative bounds. Its Fourier moments of each fixed order are therefore bounded uniformly (integrate by parts in \(s_q\); shifts of the support do not affect absolute Fourier decay).
+
+The exact Gaussian Fourier expansion now gives, after the Poisson factor \(r_0^{-1}\), the amplitude
+\[
+ \frac{L}{r_0\sqrt{\lambda_*}}\asymp \frac{\sqrt{L/p}}{r_0}
+\]
+times a finite sum of smooth stationary coefficients with extra powers \(\lambda_*^{-j_0}\), all at the same action \(-2\sqrt{DD'N}/d\). Each coefficient involves only fixed derivatives of the normalized amplitude at \(s_q=0\). The remainder in the integral is \(O_J((L/(r_0\sqrt{\lambda_*}))\lambda_*^{-J})\). Since \(\lambda_*\asymp pL\) grows by a positive power, enough terms make these errors negligible uniformly after summing the polynomially many modes and all other labels. This is valid even for \(r_0>L\): the exact Poisson integral still has the same real stationary parameter \(pL\); the factor \(1/r_0\) and the number of modes, rather than a fictitious discrete saddle, handle that progression. A stationary point lying outside the compact \(q\)-cutoff has zero retained coefficients; the same expansion uniformity controls its nonstationary tails.
+
+### Uniform variation after the q-stationary substitution
+
+We require a real one-variable derivative estimate in \(U\) with the new coefficients, so we verify their bounded variation rather than merely use a pointwise amplitude bound.
+
+Let \(c_0=\sqrt{kk'}aa'/\sqrt{DD'}=1+O((BH)^{-1})\), where the \(+1\) digits remain in \(D,D'\). Evaluating the radial frequency exactly at the new stationary point gives
+\[
+ z(q_*)=\frac{2B}{m}
+       \left(\sqrt{(U-p/q_*)(V-p/q_*)}
+                  -c_0\sqrt{UV+m\nu}\right).
+ \tag{10}
+\]
+Use the difference-of-square-roots identity, rather than differentiating two separately large terms. The finite shifts \(p/q_*\) and \(1-c_0\) contribute only \(O((\rho H)^{-1})\), with equally small normalized \(U/(pB),V/(pB)\)-derivatives. The remaining \(\sqrt{UV+m\nu}-\sqrt{UV}\) term is
+\(m\nu/(\sqrt{UV+m\nu}+\sqrt{UV})\); after multiplying \(2B/m\), its size and fixed normalized derivatives are \(O(1+|\nu|/p)\), and its magnitude is bounded below by a constant times \(|\nu|/p\) for large \(|\nu|/p\), aside from the just bounded finite shifts. This uses \(m\nu/(UV)=O(X^\epsilon/B)\). Thus the stationary symbol has arbitrary decay in \(|\nu|/p\), and its normalized derivatives are bounded with the same arbitrary decay by taking sufficiently many Schwartz derivatives.
+
+The other normalized arguments are smooth bounded functions of \(q_*/H\), \(U/(pB),V/(pB)\), the small ratios \(m\nu/(UV)\) and \(p/(q_*U),p/(q_*V)\), and the carrier angle
+\[
+ t_*(q_*)=\sqrt{(U-p/q_*)/(V-p/q_*)}.
+\]
+The sign convention \(U=-u,V=-v_1\) from this section is used here. Common radial factors and all scalar Gaussian curvature ratios are bounded in the same normalized coordinates. Derivatives in the scaled \(s_q\)-coordinate at zero preserve these properties: \(q(s_q)=q_*g(Ls_q/q_*)\), so each normalized \(q/H\)-derivative costs \(O(L/H)\), and \(L z'(q_*)\asymp1\) with all fixed higher scaled \(z\)-derivatives bounded. It follows by the chain rule and the previous angular expansion that every retained stationary coefficient has bounded derivatives in normalized \(U/(pB)\), except for at most the same \(O(\rho^{-j})\) losses in order \(j\) from the carrier ratio support. In the first derivative these losses are cancelled in total variation: at fixed \(V\), the angular stationary coefficient remains supported on a \(t_*\)-interval of width \(O(\rho)\), and \(t_*\) is uniformly monotone with derivative \(\asymp (pB)^{-1}\) there. Its \(q_*(U,V)\)-dependence only changes that derivative by polynomially small errors through \(p/q_*\). Thus the occupied \(U\) interval has length \(O(\rho pB)\), and the integral of the first derivative bound \(O((\rho pB)^{-1})\) is \(O(1)\).
+
+The same support and derivative statement holds for differentiated stationary amplitudes. One can equivalently see it by the fixed algebraic argument composition used in the preceding real carrier Gaussian proof: the underlying normalized algebraic functions have bounded range, a bounded number of monotonicity pieces on each compact positive support, and the fixed smooth symbols have bounded derivatives. Derivatives in \(s_q\) or in the earlier scaled angular variable introduce only bounded normalized algebraic factors on the same support. Arbitrarily decaying factors in \(|\nu|/p\) absorb any fixed polynomial growth in such factors. Smooth extension to zero at support boundaries preserves the variation bound. This proves the uniform \(O(1+|\nu|/p)^{-J}\) bounded-variation estimate in \(U\) required for the following partial summation; it is not an assumption of smoothness for an arbitrary arithmetic subset of \(U\)'s.
+
+### The signed third derivative in a dual carrier
+
+Combine the exact \(q\)-stationary action with the remaining modular linear factors in (3). In terms of positive \(U,V\), the resulting phase (up to harmless unit factors independent of \(U\)) is
+\[
+           \Phi(U)=\frac{D V+D' U-2\sqrt{DD'(UV+m\nu)}}{d}.
+\tag{11}
+\]
+The finite \(D,D'\) are unchanged. Since \(U,V\asymp pB\), \(UV+m\nu\asymp p^2B^2\), \(d\asymp A\), \(\sqrt{DD'}\asymp BH\), its third derivative has constant sign and uniform size
+\[
+                |\Phi'''(U)|\asymp \frac{\sqrt{DD'} V^3}
+                      {d(UV+m\nu)^{5/2}}
+               \asymp\frac{K\rho}{p^2 B}=:\lambda_3 .
+\]
+The classical third derivative estimate on an interval of length \(O(pB)\) therefore gives
+\[
+ \left|\sum_{U}w_*(U)e(\Phi(U))\right|
+ \ll_\epsilon X^\epsilon(1+|\nu|/p)^{-J}
+   \left(pB\,\lambda_3^{1/6}+(pB)^{1/2}\lambda_3^{-1/6}\right)
+ \ll_\epsilon X^\epsilon(1+|\nu|/p)^{-J}
+                pB\,\lambda_3^{1/6}.
+\tag{12}
+\]
+The bounded-variation weight \(w_*\) includes the actual stationary coefficients after extracting their common scalar factors, as just verified. For clarity the elementary third derivative estimate follows by one short van der Corput difference with shift range \(\lambda_3^{-1/3}\), then the ordinary second derivative bound on the differences. This shift range is smaller than \(pB\) in the stated scales. The secondary term in (12) is smaller because \((pB)^{-1/2}\lambda_3^{-1/3}\asymp p^{1/6}B^{-1/6}(K\rho)^{-1/3}\ll1\); if the actual support is shorter, apply the bound using the larger \(pB\) interval. There is no arithmetic mask in this summed dual variable.
+
+Summing the other dual carrier \(V\) costs \(O(pB)\). The normalized \(q\)-mode weights with \(\nu=j/r_0\) have total \(O(p r_0)\) by their arbitrary Schwartz decay in \(|\nu|/p\); this cancels the \(1/r_0\) in their stationary amplitude and restores \(O(\sqrt{pL})\) before the dual carrier saving. The divisor-many \(r_0\mid m\) cost \(X^\epsilon\). Finally restore \(B^2/m\asymp B/(p\rho)\) and the first angular stationary amplitude \(\sqrt{\rho/B}\). Relative to (8) the result has gained the factor
+\(\lambda_3^{1/6}=(K\rho/(p^2 B))^{1/6}\):
+\[
+ \boxed{\displaystyle
+ O_\epsilon\big(X^\epsilon p^{7/6} K^{2/3}\rho^{7/6} B^{7/3}\big)}
+\]
+for the signed reciprocal carrier plus original \(q\) sum at fixed \(p,d,a,k,k'\) in this selected sector. The common powers in this expression follow from multiplying (8) by \(\lambda_3^{1/6}\).
+
+As in section 5 restore the broad arc factors, sum over \(O(A^2)\) labels \(a,d\), \(O(K^2)\) choices \(k,k'\), and \(\sum_{p\lesssim C_0}p^{7/6}\ll C_0^{13/6}\). Compared to the previous raw absolute broad-cone area scale, the ratio is now
+\[
+ \boxed{\displaystyle
+ \frac{C_0^{7/6} K^{-4/3}\rho^{-4/3}}{B^{1/6}}
+ \ \le\ T^{-11/6-\delta/18}}
+\]
+to the stated powers, using \(C_0\le \rho^{-1/3}\). This is a further signed \(T^{-1/3}\) saving at balance beyond the first cross-\(q\) result, obtained by retaining the exact stationary q-action rather than its magnitude. The full endpoint still has a large residual deficit even on this selected smooth separated sector. The arithmetic masks, dyad and numerator ranges, sign and d selections, and absence of a prime-only q restriction remain those of the appendix. Independent mathematical cross-check passed the exact q-Gaussian action, normalized stationary coefficients, variation, mode weights, third derivative bound and outer exponents. Internal AI review; the generic broad complement is open.
