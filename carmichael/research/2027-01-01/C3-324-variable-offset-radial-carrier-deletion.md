@@ -55,3 +55,28 @@ per \(a,k\). Sum \(O(M)\) choices of \(a,k\) and use \((R/L)U\asymp B\rho^{1/3}\
 This extends the admissible offset set for a full divisor \(h\mid eD-c\), using a harmonic sum over variable nonzero offsets rather than claiming arbitrary many fixed shifts with uniform constants. It gives no cover of carriers whose least such residue is larger, or of the generic signed mean. All weights and scope are those of the smooth homogeneous radial representation; no arbitrary nonsmooth mask or old-dual/new-dual identification is used.
 
 Independent mathematical cross-check: independent review and coordinating review verified the normalized congruence, reconstruction without listing w, harmonic offset sum and endpoint normalization. No claim for generic larger offsets.
+
+## Strengthening: varying offsets with partial shifted divisor
+The same reasoning does not require \(h\) itself to divide \(eD-c\). Fix bounded nonzero \(e\), and retain the sector
+\[
+ g=(h,eD-c),\qquad 0<|c|\lesssim g/B.
+\]
+This permits a varying offset scaled by a partial common divisor of \(h\). Work in a dyad \(g\asymp G\); a nonempty range with a nonzero integer \(c\) implies \(G\gtrsim B\). Moreover \(G\ll H\). For each \(0<|c|\ll G/B\), enumerate divisor-many \(g\mid eD-c\) and divisor-many \(d_0=(g,w)\), and put \(r_0=g/d_0\). All divisor inputs are nonzero and of polynomial height since \(D\gg H/B\). As before, \(g\mid e t+c s\), and normalization yields \(r_0\mid eT+cS\). For the integer \(j=(eT+cS)/r_0\), the inequalities \(w\ge d_0\) and \(w r_0\ge g\) give
+\[
+ |j|\ll (U_0+|c|B)/g\ll 1+U_0/G .
+\]
+For fixed choices of \(a,k,c,g,d_0,j\), the condition
+\[
+ |r_0 j-cS|=|eT|\ll_e U_0/d_0
+\]
+restricts \(S\) to \(O_e(1+U_0/(d_0|c|))\) integers. Then \(T\) is determined if integral. The exact divisor reconstruction from \(S,T\) determines both \(h,Q\) and the original labels up to divisor-many choices, so **no enumeration of the multiples \(h\) of \(g\)** is necessary.
+
+The same harmonic sum over the varying offsets gives
+\[
+ \ll_\epsilon X^\epsilon(1+U_0/G)\left(G/B+U_0\log(2H)\right)
+ \ll_\epsilon X^\epsilon U_0(1+U_0/G)
+\]
+modes per fixed \(a,k\) and dyad. Here \(G/B\ll H/B\ll U\le U_0\); also \(G\gtrsim B\gtrsim U\). Summing dyads and the radial-decay windows proves the same endpoint-compatible restricted result. The zero offset, when \(g\gtrsim B\), remains within the previous common-divisor deletion. The earlier full shifted-divisor sector is included by taking \(g=h\). This does not claim control if the offset is large relative to \(g/B\) or if all shifted gcds are small.
+
+
+Independent mathematical cross-check: separate review and coordinating review verified the partial shifted divisor extension, including the recovery of h with no extra multiplier count.
