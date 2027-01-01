@@ -24,10 +24,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-315 · filtered discrepancy](carmichael/research/2027-01-01/C3-315-centered-filtered-discrepancy-criterion.md): exact signed reduction and explicit excluded resonance; the needed estimate is conditional.
 - [C3-321 · corrected fixed-s energy](carmichael/research/2027-01-01/C3-321-h-first-dual-fixed-s-spacing.md): only the named fixed-s top-frequency sector; no inter-s transfer.
 
-## 3. Codex collaboration (PR #7)
+## 3. Codex collaboration (PR #7, separate reviewed draft)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
-- [Independent AI review record](carmichael/review/codex/PR7-independent-review.md) describes the review of all nineteen notes. [Research notes and finite verification files](carmichael/research/codex/) retain original filenames and provenance. Note 04 is explicitly conditional; all other restricted conclusions retain their hypotheses. Note 19 does not prove the full centered variance.
-- [PR #8 audit](carmichael/review/codex/PR8-edge-and-energy-audit.md); [PR #10 audit](carmichael/review/codex/PR10-pencil-review.md). These are review records, not approvals of all original PR claims.
+- [Independent AI review record](https://github.com/Run-Tao/Math-Run/blob/3f524b20f25f715513f61667020a2a4a627434de/carmichael/review/codex/PR7-independent-review.md) describes the review of all nineteen notes. [Research notes and finite verification files](https://github.com/Run-Tao/Math-Run/tree/3f524b20f25f715513f61667020a2a4a627434de/carmichael/research/codex/) retain original filenames and provenance. Note 04 is explicitly conditional; all other restricted conclusions retain their hypotheses. Note 19 does not prove the full centered variance. The original draft status is retained pending a separate merge decision.
+- [PR #8 audit](https://github.com/Run-Tao/Math-Run/blob/3f524b20f25f715513f61667020a2a4a627434de/carmichael/review/codex/PR8-edge-and-energy-audit.md); [PR #10 audit](https://github.com/Run-Tao/Math-Run/blob/3f524b20f25f715513f61667020a2a4a627434de/carmichael/review/codex/PR10-pencil-review.md). These are review records, not approvals of all original PR claims.
 
 ## 4. Preserved collaboration submissions and research backlog
 | Branch / submission | Status and disposition |
