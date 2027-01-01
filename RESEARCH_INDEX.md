@@ -95,6 +95,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-375](carmichael/research/2027-01-01/C3-375-x-real-conormal-signed-carrier-averages.md): signed real-parabola double carrier-stationary transform, strict selected broad-branch saving.
 - [C3-376](carmichael/research/2027-01-01/C3-376-x-shared-k-gcd-carrier-bessel.md): integer carrier shift and real quadratic chirp Gram estimate for the large shared-k gcd sector.
 
+- [C3-377](carmichael/research/2027-01-01/C3-377-global-base-gap-all-gap-bridge.md): global base/difference separation and refined self-dual weights expand the smooth intermediate all-gap band to T^(8/3) at balance.
+- [C3-378](carmichael/research/2027-01-01/C3-378-rational-reversal-actual-radial-resonance.md): exact actual-factor radial-zero resonance in the rational reversal; nonzero weighted transfer remains open.
+- [C3-379](carmichael/research/2027-01-01/C3-379-short-product-paired-shared-divisor-sector.md): retained shared divisors and scaled second moments control all configurations with at least two strong singleton shares at the top sector.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
