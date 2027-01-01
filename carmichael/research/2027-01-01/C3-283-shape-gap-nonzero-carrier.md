@@ -34,3 +34,49 @@ The expression for $Q$ follows by cancellation in $QP_0=NP_0'+\Delta^2P_0''/2$. 
 **Provenance.** Both arithmetic and hostile-review lanes checked the no-zero and separation statements. They are local consequences in the relaxed normalized integer model, not a first-residue cover or a global exponent improvement.
 
 Independent review PASS: arithmetic and independent hostile reviewer checked both identities, all odd-prime collisions, including p=3 and the p|g case, the power-of-two gap exception, and the local separation scale. No global claim.
+
+## The symmetric variance digit and an exact translated-gap divisor count
+
+This strengthens the squared-gap congruence with its precise positive arithmetic quotient. It applies to the full integer equation, with no primality use. It counts genuinely occurring shapes, not an artificial congruence model.
+
+Let \(a=t,b=t+gx,c=t+gy\) be positive sorted pairwise-coprime labels, \(0<x<y,(x,y)=1,g>0\); set \(P=abc,e_1=a+b+c,e_2=ab+bc+ca\), and assume \(kP=m e_2+e_1\) for positive integers \(m,k\). Write
+\[
+\Delta=xy(y-x),\ E=x^2-xy+y^2,\ V=xy(x+y),\
+L=(x+y)(2x-y)(x-2y),\ T=e_1/3,\ z=2Et+gV .
+\]
+Here z is a new positive integer (not the earlier rational interpolation argument t/g). In terms of the reviewed C3-283 correction polynomial \(N\), the nonzero integral carrier is
+\[
+\ell=(g^3\Delta^2 m-N_*)/P,\qquad N_*=g^2 N(t/g).
+\]
+Its integrality and nonvanishing under these hypotheses are needed for the divisor conclusion; they are proved in the carrier note. The exact identity is
+\[
+                    z\ell=2EL+g\Delta^2 J,\qquad J=e_1 k-9m\in\mathbb Z_{>0}.
+\]
+Indeed \(g^2 z=e_1e_2-9P=c(a-b)^2+b(a-c)^2+a(b-c)^2\). Therefore
+\[
+                         J=(m g^2 z+e_1^2)/P>0 .
+\]
+To verify the identity, centering the cubic gives
+\[
+P=T^3-g^2 ET/3+g^3 L/27,\quad
+z=2ET-gL/3,\quad L^2=4E^3-27\Delta^2.
+\]
+The interpolation polynomial evaluated in this chart is
+\[
+N_*=-LT^2-2gE^2 T/3+2g^2 EL/9 .
+\]
+For a direct check, write the depressed monic cubic as \(W^3+pW+q\) with \(p=-E/3,q=L/27\). Its interpolation numerator is \(-27q W^2-6p^2 W-18pq\): at a root W, multiplication by \(3W^2+p\) and reduction modulo \(W^3+pW+q\) gives \(-3\Delta^2 W\), the required value. Now multiplication gives \(2ELP+zN_*=g(L^2-4E^3)T^2/3=-g\Delta^2 e_1^2\). Substitution of the carrier proves the identity, including its full factor at 2.
+
+**Uniform gap sector.** Suppose \(t\asymp A, gy\ll A, m\asymp M\) and dyadically \(g\asymp G,\ y\asymp Y,\ \min(x,y-x)\asymp Z\). Then the contribution of true integer tuples in this box is
+\[
+ \ll_\epsilon X^\epsilon GYZ\bigl(MG^2Y^2/A^2+1/A\bigr),
+\]
+where \(n=(am+1)(bm+1)(cm+1)\le X\). Indeed \(P\asymp A^3\), \(z\ll A Y^2\), so \(1\le J\ll M(GY/A)^2+1/A\). No extra +1 is required when counting positive integer J by a positive real upper bound. For fixed g,x,y,J, the integer \(2EL+g\Delta^2J=z\ell\) cannot vanish at a solution. Its nonzero divisors give at most \(O_\epsilon(X^\epsilon)\) possible z because its height is polynomial in X. Since z is strictly increasing and affine in t, each divisor yields at most one t; the product then gives \(\ell\), hence m and k. There are \(O(GYZ)\) choices for g,x,y. Unlike the earlier CRT quotient estimate, this bound has neither the extra G nor an inverse short-gap scale \(1/Z\).
+
+At equal label scale \(A\asymp B\asymp C\), normalized g=1 and \(Y\asymp Z\), the displayed estimate alone reaches \(AM\) up to \(Y\ll A^{3/4}\), versus \(A^{2/3}\) for unconstrained first-shape counting at the critical \(M\asymp A^{4/3}\). The full comparable-label endpoint was *already available* by fixing \(a,b,k\), so this is an additional direction-sensitive mechanism, not a better global exponent. More generally compare the bound against the actual box budget. Positivity also gives \(gy\gg A/\sqrt M\) whenever A is large.
+
+**A direct fixed-gap, fixed-k comparison.** For distinct raw gaps \(p=gx,\ q=gy\), put \(F(t)=t(t+p)(t+q)\). The core is \(mF'(t)=kF(t)-F''(t)/2\). Thus \(F'(t)\) divides the integer resultant of \(F'\) and \(kF-F''/2\). This resultant is nonzero: F has three distinct real roots; at its local maximum \(F>0,F''<0\), and at its minimum \(F<0,F''>0\). Neither critical point can annihilate the second polynomial when k>0. The resultant has polynomial height in X. A positive divisor determines at most two values of t, and m is then fixed. This gives \(O_\epsilon(X^\epsilon)\) tuples per p,q,k; it is also valid for separated boxes but does not give a useful aggregate merely by summing every p,q. Independently, a Pell argument gives the same bound. Neither result proves generic separated-shape sparsity.
+
+The exact variance identity and gap count were independently audited by arithmetic, the coordinating researcher and Review14's cross-check of the quotient. The old congruence follows immediately by forgetting the value of J. This appendix supplements the earlier CRT/Hensel local information instead of assuming independence from it.
+
+**Unequal-label gap deletions from the fixed-gap resultant.** In a sorted dyadic box a≈A≤b≈B≤c≈C with B≈C, k≪K=M/A, write ρ=A/B. The raw gap pairs (p,q) with gcd(p,q)≥G number O(BC/G), by summing positive multiples for each g≥G. The fixed-(p,q,k) resultant therefore bounds their actual tuple count by Oε(X^ε BC K/G), within the endpoint budget M Bρ^(1/3) if G≥ρ^(−4/3). Similarly, if the positive large-label difference c−b=q−p≤D, there are O(BD) raw gap pairs and the count is Oε(X^ε BDK), endpoint-compatible if D≤Aρ^(1/3). These are separate restricted deletions; no bound for arbitrary widely separated small-gcd gap pairs is asserted. The arithmetic and independent review lanes checked both consequences. The full comparable-label A M bound is not new.
