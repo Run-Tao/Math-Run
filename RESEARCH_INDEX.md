@@ -123,6 +123,11 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-395](carmichael/research/2027-01-01/C3-395-gap-retained-product-pair-l2.md): independent alias-free retained-gap Fourier pair L2 and reciprocal curvature proof, matching the balance range but weaker than C3-394 on skew rays.
 
+- [C3-396](carmichael/research/2027-01-01/C3-396-x-cross-q-all-positive-d-scales.md): all positive nonzero d-scales in the selected smooth separated broad branch, retaining the signed stationary improvement.
+- [C3-397](carmichael/research/2027-01-01/C3-397-x-cross-q-all-separated-signs.md): exact sign orientations of the reviewed nonzero d branch, including the potentially resonant short-d deletion.
+- [C3-398](carmichael/research/2027-01-01/C3-398-x-cross-q-shrinking-conormal-angle.md): actual compressed normal patch extends to shrinking separation θ≥T^(-1/2), still excluding the remaining angular degeneration.
+- [C3-399](carmichael/research/2027-01-01/C3-399-x-outer-single-approximant-mean.md): one rational approximant per d provides stronger selected top-d all-mode arithmetic averaging.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
