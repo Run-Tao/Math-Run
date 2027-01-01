@@ -497,3 +497,105 @@ remain within the already verified short-box hypotheses; only positive
 block-count and neighbor multiplicities have changed. This is not a
 new all-gap result and still gives the far-product cutoff, not generic
 top-product control. Independent mathematical arithmetic cross-check passed the asymmetric neighbor multiplicities, both block optimizations and the bridge inequality uniformly in the stated adjacent boxes. This is an internal AI review.
+
+
+## 7. Phase-compatible subboxes remove one neighbor factor
+
+There is a further useful improvement of the subbox accounting in
+§6, based on the exact linear radial phase rather than a new spacing
+inequality. It gives the same far product cutoff on the band
+\[
+ \boxed{\quad G\lesssim A^{7/10}K^{3/10}
+                \rho^{17/20}C_0^{-19/20},
+ \qquad U\lesssim B K^{-1/3}\rho^{22/9}C_0^{-5/3}.\quad}      \tag{9}
+\]
+At balance the gap cutoff is \(T^{12/5}\), and the worst adjacent
+outer-dyad bound is \(T^{12/5-22\delta/15}\).
+
+Indeed, retain the short width fractions \(b_p,b_o\) of §6 and their
+partition into neighboring pair boxes. Before Fourier separating any
+of their weights, consider the differences of square roots at their
+fixed block centers, on the actual and the ordinary pair. If these
+two center differences differ by more than a sufficiently large
+fixed constant times \(\max(b_p,b_o)\sqrt N\), then on the whole
+enlarged four-box support the exact linear residual \(R_*\) has
+magnitude \(\gg\max(b_p,b_o)\sqrt N\). This follows directly from
+the first derivative of the square root on a comparable N range.
+The radial phase \(A\sqrt N\,\tau R_*\) then has τ-derivative
+of size \(\gg AN\max(b_p,b_o)\), at least a fixed multiple of N,
+since both widths are at least \(1/A\).
+The checked smooth radial weight has τ derivative bounds \(O_j(D_0^j)\),
+and \(N\gg D_0\) by a fixed power. Smooth integration by parts in τ
+at sufficiently high order makes the aggregate of all such
+incompatible boxes negligible, even after the polynomially many
+labels, boxes and prefactors. This discards entire smooth boxes
+according to their fixed centers only; it introduces no discontinuous
+mask on the individual labels of a retained box.
+
+Now suppose \(b_p\le b_o\). Among the retained compatible boxes,
+fix one actual-side interval. Its actual partner has \(O(e/b_p)\)
+possibilities; choose the first ordinary interval in \(O(1/b_o)\)
+ways. The remaining ordinary partner must place its root difference
+within \(O(b_o\sqrt N)\) of the specified actual difference.
+Monotonicity, and grid spacing \(\asymp b_o\sqrt N\) of the square
+root of its block centers, leave only \(O(1)\) choices.
+Thus the degree of any fixed actual interval, in either of its two
+positions, is \(O(e/(b_p b_o))\).
+Conversely fix an ordinary interval, choose its ordinary partner
+in \(O(e/b_o)\) ways and the first actual interval in \(O(1/b_p)\)
+ways. The final actual interval now has \(O(b_o/b_p)\) possibilities
+at the tolerance \(b_o\sqrt N\). The degree of either fixed
+ordinary position is \(O(e/b_p^2)\).
+
+For each compatible box sum its separated Fourier modes as before,
+using the coefficient norm and the four corresponding positive
+fourth-moment bounds. Hölder over the set of compatible box
+quadruples (one fourth-power summation for each of the four
+positions) uses the preceding degree bounds. In place of (8) it
+gives the sharper mixed factor
+\[
+ \begin{split}
+ &\left(\frac{e}{b_p b_o}\sum_i E_{p,i}\right)^{1/2}
+  \left(\frac{e}{b_p^2}\sum_j E_{o,j}\right)^{1/2}\\
+ &\hspace{15mm}\ll_\epsilon
+    X^\epsilon N^2\,\frac{e}{b_p}\sqrt{Q_p(b_p)Q_o(b_o)} .
+ \end{split}                                               \tag{10}
+\]
+Uniform local moment bounds allow each box's Fourier mode to vary
+independently; no equality of their coefficients is assumed.
+The symmetric case has denominator \(\min(b_p,b_o)\).
+This is a genuine removal of one neighbor factor by phase
+compatibility, independent of arithmetic cancellation in the
+unweighted spacing counts.
+
+To apply (10), the band already proved in §6 may be kept. In the
+remaining band use \(b_p=A^{-1/4}\), \(b_o=\min(e,z_o)\),
+\(z_o=(W/N)^{1/5}\), as before. We have \(b_p\le b_o\):
+\(e>A^{-4/17}\rho^{1/10}>A^{-1/4}\) by a fixed power, while
+\(z_o\ge A^{-1/4}\) since \(y\lesssim W A^{1/4}\).
+For \(e<z_o\), the prior bridge estimate of §6 is unchanged
+(\(b_o=e\), so its previous product of the two neighbor factors
+was already \(e/b_p\)); it fits the entire specified upper product
+range.
+
+For \(e\ge z_o\), the same checked optimal moment estimates
+\(Q_p(b_p)\ll\sqrt y\), \(Q_o(z_o)\ll\sqrt A z_o^2\) give in (10)
+loss at most
+\[
+ \frac{e}{A^{-1/4}}y^{1/4}A^{1/4}z_o
+   =e A^{3/10}W^{1/5}y^{1/20}.
+\]
+In the normalized ratio (5) this increases monotonically with y.
+Evaluate at \(y_*=K^{2/3}\rho^{13/9}C_0^{-5/3}\).
+It is at the required loss \(\sqrt{y_*}\) provided
+\(e\lesssim A^{-3/10}D_0^{-1/5}y_*^{9/20}\),
+where replacing \(W=D_0X^\zeta\) by \(D_0\) costs only an absorbed
+\(X^{\zeta/5}\). Multiplying by A simplifies this cutoff exactly
+to (9). This gap bound exceeds the cutoff in §6 by a fixed power
+even at maximal adjacent \(C_0\): their ratio is at least
+\(A^{-1/20}K^{13/60}\rho^{11/12}\), whose T exponent is
+\(1/15-26\delta/45\ge2/225>0\).
+As before these are common smooth t dyads and the actual product
+weights are retained throughout. The incompatible-box argument
+does not estimate the generic top product range or the remaining
+intermediate gap band. Independent arithmetic mathematical cross-check passed the radial integration, compatible-box degree estimates, Hölder transfer and skew cutoff comparison. Internal AI review only.
