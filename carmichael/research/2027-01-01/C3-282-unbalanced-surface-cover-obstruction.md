@@ -46,3 +46,47 @@ This follows by substituting $e_1=3B$, $e_2=3B^2-g^2$, $P=B(B^2-g^2)$ and cancel
 With $T=s^2$ the three label sizes are all $\asymp T^3$, while $m\asymp T^4$, $k\asymp T$, $q=bc\asymp T^6$, $b+c\asymp T^3$, and $n\asymp T^{21}$. The gap has size $g\asymp T^{5/2}$. Since $s$ is even, $v$ and $m$ are odd. All three raw factors $1+(B-g)m$, $1+Bm$, $1+(B+g)m$ are even: $8\mid n$, so these numbers are definitely not Carmichael. The family occupies only the plane $a+c=2b$ and is sparse. It is a check on homogeneity and arithmetic feasibility, not a critical counting obstruction.
 
 Independent mathematical review PASS for the explicit AP construction and balanced scales. It is deliberately nonsquarefree, on one plane, and is not an obstruction to a controlled cover.
+
+## A non-arithmetic-progression prime-free critical-scale family
+
+**Scope.** This is a genuine positive normalized hard-scale example of the integer core with shape labels not in arithmetic progression. All three raw factors are even; it is not a Carmichael family, not a lower bound for prime triples, and not a counterexample to a shape-surface cover.
+
+Let integer offsets $e_i$ have $\sum e_i=0$, put $H=-\sum_{i<j}e_i e_j>0$, $J=e_1e_2e_3$, and take labels $a_i=T+e_i g$. Then their three elementary symmetric functions are $3T$, $3T^2-Hg^2$, $T^3-HTg^2+Jg^3$. Write $\gamma=J/(2H)$ and set
+$$
+m=(k/3-1)T-kJg/H,\qquad
+D(k)=\gamma^2k^2+H(2k+3)/9 .
+$$
+Expanding the normalized equation after substitution and cancelling $3T>0$ gives exactly
+$$
+(T+\gamma k g)^2-D(k)g^2=1 .
+$$
+This is an ansatz for a restricted sector, not an equivalence for arbitrary $m$.
+
+Take $e=(-8,3,5)$, $H=49$, $J=-120$, $\gamma=-60/49$, $r=1001/540$. Completing the square gives
+$$
+D(k)=(\gamma k+H/(9\gamma))^2-r^2 .
+$$
+For positive integers $\xi$ to be chosen, set
+$$
+k=\frac{49(1001\xi-2401)}{32400},\quad
+B=4\xi^3-3\xi,\quad
+g=\frac{540(4\xi^2-1)}{1001},\quad
+T=B-\gamma k g.
+$$
+Here $\gamma k+H/(9\gamma)=-r\xi$, hence $D(k)=r^2(\xi^2-1)$ and
+$$
+B^2-D(k)g^2=(4\xi^3-3\xi)^2-(\xi^2-1)(4\xi^2-1)^2=1.
+$$
+
+Choose $\xi$ in the two simultaneous congruence classes
+$$
+1001\xi\equiv 2401+12\cdot32400\pmod{18\cdot32400},
+\qquad 2\xi\equiv1\pmod{7\cdot11^2\cdot13^2}.
+$$
+Each congruence has a solution, and their moduli are coprime. Arbitrarily large solutions therefore exist. The first makes $(1001\xi-2401)/32400$ an integer congruent to $12\bmod18$, so $49\mid k$ and $k\equiv12\bmod18$. The second implies $7\cdot11^2\cdot13^2\mid4\xi^2-1$. Thus $g$ is an even integer divisible by $11$ and $13$. The values $\gamma k$ and $D(k)$ are integers (use $2k+3\equiv0\bmod9$). The Pell identity gives $(B,g)=1$ and $B$ odd, so $(T,g)=1$ and $T$ is odd. For large $\xi$ all $T+e_i g$ are positive. A common prime divisor of two such labels must divide a difference $e_i-e_j$. The only candidates are $2,11,13$, and all three divide $g$ and not $T$. The labels are therefore pairwise coprime and distinct, with unequal successive differences $11g,2g$.
+
+The integer $m=(k/3-1)T+120 kg/49$ is positive and odd, since $k/3$ is even. All labels are odd, so $8\mid\prod_i(1+m a_i)$ and these integers are nonsquarefree. The asymptotic scales are $T\asymp \xi^3$, $a_i\asymp \xi^3$, $g\asymp \xi^2$, $m\asymp \xi^4$, and $k\asymp \xi$, giving a strictly first-period positive lift for large $\xi$. All equations and comparisons are for this explicit relaxed family.
+
+**Dimensional limitation.** Even many different gap lines do not by themselves obstruct a bounded-degree shape cover. In a two-parameter algebraic parametrization, the union over different ratios can still lie on a single implicit algebraic surface. This example demonstrates nonemptiness beyond one AP template and makes no assertion about the generic comparable-shape first-residue count.
+
+Independent mathematical review PASS on expansion, congruences, integer Pell relation, pairwise coprimality, positivity and critical scaling. Nonsquarefree relaxed family only.
