@@ -59,7 +59,13 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-347](carmichael/research/2027-01-01/C3-347-x-center-small-primitive-denominator-ratio.md): direct centered large denominator gcd sector, restricted nonzero residuals and exact center equality.
 - [C3-348](carmichael/research/2027-01-01/C3-348-thin-siegel-zero-frequency-gap-character.md): actual thin Siegel exact Fourier resonance, inverse-square trace character; nonzero near gaps open.
 
-All twenty-seven additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-349](carmichael/research/2027-01-01/C3-349-x-quartic-weil-prime-powers-four.md): averaged quartic completion at prime-power exponents at most four.
+- [C3-350](carmichael/research/2027-01-01/C3-350-weighted-short-product-distinct-shift-trace.md): exact repeated-shift deletion and conditional four-distinct-shift trace, with relaxed-input obstruction.
+- [C3-351](carmichael/research/2027-01-01/C3-351-x-modular-frame-shear-discrepancy.md): individual modular shear discrepancy and its joint-constraint limitation.
+- [C3-352](carmichael/research/2027-01-01/C3-352-x-kloosterman-sheaf-squarefree-natural-arcs.md): four-variable Kloosterman sheaf cancellation, strict saving on all squarefree natural-width arcs without gcd masks.
+- [C3-353](carmichael/research/2027-01-01/C3-353-thin-siegel-determinant-hecke-disjoint-lifts.md): exact determinant-level Hecke lift factorization and disjoint support norm, not a short-path restriction theorem.
+
+All thirty-two additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
