@@ -139,3 +139,69 @@ This note controls the high-dual contribution when at least one radial squarefre
 ## Independent audit
 
 The harmonic reviewer independently passed the uniform fractional-root spacing proof, zero and nonzero integer norm branches, exact varying-a amplitude and correction, both small-kernel orientations, all dyadic and adjacent scale exponents, and the absolute product-square count. The coordinator independently checked those arguments. The estimate is a nonnegative majorant after summation in a, so it permits fixed radial masks, but not arbitrary a-dependent restrictions. It does not control the generic all-large independent-squareclass contribution or give a new global exponent.
+
+## 8. Stronger one-kernel threshold from the third derivative test (follow-up)
+
+The preceding theorem and both the uniform spacing lemma and its use in the actual a-completed stationary sector have passed independent review. A stronger range follows by upgrading the elementary pointwise character-sum estimate, without changing the fractional-root spacing or near-integer reduction.
+
+For f(x)=t sqrt(x/σ) on a positive Y-range, let λ_3≈|t|/(sqrt(σ) Y^(5/2)) be its third derivative scale. The classical A-process combined with the second-derivative bound gives directly
+
+    |F_{Y,σ}(t)| ≪ Y λ_3^(1/6)+Y^(1/2) λ_3^(-1/6)
+                 = |t|^(1/6)Y^(7/12)σ^(-1/12)
+                    +|t|^(-1/6)Y^(11/12)σ^(1/12).
+
+For completeness, differencing with integer H_0≈λ_3^(-1/3) bounds the square by
+    O(Y²/H_0+Y² sqrt(H_0 λ_3)+Y λ_3^(-1/2)H_0^(-1/2)),
+because the second derivative of the difference with shift h has scale h λ_3. If 1≤H_0≲Y is outside its useful range one of the displayed final terms already exceeds the trivial bound Y. This proves the asserted third derivative estimate here (the square-root phase has the required fixed-sign comparable derivatives).
+
+For 1≤|t|≤c sqrt(σY), with c small depending on the fixed intervals, the monotone first derivative is between constants times |t|/sqrt(σY) and is bounded above by 1/2, so the ordinary first derivative bound is O(sqrt(σY)/|t|). For c sqrt(σY)<|t|≤Y sqrtσ, in (5) the increasing term is at most Y^(3/4) and the decreasing term at most a constant times Y^(1/2). For |t|≥Y sqrtσ the decreasing term of the third derivative estimate is also at most Y^(3/4). Thus whenever σ≤sqrt Y, the useful uniform replacement for (5), at a cutoff T_0, is
+
+    sup_{1≤|t|≤T_0}|F_{Y,σ}(t)|
+       ≪ T_0^(1/6) Y^(7/12) σ^(-1/12)+Y^(3/4).                (14)
+
+The first-derivative step is useful: it removes the unnecessary σ^(1/4) loss in the previous small-frequency baseline.
+
+In §3 take T_0≈sqrt(Nσ)/η as before, so the first term in (14) for Y=P equals N^(1/12) P^(7/12) η^(-1/6). Substituting this into the same two-N-range L² triple estimate (7), and using the same positive dyadic weighted summation, gives
+
+    W_σ ≪ X^ε [
+       N^(3/2)P/sqrtσ
+       +A^(7/6) N^(13/12) P^(7/12)
+       +A N P^(3/4)
+       +A^(1/6) N^(19/12) P^(7/12)/sqrtσ
+       +N^(3/2)P^(3/4)/sqrtσ ].                              (15)
+
+In §4 the N-range supremum is similarly N^(2/3) η^(-1/6)+N^(3/4), giving
+
+    W_σ^(n) ≪ X^ε [
+       P² sqrtN/sqrtσ
+       +P N^(2/3) A^(7/6)
+       +A P N^(3/4)
+       +P² N^(1/6) A^(1/6)/sqrtσ
+       +P² N^(1/4)/sqrtσ ].                                   (16)
+
+The five ratios of (15) to A N P are
+
+    sqrtN/(A sqrtσ),
+    A^(1/6) N^(-1/3) ρ^(-5/6),
+    P^(-1/4),
+    A^(-5/6) N^(1/6) ρ^(-5/6)/sqrtσ,
+    N^(1/4)/(A sqrtρ sqrtσ).
+
+The corresponding ratios of (16) are termwise no larger. Now choose the stronger cutoff
+
+    D_*' = B^(1/6) K^(1/3) ρ^(4/3) = T^(5/6−8δ/9).            (17)
+
+It is much less than sqrt P (and sqrt N), so (14) applies throughout. The summation factors over σ≤D_*' are sqrt(D_*'), D_*', D_*', sqrt(D_*'), sqrt(D_*'), respectively. The potentially critical second term satisfies
+
+    D_*' A^(1/6) N^(-1/3) ρ^(-5/6)
+      ≪ D_*' B^(-1/6)K^(-1/3)ρ^(-2/3)
+      = ρ^(2/3),
+
+since N≫BK and A=Bρ. The first, third, fourth and fifth ratios after summation, using N≲BKρ^(-1/3) and P=Nρ², have T exponents at most
+
+    −7/12+25δ/18,   −1/6−13δ/18,
+    −17/12+3δ/2,    −19/12+53δ/36,
+
+respectively. Each is bounded by −2δ/3 for 0≤δ≤.1. Thus (15) or (16) summed over σ≤D_*' is still O_ε(X^ε A N P ρ^(2/3)), with the same positive completed-a majorant, finite-D correction Q≲ρ^(-1/3), and endpoint normalization as before. No new mask or n-smoothing assumption is used.
+
+The one-small-kernel theorem therefore holds with the improved threshold (17), substantially broader than the original T^(1/2−δ). The improvement is from a genuine higher-derivative estimate in the fractional-root triple count. It still does not control kernels of generic size comparable to P or N. The product-square sector of §6 remains unchanged. Independent arithmetic and geometry reviewers passed the higher-derivative proof and the improved cutoff. The coordinator independently verified the derivative regimes and scale ratios. The generic large-kernel contribution remains open.
