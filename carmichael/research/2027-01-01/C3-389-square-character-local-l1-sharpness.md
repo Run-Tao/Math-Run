@@ -38,3 +38,11 @@ This sharpens the *diagnostic* in C3-142 §3: the ℓ factor in ordinary Fourier
 
 
 Independent mathematical cross-check passed the exact character identity, rank-two monodromy pullback and conductor, End trace normalization, mask and CRT factorization. Internal AI review, not a global proof or human peer review.
+
+
+## 4. Complete additive-shift autocorrelations of the Fourier mask
+There is also an exact positive input for possible mixed-modulus averaging. For r≠0 mod p, by Fourier orthogonality
+    Σ_j fhat_p(j+r) conjugate(fhat_p(j)) = p⁻¹ Σ_a |F_p(a)|² e_p(−r a) = O(√p).
+Indeed on the geometric open curve the End representation of the irreducible SL₂-standard representation decomposes as the trivial line plus the three-dimensional irreducible symmetric-square representation; the scalar additive twist canceled upon taking End. Tensoring by the nontrivial rank-one e_p(−r a) leaves no geometric invariant/coinvariant: the twisted trivial line is nontrivial, and the rank-three irreducible cannot become a trivial quotient. Deligne and bounded conductor therefore give O(√p) for the normalized End trace sum, and restoring the bounded finite masks changes the answer by O(1). The case r=0 is exactly p+O(√p) from (2). On product ℓ the analogous autocorrelation factors are O(ℓ^{1/2} gcd(r,ℓ)^{1/2}) by CRT (unit scalings of the shift do not change vanishing).
+This is not a mixed h/ℓ estimate. The completed physical frequency interval in the combined product of the h-trace and the ℓ-Fourier mask is ≈hℓ/A, below √h in the adjacent core for sufficiently small sieve ℓ. A shift by a multiple of ℓ leaves the periodic weight invariant but standard completion of the remaining h-trace pair correlation has size √h, too large in this short interval. Further averaging over the actual h,k,n parameters or stronger structured mixed-shift techniques remain necessary. The local autocorrelation might serve as an input, but no such global application is proved.
+Independent mathematical cross-check passed the geometric End decomposition, additive twist, orthogonality and CRT gcd factor. Complete local autocorrelation only.
