@@ -279,3 +279,129 @@ As in section 5 restore the broad arc factors, sum over \(O(A^2)\) labels \(a,d\
  \ \le\ T^{-11/6-\delta/18}}
 \]
 to the stated powers, using \(C_0\le \rho^{-1/3}\). This is a further signed \(T^{-1/3}\) saving at balance beyond the first cross-\(q\) result, obtained by retaining the exact stationary q-action rather than its magnitude. The full endpoint still has a large residual deficit even on this selected smooth separated sector. The arithmetic masks, dyad and numerator ranges, sign and d selections, and absence of a prime-only q restriction remain those of the appendix. Independent mathematical cross-check passed the exact q-Gaussian action, normalized stationary coefficients, variation, mode weights, third derivative bound and outer exponents. Internal AI review; the generic broad complement is open.
+
+## 7. Two-dimensional difference stationary mechanism in the final dual carriers
+
+This further refines the signed sum of the dual carriers after the exact \(q\)-B-process of section 6. Instead of summing (11) in one dual variable by a third derivative directly, retain a **two-dimensional stationary difference** of its homogeneous square-root phase. This provides another restricted signed saving at balance. No additional arithmetic structure is assumed, and all scalar \(q\)-stationary coefficients remain in the smooth weights whose uniformity is checked below.
+
+### Exact dual phase and weights
+
+At each fixed \(q\)-Poisson mode \(\nu=j/r_0\), retain the notation of §6 and put
+\[
+ X_c=pB,\qquad C=\frac{2\sqrt{DD'}}{d}\asymp BK\rho,\qquad
+ s_0=m\nu.
+\]
+Here \(X_c\) denotes a carrier length, not the global counting parameter \(X\). In the relevant range \(U,V\asymp X_c\), \(|\nu|\le p X^\epsilon\) with rapid tails, we have \(|s_0|/X_c^2\ll \rho X^\epsilon/B=o(1)\). The phase (11) is exactly
+\[
+ f(U,V)=D V/d+D' U/d-C\sqrt{UV+s_0}. \tag{17}
+\]
+The terms with \(U\)- or \(V\)-linear phase are not omitted; they will cancel or contribute constants in the difference phase.
+
+Let \(w(U/X_c,V/X_c)\) stand for a fixed retained \(q\)-stationary coefficient after extracting its scalar amplitude \(\sqrt{L/p}/r_0\) and the preceding carrier angular factor. It has fixed compact positive support in normalized \(U,V\), and rapid decay in \(|\nu|/p\) with all fixed normalized derivatives. The only possible derivative losses in these variables are \(\rho^{-j}\) in order \(j\), coming from the angular carrier ratio support of width \(O(\rho)\). This is the higher-derivative version of the BV property in §6. To justify it directly, all the normalized arguments described there remain smooth with bounded fixed-order derivatives in \(U/X_c,V/X_c\): the \(q_*/H\) radical has denominator separated from zero on the positive compact set; \(z(q_*)\) has its difference-of-roots representation (10) and polynomially bounded derivatives in \(|\nu|/p\), absorbed by its arbitrary Schwartz decay; the normal \(\eta\)-quadraticization and \(q\)-quadraticization use smooth bounded changes with \(\Lambda\rho^2\gg X^c\) and \(pL\gg X^c\), respectively. The fixed differentiated stationary coefficients are sums of derivatives of the underlying smooth symbol, normalized by the already extracted powers of \(\rho\), composed with these bounded arguments and their smooth derivatives. Thus an additional normalized \(U,V\) derivative can cost at most another \(\rho^{-1}\) in the angular argument, while radial and other scale arguments have bounded derivatives. All cutoffs are the actual smooth carrier and \(q\) supports from the preceding sections; no nonsmooth selection in \(U,V\) is imposed.
+
+The goal is to estimate the selected dual carrier sum \(\sum w(U/X_c,V/X_c)e(f(U,V))\). We prove
+\[
+ \boxed{\displaystyle
+ \left|\sum_{U,V}w(U/X_c,V/X_c)e(f(U,V))\right|
+ \ll_\epsilon X^\epsilon (1+|\nu|/p)^{-N}
+                   X_c^{31/20} C^{1/5}.}\tag{18}
+\]
+The decay exponent \(N\) can be arbitrarily fixed. This uses a second signed stationary transform *after* the q transform, and supersedes (12) for the same selected smooth branch.
+
+### Short difference and its nondegenerate two-dimensional phase
+
+Apply Cauchy in \(U\), then the ordinary short-shift van der Corput inequality to the \(V\)-sum with positive shift range \(1\le h\le H_*\), to be chosen. This gives
+\[
+ |S|^2\ll X_c^4/H_*+
+         \frac{X_c^2}{H_*}\sum_{1\le h\le H_*}
+        \left|\sum_{U,V} w_h(U/X_c,V/X_c)
+                e\big(f(U,V+h)-f(U,V)\big)\right|.
+ \tag{19}
+\]
+Here \(w_h\) is the product of the two original smooth weights at \(V+h,V\) (one conjugated), and all fixed normalized derivatives and \(\nu\)-decay obey the same type of bounds. The diagonal term uses only the uniform weight bound, with the same rapid decay recoverable. Positive supports extend smoothly by zero, so this is the usual short-shift inequality for the finite \(V\)-range; no boundary terms have been ignored.
+
+Put \(x=U/X_c,y=V/X_c,\ \epsilon_h=h/X_c,\ \omega=s_0/X_c^2\).
+Up to the constant linear term \(Dh/d\), the difference phase is precisely \(\Lambda_h F_h(x,y)\), where
+\[
+ \Lambda_h=C h,\qquad
+ F_h(x,y)=-\frac{\sqrt{x(y+\epsilon_h)+\omega}-\sqrt{xy+\omega}}
+                     {\epsilon_h}.
+\]
+Uniformly on compact positive ranges, for \(1\le h\le H_*\ll X_c\),
+\[
+ F_h(x,y)=F_0(x,y)+O_{C^j}(\epsilon_h+|\omega|),\qquad
+ F_0(x,y)=-\tfrac12\sqrt{x/y},
+ \tag{20}
+\]
+for every fixed derivative order. This follows from the integral mean-value formula in the \(y\) variable and the square-root argument bounded away from zero. In particular all estimates remain uniform down to \(h=1\); there is no singularity from the displayed difference quotient.
+
+The limiting two-dimensional phase has gradient
+\[
+ J=-1/(4\sqrt{xy}),\qquad L_1=\sqrt{x}/(4y^{3/2}),
+\]
+and Hessian determinant \(-1/(16xy^3)\), bounded away from zero on the fixed positive box. This follows by direct differentiation. Its gradient is locally invertible and has the explicit inverse determined by \(xy=(16J^2)^{-1}\) and \(x/y=-L_1/J\). The perturbation (20) therefore has uniformly nondegenerate Hessian and smoothly invertible gradient on a finite cover of fixed small patches, once \(\epsilon_h+|\omega|\) is small, as it will be for the chosen \(H_*\). Choose a fixed smooth partition on this cover; all patch cutoffs have bounded derivatives.
+
+### Two-dimensional Poisson and stationary action
+
+Put \(L_h=\Lambda_h/X_c=C h/X_c\), which grows polynomially even for \(h=1\) since \(C/X_c\asymp K\rho/p\gg1\). Complete the two integer variables \(U,V\) in (19) by ordinary real Poisson. The resulting integrals, with outside scalar \(X_c^2\), have normalized phase
+\[
+ \Lambda_h\big(F_h(x,y)-Jx-L_1y\big),\qquad
+ J=j/L_h,\ L_1=l/L_h,\quad j,l\in\mathbb Z .
+\]
+Only frequencies \(J<0,L_1>0\) in fixed compact signed ranges have stationary points on the enlarged positive support. Outside enlarged such ranges the normalized phase derivatives are uniformly separated from zero and grow with frequency remoteness. Repeated integration by parts gives summable negligible tails, since \(\Lambda_h\) is polynomially large and the normalized derivative losses of the symbol are only powers of \(\rho^{-1}\).
+
+On each fixed patch the stationary point \((x_*,y_*)\) is unique whenever it exists, with uniformly invertible Hessian. Ordinary local Morse coordinates for the smooth two-dimensional phase (uniform on these compact ranges) reduce it near the point to its exact nondegenerate quadratic form plus its critical value. The quadratic signature is zero by (20). Its Fourier Gaussian expansion gives the leading amplitude \(X_c^2/\Lambda_h=X_c/L_h\), the stationary action
+\[
+ \Lambda_h \mathcal A_h(J,L_1),\qquad
+ \mathcal A_h=F_h(x_*,y_*)-Jx_*-L_1y_*,
+\]
+and finitely many correction terms with the same phase and extra powers of \((\Lambda_h \rho^2)^{-1}\). For explicit uniformity, in each Morse chart the transformed amplitude has fixed compact support and all derivatives of order \(r\) bounded by \(O_r(\rho^{-r})\) with the rapid \(\nu\)-decay, because the chart and its inverse have uniformly bounded derivatives. The exact Fourier transform of the quadratic gives an expansion with error controlled by \(\Lambda_h^{-J_0}\int|\xi|^{2J_0}|\hat w(\xi)|\,d\xi\) after its leading \(\Lambda_h^{-1}\) factor. Integrating by parts in two dimensions bounds this Fourier moment by \(O_{J_0}(\rho^{-2J_0-4})\), using derivatives through order \(2J_0+4\). Hence the normalized remainder costs at most \(\rho^{-4}(\Lambda_h\rho^2)^{-J_0}\), arbitrarily power-small for enough terms because \(\Lambda_h\rho^2\gtrsim C\rho^2\asymp BK\rho^3\gg X^c\). Away from a small Morse neighborhood ordinary nonstationary integration suffices. The stationary theorem is uniform at smooth support edges: coefficients vanish naturally when the stationary point is outside the amplitude's support. The finite patch partition, polynomially many dual modes, and their remote tails do not alter the negligible aggregate error.
+
+For the leading limiting phase \(F_0\), Euler homogeneity of degree zero gives \(\mathcal A_0=F_0(x_*,y_*)=-\tfrac12\sqrt{-L_1/J}\). By (20) and uniform smooth gradient inversion, the stationary action for \(F_h\) is \(O_{C^j}(\epsilon_h+|\omega|)\)-close to this action (for every needed fixed derivative). In particular at fixed \(L_1\) its third derivative with respect to \(J\) is of fixed sign and magnitude comparable to one: the limiting derivative is that of the nonzero constant times \((-J)^{-1/2}\) on a compact signed interval separated from zero.
+
+### Variation of the dual stationary coefficients and their signed third derivative
+
+The stationary coefficient, after the scalar \(X_c/L_h\) and any additional powers have been extracted, is a smooth function of the normalized carrier coordinates \(x_*,y_*\), the bounded phase parameters, the previously verified q-stationary symbol, and the normalized derivatives at the critical point. Its angular support lies in an interval of width \(O(\rho)\) in \(x_*/y_*\), because \(w_h\) is a product of the two actual carrier symbols, each with this angular-ratio support. At fixed \(L_1\) the derivative of \(x_*/y_*\) in \(J\) is uniformly separated from zero on each compact stationary patch, by the explicit leading inverse \(x_*/y_*=-L_1/J\) and the small \(C^j\) perturbation (20). Thus the \(J\)-support has width \(O(\rho)\). The normalized derivative of each stationary coefficient in \(J\) is \(O(\rho^{-1})\), since inverse gradient and normalized Hessian factors have bounded derivatives; for the correction coefficients, their derivatives of the input weight normalized by the extracted \(\rho\)-powers have the same additional derivative loss. All such bounds retain rapid \(\nu/p\)-decay. Therefore total variation in \(J\) is \(O(1)\) with this decay, on each finite patch; the smooth support cutoffs and zero extension preserve this statement. This is the two-dimensional counterpart of the checked BV arguments in the previous transformations, not an assumption about arbitrary dual arithmetic masks.
+
+It follows that the signed sum over \(j\) for each fixed \(l\) can be estimated by the real third derivative bound, with derivative magnitude
+\[
+                   \lambda_{\rm dual}\asymp\Lambda_h/L_h^3
+                                           =X_c/L_h^2 .
+\]
+If \(\lambda_{\rm dual}\ge1\), simply use the trivial \(O(L_h)\) bound, which is bounded by \(O(L_h\lambda_{\rm dual}^{1/6})\). Otherwise the classical third derivative estimate gives
+\[
+ O\big(L_h\lambda_{\rm dual}^{1/6}
+               +L_h^{1/2}\lambda_{\rm dual}^{-1/6}\big)
+       \ll L_h\lambda_{\rm dual}^{1/6}
+\]
+because \(L_h\ll X_c^2\). Partial summation applies uniformly by the established coefficient variation. There are \(O(L_h)\) values of \(l\), so restoring \(X_c/L_h\), and using fixed stationary expansion powers \(\le1\), bounds the full difference sum in (19) by
+\[
+ \boxed{\displaystyle
+  O_\epsilon\big(X^\epsilon(1+|\nu|/p)^{-N}
+        X_c L_h (X_c/L_h^2)^{1/6}\big)
+   =O_\epsilon\big(X^\epsilon(1+|\nu|/p)^{-N}
+             X_c^{1/2} C^{2/3}h^{2/3}\big).}\tag{21}
+\]
+Small \(h\) with no nontrivial dual derivative gain are included by the trivial bound just stated. This step retains the actual signed two-dimensional stationary action: it is not the earlier one-variable stationary estimate followed by a triangle bound over the second variable.
+
+Insert (21) into (19) and sum \(h\):
+\[
+ |S|^2\ll_\epsilon X^\epsilon (1+|\nu|/p)^{-2N}
+       \left(X_c^4/H_*+X_c^{5/2}C^{2/3}H_*^{2/3}\right)
+\]
+(after choosing decay exponents in the inputs sufficiently large). Choose \(H_*=\lfloor X_c^{9/10} C^{-2/5}\rfloor\), up to fixed constants. This is polynomially large and \(H_*/X_c\ll\rho\) in the named adjacent regime, so every preceding derivative approximation and the short-difference length condition holds. Also \(L_h\ll X_c^2\) for the retained shifts. The result is (18).
+
+### Final scale
+
+Relative to the raw \(X_c^2\) dual carrier count, (18) saves the factor
+\[
+           C^{1/5}X_c^{-9/20}
+            \asymp K^{1/5}\rho^{1/5} B^{-1/4}p^{-9/20}.
+\]
+The signed q-Poisson amplitude and mode sum from §6 are unchanged; rapid \(\nu\)-decay makes their total \(O(\sqrt{pL})\) as before, and all actual gcd progressions have the exact same stationary phase (the nonunit-d extension applies with their changed progression steps). Consequently relative to the first cross-q carrier estimate (8), we may multiply by this stronger factor instead of the third derivative's \((K\rho/(p^2B))^{1/6}\). Sum the positive numerators \(p\lesssim C_0\), for which \(\sum p^{3/2-9/20}\ll C_0^{41/20}\); the same outside \(C_0^{-1}\) and all other scale factors in §5 apply. The resulting selected contribution, relative to the previous raw broad-cone area scale, is
+\[
+ \boxed{\displaystyle
+ \frac{C_0^{21/20}K^{-13/10}\rho^{-13/10}}{B^{1/4}}
+   \le T^{-41/20-\delta/12}.}
+\]
+This is a genuine further \(T^{-13/60}\) saving at balance beyond §6, obtained by the two-dimensional stationary transform of a difference phase. The raw broad-cone deficit was \(T^5\) at balance, so even this selected gain leaves a large deficit. All original smooth broad separated branch, carrier and denominator restrictions remain; no generic broad-arc or \(C_3\) endpoint claim follows. Two independent mathematical cross-checks passed the difference phase, Hessian, uniform Morse expansion, stationary action derivatives, variation, short-shift optimization and outer scale. Internal AI review, not a full endpoint proof.
