@@ -59,3 +59,50 @@ Provenance: the norm chart and ideal allocation originate in C3-69; the new bili
 Independent review: both review14 and arithmetic independently PASS all-prime ideal allocation (including ramified 2), orientation, representative integrality, signed constant factorization, third-vector determinant, scale and summation. No human review. An equivalent shorter factorization uses λ_i=x_i+y_iα directly with integral x_i,y_i: x1(x2+m y2)=nσ1−D y1 y2. This gives the identical divisor bound for each y1,y2 and does not need to write the primitive ideal basis; the basis version above shows the same result explicitly. In fact one can use this simpler proof for any integral J of norm n≤U, primitive or not. The original theorem is unchanged.
 
 **Coordinating review:** the all-prime fundamental field case, primitive Hermite basis, constant-coefficient factorization and third-vector linear determinant were independently checked in full. External peer review pending. No conductor f>1 or generic class-distribution claim.
+
+## 4. General conductor: primitive coordinates in the maximal order
+
+Let Δ=f² Δ_K with Δ_K the fundamental discriminant and f the order conductor. Work in O=Z[ω], where ω=(e+sqrt(Δ_K))/2 with e∈{0,1} chosen with the appropriate parity. Then α=A0+fω for integer A0=(m−f e)/2. Assume |Δ_K|>4 so the units are ±1.
+
+For x=a,b,c write A_x=1+A0 x and define
+    d_x=gcd(A_x,f),   β_x=(1+xα)/d_x.
+Its two O-basis coefficients are A_x/d_x and f x/d_x. They are coprime: gcd(A_x,x)=1, so the complete rational common divisor of A_x and f x is exactly d_x. The product β_a β_b β_c is rational (divide the known product of the U_x by d_a d_b d_c), and it is an algebraic integer, so a rational integer.
+
+The all-prime ideal orientation and valuation argument of Section 1 now applies to these primitive β_x, not necessarily to U_x themselves. Indeed a prime ideal dividing β_x and its conjugate at an unramified prime would divide both O coefficients since their difference is the second coefficient times sqrt(Δ_K), a unit multiple there; primitiveness rules that out. Inert primes are absent for the same reason. At odd ramified primes the second coefficient, if divisible by p, forces the first to be a unit; otherwise the odd/even valuation argument on twice β_x shows the valuation is at most one. For ramified 2 use the identical coefficient argument in O=Z[√d]: if d is even and the second coefficient odd, the terms have different valuations when the first is even; if d≡3 mod 4 and both coefficients odd the norm is 2 mod 4. All other primitive possibilities at that ramified prime are units. Thus at each ramified prime the contributions again pair at most two vertices, and at each split prime rationality of the product matches conjugate orientations between vertices. We obtain E_ab,E_ac,E_bc with the product descriptions of Section 1 for (β_a),(β_b),(β_c). Their norms are
+    Norm(E_xy)=p_xy d_z/(d_x d_y),
+by solving the three positive product equations for Norm(β_x)=F(x)/d_x².
+
+A useful exact bound is that every ratio d_z/(d_x d_y)≤1. Here is the full conductor valuation justification valid even at 2. Put T0=Tr(ω), N0=Norm(ω). The vanishing coefficient of ω in the rational product U_a U_b U_c, divided by f, is
+    a A_b A_c + b A_a A_c + c A_a A_b
+    + f T0 (ab A_c+ac A_b+bc A_a) + f²(T0²−N0)abc =0.
+Fix p^e exactly dividing f and write i_x=min(e,v_p(A_x)). If the largest of the three depths were unique, order them i_c>i_b≥i_a after relabeling. Then c is a p-unit, since A_c≡0 mod p implies A0 c≡−1 mod p. Also i_a,i_b<e are their actual valuations. The term c A_a A_b has valuation exactly i_a+i_b; both other first-order terms have greater valuation. Every term with a factor f has valuation at least e+i_a>i_a+i_b, and the terms with f² still larger. This contradicts the zero sum. Thus the largest two clipped depths are equal for each p|f, implying i_z≤i_x+i_y for any permutation. Hence d_z divides d_x d_y and each indicated ratio is at most one. In particular the two small oriented edge ideals have norms O(AM), even without a conductor or gcd equidistribution premise.
+
+The class orientations are as before, E1=E_ab,E2=conjugate(E_ac),E3=E_bc. Choose any common integral class representative J of norm n and λ_i=n θ_i in conjugate(J), so Norm(λ_i)=n Norm(E_i). The product identities now have right sides n σ_i β_label. Fix d_a,d_b,d_c in divisor-many ways (each divides f) and the three unit signs. In α-coordinates λ_i=x_i+y_i α, the rational coordinates X_i=f x_i,V_i=f y_i are integers because λ_i∈O and α=A0+fω. The imaginary part gives
+    |V1|,|V2|≪ f sqrt(n/K).
+For the first product, const in the α-basis is C0=nσ1/d_a and α coefficient L0=nσ1 a/d_a. Multiplying the constant equation by f² gives the integer factorization
+    X1 (X2+m V2)=f² n σ1/d_a−D V1 V2.
+The right side is nonzero whenever f² n<D, and integral since d_a|f. Its height is polynomial. This provides divisor-many X1,X2 per V1,V2. The two linear equations for λ3, now with right sides n σ2/d_b and n σ3/d_c, retain determinant m C0−k L0=−nσ1 h/d_a≠0. Thus recovery of λ3 and all three labels is unique once these data and signs are fixed. The α coefficient of each product supplies its label by multiplication by the corresponding d_x/(n σ_i). This proves a uniform count for a fixed m,k,J
+    ≪ε X^ε(1+f² n/K)
+under the stipulated field-units and nonzero-factor conditions. Sum over ideal norms n≤U to get ≪ X^ε(U+f² U²/K) for fixed m,k. In particular, for all f≤F0 this already gives the uniform aggregate ≪X^ε M(KU+F0² U²).
+
+## 5. Averaging conductors, sharper aggregate
+
+For every r≥1, first fix k and count m with r²|3m²+4k. The number of m residue classes modulo r² is ≪ X^ε sqrt(gcd(k,r²)). At odd primes other than 3 this is the elementary square-root count for an equivalent unit-leading square congruence. At 2 with e=v_2(r)≥1, m must be even; set m=2m′, divide by 4, count roots modulo 2^(2e−2) by the usual bound (at most four times the square-root gcd), and lift with a bounded factor. At 3 with e≥1, 3|k is necessary; divide the congruence by 3, count roots modulo 3^(2e−1), and lift by a factor 3. The prime-power bounds combine with CRT. Averaging the multiplicity over positive k~K costs ≪ X^ε K: expand sqrt(gcd(k,r²))≤Σ_{d|r²,d|k} sqrt(d) and use O(K/d) positive multiples of d, so the remaining divisor sum Σ_{d|r²}d^(−1/2) is X^ε. Therefore the number of pairs in the dyadic m,k boxes with r²|Δ is ≪ X^ε K(1+M/r²).
+
+As the conductor itself satisfies f²|Δ, we get
+    Σ_{m~M,k~K : f≤F0} f²
+      ≤ Σ_{r≤F0} r² #{(m,k):r²|Δ}
+      ≪ X^ε K(F0³+MF0)
+      ≪ X^ε MKF0       if F0≤sqrt M.
+The sum is over positive integers. Apply the fixed-(m,k) class bound weighted by f², rather than by F0². The new conductor-averaged sector estimate is
+    # actual tuples with f≤F0 and common class admitting norm n≤U
+        ≪ε X^ε M (K U+F0 U²),
+provided F0² U<D on the relevant boxes and the quadratic field has units ±1. In the hard ranges H*≤B≪M, F0≤sqrt M and the endpoint condition
+    U≤min(H*/K, sqrt(H*/F0))
+imply both the nonzero condition and |Δ_K|>4 for sufficiently large X.
+
+Comparison with the conductor tail already proved in C3-69. Actual m is even; since Δ=-4E with E=3(m/2)²+k, its conductor is the squarepart of E up to a factor 2. That note gives ≪X^ε K(M/F0+M^(2/3)) parameter pairs with f>F0. In the comparable hard boxes h≈AM/B, so for given m,k the possible a from h=ak−m have length O(AM/(BK))=O(Aρ), which grows by a power. Each (a,m,k) has divisor-many b,c from the positive norm factorization. Consequently the conductor-tail incidence cost is
+    ≪ X^ε (M²ρ/F0+M^(5/3)ρ).
+With F*=Kρ^(5/3), this is endpoint-compatible whenever F*≥1 and M^(2/3)ρ^(2/3)≪B (both named hard scales). Also F*≤sqrt M there. Thus, after this separately established conductor deletion, the uniform small-class cut permits U≤min(H*/K,sqrt(H*/F*)). This gives U=T^1 on the adjacent ray A=T^(3−δ), B=T³, K=T^(1+4δ/3), 0≤δ≤.1; U=T^(5/3) on historical T35 A=T^4,B=T^5,K=T^3. For a bounded conductor one retains the stronger threshold of Section 3. These are bounds for tuples with a small representative in the actual edge-ideal class. They do not claim that generic ideal classes have small representatives, and they do not dispose of the large-representative sector or the full endpoint.
+
+Independent review of Sections 4–5: arithmetic and review15 both PASS the maximal-order primitive coordinate allocation, all-prime clipped-depth ratio (including p=2), constant factorization and determinant, weighted conductor mass, conductor-tail use and both scale cutoffs. Root also checked these points. Working proof note only; no external review and no global class-distribution conclusion.
