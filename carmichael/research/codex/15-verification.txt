@@ -1,0 +1,28 @@
+C3 Codex verification record | 15
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_harmonic_windows.py
+Affine endpoint inequalities: 192
+Nonsquare progression tests: 128256 hits: 49601
+Pair norm uniqueness tests: 9690 oriented exact gaps: 99
+Exact gaps with nontrivial kernel: 60
+Shared-kernel decompositions: 65536
+Square-root residue counts: 131328
+Joint return tests: 147456 hits: 42540 small/large: 42184 356
+exit 0
+
+$ lean C3HarmonicWindows.lean
+'C3HarmonicWindows.cone_square' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.shared_factor' depends on axioms: [propext]
+'C3HarmonicWindows.nearest_norm' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.gap_identity' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.pair_norm' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.unordered_pair' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.full_zero_mode' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.full_short_progression' depends on axioms: [propext, Quot.sound]
+'C3HarmonicWindows.margin' depends on axioms: [propext, Quot.sound]
+exit 0
+
+These are finite checks of the exponents, congruences, and algebra only. The analytic estimates and the signed complement are not formalized.

@@ -85,3 +85,11 @@ Both runs of the submitted checks exited 0 with matching output for 2,533 projec
 The independent AI reviewer passed the uniform $K^{3/8}$ result, the $K^{1/3}$ estimate off the exceptional set, and the geometrically rational case. The review covered the applicability of the weighted determinant and normalization arguments, the content bound in characteristic two, equal valuations and the margin of $1/250$ in the last projection. The note now explicitly takes the input equation primitive and lists all three top monomials at weights $(2,1)$.
 
 Independent stress tests covered 27,742 primitive projections including 4,984 even contents and 1,009 valuation ties, 130,438 residue counts and 2,702 interpolation tests. Both runs of the submitted Python and Lean files exited 0 with matching output. The scripts include 6,454 primitive cubic tests, 1,118 actual factor-pair incidences and nine finite Lean identities or inequalities. Constructing an adequately small curve cover remains open.
+
+## 15 · Harmonic cone windows · 1 January 2027
+
+**PASS for the six restricted absolute estimates.** The independent mathematical AI reviewer checked the comparison with Antigravity R5, both ranges of the shared factor, positivity before dropping masks, aggregation of $d=gq_i$ with divisor multiplicity, the two Fourier regimes, the mixed pair energy and the square degeneracies. The analytic reduction and ordinary fourth moment are inputs from C3-171 and C3-177.
+
+A separate second pass covered §7, in particular the completion with a real linear phase in (5), the order of the two thresholds, taking minima of whole count bounds and the interpolation at small $N$. The reviewer confirmed the stronger full-product cutoff $T^{32/11-20\delta/33-\eta}$ for the stated range of parameters.
+
+The initial Python and Lean runs matched the record independently. After §7 the expanded Python script again matched, including 192 endpoint inequalities and 42,540 hits in 147,456 simultaneous tests. The Lean source stayed unchanged with nine finite results. The simultaneous tests check necessary conditions only. Neither the analytic estimates nor the signed complement have been formally verified. The signed complement remains open.
