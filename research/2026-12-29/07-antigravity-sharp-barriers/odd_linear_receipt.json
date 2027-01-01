@@ -1,0 +1,52 @@
+{
+  "ode_step": 0.00025,
+  "pure_odd_linear_optimal": {
+    "theta_star": 0.536519,
+    "effective_s_3theta": 1.609556,
+    "opt_U": 0.1100,
+    "opt_V": 0.50096
+  },
+  "pure_odd_linear_V_half": {
+    "theta_star": 0.536546,
+    "effective_s_3theta": 1.609637,
+    "opt_U": 0.1100,
+    "V": 0.50000
+  },
+  "rational_U011_V050_witnesses": [
+    {"theta": 0.5370000, "s_3theta": 1.61100, "lb_M4000": 0.008279, "lb_M1000": 0.008280, "quad_diff": 1.17e-06, "T1": 5.091917, "T2": 5.083638},
+    {"theta": 0.5400000, "s_3theta": 1.62000, "lb_M4000": 0.061579, "lb_M1000": 0.061581, "quad_diff": 1.27e-06, "T1": 5.092763, "T2": 5.031184},
+    {"theta": 0.5500000, "s_3theta": 1.65000, "lb_M4000": 0.223119, "lb_M1000": 0.223121, "quad_diff": 1.51e-06, "T1": 5.095203, "T2": 4.872083},
+    {"theta": 0.5600000, "s_3theta": 1.68000, "lb_M4000": 0.363481, "lb_M1000": 0.363482, "quad_diff": 1.68e-06, "T1": 5.097142, "T2": 4.733662},
+    {"theta": 0.5800000, "s_3theta": 1.74000, "lb_M4000": 0.594064, "lb_M1000": 0.594066, "quad_diff": 1.89e-06, "T1": 5.099894, "T2": 4.505830},
+    {"theta": 0.6000000, "s_3theta": 1.80000, "lb_M4000": 0.772820, "lb_M1000": 0.772822, "quad_diff": 2.01e-06, "T1": 5.101599, "T2": 4.328779},
+    {"theta": 0.6666667, "s_3theta": 2.00000, "lb_M4000": 1.129263, "lb_M1000": 1.129265, "quad_diff": 2.22e-06, "T1": 5.103729, "T2": 3.974466}
+  ],
+  "convex_power_law_comparison": [
+    {"p": 1.00, "theta_star": 0.536519, "s_3theta": 1.60956, "opt_U": 0.1100, "opt_V": 0.50096, "lb_at_plus_0_005": 0.088707},
+    {"p": 1.25, "theta_star": 0.555256, "s_3theta": 1.66577, "opt_U": 0.1180, "opt_V": 0.53306, "lb_at_plus_0_005": 0.083769},
+    {"p": 1.50, "theta_star": 0.570352, "s_3theta": 1.71105, "opt_U": 0.1260, "opt_V": 0.56443, "lb_at_plus_0_005": 0.083419},
+    {"p": 1.75, "theta_star": 0.582982, "s_3theta": 1.74894, "opt_U": 0.1340, "opt_V": 0.58298, "lb_at_plus_0_005": 0.078315},
+    {"p": 2.00, "theta_star": 0.594456, "s_3theta": 1.78337, "opt_U": 0.1440, "opt_V": 0.59446, "lb_at_plus_0_005": 0.071192}
+  ],
+  "all_order_odd_vm_scaling": {
+    "exact_Phi_0_minus_2_exp_minus_gamma": -1.122918967,
+    "exact_c_star": 0.317844433,
+    "exact_Phi_1_plus_2_exp_minus_gamma": 1.122918967,
+    "scaling_witnesses": [
+      {"c": 0.000000000, "U": 0.0050, "theta": 0.5000000, "LB_M8000": -1.122924, "LB_M2000": -1.123029, "exact_Phi_c": -1.122919, "abs_diff_vs_Phi": 5.52e-06},
+      {"c": 0.200000000, "U": 0.0050, "theta": 0.5010000, "LB_M8000": -0.312343, "LB_M2000": -0.312925, "exact_Phi_c": -0.312298, "abs_diff_vs_Phi": 4.53e-05},
+      {"c": 0.317844435, "U": 0.0050, "theta": 0.5015892, "LB_M8000": -0.000017, "LB_M2000": -0.000263, "exact_Phi_c": 0.000000, "abs_diff_vs_Phi": 1.69e-05},
+      {"c": 0.500000000, "U": 0.0050, "theta": 0.5025000, "LB_M8000": 0.389162, "LB_M2000": 0.388937, "exact_Phi_c": 0.389174, "abs_diff_vs_Phi": 1.19e-05},
+      {"c": 1.000000000, "U": 0.0050, "theta": 0.5050000, "LB_M8000": 1.122914, "LB_M2000": 1.122834, "exact_Phi_c": 1.122919, "abs_diff_vs_Phi": 5.18e-06},
+      {"c": 2.000000000, "U": 0.0050, "theta": 0.5100000, "LB_M8000": 1.812057, "LB_M2000": 1.812004, "exact_Phi_c": 1.812061, "abs_diff_vs_Phi": 3.59e-06},
+      {"c": 4.000000000, "U": 0.0050, "theta": 0.5200000, "LB_M8000": 1.997869, "LB_M2000": 1.997867, "exact_Phi_c": 1.997869, "abs_diff_vs_Phi": 8.54e-08}
+    ]
+  },
+  "strict_2_well_factorable_audit": [
+    {"regime": "raw_zeroT2_BV050_ChenSwitch", "theta_star": 0.599704, "opt_U": 0.268, "opt_V": 0.000, "witness_theta": 0.601, "lb_fine": 0.011445, "lb_coarse": 0.011445, "quad_diff": 3.79e-08},
+    {"regime": "raw_zeroT2_Lichtman_ChenSwitch", "theta_star": 0.583258, "opt_U": 0.252, "opt_V": 0.000, "witness_theta": 0.585, "lb_fine": 0.015143, "lb_coarse": 0.015143, "quad_diff": 7.89e-08},
+    {"regime": "strict_2wf_BV050_ChenSwitch", "theta_star": 0.591812, "opt_U": 0.210, "opt_V": 0.295, "witness_theta": 0.595, "lb_fine": 0.026462, "lb_coarse": 0.026463, "quad_diff": 1.96e-07},
+    {"regime": "strict_2wf_Lichtman_ChenSwitch", "theta_star": 0.571137, "opt_U": 0.120, "opt_V": 0.340, "witness_theta": 0.578, "lb_fine": 0.066125, "lb_coarse": 0.066128, "quad_diff": 3.68e-06},
+    {"regime": "strict_2wf_Lichtman_ZeroSwitch_wlin", "theta_star": 0.600171, "opt_U": 0.125, "opt_V": 0.485, "witness_theta": 0.601, "lb_fine": 0.007652, "lb_coarse": 0.007653, "quad_diff": 9.84e-07}
+  ]
+}
