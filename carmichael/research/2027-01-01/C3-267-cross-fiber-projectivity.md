@@ -40,3 +40,17 @@ with degree at most d, taking integral values k at the neighbors. If p₁ denote
 Independent internal audit: the cross-fiber projectivity argument (including the intrinsic-map exception) and the quartic-graph extension were each independently checked. No claim of external peer review or literature novelty.
 
 **Addendum review:** Review15 and coordinating review verified the joint denominator q² and degree-d root class estimate. The result remains restricted to a prescribed rational graph.
+
+
+## A three-label test for the natural color transform
+
+On one sorted triple with noncollinear m-values let α_f=(t_f−s_f)/q_f. In the gap notation a₂−a₁=hx, a₃−a₂=hy, gcd(x,y)=1, the full-k projection gives
+    α_f=[yD₁−(x+y)D₂]/[a₁yD₁−a₂(x+y)D₂].
+The denominator is nonzero. This is an invertible linear-fractional function of the ordinary projective direction [D₁:D₂], since a₁≠a₂ and x,y>0. If α_f=α_g, then D_f and D_g are parallel. Suppose they differ. As noncollinear m-rows they are not parallel to F, so their translated directions D_f+F and D_g+F are distinct. The earlier angular determinant estimate and direct expansion give simultaneously
+    Q²/d ≲ |det(D_f+F,D_g+F)|=|det(F,D_g−D_f)| ≪ M/A,
+where d is the denominator of F. Since d≤O(A³), this is impossible whenever A²M/Q² is sufficiently small, in particular on the balanced/adjacent and historical hard rays. Hence equal α forces exactly the same difference row D. Conversely equal D gives equal α. Each D occurs for divisor-many actual fibers. This establishes a sparsity test at the level of the shared triple itself, without choosing a fourth label or assuming pairwise product coprimality. It does not bound the number of distinct normalized slopes; indeed large codegree requires many such slopes.
+
+
+**Removal of the intrinsic exception on the hard scales.** When A²M/Q² is sufficiently small, the hard-scale three-label test above strengthens the theorem for the intrinsic L without any restriction on gcd(q,q'). A matched anchor under L_nat has α_f=α_g, hence D'=D. In the only potentially non-divisorial case of the intrinsic comparison m'=κ₀m+B, the anchor forces κ₀=1 and B is an integer. Equality B=s/q−s'/q' is then impossible for different unordered fibers: both reduced fractions lie strictly between zero and one, so an integer difference forces equality, then q=q', s=s', and the same unordered factor pair. All other B were already covered by the fixed nonzero divisor. Thus the fourth-extension bound holds for every pair of distinct unordered fibers on the hard scales. The three-color matching and fixed-projectivity requirements remain essential.
+
+**Addendum review:** Review14 independently verified the determinant product divisibility, parallel-row contradiction and removal of the intrinsic exception, and coordinating review passed. Hard-scale condition A²M≪Q² is essential. No general matching or aggregate proof.
