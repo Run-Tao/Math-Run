@@ -45,7 +45,14 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-335](carmichael/research/2027-01-01/C3-335-x-rational-fourier-major-arcs.md): integrated control of rational Fourier major arcs, including integer spikes.
 - [C3-336](carmichael/research/2027-01-01/C3-336-centered-x-signed-joint-denominator-average.md): joint homogeneous Poisson and divisor averaging extends the signed centered x gap sector to scale T^(5/3) at balance.
 
-All fifteen additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-337](carmichael/research/2027-01-01/C3-337-x-outer-determinant-large-common-divisor-cancellation.md): signed outer determinant cancellation in coherent long inner progressions.
+- [C3-338](carmichael/research/2027-01-01/C3-338-weighted-root-short-divisor-fourth-moment-chart.md): centered rectangular divisor moment equivalence and exact fourth-frequency diagonal; near unequal sums open.
+- [C3-339](carmichael/research/2027-01-01/C3-339-centered-x-all-gap-lower-product-dyads.md): all-gap covariance in lower product dyads.
+- [C3-340](carmichael/research/2027-01-01/C3-340-far-quadratic-rational-carrier-energy.md): exact far quadratic carrier transform and unconditional reciprocal-side energy.
+- [C3-341](carmichael/research/2027-01-01/C3-341-x-affine-hecke-joining-obstruction.md): affine Hecke joining, cover and arbitrary-test mixing obstruction, not a specific-test counterexample.
+- [C3-342](carmichael/research/2027-01-01/C3-342-x-homogeneous-diagonal-small-pair-squareclass.md): homogeneous exact center and small pair squareclass sectors.
+
+All twenty-one additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
