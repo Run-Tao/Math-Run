@@ -1,0 +1,16 @@
+C3-Codex-20 · Python 3.13.9 · finite arithmetic only
+
+$ python -I -B C3NoLattice176Certificate.py
+GLOBAL z=179/528 (0.3390151515)
+PEAK   =6203609845607873519/18299531250000000000 (0.3390037570)
+MARGIN =208513767126481/18299531250000000000 (0.0000113945)
+COUNTS =[8, 5, 10, 11, 8, 5, 10, 11]  oldmin=3/176  newmin=111/11000000
+WORST  =(Fraction(6203609845607873519, 18299531250000000000), (Fraction(155, 1232), Fraction(1, 7), Fraction(1, 7), Fraction(725, 3696)), Fraction(98333, 1000000), Fraction(109, 5000), True)
+All exact 179/528 (n=176) factorial/resonance checks passed.
+exit 0
+
+$ python -I -B check_176_transfer.py
+Cramer vertex counts: [8, 5, 10, 11, 8, 5, 10, 11]
+Matched budgets: 68 minimum margin: 111/11000000
+Slack to 179/528: 208513767126481/18299531250000000000 improvement over 178/525: 1/30800
+exit 0
