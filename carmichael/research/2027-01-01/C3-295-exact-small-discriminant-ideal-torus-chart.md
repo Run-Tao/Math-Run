@@ -113,3 +113,85 @@ The small-discriminant form, ideal, HNF/Farey chart and odd-prime all-order loga
 Independent exact-integer regression (not a substitute for proof): \(2\le a\le300,1\le k\le7\), b and c selected as units modulo a, choose the unique h modulo \(a^4\) solving the core and repeat after shifts \(0,1,2,a,a^2,a^3,a^4,2a^4\). Across 16,744 cases (6,279 true and 10,465 false, including 4,200 with \(v_2(a)=1\)), the parity-qualified L_5 congruence matched the exact core residue in every case.
 
 Independent review PASS (arithmetic and review14 and coordinator) for the ideal/Farey setup and the all-prime fourth-digit equivalence, including parity and the hard-box size criterion. Earlier C3-47/51 separation is prior context; no signed mean or global exponent improvement is claimed.
+
+## Local cubic Weyl saving for high reduced-denominator torus frequencies
+
+January 1, 2027. Restricted unconditional exponential-sum estimate, independently audited by arithmetic and inspiration. It uses the torus logarithm of the preceding fourth-digit chart, with the simpler prime restriction gcd(a,30)=1. It does not prove the full first-residue count.
+
+## 1. Setting and exact cubic on each a-residue
+
+Let a~A, b,c~B, A<=B, rho=A/B, R=B/a~rho^{-1}>=1, and let D=1+k a^2. Assume gcd(a,30)=1. Every denominator 2,3,4,5 in the truncation is then a unit modulo a^4. The previously reviewed torus logarithm, reduced modulo a^4, is
+
+    Lambda_D(t) = t - a t^2/2 + a^3 (t^4/4 + k t^2/2)  mod a^4.
+
+Indeed the a^2(1-D)t^3/(3D^2) and the degree-five term vanish at this modulus, and the terms displayed follow from D=1+k a^2. Divisions are modular inverses; no primality of a is assumed.
+
+Split each b in the positive dyadic interval as b=b0+a x, with b0 a unit residue modulo a and x a consecutive integer interval of length O(R) depending on b0. Put t0=inv_{a^4}(b0). The nilpotent expansion
+
+    inv_{a^4}(b0+a x) = t0 - a x t0^2 + a^2 x^2 t0^3 - a^3 x^3 t0^4
+
+holds exactly. Substitution gives
+
+    Lambda_D(inv(b0+a x)) - Lambda_D(t0)
+       = -a x t0^2 + a^2(x^2+x)t0^3
+         -a^3(x^3+3x^2/2)t0^4                 mod a^4.       (1)
+
+In particular the k part is constant as x varies. For any signed Fourier frequency nu modulo a^4, the phase e_{a^4}(nu Lambda_D(inv(b0+a x))) is, up to a constant unit complex factor, a cubic polynomial phase in x with leading coefficient
+
+    alpha = -nu t0^4/a mod 1.
+
+All aliases nu -> nu + a^4 l preserve both the phase and the reduced denominator used below.
+
+## 2. Uniform high reduced-denominator bound
+
+Put m_eff=a/gcd(nu,a). Assume m_eff >> R^3. Then uniformly in k, nu, and consecutive dyadic b intervals,
+
+    |sum_{b~B, gcd(b,a)=1} e_{a^4}(nu Lambda_D(inv b))|
+       <= X^epsilon a R^{3/4}
+       ~ X^epsilon B rho^{1/4}.                             (2)
+
+Here and below constants may depend on fixed box widths and epsilon. The condition m_eff >> R^3 allows absolute fixed implied constants. In adjacent T21 boxes with delta<=0.1, R~T^delta, so for gcd(nu,a)=1 this holds automatically.
+
+Proof. Write S_b0 for the x-sum on its actual consecutive interval. Two elementary Weyl differences (Cauchy-Schwarz and the geometric-series bound) give
+
+    |S_b0|^4 <= O(R) sum_{|r|,|s|<=C R}
+                              min(R, ||6 alpha r s||^{-1}),  (3)
+
+where a zero phase is interpreted as the value R. This is uniform in translations or signed endpoints of the x interval and in all lower coefficients; translation does not alter alpha. The bounds on r,s may be enlarged to the common fixed O(R) range.
+
+Average (3) over the unit b0 modulo a, using normalization by a. Their inverses reduce uniformly to units modulo m_eff: the reduction of the finite unit group modulo a onto that modulo each divisor is surjective with a constant-size fiber. The map t -> t^4 on units modulo m_eff has each fiber at most 4^omega(m_eff) up to an absolute constant, because p>=7 and every root modulo p lifts uniquely by its unit derivative. This is X^epsilon. The coefficient 6 nu/gcd(nu,a) is a unit modulo m_eff.
+
+For r s nonzero, set g=gcd(rs,m_eff). Replace the fourth-power image by all residues modulo m_eff, paying only X^epsilon. Multiplication by the remaining coefficient reduces to a full residue average modulo m_eff/g. That average is
+
+    O(log(2R) + R g/m_eff)
+
+by summing min(R, M0/min(j,M0-j)) over j modulo M0=m_eff/g, including j=0 separately. Since g<=|rs|<<R^2 and m_eff>>R^3, this is O(log(2R)) up to constants. Terms r s=0 number O(R) and contribute O(R^2) before the outer factor R. Consequently
+
+    a^{-1} sum_{b0 unit} |S_b0|^4 <= X^epsilon R^3.          (4)
+
+Hölder with O(a) residues yields (2). The proof also permits lower coefficients depending arbitrarily on b0 and bounded-length consecutive x intervals.
+
+## 3. Low-digit conditioned pair
+
+Fix h0 modulo a and restrict a pair b,c to the necessary lowest digit
+
+    inv(b) + inv(c) = h0 mod a.
+
+Because b,c are units, for every unit b0 the corresponding c0, if a unit exists, is unique. The map b0 -> c0 is injective on its domain. For the same high reduced-denominator nu, (4) and Cauchy-Schwarz show
+
+    |sum_{b,c in this low-digit pair fiber}
+       e_{a^4}(nu (Lambda_D(inv b)+Lambda_D(inv c)))|
+         <= sum_{b0} |S_b0 S_c0|
+         <= X^epsilon a R^{3/2}.                           (5)
+
+Additional constant phases depending on b0,c0 do not affect this upper bound. Formula (5) saves rho^{1/2} relative to the elementary aR^2 low-digit cap. It is an exponential-sum bound, not a positive count of the full torus zero set.
+
+## 4. What this does not prove
+
+The torus congruence modulo a^4 is exact on the adjacent size boxes, after the previously reviewed all-prime conditions; here we have restricted to gcd(a,30)=1. Its full Fourier expansion involves all nu modulo a^4 and a correlated h,k sum. Even for fixed k, applying the uniform (2) to one b-factor and plain Parseval to the other b-factor and h-factor gives only
+
+    O(X^epsilon B R^{-1/4} sqrt(B H_c)),
+
+where H_c~M rho is the h range; this is far larger than the required per-k B-scale upper bound. An alternative absolute Cauchy bound uses the additive energy E_B of the b-phase values and gives sqrt(E_B H_c), with an unavoidable diagonal of size B^2 in E_B. Even an optimistically minimal E_B~B^2 does not make that *bound* smaller than B sqrt(H_c). These observations are failures of these absolute transfer inequalities, not lower bounds on the actual signed Fourier sum or on the actual Carmichael count.
+
+The conditioned pair bound (5) does not free us from the remaining high-digit h,k correlations either. No combined signed moment estimate is established here. Frequencies with m_eff not substantially larger than R^3, primes 2,3,5 in a, and the generic high-order signed aggregate are outside this lemma. There is no global C3 exponent improvement.
