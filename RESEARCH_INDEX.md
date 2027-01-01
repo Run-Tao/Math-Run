@@ -76,7 +76,13 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-361](carmichael/research/2027-01-01/C3-361-product-y-exact-reduced-farey-diagonal.md): full-period reduced-Farey fourth diagonal for actual weighted rational combs.
 - [C3-362](carmichael/research/2027-01-01/C3-362-x-cone-fourier-l1-sharpness.md): sharpness of the absolute conormal Fourier norm loss for admissible weights; no arithmetic counterexample.
 
-All forty-one additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-363](carmichael/research/2027-01-01/C3-363-x-small-d-determinant-t-sparse-k-resonance.md): selected small-gap determinant frequency estimates from sparse k resonances.
+- [C3-364](carmichael/research/2027-01-01/C3-364-x-intermediate-joint-quadratic-poisson.md): joint four-variable quadratic Poisson and signed removal of the dual near-pair density, controlling a wider intermediate band.
+- [C3-365](carmichael/research/2027-01-01/C3-365-x-finite-field-parabolic-shear-trace.md): exact modular parabolic shear correlations and generic complete graph line cancellation; real conormal graph transfer unproved.
+- [C3-366](carmichael/research/2027-01-01/C3-366-x-low-determinant-frequency-signed-t-stationary.md): uniform off-diagonal low determinant frequency signed t integration.
+- [C3-367](carmichael/research/2027-01-01/C3-367-x-larger-denominator-selected-arcs.md): selected larger-denominator arcs and the absolute-completion coverage limitation.
+
+All forty-six additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
