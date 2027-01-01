@@ -122,3 +122,62 @@ at the HIGHEST determinant product scale, with actual generic product weights. N
 The generic larger gaps e_0>D/sqrt N at the very highest scale are NOT solved by this argument; for them the extra factor in (12), or the previous dense product bound, remains. This is a genuine signed full-root average for a small-gap sector, not a global C3 exponent or final endpoint proof.
 
 Two independent mathematical cross-checks passed the exact two-coordinate integer spacing, continuous alias-free modulation, actual coupled gap-mode integral and Parseval coefficient budget, ordinary common-shift fourth, and outer threshold. Internal AI review only; larger gaps remain open.
+
+
+## 6. Sharper simultaneous spacing via a reciprocal second derivative
+
+The integer s-count in §1 need not be rounded up to one for every h,d,d′. For the larger h range its center is an explicit rational linear term plus a reciprocal function, allowing a one-variable derivative estimate. This improves the diagonal averaged modulation threshold from sqrt N to (AN)^(1/5) in the relevant high boxes.
+
+We prove the sharper bound, for 1≤U≤cA (fixed sufficiently small c),
+    # (1) ≪_eps X^eps [ N² + N² U H/A
+                      + sqrt(A/U) H^(5/2) + N² sqrt(U H/A) ].       (14)
+The larger U dyadic tails are negligible in the subsequent averaged estimate as in §2. By swapping the ordered pairs it suffices to consider h=s′−s>0; h=0 is exactly the already proved N²+O(X^eps U N²/A) case. Taking c small in (3), positivity of F≈N gives J=d′²−d²≈N h>0. Set
+    r=d′−d>0,   J=r(2d+r).
+Since d,d′≲N and nonnegative, necessarily
+    c' h≤r≤C' sqrt(Nh),    2d+r≈L_{h,r}:=Nh/r.             (15)
+For fixed h,r, admissible d lie in an interval of length O(L_{h,r}), since J≈Nh is a monotone linear constraint. The center for s forced by (3) is obtained by replacing F with F_0=J/(2h) in s=(F²+d²)/(2F). More explicitly,
+    |s−f_{h,r}(d)| ≪ η:=NU/(A h),
+    f_{h,r}(d)=J/(4h)+h d²/J
+      = d(r/(2h)+h/(2r)) + r²/(4h)−h/4 + h r/[4(2d+r)].    (16)
+The last equality follows from polynomial division. Its exact second derivative is
+    f''_{h,r}(d)=2 h r/(2d+r)^3≈h r/L_{h,r}³               (17)
+throughout (15), with fixed positive sign.
+
+When η is at least a fixed small constant, the #s bound in §1 is O(η), and its count N|h| divisor bound gives O_eps(X^eps N²U/A) at this h. It is enough therefore to treat η below a sufficiently small constant (depending on the error in (16)), where the integer s must be within O(η) of f(d) and has O(1) possibilities. The standard positive Fejér majorant for ||f(d)||≲η gives the count bounded by
+    ≪ η ∑_{|t|≲1/η} |∑_{d∈I_{h,r}} e(t f(d))| ,
+with an interval I of the indicated comparable derivative scale and length O(L_{h,r}). The t=0 contribution is η L_{h,r}. For each nonzero positive |t|, apply the standard van der Corput second derivative test with (17):
+    |∑_{d∈I}e(t f(d))|
+       ≪ L_{h,r} sqrt(|t| h r/L_{h,r}³)
+          +( |t| h r/L_{h,r}³)^(-1/2)
+       ≪ |t|^(1/2) r/sqrt N + N^(3/2)h/(|t|^(1/2)r²).
+This bound remains valid if its right side exceeds the trivial length; no assumption of small second derivative is needed. Summing the Fejér frequencies produces a bound at fixed h,r
+    ≪ η L_{h,r} + r/sqrt(N η) + sqrt(η) N^(3/2)h/r².        (18)
+Now sum r over (15). The three terms contribute, respectively,
+    ≪ (N² U/A) log(2N),
+    ≪ sqrt(A/U) h^(3/2),
+    ≪ N² sqrt(U/(A h)).
+For the last estimate use sum_{r≥c h} r^(-2)≪1/h, and for the middle estimate use sum_{r≲sqrt(Nh)} r≪Nh. All constants absorb empty or bounded ranges. These estimates also majorize the earlier η-large case by their first term. Summing h≤CH, and adding h=0, proves (14). No continuous lattice approximation has been substituted for the actual integer d variable.
+
+Insert (14) instead of (2) in the joint root/additive smooth Fourier-shell argument of §2. For H=max(1,N/V), the dyadic root multiplier U≥1 and additive multiplier R will multiply the respective terms by only fixed powers (U, R, R^(5/2), sqrt(U R)); the rapidly decaying kernels absorb these. The U≥cA tails are negligible against polynomial masses with sufficiently large fixed decay. Thus the exact continuous real modulation mean satisfies the strengthened bound
+    (1/V) ∫_{m∈I} ||F_m||_4^4 dm
+       ≪_eps X^eps [ N² + N² H/A + sqrt A H^(5/2)
+                              + N² sqrt(H/A) ].          (19)
+All arbitrary centers and bounded coefficient weights remain as in §2. In particular it is diagonal when
+    H≲min(A, N^(4/5) A^(-1/5)),
+or (for V≤N), equivalently
+    V≳max(N/A,(AN)^(1/5)).                                (20)
+We may take the minimum of (4) and (19); the original simpler proof is independently available.
+
+The actual compressed-mode transfer in §§3–4 uses (19) unchanged (same coupled m_1,m_2, same coefficient L² and actual s integral). Replacing its relative average factor by (19)/N² and using H≈N e_0/M, conservatively M replaced by D, gives the improved outer ratio
+    ≪_eps X^eps ρ^(-19/6)(P′/P)
+       sqrt(1+N e_0/(A D)+sqrt(N e_0/(A D))
+                         + sqrt(AN)(e_0/D)^(5/2)).        (21)
+Thus the genuine small-gap diagonal regime is enlarged to
+    e_0≲min(A D/N, D/(AN)^(1/5)).                         (22)
+The other stationary assumptions and normalization remain precisely those of §5; no product-pulse representation or pointwise modulation bound is invoked.
+
+On the named adjacent high-product scales N≲BK and 0≤δ≤0.1, one has N²≪A³ by a fixed power, so (22)'s second cutoff is the restrictive one. At the balance top dyad N≈K⁴,A≈K³,D≈1, the continuous modulation threshold is V≈K^(7/5) rather than K², and the actual highest determinant product range U_outer≈B is now covered on all smooth gap dyads
+    e_0≲K^(-7/5),     G=A e_0≲K^(8/5).
+On adjacent rays retain the same outer product cutoff U_outer≲B C_0 ρ^(19/6) as §5, with enlarged gap family (22). At U_outer≈B before the outer ratio is applied, its gap bound is G≲Z^(8/5−δ/15); on skewed upper dyads use the exact N-dependent (22). The generic large-gap/large-product dense term remains outside this argument.
+
+Independent mathematical cross-check passed the exact reciprocal center, positive Fejér majorant, second derivative estimate, dyadic shell summation and actual coupled modulation transfer. Internal AI review.
