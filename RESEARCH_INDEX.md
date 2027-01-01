@@ -99,6 +99,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-378](carmichael/research/2027-01-01/C3-378-rational-reversal-actual-radial-resonance.md): exact actual-factor radial-zero resonance in the rational reversal; nonzero weighted transfer remains open.
 - [C3-379](carmichael/research/2027-01-01/C3-379-short-product-paired-shared-divisor-sector.md): retained shared divisors and scaled second moments control all configurations with at least two strong singleton shares at the top sector.
 
+- [C3-380](carmichael/research/2027-01-01/C3-380-mixed-root-comb-seminorm-sector-transfer.md): actual weighted mixed root stationary transfer for selected rational sectors with growing modulation seminorms.
+- [C3-381](carmichael/research/2027-01-01/C3-381-local-congruence-cover-obstruction.md): obstruction to economical covers of relaxed row-adaptive congruence survivors; not an obstruction to covering exact solutions.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
