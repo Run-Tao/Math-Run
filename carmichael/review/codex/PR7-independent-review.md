@@ -79,3 +79,9 @@ Both runs of the submitted Python and Lean checks exited 0 with matching output.
 The independent AI reviewer passed the full unit masks, fixed multiplier t, witness multiplicities after dropping z, the two weight cancellations, mixed projections and absorption of large original gcds. The text now spells out why the cutoff in (4) includes conductor one in the retained range. The optional estimate on separate conductor squares is only sufficient. The reviewer's independent finite checks covered 1,386 quotient projections, 4,158 orthogonality tests and 6,625 weight inequalities.
 
 Both runs of the submitted checks exited 0 with matching output for 2,533 projector entries, 6,510 inversions, 55,037 normalization tests and seven Lean declarations. The reduction leaves a signed residual sum whose sampled bound remains unproved.
+
+## 14 · Full-k curve occupancy · 1 January 2027
+
+The independent AI reviewer passed the uniform $K^{3/8}$ result, the $K^{1/3}$ estimate off the exceptional set, and the geometrically rational case. The review covered the applicability of the weighted determinant and normalization arguments, the content bound in characteristic two, equal valuations and the margin of $1/250$ in the last projection. The note now explicitly takes the input equation primitive and lists all three top monomials at weights $(2,1)$.
+
+Independent stress tests covered 27,742 primitive projections including 4,984 even contents and 1,009 valuation ties, 130,438 residue counts and 2,702 interpolation tests. Both runs of the submitted Python and Lean files exited 0 with matching output. The scripts include 6,454 primitive cubic tests, 1,118 actual factor-pair incidences and nine finite Lean identities or inequalities. Constructing an adequately small curve cover remains open.
