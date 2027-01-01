@@ -111,3 +111,9 @@ Both verification programs independently exited 0 with matching output. The 12 f
 **PASS with the explicit proper-locus hypothesis.** The independent AI reviewer checked the real-coefficient substitution and whole levels, the change between the two integer parameters, the classification of the constant and quadratic graphs, and the two scale bounds. The gcd loss from a nonunit multiplier is retained. The $2/7$ bound covers the stated regular first residues and fixed minima. Whole levels and complete lifts are included in the $1/3$ bound on a proper locus.
 
 The independent Python and Lean runs exited 0 and matched the submitted record. All three enumeration orders recovered the same 1,146 full tuples. The 12 finite Lean results do not formalize the counting proof. The full unrestricted endpoint does not follow.
+
+## 19 · Center determinant lists · 1 January 2027
+
+**PASS for the actual scale and restricted near-pair counts.** The independent AI reviewer passed the stronger actual first moment, anchor multiplicities, the common rational approximation at each determinant, the short-product argument and all three dyadic estimates in (9). Only the common-window term $1/D+\rho$ uses Dot C3-290. The final range comparison now specifies the adjacent ray and its variance budget.
+
+Independent Python and Lean runs exited 0 with matched output, including 13 finite Lean results. The finite checks do not establish asymptotic counts. A bound for the remaining centered variance is missing.
