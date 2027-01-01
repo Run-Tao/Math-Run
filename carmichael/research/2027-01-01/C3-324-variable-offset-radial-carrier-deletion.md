@@ -80,3 +80,40 @@ modes per fixed \(a,k\) and dyad. Here \(G/B\ll H/B\ll U\le U_0\); also \(G\gtrs
 
 
 Independent mathematical cross-check: separate review and coordinating review verified the partial shifted divisor extension, including the recovery of h with no extra multiplier count.
+
+## Sparse growing families of multipliers
+One can also remove the fixed-size assumption on the multiplier \(e\) in the preceding partial-divisor version, provided it belongs to a sparse family determined before examining individual carriers. More precisely, for each fixed \(a,k\) let \(\mathscr E_{a,k}\) be a set of positive polynomial-height integers which has cardinality \(O_\epsilon(X^\epsilon)\) for every \(\epsilon>0\) (for example the divisors of a fixed nonzero polynomial-height integer depending only on \(a,k\)). Retain only
+\[
+ e\in\mathscr E_{a,k},\quad g=(h,eD-c),\qquad
+ 0<|c|\lesssim g/B,\qquad eU\lesssim g .
+\]
+The implied constants in the last two inequalities are fixed. These conditions guarantee \(eD-c\ne0\), and all divisor arguments remain polynomial-height.
+
+Use the same dyadic \(g\asymp G\), divisor \(d_0=(g,w)\), and \(r_0=g/d_0\), and \(r_0j=eT+cS\) as in the preceding strengthening. Now
+\[
+ |j|\ll(eU_0+|c|B)/g\ll1+U_0/U .
+\]
+For fixed \(j\), in addition to the real interval
+\[
+ |r_0j-cS|\le e U_0/d_0
+\]
+the integer variable \(S\) satisfies the congruence \(cS\equiv r_0j\pmod e\). If solvable, this specifies exactly one residue class modulo \(e/(e,c)\). The number in the indicated interval is therefore
+\[
+ O\!\left(1+\frac{U_0(e,c)}{d_0|c|}\right),
+\]
+rather than the larger bound with a factor \(e\). Then \(T\) is forced if integral, and the same reconstruction applies. For any nonzero \(e\),
+\[
+ \sum_{1\le |c|\ll G/B}\frac{(e,c)}{|c|}
+ \ll \tau(e)\log(2G)
+\]
+by expanding the gcd into a sum over its positive divisors and grouping \(c\) into nonzero multiples. Therefore summing the offsets and divisor choices gives at most
+\[
+ O_\epsilon\!\left(X^\epsilon (1+U_0/U)(G/B+U_0)\right)
+ \ll_\epsilon X^\epsilon U_0(1+U_0/U)
+\]
+modes for each \(e\) in the chosen family and each \(g\)-dyad. The sparse \(e\) family, dyadic \(g\)-ranges and radial-decay summation preserve \(O_\epsilon(X^\epsilon (R/L)U)\) per fixed \(a,k\). The zero offset, if needed, is already covered when \((h,D)\gtrsim B\); no blanket zero-offset assertion for arbitrary growing \(e\) is made here.
+
+This is a sparse-multiplier rather than a freely growing interval estimate. In particular it gives no right to sum all \(e\le g/U\) at a uniform divisor loss, and it does not show that generic carriers possess a suitable multiplier in any prescribed sparse family.
+
+
+Independent mathematical cross-check: independent review and coordinating review verified the congruence count and sparse family normalization; no freely growing multiplier family is claimed.
