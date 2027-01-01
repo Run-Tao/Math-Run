@@ -1,0 +1,206 @@
+{
+  "check1_theorem1_ramp_moment_classification": {
+    "leading_defect_orders_verified_exact_BigInt": "1..8",
+    "leading_defect_table": [
+      {
+        "r": 1,
+        "odd_rank": 3,
+        "degree_r_plus_1": 2,
+        "exact_scaled_defect_at_h1": -6,
+        "uniformly_negative": true
+      },
+      {
+        "r": 2,
+        "odd_rank": 5,
+        "degree_r_plus_1": 3,
+        "exact_scaled_defect_at_h1": -60,
+        "uniformly_negative": true
+      },
+      {
+        "r": 3,
+        "odd_rank": 7,
+        "degree_r_plus_1": 4,
+        "exact_scaled_defect_at_h1": -840,
+        "uniformly_negative": true
+      },
+      {
+        "r": 4,
+        "odd_rank": 9,
+        "degree_r_plus_1": 5,
+        "exact_scaled_defect_at_h1": -15120,
+        "uniformly_negative": true
+      },
+      {
+        "r": 5,
+        "odd_rank": 11,
+        "degree_r_plus_1": 6,
+        "exact_scaled_defect_at_h1": -332640,
+        "uniformly_negative": true
+      },
+      {
+        "r": 6,
+        "odd_rank": 13,
+        "degree_r_plus_1": 7,
+        "exact_scaled_defect_at_h1": -8648640,
+        "uniformly_negative": true
+      },
+      {
+        "r": 7,
+        "odd_rank": 15,
+        "degree_r_plus_1": 8,
+        "exact_scaled_defect_at_h1": -259459200,
+        "uniformly_negative": true
+      },
+      {
+        "r": 8,
+        "odd_rank": 17,
+        "degree_r_plus_1": 9,
+        "exact_scaled_defect_at_h1": -8821612800,
+        "uniformly_negative": true
+      }
+    ],
+    "dot_ab150d5_P2_cubic_defect_exact": "-3/50000",
+    "P3_cube_halfD_cubic_defect_vanishes": true,
+    "P3_asymmetric_noncube_s_35_15_15_defect": "-27/19600",
+    "P3_asymmetric_defect_strictly_nonzero": true
+  },
+  "check2_theorem2_leibniz_and_F12_plus_P3": {
+    "leibniz_integral_N": 2000,
+    "D_524_mu3_interval": [
+      "0.503298798698",
+      "0.503995003182"
+    ],
+    "D_5243_2mu3_lo": "1.001099557604",
+    "D_5245_2mu3_hi": "0.998826402838",
+    "exact_slope_bounds_on_5243_5245": [
+      "18.223415649796",
+      "18.293233032768"
+    ],
+    "order_dichotomy_10_over_19_gt_Dstar_gt_11_over_21": true,
+    "Q7_sym_eps": "1/100",
+    "Q7_coord_interval": [
+      "93/700",
+      "107/700"
+    ],
+    "mu7_Q7_certified_lo_num_den": [
+      "9411920",
+      "48167979966940003587"
+    ],
+    "mu7_Q7_certified_lo_sci": "1.953979e-13",
+    "P3_rank4_density_cap_hi": "1.000643462389",
+    "P3_rank3_deletion_cap_hi": "0.000094610485",
+    "P3_rank2_boost_cap_hi": "0.000007008075",
+    "F12_plus_P3_rank2_total_cap_hi": "3.281170880607",
+    "all_ranks_strictly_below_C_star_1000_277": true,
+    "certified_strict_gap_above_Dstar_Delta_D_sci": "2.136286e-13",
+    "zero_cubic_ramp_defect_on_entire_half_cube": true
+  },
+  "check3_theorem3_physical_cap_C21": {
+    "P2_exact_Delta_Ur_by_cr": {
+      "0": -6,
+      "1": -3,
+      "2": -1,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "Theorem3A_gamma_24_r0_20_fixes_D19b": {
+      "parameters": {
+        "D": "1/2",
+        "gamma": "6/25",
+        "r0_exact_rough_invariance": "1/5",
+        "alpha_B5_3big": "3/2",
+        "y_min": "1/25",
+        "a_F12": "6/125"
+      },
+      "C_star_physical_cap": "1000/277 (3.610108)",
+      "mu3_Tin_certified_hi": "0.185181785386",
+      "mu3_Tout_certified_hi": "0.003277986290",
+      "forced_prime_budget_hi": "0.390031488512",
+      "B3_subchamber_F12_2mu3_lo": "1.003816267474",
+      "cb_boxes_checked": 480,
+      "J3_min_certified_lo": "0.310824487790",
+      "rem_min_1_minus_Delta3_3big_lo": "0.592779834160",
+      "h5_2big_max_certified_hi": "2.520673835393",
+      "rank5_density_global_cap_hi": "3.520673835393",
+      "rank5_strictly_below_C_star": true,
+      "case1_Delta3_b2_hi": "0.100651906622",
+      "case1_Delta3_b3_hi": "0.006103515625",
+      "case1_Delta3_total_hi": "0.106755422247",
+      "case2_grid_Nu_Nv_Nw": [
+        48,
+        12,
+        12
+      ],
+      "case2_Delta3_b2_max_hi": "0.646400786097",
+      "case2_Delta3_b3_max_hi": "0.035536024306",
+      "case2_Delta3_pointwise_total_hi": "0.680797487486",
+      "rank3_nonnegative_everywhere_proved": true,
+      "rank2_interior_cap_hi": "3.039957872760",
+      "rank2_worst_x_interval_milli": [
+        235,
+        240
+      ],
+      "rank2_exterior_cap_hi": "3.343407087515",
+      "rank2_density_global_cap_hi": "3.343407087515",
+      "rank2_strictly_below_C_star": true,
+      "corrected_rough_drop_on_r0_to_gamma_hi": "0.003277986290",
+      "corrected_rough_drop_on_gamma_to_quarter_hi_6x": "0.019667917740"
+    },
+    "Theorem3B_gamma_235_r0_16_new_record": {
+      "parameters": {
+        "D": "1/2",
+        "gamma": "47/200",
+        "r0_exact_rough_invariance": "4/25",
+        "alpha_B5_3big": "3/2",
+        "y_min": "1/25",
+        "a_F12": "6/125"
+      },
+      "C_star_physical_cap": "1000/277 (3.610108)",
+      "mu3_Tin_certified_hi": "0.202992362182",
+      "mu3_Tout_certified_hi": "0.007431900728",
+      "forced_prime_budget_hi": "0.450576128732",
+      "B3_subchamber_F12_2mu3_lo": "1.003816267474",
+      "cb_boxes_checked": 480,
+      "J3_min_certified_lo": "0.255696770529",
+      "rem_min_1_minus_Delta3_3big_lo": "0.433911994045",
+      "h5_2big_max_certified_hi": "2.398014000424",
+      "rank5_density_global_cap_hi": "3.398014000424",
+      "rank5_strictly_below_C_star": true,
+      "case1_Delta3_b2_hi": "0.224712040783",
+      "case1_Delta3_b3_hi": "0.014628261561",
+      "case1_Delta3_total_hi": "0.239340302343",
+      "case2_grid_Nu_Nv_Nw": [
+        48,
+        12,
+        12
+      ],
+      "case2_Delta3_b2_max_hi": "0.880270410718",
+      "case2_Delta3_b3_max_hi": "0.083458295609",
+      "case2_Delta3_pointwise_total_hi": "0.961866650533",
+      "rank3_nonnegative_everywhere_proved": true,
+      "rank2_interior_cap_hi": "3.211289770073",
+      "rank2_worst_x_interval_milli": [
+        230,
+        235
+      ],
+      "rank2_exterior_cap_hi": "3.343407087515",
+      "rank2_density_global_cap_hi": "3.343407087515",
+      "rank2_strictly_below_C_star": true,
+      "corrected_rough_drop_on_r0_to_gamma_hi": "0.007431900728",
+      "corrected_rough_drop_on_gamma_to_quarter_hi_6x": "0.044591404368"
+    }
+  },
+  "check4_theorem4_frontier_compatibility": {
+    "compact_floor_y_min": "1/25",
+    "A48_max_tiny_marker": "31/10000",
+    "A48_untouched_identically": true,
+    "B53_ramp_cutoff_lt_y_min": true,
+    "B53_mark_plus_ramp_union": "499/1000",
+    "B53_H_and_Hplus_invariant": true,
+    "C26_single_r_union": "497/1000",
+    "C26_single_r_invariant": true,
+    "C26_two_mark_min_union": "19/25",
+    "C26_two_mark_separates_above_D526": true
+  }
+}
