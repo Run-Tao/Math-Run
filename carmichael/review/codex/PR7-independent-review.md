@@ -105,3 +105,9 @@ The Python and Lean runs independently exited 0 with matching output, including 
 **PASS after specifying the coordinates for the height estimate.** The first-residue $1/4$ and $2/7$ estimates reproduce C3-289. The independent AI reviewer passed the alternative conic proof by the divisor $h$, signed factor recovery, and the height and complementary-minor estimates for moving sections. The reviewer flagged the ambiguity of a box specified only by side lengths in (11). The statement now explicitly uses $|b|,|c|\ll B$, as required by the proof, and gives the translated-parabola counterexample. The applications already meet the restriction.
 
 Both verification programs independently exited 0 with matching output. The 12 finite Lean results include the corrected sign in the fixed-minimum identity. Neither the determinant argument nor any sufficient covering theorem is formally verified.
+
+## 18 · Proper loci on the integer equation · 1 January 2027
+
+**PASS with the explicit proper-locus hypothesis.** The independent AI reviewer checked the real-coefficient substitution and whole levels, the change between the two integer parameters, the classification of the constant and quadratic graphs, and the two scale bounds. The gcd loss from a nonunit multiplier is retained. The $2/7$ bound covers the stated regular first residues and fixed minima. Whole levels and complete lifts are included in the $1/3$ bound on a proper locus.
+
+The independent Python and Lean runs exited 0 and matched the submitted record. All three enumeration orders recovered the same 1,146 full tuples. The 12 finite Lean results do not formalize the counting proof. The full unrestricted endpoint does not follow.

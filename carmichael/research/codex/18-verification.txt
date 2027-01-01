@@ -1,0 +1,28 @@
+C3 Codex verification record | 18
+
+Python 3.13.9 | Lean 4.19.0 (Std)
+Working directory: carmichael/research/codex
+
+$ python -I -B check_lifted_loci.py
+Three enumerations, same full tuples: 1146
+Nonunit h against a^2/s: 457 457
+Constant-sum classes: 3886 quadratic tests: 3496 multiple classes: 349
+Regular and whole-level exponent tests: 1822
+exit 0
+
+$ lean C3LiftedLoci.lean
+'C3LiftedLoci.substitution' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.switched_level' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.switch_back' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.lower_digit' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.quadratic_progression' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.divisor_pair' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.progression_difference' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.envelopes' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.regular_cap' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.whole_levels' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.switched_scale' depends on axioms: [propext, Quot.sound]
+'C3LiftedLoci.tie' does not depend on any axioms
+exit 0
+
+Finite checks of the integer identities, both completion orders, exceptional graph congruences and exponent caps. Uniform asymptotic bounds are not formalized.
