@@ -81,3 +81,19 @@ The first term of (6) is then harmless, since G≪A≪P. At balance this is G of
 The remaining larger Δ sector in the exact squared norm of (2) is not controlled. The estimate concerns a sum of absolute Fourier-pair integrals only on the specified cross-a range, not a nonnegative original-bin population. It does not establish an estimate for the full squared norm or imply the endpoint without the remaining signed covariance. It uses the actual smooth weighted x reference and no discontinuous restrictions on the original Carmichael or radical tuples.
 
 Independent mathematical cross-check: separate energy and coordinating review verified the exact smoothing and density error, finite-D phase, derivative separation, oscillatory integral, and summed small-gap scale. The separated-a covariance remains open.
+
+## 4. Corollary: small squarefree kernels of Fourier product pairs, with all a gaps
+
+The per-pair integral bound (5) also gives a different fixed-mask deletion without restricting Δ=|a−a'|. In each comparable same-sign dyad let N_i=|ℓ_i|k_i≈N'=R'K and let σ=sf(N_1 N_2), where sf is the squarefree kernel. Fix a cutoff S_0≥1 on σ. This is a mask on the NEW Fourier product indices in (2), not on any original n=rk radical tuple.
+
+For fixed σ, the two squarefree kernels can be written sf(N_1)=gα, sf(N_2)=gβ, with αβ=σ, pairwise coprime squarefree α,β and g coprime to σ. There are divisor-many assignments α,β. For each g, the square-multiplier counts for N_1,N_2 are at most O(√(N'/(gα))√(N'/(gβ)))=O(N'/(g√σ)), ignoring empty ranges. The harmonic g sum and the divisor assignment bound give O_ε(X^ε N'/√σ) pairs. Sum σ≤S_0 to obtain O_ε(X^ε N'√S_0) ordered product pairs, with divisor-many representations |ℓ_i|,k_i per product.
+
+Use this count for each fixed a,a' and every Δ≥1, dropping the extra derivative proximity condition (4); pairs failing (4) are already negligible, so this enlargement is harmless for the near-pair bound (5). With the same weight (H/B)^2, sum all Δ≤O(A) using Σ Δ^(−1/2)≪√A. The absolute Fourier-pair contribution in the dyad is
+    ≪ X^ε (H²/B) A N' √S_0 √A /√P'.
+The Δ=0 contribution is already controlled by §3, regardless of this mask. Divide the displayed bound by P AKHρ^(−1/3), using H/B=Kρ² and P'=N'ρ²:
+    ratio ≪ X^ε ρ^(1/3) √(A S_0 P')/P
+          ≤ X^ε ρ^(1/3) √(A S_0/P).
+Dyadic summation is harmless; a uniform cutoff S_0≲P/(Aρ^(2/3)) suffices. This includes all exact same-squareclass product pairs (σ=1), even for the otherwise unbounded far-a gaps. At balance the admitted product-kernel range is of order K. Neither this corollary nor §3 controls the large-kernel far-a Fourier covariance. Overlapping masks in the expansion of the SAME squared norm are harmless as both estimates bound the absolute sum of the selected Fourier-pair integrals.
+
+Independent audit of §§1–3: energy FULL PASS, including Fourier sign, Taylor-error norm, finite corrections, far derivative threshold and exact scale. The corollary was separately checked by two independent reviewers and the coordinating reviewer.
+
