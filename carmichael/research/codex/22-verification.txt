@@ -1,0 +1,9 @@
+C3-Codex-22 · Python 3.13.9 · finite checks
+
+$ python -I -B check_gap_spacing.py
+Stationary actions and Hessians: 576
+Recursion exponent checks: 100
+Labels / tested widths: 76880 120
+Largest sampled upper count divided by MH(1+w M^2): 919/128
+Finite checks only. No asymptotic constant inferred.
+exit 0

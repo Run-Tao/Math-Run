@@ -1,0 +1,9 @@
+C3-Codex-23 · Python 3.13.9 · finite checks
+
+$ python -I -B check_top_gap_transfer.py
+Physical support identities: 216
+Exact adjacent scale checks: 1212
+At balance: top G exponent 5/2, L exponent 7/2, all-gap U exponent 8/3.
+At balance, U=B and G=A: residual exponent 1/2.
+Finite checks only. No analytic or global claim.
+exit 0
