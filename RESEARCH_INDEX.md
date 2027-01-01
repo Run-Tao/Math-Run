@@ -41,7 +41,11 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-332](carmichael/research/2027-01-01/C3-332-x-rational-fourier-comb-covariance.md): exact dual-frequency coincidences and nonresonant signed progressions.
 - [C3-333](carmichael/research/2027-01-01/C3-333-actual-x-major-arc-peak.md): genuine pointwise coherent peaks; no obstruction to the integrated variance.
 
-All twelve additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-334](carmichael/research/2027-01-01/C3-334-far-m-centered-common-residual-kernel.md): exact separated covariance reduction to a common-residual zero-integral kernel with product congruences retained.
+- [C3-335](carmichael/research/2027-01-01/C3-335-x-rational-fourier-major-arcs.md): integrated control of rational Fourier major arcs, including integer spikes.
+- [C3-336](carmichael/research/2027-01-01/C3-336-centered-x-signed-joint-denominator-average.md): joint homogeneous Poisson and divisor averaging extends the signed centered x gap sector to scale T^(5/3) at balance.
+
+All fifteen additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
