@@ -80,3 +80,49 @@ which is below one at balance and on the named adjacent scales. Hence this valid
 - Numerical identity checks cannot establish the missing signed weighted transfer.
 
 Independent mathematical cross-check passed the exact fixed-factor normalization, divisor count, derivative budget, Morse shell treatment and the zero-mode endpoint scope. Internal AI review, not human peer review. The global candidate and endpoint status are unchanged.
+
+
+## 5. A genuine repair of part of the nonzero branch by actual local divisor completion
+
+This section supplies a separate proof of a restricted nonzero sector using actual factor weights. It uses the independently reviewed local pair-sum divisor completion (section 2 of C3-371, `C3-371-weighted-root-pair-sum-small-denominator-near-sector.md`) to keep the true k-factor weights rather than losing K². It recovers the claimed balance-scale composite-denominator cutoff, with an explicitly different adjacent cutoff. No generic near-resonance estimate follows.
+
+Retain the actual fixed-k Poisson from §2 above, and put X_*=A²N′, Q=AK, N′=RK (R here denotes the actual comparable long Fourier-factor dyad, not the outer scale if smaller). As before w=u/v=a(a+Δ)/Δ≍A²/G. The central angular stationary equation in the positive orientation gives r_2/k_2=b=w(1−1/r), r=√(1+d/N) with d/N≍G/A. Thus b≍A>0. Also
+
+  r_1/k_1 = p−b = w−w²/(w−b)−κ = −w(r−1)−κ.
+
+The radial modes with |κ| larger than a sufficiently small constant times A are negligible by the exact radial derivative decay proved in §3 (N′A/D₀ grows by a fixed power and the total label/mode count is polynomial). On the remaining modes r_1/k_1≍−A. Both dual indices are therefore nonzero, |r_i|≍A k_i≍Q, and the signed reduced frequencies α_i=k_i/r_i satisfy the genuine comb size |α_i|≍1/A. Grouping all k_i,r_i into a reduced signed α_i=p_i/d_i preserves a coefficient majorant O(A/d_i): the multiplicity is O(Q/d_i), and each input weight 1/k_i is O(1/K). These are actual dual factor labels, not an unweighted replacement of the original product factors.
+
+The exact residual numerator now has the simple reciprocal meaning
+
+  E′=v r_1 r_2−u(k_1r_2+k_2r_1),
+  β₀=v/u=Δ/[a(a+Δ)]=1/a−1/(a+Δ),
+  β=α_1+α_2=k_1/r_1+k_2/r_2,
+  β₀−β=E′/(u r_1 r_2).
+
+Since κ=E′/[k_1(u k_2−v r_2)] and u k_2−v r_2≍u k_2, it follows uniformly on the relevant central support that
+
+  N′|κ| ≍ X_* |β−β₀|.
+
+Hence the exact radial decay is at most a constant times (1+X_*|β−β₀|/D₀)^(-C), after adjusting fixed comparability constants. The same statement holds for both orientations/conjugates. We now apply the actual near-pair divisor bound directly, not a smooth unweighted Poisson sum after this step. For a fixed reduced nonzero β₀=v/u with u≍D, the weighted product-pair mass within distance YD₀/X_* is at most X^ε(1+YD₀ D K/R), by that theorem since Q²/X_*=K/R. This includes all exact and near unequal rational pairs; the exact diagonal may instead be treated by §3 separately. Tails beyond its small interval condition are negligible by the exact rapid radial decay. Indeed X_*/(D₀ Q) grows by a fixed power, and all labels and moduli have polynomial height.
+
+We also have a sharper ordinary-center count than a generic rational numerator bound. Fix a gap dyad Δ≍G and reduced center denominator u≍D. Write a=g x,a+Δ=g y with (x,y)=1, and j=gcd(g,y−x)|g. Then gcd(Δ,a²)=g j, and u=aa′/(g j)≍A²/(g j). For fixed g,j the condition y−x is a nonzero multiple of j, of size ≍G/g, leaves at most O(G/(g j)) choices, since a nonempty range has G≳g j. There are O(A/g) choices of x. Thus the number of ordinary label pairs for this (g,j) is O(AG/(g² j)). Sum over g j≍A²/D, j|g, using ∑_{g≲A} τ(g)/g≪X^ε, to obtain
+
+  #actual (a,Δ≍G) with u≍D ≪ X^ε G D/A.              (10)
+
+In particular this count handles gcd(Δ,a²) that exceeds gcd(a,a′); no coprimality of the actual two a labels is required. Combining with the local divisor mass, summing the radial distance shells, gives the total weighted near count on an actual reduced denominator dyad D:
+
+  M_D ≪ X^ε (G D/A)(1+D₀ D K/R).                   (11)
+
+The stationary prefactor from the original x integration is (H²/B)/√(P′G), while the exact angular integral and fixed-k Jacobian give N′^(3/2)/(k_1k_2√w). Their common factor after extracting the two weights 1/k_i into the counted comb is precisely comparable to
+
+  (H²/B) N′/(Aρ),
+
+since w≍A²/G and P′=N′ρ². After dividing by the target PA K Hρ^(−1/3), the ratio for M_D is at most X^ε ℒ M_D/A², with ℒ=ρ^(−2/3)P′/P. This calculation uses the actual leading weights and fixed-k exact angular integral; no separate product-frequency coefficient loss is assumed. The Bounded derivatives of §3 already account for D₀ in (11).
+
+Now put u=D≍v A²/G. The two terms from (11) meet the target whenever
+
+  **v ≲ min(A/ℒ, √(G R/(A D₀ K ℒ))).**           (12)
+
+Summing the dyadic v sectors or equivalent D sectors costs only logarithms. This is a genuine endpoint-compatible deletion for the actual composite reduced denominator sector of the reversed sum, since the mask is on the original a,Δ labels only. At balance and top genuinely far G≍A,R≍A,K=A^(1/3), ℒ,D₀≍1, (12) gives v≲√(A/K)=K=T, matching the Gemini claimed balance cutoff but by an additional true-factor divisor averaging mechanism that their handoff did not contain. Away balance at the top dyad R≍B C₀, P′≍P, G≍A, the second threshold is √(Bρ^(5/3)/K), i.e. T^(1−3δ/2), not their claimed T^(1+5δ/3). At smaller G,R use the exact formula (12). The first term is harmless in this top far regime. For a lower product dyad retain ℒ and the actual R in (12) rather than treating them as top values.
+
+The earlier exact zero radial branch is already controlled by §3; no need to remove it again to apply this positive near-pair upper bound on the selected gap mask. The unconditional unweighted claim of the handoff remains distinct and valid as proved in §1, while this new weighted repair has its own precise cutoff. Generic v≈G≈A remains far outside (12) and requires genuinely signed arithmetic averages rather than the local positive mass bound. Independent mathematical cross-check passed the actual factor-weight repair, exact reciprocal residual, ordinary label count, local divisor mass, and endpoint normalization. Internal AI review.
