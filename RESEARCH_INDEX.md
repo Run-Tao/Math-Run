@@ -78,14 +78,18 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-363](carmichael/research/2027-01-01/C3-363-x-small-d-determinant-t-sparse-k-resonance.md): selected small-gap determinant frequency estimates from sparse k resonances.
 - [C3-364](carmichael/research/2027-01-01/C3-364-x-intermediate-joint-quadratic-poisson.md): joint four-variable quadratic Poisson and signed removal of the dual near-pair density, controlling a wider intermediate band.
-- [C3-365](carmichael/research/2027-01-01/C3-365-x-finite-field-parabolic-shear-trace.md): exact modular parabolic shear correlations and generic complete graph line cancellation; real conormal graph transfer unproved.
+- [C3-365](carmichael/research/2027-01-01/C3-365-x-finite-field-parabolic-shear-trace.md): exact modular parabolic shear correlations and complete graph-line cancellation for all linear twists except one explicit possible degeneracy via Salié curve; real conormal graph transfer unproved.
 - [C3-366](carmichael/research/2027-01-01/C3-366-x-low-determinant-frequency-signed-t-stationary.md): uniform off-diagonal low determinant frequency signed t integration.
 - [C3-367](carmichael/research/2027-01-01/C3-367-x-larger-denominator-selected-arcs.md): selected larger-denominator arcs and the absolute-completion coverage limitation.
 
 - [C3-368](carmichael/research/2027-01-01/C3-368-x-intermediate-self-dual-transfer.md): verified exact smooth intermediate self-duality and weight transfer; all-gap U≤T^(5/2−2δ), larger far-gap scale; generic highest-frequency covariance remains open.
 - [C3-369](carmichael/research/2027-01-01/C3-369-strong-shared-crt-fourth-finite-period-sector.md): finite-interval mixed fourth bound under strong singleton shared-modulus conditions, not a weak-cut bound.
 
-All forty-eight additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-370](carmichael/research/2027-01-01/C3-370-x-affine-shear-all-linear-twist.md): uniform modular affine shear correlation for nonzero linear twists.
+- [C3-371](carmichael/research/2027-01-01/C3-371-weighted-root-pair-sum-small-denominator-near-sector.md): divisor completion of selected near-frequency rational pair sums.
+- [C3-372](carmichael/research/2027-01-01/C3-372-localized-mixed-radical-spacing.md): localized aggregate spacing and ordinary B-process at smaller gap dyads; extends the far-gap product cutoff to a specified small-gap band.
+
+All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
