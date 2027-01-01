@@ -117,3 +117,22 @@ For \(d,e\le D_1=P^{1/5}\rho^{4/15}\) we have \(\sqrt{de}\le D_1\ll A\) uniforml
 All absolute intersection arguments of section 3 continue to apply with \(D_1\): \(D_1/G_1\ll\rho^{1/3}\) and \(\sqrt{PD_1}/(G_2\rho^{1/3})=P^{-3/20}B^{-1/4}\rho^{-1/30}\ll1\). Thus the strengthened endpoint-compatible restriction is **both distinct squarefree kernels at most \(P^{1/5}\rho^{4/15}\)**. This is still a restricted sector and supplies no generic large-kernel estimate.
 
 Independent review: the continued-fraction block strengthening was derived by the harmonic reviewer, written by the arithmetic reviewer, and independently passed by the inspiration reviewer and coordinator. The preceding restricted scope is retained.
+
+### 5a. Asymmetric dyadic kernel budget
+One may retain the asymmetry in the strengthened summation. Suppose \(d\asymp D_s\), \(e\asymp E_s\), with \(1\le D_s\le E_s\); the reverse ordering is symmetric. If
+\[
+ D_s^2 E_s^3\le P\rho^{4/3},
+ \tag{A}
+\]
+then \(D_s\le D_1=P^{1/5}\rho^{4/15}\), and
+\((D_s E_s)^{5/2}\le D_s^2E_s^3\) gives \(\sqrt{D_sE_s}\le D_1\ll A\). Thus the term \(U\sqrt{de}/A\) is still absorbed in \(U\) in the continued-fraction Cauchy estimate. The two sums \(U\sqrt V\) and \(\sqrt U V\) over the asymmetric dyadic boxes are at most
+\[
+ O(P^{3/4}[D_s^{1/2}E_s^{3/4}+D_s^{3/4}E_s^{1/2}])
+   \ll P^{3/4}D_s^{1/2}E_s^{3/4}
+   \le P\rho^{1/3}
+\]
+by (A). The same normalization therefore gives the endpoint contribution in each such dyad.
+
+The absolute intersections remain controlled: the \(n,u\) or \(n,v\) large-gcd intersections now have mass \(O_\epsilon(X^\epsilon N P\sqrt{D_sE_s}/G_1)\), which is no larger than the preceding symmetric bound up to constants. For the \(u,v\) large-gcd intersection fix the label on the smaller-kernel side (at most \(O(\sqrt{P D_s})\) possibilities), giving \(O_\epsilon(X^\epsilon NP\sqrt{P D_s}/G_2)\), again no larger. Thus one may sum the asymmetric dyadic union, with condition (A) or its symmetric version, with logarithmic losses absorbed into \(X^\epsilon\). Every condition here concerns the squarefree kernel labels, not a discontinuous restriction on their scale variables \(p,q\), so the rectangular oscillatory argument is unaffected. The distinct-squareclass and high-dual restrictions remain the same.
+
+Independent geometry reviewer and coordinator passed the asymmetric thresholds and intersection counts. No broader signed estimate is claimed.
