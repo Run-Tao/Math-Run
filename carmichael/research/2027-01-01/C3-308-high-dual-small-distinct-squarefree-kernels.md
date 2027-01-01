@@ -136,3 +136,100 @@ by (A). The same normalization therefore gives the endpoint contribution in each
 The absolute intersections remain controlled: the \(n,u\) or \(n,v\) large-gcd intersections now have mass \(O_\epsilon(X^\epsilon N P\sqrt{D_sE_s}/G_1)\), which is no larger than the preceding symmetric bound up to constants. For the \(u,v\) large-gcd intersection fix the label on the smaller-kernel side (at most \(O(\sqrt{P D_s})\) possibilities), giving \(O_\epsilon(X^\epsilon NP\sqrt{P D_s}/G_2)\), again no larger. Thus one may sum the asymmetric dyadic union, with condition (A) or its symmetric version, with logarithmic losses absorbed into \(X^\epsilon\). Every condition here concerns the squarefree kernel labels, not a discontinuous restriction on their scale variables \(p,q\), so the rectangular oscillatory argument is unaffected. The distinct-squareclass and high-dual restrictions remain the same.
 
 Independent geometry reviewer and coordinator passed the asymmetric thresholds and intersection counts. No broader signed estimate is claimed.
+
+## 6. A complementary two-small-kernel sector involving \(n=rk\)
+The preceding argument kept \(n\) arbitrary and bounded two squarefree kernels of \(u,v\). A distinct alternative handles the squarefree kernels of \(n,u\) (or \(n,v\)) simultaneously, without treating the divisor weights of \(n=rk\) as smooth.
+
+In the same high dyad write
+\[
+ n=f t^2=rk,\qquad u=d p^2,
+\]
+where \(f,d\) are distinct squarefree kernels in dyadic ranges \(F_s,D_s\) respectively. Keep the original label \(v\) fixed for the inner argument, and assume its squarefree kernel differs from both \(f,d\). The respective scale-variable lengths are
+\[
+ T_f=\sqrt{N/f},\qquad U=\sqrt{P/d}.
+\]
+The overlapping squareclass sectors were already treated, and this exclusion concerns only the fixed kernel labels.
+
+Normalize the original amplitude for each \(a,r,k\) as \(B/P\) times a uniformly bounded factor \(P/P_r\); similarly normalize the original signed Fejér coefficient as \(1/L\) times a bounded factor. Keep both bounded factors, and all constant phases, as arbitrary weights in the following inner sum. For fixed \(a,v,f,d\), group all actual \((r,k)\) with \(rk=f t^2\); each \(t\) has divisor-many representations, but the weights need not vary smoothly with \(t\). Up to a constant phase depending on the actual \(r,k,a,v\), the exact \(p\)-dependent phase from the stationary action is
+\[
+ \gamma_{r,k}p,\qquad
+ \gamma_{r,k}=2\sqrt d\,(\sqrt{r(1+a^2k)}-a\sqrt v).
+\]
+The integer term \(-ad p^2\) has disappeared. Crucially,
+\[
+ \sqrt{r(1+a^2k)}
+ =a\sqrt f\,t+O\!\left(\frac{r}{a\sqrt n}\right),
+ \qquad
+ |\gamma_{r,k}-2a\sqrt d\,(\sqrt f\,t-\sqrt v)|\ll Q_0/U,
+ \quad Q_0=\max(1,R/B)\ll\rho^{-1/3}.
+\]
+Indeed the square-root difference multiplied by \(\sqrt d\,U\) is \(O(R\sqrt P/(A\sqrt N))=O(R/B)\). We retain the error through enlarged near-integer windows below, rather than replace the phase.
+
+Let \(Z_{a,v,f,d}\) denote the inner sum over all these \(t,(r,k),p\) with the normalized weights and constant phases. The \(p\)-weight of each summand is smooth in \(p/U\), supported in a fixed positive normalized interval and of uniformly bounded variation, as follows from the stationary amplitude \(W_{a,r,k}(dp^2/P_r,v/P_r)\). Extend them all to a common \(p\)-interval with length \(O(U)\). Cauchy--Schwarz first in \(p\), then expansion, and one-dimensional partial summation for each product of two actual weights give
+\[
+ |Z_{a,v,f,d}|^2
+ \ll_\epsilon X^\epsilon U T_f
+ \left[U+\sum_{1\le h\ll T_f} {\cal M}(a,h)\right],
+\]
+where the diagonal \(t=t'\) uses the trivial \(O(U)\) geometric bound, the pairs with \(h=|t-t'|\) number \(O(T_f)\), and divisor-many representations of each \(t\) are absorbed in \(X^\epsilon\). Here one may take the following nonnegative majorant, independent of the individual \(t,t',r,k\) once \(h\) is fixed:
+\[
+ {\cal M}(a,h)\ll
+ U \sum_{0\le j\ll\log(2U)}
+   2^{-j}\mathbf1_{\{\|2a\sqrt{df}\,h\|
+                      \ \ll (2^j+Q_0)/U\}} .
+\]
+If the indicated window has fixed positive width or greater, interpret that indicator as \(1\). This is the usual dyadic majorant of \(\min(U,\|\gamma-\gamma'\|^{-1})\), widened by the uniform correction. Products of weights belonging to different \(r,k\) have bounded variation in \(p/U\), so this geometric estimate does not assume smoothness of any \(t\)- or \(n\)-weight.
+
+Now \(df\) is nonsquare. The continued-fraction block-discrepancy proof of section 5 applies to the irrational \(2\sqrt{df}\). Group the product \(a h\ll A T_f\) by its divisor-many representations. The number of products in a window of width \(O(\eta)\) is at most
+\[
+ O_\epsilon\!\left(X^\epsilon(\eta A T_f+\sqrt{df})\right)
+\]
+(the logarithmic discrepancy is absorbed). The trivial bound is used for windows of fixed positive width. Applying this to the preceding dyadic majorant yields
+\[
+ \sum_{a\asymp A}\sum_{1\le h\ll T_f}{\cal M}(a,h)
+ \ll_\epsilon X^\epsilon(A T_f Q_0+U\sqrt{df}),
+\]
+where a possible \(A T_f\log(2U)\) is absorbed by \(X^\epsilon Q_0\), as \(Q_0\ge1\). Another Cauchy--Schwarz in \(a\) now gives
+\[
+ \sum_{a\asymp A}|Z_{a,v,f,d}|
+ \ll_\epsilon X^\epsilon A
+ \sqrt{U T_f\bigl(U+Q_0 T_f+U\sqrt{df}/A\bigr)}.
+\]
+
+Suppose the kernel dyads satisfy
+\[
+ D_s^2 F_s^3\le N\rho^{-8/3},\qquad D_s^3 F_s^2\le N.
+ \tag{B}
+\]
+They imply \((D_sF_s)^5\le N^2\rho^{-8/3}\) and hence
+\(\sqrt{df}\ll N^{1/5}\rho^{-4/15}\ll A\) on the adjacent high dyads. Absorb the last term into \(U\). Summing the two square-root terms over the fixed squarefree kernels in these dyads gives
+\[
+ \begin{split}
+ \sum_{d\asymp D_s,f\asymp F_s}
+  \left(U\sqrt{T_f}+\sqrt{Q_0}T_f\sqrt U\right)
+ &\ll N^{3/4}
+ \left(\rho D_s^{1/2}F_s^{3/4}
+      +\sqrt{Q_0}\rho^{1/2}D_s^{3/4}F_s^{1/2}\right)\\
+ &\ll N\rho^{1/3}.
+ \end{split}
+\]
+The first term uses the first inequality of (B); the second uses \(Q_0\ll\rho^{-1/3}\) and its second inequality. Summing over \(v\asymp P\) and multiplying the normalization \(B/(P L)\) therefore gives \(X^\epsilon MB\rho^{1/3}\), because \(AN/L\ll M\). Thus this sector is endpoint-compatible. In particular the symmetric subcase \(f,d\ll N^{1/5}\) satisfies (B) up to fixed dyadic constants. The proof also applies with the roles of \(u,v\) reversed.
+
+There is no extra absolute summation in \(n\) outside this calculation: the actual \(r,k\) pairs were already included in each \(Z_{a,v,f,d}\). The finite \(D\) correction was carried through the enlarged windows. This is a different argument from freezing the divisor weights in a smooth second Poisson transform.
+
+### Intersections and combination
+At most \(O(\sqrt{NF_s})\) possible \(n\) and \(O(\sqrt{PD_s})\) possible \(u\) belong to these dyads. For the high-dual gcd thresholds \(G_1,G_2\) of section 3, the intersection with \(\gcd(n,u)\ge G_1\) has mass
+\[
+ O_\epsilon(X^\epsilon NP\sqrt{PD_s}/G_1)
+\]
+by fixing the restricted \(u\) and counting \(n\) in divisor-many multiple progressions. The intersections with \(\gcd(n,v)\ge G_1\) and \(\gcd(u,v)\ge G_2\) respectively have masses
+\[
+ O_\epsilon(X^\epsilon P\sqrt{NPF_sD_s}/G_1),
+ \qquad O_\epsilon(X^\epsilon P\sqrt{NPF_sD_s}/G_2).
+\]
+For example in the first of these fix both restricted labels \(n,u\) and sum the divisor-many multiple classes for \(v\). All are \(O_\epsilon(X^\epsilon NP\rho^{1/3})\) under (B): \(D_s\ll B\) follows from \(D_s^3F_s^2\le N\); also
+\(\sqrt{D_sF_s}\ll N^{1/5}\rho^{-4/15}\), while \(G_1=\sqrt{BP}\rho^{-1/3}\) and \(G_2\ge G_1\). Grouped multiplicities are divisor-many as before.
+
+The previous sectors specified solely by squarefree kernels (including the \(u,v\) two-small-kernel sector of section 5a and any earlier one-small-kernel sectors) can be made disjoint from this one by excluding the corresponding fixed triples of kernel labels \(f,d,\operatorname{sf}(v)\) before the \(t,p\) sums. The analogous \(n,v\) sector can likewise be made disjoint. No such exclusion changes the oscillation in \(t,p\); the large-gcd exclusions are instead justified by the absolute intersection bounds just given. The remaining all-distinct region with large kernels continues to lack a signed mean estimate.
+
+Independent review: both the analytic and the mixed-energy reviewers passed the exact weighted Cauchy proof, finite correction, widened windows, scale transfer and overlap estimates. The coordinator independently checked the proof. The all-large high-frequency complement remains open.
