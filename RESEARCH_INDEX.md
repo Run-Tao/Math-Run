@@ -96,11 +96,14 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-376](carmichael/research/2027-01-01/C3-376-x-shared-k-gcd-carrier-bessel.md): integer carrier shift and real quadratic chirp Gram estimate for the large shared-k gcd sector.
 
 - [C3-377](carmichael/research/2027-01-01/C3-377-global-base-gap-all-gap-bridge.md): global base/difference separation and refined self-dual weights expand the smooth intermediate all-gap band to T^(8/3) at balance.
-- [C3-378](carmichael/research/2027-01-01/C3-378-rational-reversal-actual-radial-resonance.md): exact actual-factor radial-zero resonance in the rational reversal; nonzero weighted transfer remains open.
+- [C3-378](carmichael/research/2027-01-01/C3-378-rational-reversal-actual-radial-resonance.md): exact actual-factor radial-zero resonance and reviewed weighted nonzero repair on a restricted composite-denominator sector; generic residual remains open.
 - [C3-379](carmichael/research/2027-01-01/C3-379-short-product-paired-shared-divisor-sector.md): retained shared divisors and scaled second moments control all configurations with at least two strong singleton shares at the top sector.
 
 - [C3-380](carmichael/research/2027-01-01/C3-380-mixed-root-comb-seminorm-sector-transfer.md): actual weighted mixed root stationary transfer for selected rational sectors with growing modulation seminorms.
 - [C3-381](carmichael/research/2027-01-01/C3-381-local-congruence-cover-obstruction.md): obstruction to economical covers of relaxed row-adaptive congruence survivors; not an obstruction to covering exact solutions.
+
+- [C3-382](carmichael/research/2027-01-01/C3-382-two-disjoint-medium-pair-gcds-period-average.md): actual finite signed period average controls selected all-weak configurations with two medium disjoint pair gcds.
+- [C3-383](carmichael/research/2027-01-01/C3-383-shifted-reciprocal-spacing-all-gap.md): uniform common real shift reciprocal four-spacing via ordinary root spacing, removing the additional gap-bridge restriction.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
