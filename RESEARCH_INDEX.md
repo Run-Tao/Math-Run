@@ -1,0 +1,46 @@
+# Research index / 研究成果索引
+Updated 1 January 2027. This index distinguishes proof candidates, restricted unconditional lemmas, conditional reductions, finite checks, and unreviewed collaboration submissions. AI cross-review does not imply external human peer review. All original branches, commits and historical files are retained.
+
+## 1. Global result and target
+- [C3-136: 178/525 proof candidate](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md), currently the best internally reviewed whole-set candidate. The target `1/3 + ε` remains open.
+- [C3-38: 12/35 earlier candidate](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md).
+- [Detailed earlier chronology and certificate commands](RESEARCH_HISTORY.md).
+
+## 2. Reviewed current research, grouped by mechanism
+All entries below have independent AI mathematical cross-checks. Each result is valid only within its stated scope. None is a new global bound.
+
+| Theme | Results | Remaining obstruction |
+| --- | --- | --- |
+| Actual geometry and divisor incidence | [C3-289](carmichael/research/2027-01-01/C3-289-quadratic-base-pair-arbitrary-shape-surfaces.md), [C3-290](carmichael/research/2027-01-01/C3-290-gemini-primitive-center-near-pairs.md), [C3-291](carmichael/research/2027-01-01/C3-291-genus-zero-cell-sparsity.md), [C3-292](carmichael/research/2027-01-01/C3-292-short-image-lattice-small-norm-sectors.md), [C3-297](carmichael/research/2027-01-01/C3-297-fixed-edge-genus-zero-radical-pair-sparsity.md), [C3-299](carmichael/research/2027-01-01/C3-299-simultaneous-binary-forms.md), [C3-300](carmichael/research/2027-01-01/C3-300-small-ordinary-pair-determinant-aggregate.md), [C3-301](carmichael/research/2027-01-01/C3-301-small-simultaneous-form-minimum-aggregate.md), [C3-305](carmichael/research/2027-01-01/C3-305-local-all-k-cycle-balance-c4.md), [C3-306](carmichael/research/2027-01-01/C3-306-small-discriminant-inverse-class-divisor.md) | Generic large forms, separated incidences, and centered variance |
+| Exact torus and Fourier reductions | [C3-293](carmichael/research/2027-01-01/C3-293-additive-quadratic-digit-low-s-frequencies.md), [C3-294](carmichael/research/2027-01-01/C3-294-gemini-small-u-hyperbola-energy-improvement.md), [C3-295](carmichael/research/2027-01-01/C3-295-exact-small-discriminant-ideal-torus-chart.md), [C3-296](carmichael/research/2027-01-01/C3-296-exact-fourth-digit-low-order-k-frequencies.md), [C3-298](carmichael/research/2027-01-01/C3-298-full-torus-pair-energy.md), [C3-302](carmichael/research/2027-01-01/C3-302-continuous-large-sieve-center-frequency-diagonal.md), [C3-303](carmichael/research/2027-01-01/C3-303-torus-h-center-additive-energy.md), [C3-304](carmichael/research/2027-01-01/C3-304-exact-core-low-frequency-poisson.md) | Signed off-diagonal transfer, generic carry |
+| Radical phase and arithmetic deletion | [C3-307](carmichael/research/2027-01-01/C3-307-high-dual-radical-chirp-squareclasses.md), [C3-308](carmichael/research/2027-01-01/C3-308-high-dual-small-distinct-squarefree-kernels.md), [C3-309](carmichael/research/2027-01-01/C3-309-high-dual-one-small-squarefree-kernel.md), [C3-310](carmichael/research/2027-01-01/C3-310-high-dual-four-radical-squareclass-rank.md), [C3-312](carmichael/research/2027-01-01/C3-312-high-dual-small-four-product-kernel.md), [C3-314](carmichael/research/2027-01-01/C3-314-all-distinct-chirp-exact-additive-energy.md), [C3-316](carmichael/research/2027-01-01/C3-316-high-dual-large-pair-product-gcd.md) | Large independent squareclasses, finite near-collisions |
+| Smooth signed carrier and discrepancy | [C3-311](carmichael/research/2027-01-01/C3-311-homogeneous-triple-transform-carrier-sparsity.md), [C3-313](carmichael/research/2027-01-01/C3-313-joint-rk-centered-short-product-transform.md), [C3-315](carmichael/research/2027-01-01/C3-315-centered-filtered-discrepancy-criterion.md), [C3-317](carmichael/research/2027-01-01/C3-317-filtered-small-reduced-denominator.md), [C3-318](carmichael/research/2027-01-01/C3-318-signed-primitive-carrier-ray-cancellation.md), [C3-319](carmichael/research/2027-01-01/C3-319-radial-d-minus-one-gcd.md), [C3-320](carmichael/research/2027-01-01/C3-320-small-primitive-homogeneous-denominator.md), [C3-321](carmichael/research/2027-01-01/C3-321-h-first-dual-fixed-s-spacing.md) | Generic centered discrepancy, isolated primitive rays, inter-s spacing |
+
+### Selected newest mechanisms
+- [C3-318 · primitive-ray signed cancellation](carmichael/research/2027-01-01/C3-318-signed-primitive-carrier-ray-cancellation.md): exact integer determinant forces one ray per fixed cell; for power-high R/B and large primitive multipliers, smooth Poisson summation produces rapid decay. The small-multiplier and near-balance regions remain open.
+- [C3-320 · small primitive denominators](carmichael/research/2027-01-01/C3-320-small-primitive-homogeneous-denominator.md): a direct primary-chart count on the small-multiplier complement, without conflating transformed masks.
+- [C3-317 · small rational denominators](carmichael/research/2027-01-01/C3-317-filtered-small-reduced-denominator.md): a smooth, support-preserving estimate in the transformed carrier chart. Do not automatically combine it with primary-domain masks.
+- [C3-314 · exact additive energy](carmichael/research/2027-01-01/C3-314-all-distinct-chirp-exact-additive-energy.md): at diagonal scale for exact radical-frequency collisions; no approximate spacing theorem follows.
+- [C3-315 · filtered discrepancy](carmichael/research/2027-01-01/C3-315-centered-filtered-discrepancy-criterion.md): exact signed reduction and explicit excluded resonance; the needed estimate is conditional.
+- [C3-321 · corrected fixed-s energy](carmichael/research/2027-01-01/C3-321-h-first-dual-fixed-s-spacing.md): only the named fixed-s top-frequency sector; no inter-s transfer.
+
+## 3. Codex collaboration (PR #7)
+- [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
+- [Independent AI review record](carmichael/review/codex/PR7-independent-review.md) describes the review of all nineteen notes. [Research notes and finite verification files](carmichael/research/codex/) retain original filenames and provenance. Note 04 is explicitly conditional; all other restricted conclusions retain their hypotheses. Note 19 does not prove the full centered variance.
+- [PR #8 audit](carmichael/review/codex/PR8-edge-and-energy-audit.md); [PR #10 audit](carmichael/review/codex/PR10-pencil-review.md). These are review records, not approvals of all original PR claims.
+
+## 4. Preserved collaboration submissions and research backlog
+| Branch / submission | Status and disposition |
+| --- | --- |
+| [Gemini Waves 1–16](https://github.com/Run-Tao/Math-Run/tree/gemini/c3-true-one-third-waves1-16-20270101/carmichael/research/gemini_20270101) | Raw handoff kept intact; reviewed restricted derivatives appear in C3-290, 294 and subsequent notes. Do not treat the full submission as certified. |
+| [Antigravity C3 Round 3 / PR #8](https://github.com/Run-Tao/Math-Run/pull/8) | Partial review; mixed-pair and edge restrictions useful, but original implications require corrections. Retain source and audit separately. |
+| [Antigravity C3 Round 4 / PR #9](https://github.com/Run-Tao/Math-Run/pull/9) | Restricted CRT and short-vector claims useful; pointwise and rough-modulus claims need scope repairs. Retain original separately. |
+| [Antigravity C3 Round 5 / PR #10](https://github.com/Run-Tao/Math-Run/pull/10) | Harmonic windows and unit-form geometry useful with restricted hypotheses; Lean draft and full complement need further work. Retain original separately. |
+| [Goldbach PR #1](https://github.com/Run-Tao/Math-Run/pull/1) · [#2](https://github.com/Run-Tao/Math-Run/pull/2) · [#3](https://github.com/Run-Tao/Math-Run/pull/3) · [#4](https://github.com/Run-Tao/Math-Run/pull/4) · [#5](https://github.com/Run-Tao/Math-Run/pull/5) · [#6](https://github.com/Run-Tao/Math-Run/pull/6) | Historical separate Goldbach tracks; do not conflate their conditional claims with the C3 project. Original PRs retained. |
+| [All branches](https://github.com/Run-Tao/Math-Run/branches) | No branches or older commits deleted; independent work can continue and be reviewed before integration. |
+
+## 5. Strong Goldbach
+- [Research](research/), [reviews](reviews/), and [frontier](NEXT.md). Strong Goldbach remains unproved by this project.
+
+## 6. Contribution workflow
+New work should start on a topic branch. Label each claim PROVED (with exact scope), CONDITIONAL, NUMERICAL, REFUTED, or OPEN. Preserve source provenance, independent review records and reproducibility details. Integrate reviewed useful results into main; keep unreviewed or failed routes indexed on their branches. Never infer asymptotic proofs from a finite test. See [COLLABORATION.md](COLLABORATION.md).
