@@ -106,3 +106,24 @@ Comparison with the conductor tail already proved in C3-69. Actual m is even; si
 With F*=Kρ^(5/3), this is endpoint-compatible whenever F*≥1 and M^(2/3)ρ^(2/3)≪B (both named hard scales). Also F*≤sqrt M there. Thus, after this separately established conductor deletion, the uniform small-class cut permits U≤min(H*/K,sqrt(H*/F*)). This gives U=T^1 on the adjacent ray A=T^(3−δ), B=T³, K=T^(1+4δ/3), 0≤δ≤.1; U=T^(5/3) on historical T35 A=T^4,B=T^5,K=T^3. For a bounded conductor one retains the stronger threshold of Section 3. These are bounds for tuples with a small representative in the actual edge-ideal class. They do not claim that generic ideal classes have small representatives, and they do not dispose of the large-representative sector or the full endpoint.
 
 Independent review of Sections 4–5: arithmetic and review15 both PASS the maximal-order primitive coordinate allocation, all-prime clipped-depth ratio (including p=2), constant factorization and determinant, weighted conductor mass, conductor-tail use and both scale cutoffs. Root also checked these points. Working proof note only; no external review and no global class-distribution conclusion.
+
+## 6. Exact connection to the original relation lattice, and why class reduction alone does not finish the problem
+
+The common-class minimum can itself be described as a two-dimensional arithmetic lattice minimum, without a class-group algorithm. Keep the notation of Section 4 and put P=Norm(E_ab)=p_ab d_c/(d_a d_b). The primitive O-coordinate vector β_a=A'_a+(fa/d_a)ω, A'_a=(1+A0 a)/d_a, belongs to the ideal E_ab. Extend this primitive integer vector to a unimodular integral basis of O. In these coordinates the kernel of taking the determinant with β_a is its integral span. Because E_ab contains β_a and has index P as an integral lattice, membership of λ=X+Vω in E_ab is exactly
+    A'_a V−(fa/d_a) X=t P,   t∈Z.
+Thus the pairs (t,V) form the lattice
+    Λ={ (t,V)∈Z² : A'_a V≡t P mod fa/d_a }.
+Its determinant is fa/d_a, since gcd(A'_a,fa/d_a)=1 from gcd(1+A0 a,fa)=d_a. The displayed equation is bijective with λ∈E_ab by solving for the integer X.
+
+The two embedding coordinates of λ are exactly
+    Re λ=(m/(2f)+1/(fa))V−d_a P t/(fa),
+    Im λ=sqrt(|Δ_K|) V/2.
+Since |Δ_K|≈M²/f², the norm is uniformly comparable to (M/f)²V²+(d_a P/(fa))² t². The mixed term in the real coordinate cannot defeat the imaginary coordinate: the two expressions define a uniformly controlled linear shear after scaling. Divide by P≈AM d_c/(d_a d_b). This gives
+    Norm(λ)/P ≍ (K/f²) [(d_a d_c/d_b) t²+(d_a d_b/d_c) V²].
+For any nonzero λ∈E_ab, the integral ideal (λ) E_ab^(−1) represents the inverse class and has norm Norm(λ)/P. Conversely every integral representative I in the inverse class has product I E_ab=(λ) with integral λ∈E_ab and this norm ratio. Conjugation preserves norms and inverts classes, so the minimum integral representative norm in the original common class equals the minimum of Norm(λ)/P over nonzero λ∈E_ab. Therefore, up to the uniform constants for the dyadic box, the exact class-norm minimum is the minimum of the displayed quadratic form on nonzero (t,V)∈Λ.
+
+For f=1, all d_x=1, P=p_ab and A'_a≡1 mod a, P c≡b mod a. Hence Λ precisely becomes
+    Λ_{a;b,c}={ (t,V)∈Z² : cV−bt≡0 mod a },
+with determinant a. The smallest common class norm is comparable to K times the squared Euclidean shortest nonzero vector length in this ordinary relation lattice. This identifies the small-class sector with a very short integer linear relation among the three labels. It also quantifies the remaining obstruction: generic well-rounded relation lattices have squared shortest length of order a, for which the class norm is of order M, not sqrt(H*). Minkowski gives only the bound of order M (or M/f in the general weighted form, since the weighted lattice area is exactly of that order). None of these facts establishes that actual high-degree fibers have anomalously short relations. The class ideal count is valuable precisely on that restricted geometric sector, and cannot be silently promoted to a large-class average.
+
+Independent review: arithmetic independently PASSed the primitive-vector determinant criterion, norm comparability, ideal inverse-class correspondence, fundamental simplification and weighted Minkowski scaling. No further count is asserted in this section.
