@@ -55,3 +55,37 @@ In C3-470's exact completed far mean, coefficient M/q and Δ-range H=Q/M (up to 
 ## 4. Reproducibility scope
 
 Root reran the supplied local Python script: exit 0, 500 Gauss basis checks, 10 exact integer rows, 200 random algebra checks and exact rational exponent ledger. The Gauss reduction routine used floating coordinates, not exact arithmetic; no finite test constitutes the asymptotic proof. The raw report and checker remain with the local source branch; this independent audit does not promote the unreviewed claims.
+
+## 5. Missing congruence-divisor lemma is sufficient, but a stronger relaxed count
+
+Their proposed sum uses
+\[
+ S(q,s)=\sum_{1\le |y|\ll\sqrt T}
+ \sum_{\substack{a\asymp A,\ a\mid\sigma qy-a_1^*\\
+ a\equiv y a_2^*\pmod {a_1^*}}}1 .
+\]
+Actual neighbours are bounded by \(1+S\); consequently a proof of \(\sum_{b,c}S(bc,b+c)^2\ll X^\epsilon X^{2/3}/Q\) with all actual physical masks is SUFFICIENT for the direct target because the missing y=0 contribution costs \(O(Q)\), and \(Q^2\le X^{2/3}\) on the live boxes. It is not evidently an equivalent or minimal problem. In addition to actual positive m,k support it drops the exact shortest-vector Cramer y-range, and \(a\mid a_1^*(w-1)\) does not imply \(a\mid w-1\) without the appropriate gcd division. These relaxations matter.
+
+Here is an exact countermodel for the same **raw relaxed q,s** lemma with independent q and s in their dyads and \((q,s)=1\), not the physical factor shape. At cap \(A=Z^{13},B=Z^{15},C=Z^{17},M=Z^{18},Q=Z^{32}\), choose independent integers \(s\asymp C,w_0\asymp B\) and set
+\[
+ q=s w_0+1\asymp Q.
+\]
+Every such row has \((s,q)=1\), and the Gauss shortest vector is uniquely up to sign \((w_0,1)\) with \(a_1^*=\pm1\): its norm is \((1+o(1))/A<2/A\), any \(|a|\ge2\) gives norm \(\ge2/A\), a nonzero vector with \(a=0\) has |w|≥q and norm≥q/(AM), and other vectors with \(a=\pm1\) shift w by a nonzero multiple of q. Thus the congruence mod \(a_1^*\) is vacuous. In fact actual y on the original compact scaled box satisfies \(|y|\ll(AM+w_0 A)/q=o(1)\), so there are NO physical rows with y≠0. The proposed relaxed missing lemma nonetheless counts all \(y\le c\sqrt T\) in magnitude for any fixed \(c>0\).
+
+For each prime \(p\asymp A\) and integer \(2\le y\le c\sqrt T\), \(p>y\), \(p\mid q y-1\) is equivalent to
+\(s w_0 y\equiv1-y\pmod p\).
+Both s,w_0 intervals are much longer than p, so there are \(\gg BC/p\) solutions (take every nonzero s class, one w_0 class). For either sign convention of the shortest basis and \(\sigma\), choose the sign of y in the sum so the divisor condition becomes \(p\mid q y-1\). Prime count in a fixed A dyad and summation give
+\[
+ \sum_{s,w_0}S(s w_0+1,s)\gg Q\sqrt T/\log A .
+\]
+These are distinct relaxed (q,s) rows, of number \(\asymp Q\). Cauchy yields
+\[
+ \sum_{s,w_0}S(s w_0+1,s)^2
+   \gg Q T/(\log A)^2
+   \asymp A^2 M/(\log A)^2
+   =Z^{44}/\operatorname{polylog} Z,
+\]
+far above \(Z^{34}\). This is NOT a counterexample for the actual \((b,c)\) lemma, where \(q=bc,s=b+c\); it demonstrates both the necessity of retaining that true factor shape and the failure of any assertion based only on relaxed sizes, coprimality and these two lattice congruences. In particular the uniform Cramer bound is badly wasteful on these extreme short-vector rows. The actual proper y cutoff would remove every spurious term in the example.
+
+
+Independent internal audit PASS for this countermodel; no statement of failure on the actual factor sample.
