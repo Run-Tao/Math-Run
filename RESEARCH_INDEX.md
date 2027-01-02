@@ -300,6 +300,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-531](carmichael/research/2027-01-02/C3-531-actual-full-second-cross-zero-deletion.md): actual full h=0 second-plane zero determinant far-a retained sector ≤Z^(1035/26), with inherited gcd mask; both nonzero cross determinants remain.
 - [C3-532](carmichael/research/2027-01-02/C3-532-physical-nonzero-two-plane-conic-rigidity.md): exact nondegenerate physical residual two-plane conic, divisor-many c,c′ at fixed huge parameter tuple; occupied tuple count open.
 - [C3-533](carmichael/research/2027-01-02/C3-533-actual-off-factorial-self-consistent-bootstrap.md): self-consistent true full off-covariance bootstrap absorbs Z^8 S selected sectors (near δ and H, high first/second wedge contents) without old S cap; generic low-content residual open.
+- [C3-534](carmichael/research/2027-01-02/C3-534-prime-total-sum-rational-t-chart-weighted-h-completion.md): exact prime total-sum rational t chart with actual interval weights; signed one-variable completion Kp^(3/2) logs, no full mixed transfer.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
