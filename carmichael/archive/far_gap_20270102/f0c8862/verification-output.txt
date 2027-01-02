@@ -1,0 +1,27 @@
+$ python3 -I -B verify_far_gap_balanced_box.py
+=== 1. EXACT RATIONAL SCALE LEDGER (log_T, X = T^21) ===
+g=   2: L=   3, diag=   7, B1/dual_off=   8, C23/LS= 15/2, LemmaA_req=    9 (save   -1)
+g= 5/2: L= 7/2, diag=15/2, B1/dual_off=17/2, C23/LS=    8, LemmaA_req= 17/2 (save    0)
+g=11/4: L=15/4, diag=31/4, B1/dual_off=35/4, C23/LS= 33/4, LemmaA_req= 33/4 (save  1/2)
+g=   3: L=   4, diag=   8, B1/dual_off=   9, C23/LS= 17/2, LemmaA_req=    8 (save    1)
+Exact scale ledgers, exhaustive CS barrier, and adjacent ray checks: OK
+
+=== 2. 2D HESSIAN DEGENERACY & RANK-3 PHASE IDENTITY ===
+2D Hessian det == 0 and rank-3 phase mod 1 verified (max_err=9.095e-12)
+
+=== 3. COUNTEREXAMPLES 1 & 2 AND C3-394 vs CODEX-23 PARADOX ===
+Paradox check (N=32, L=32, A=6): NL=1024, N^2L/A=5461.3
+  J_smooth[1,2]/NL        = 1.0930  (tracks diagonal NL, NOT N^2L/A!)
+  J_zero[-.5,.5]/(N^2L/A) = 5.9049  (tau=0 coherent peak)
+  bin_sq / (N^2L/A)       = 2.9733  (positive C3-394 §6 floor)
+Counterexample 1 (A=10, N=80, L=20, #cop=952, #ord=1600):
+  max_|c|<=1 |I_arb| / (#cop * sqrt(y)) = 0.7827
+  L2(P_spike) / (#cop^2 / (A*L))        = 2.3518
+
+=== 4. TRUE SMOOTH PRODUCT SUM P_true(tau) ON [1,2] vs [0] ===
+True product K=3, U=A=27, N=81:
+  int_1^2 |P_1(tau)|^4 dtau / exact_diag4 = 0.9944  (no spike on [1,2]!)
+  int_-.5^.5 |P_1(tau)|^4 dtau / diag4    = 2.5210  (tau=0 coherent peak)
+
+ALL VERIFICATION CHECKS PASSED.
+exit 0
