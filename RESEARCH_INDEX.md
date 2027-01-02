@@ -359,6 +359,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [PR19 Note 38 adjacent short-k transfer](carmichael/research/2027-01-02/C3-PR19-adjacent-short-k-transfer.md): true fixed-(b,c) near-pair/diameter-triple counts at short k scale on the entire adjacent δ∈[0,1/10] line, strict margins and 12,025 exact degree types verified. Inherits determinant inputs; remaining separated moment open.
 
+- [Mixed rectangle and central rank-one obstruction](carmichael/research/2027-01-02/C3-mixed-rectangle-central-rank-one-obstruction.md): exact coupled two-coordinate difference, 2,781 composite/signed checks; all three rotation lattices of every genuine central anchor are rank one on hard small-K boxes, so generic rank-two positive spacing cannot control those true pairs. Remaining signed mean open.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
