@@ -20,7 +20,7 @@ This is absolute, not an assertion of near-Haar conditional mixing on the auxili
 
 ## 2. Correlated shear and Heisenberg representation
 Let p>3 prime, q≥2 coprime to p, n0,n1 units mod p, h unit mod q (n0,n1 need not coincide). Set
- F=F_{p,n1}⊗F_{q,−hbar},
+ F=F_{p,n1}⊗F_{q,hbar},
 with normalized unitary Fourier kernels p^-1/2 e_p(−n1 xy) and q^-1/2 e_q(−hbar ξζ) (hbar mod q). Let scale parameters U,V with fixed margins
  p^κ ≤ U,V,     UV ≤ p^(1/2−κ),                            (4)
 and U,V≪q in the intended application. Fixed constants and small power margins are harmless. On the tensor coordinate space define the genuine correlated support windows
@@ -77,4 +77,20 @@ Here h d unit q, so classical complete Kloosterman bound is O_ε(X^ε √q), inc
 The t sum may be taken outside S_{n,m,h} after h=h0 t because then S depends on h,m,n but not t. This is another genuine signed local gain (T=Z12 versus √q=Z6.5 at cap). If one now sums h completely inside this t completion, finite orthogonality returns the reciprocal-product phase mod q, so no automatic extra tensor contraction; do not conflate the two representations. The aggregate of (8) and this t bound under absolute frequency summation remains far above the direct pair target; no endpoint claim.
  
 This is an unconditional local power contraction using precisely stated external BSG/product-theorem ingredients, with actual shifted high-digit supports and both genuine mask digits generically. It may suggest a way to handle correlated masks via solvable auxiliary supports alongside separate signed frequency averaging, but does not supply the required full signed pair mean.
-Independent mathematical AI review passed Sections 1–3.1, including product-group flattening, auxiliary support and both generic mask digits. The total frequency average and resonant branches are not covered by this argument. No external peer review or global bound is claimed.
+
+### 3.2 Exact resonance n1=n−md=0 (separate improved bound)
+The p-kernel now equals 1, so do not apply the nontrivial Weil operator. On the selected n unit p and h unit q slice, keep exact q Fourier from the previous section. Sum the x and y directions of the transformed arrays:
+ AΣ(ξ)=q^-1/2 Σ_b w_b(b/B) e_{p²}(n bbar−p n bbar²)e_q(ξ b),
+ BΣ(ζ) analogously.
+Then S_{n,m,h}=Σ_{ξ,ζ} AΣ(ξ)BΣ(ζ)e_q(−hbar ξζ). In the benchmark p~q, B/p=Z2,C/p=Z4 both ≪p, one has
+ Σ_ξ |AΣ(ξ)|²≪_ε X^ε B,  Σ_ζ |BΣ(ζ)|²≪_ε X^ε C.         (9)
+Proof by exact q-Parseval. The A square is a sum over b,b' with b'≡b mod q. Write b'=b+q h0, |h0|≲B/q. The diagonal is O(B); for nonzero h0 in this range, q h0 is unit modulo p (q unit, |h0|<p). The signed smooth b-sum with the two unit conditions involves phase difference f(b)−f(b+q h0) modulo p², f(b)=n bbar−p n bbar². For each additive completion twist ℓ mod p², split b=b0+p i and sum the full p high digits. Stationary low-digit equation
+ ℓ + n[−b0^-2+(b0+q h0)^-2]≡0 mod p
+after clearing the two unit denominators is a nonzero polynomial of degree ≤4: distinct poles ensure nonzero, even if ℓ=0. Hence at most four stationary unit residues, each high sum has modulus ≤p. Completed sum ≤4p. Smooth completion of the b weight and its b+q h0 translate costs only X^ε (normalized finite Fourier ℓ¹ uniformly bounded by Poisson on these dyadic boxes). There are O(B/q) nonzero h0; their total is O(X^ε p B/q)=O(X^ε B). Same for C, using C/q≪p. This proof preserves exact unit masks at both b values and uses no unproved signed t-correlation. The coprimality-to-q masks may be dropped before the actual additive expansion as explained in §3, not removed from arbitrary physical data.
+
+Thus complete q-Fourier norm √q and (9) prove the true resonance bound
+ |S_{n,m,h}|≪_ε X^ε √(q B C),                              (10)
+at cap Z22.5, strictly below the generic complete tensor Z29. This is local and excludes h=0 or nonunit (except when using separate methods); only one m per n resonates. Combined with the signed t completion √q, absolute summation of h with normalization 1/q and one m with normalization 1/p gives ≤X^ε q√(BC)/p≈Z16 per fixed a pair. This is still above direct target Z8; do not assert resonance fully paid from (10).
+
+For the isolated h=0 and n1=0 intersection, the two own b,c sums separate, each bounded O(X^ε p) by the same method (single inverse phase modulo p², derivative equation ℓ−n b0^-2=0, ≤2 stationary residues). Smooth t shell is Σ_t w_t(t/T')e_p(m t), with m≡n dbar_p≠0. If q is prime (so all nonzero |t|≪q are units), its magnitude is O_J(T'(1+T'||m/p||)^−J), with exact Poisson tails. For each small m representative, n determined mod p and under |n|≤N X^ι≪p has at most one representative. Since n coefficient ≪1/N, summing all m shell tolerances yields O(X^ε p/N) for the t sum weighted over resonant n (use p/T'≥1 and the factor T'). Restoring 1/(p q) and p² bounds the combined h=0 resonance contribution by O(X^ε p²/(q N)), cap Z3 per a pair. This extra deletion is scoped to the prime q (or otherwise unmasked t shell) case; a composite q unit mask might be handled by its divisor expansion but is not needed here.
+Independent mathematical AI review passed Sections 1–3.2, including selected resonance cases with the specified unit/prime conditions. The complete frequency average and general resonance branches remain open; no global bound or external peer review is claimed.
