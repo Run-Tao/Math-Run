@@ -72,3 +72,40 @@ A nonnegative smooth enlargement of the multiplier in absolute value provides th
 
 
 **Independent AI mathematical audit §§1–4: PASS within the stated prime-a, prime-s or explicitly squarefree-s scopes.** Checked inverse-square reciprocity and correction error, finite Parseval, target A^45/8 or summed A^53/8, same-s CRT/Weil and intersection, exact quadratic Gauss and Kloosterman matrix transform, and positive Fejér lower counting on actual prime rows. The lower bound includes zero/low frequencies and is not a counterexample to the desired signed high-pass estimate. Generic distinct-s remains open. Root checked scope. Not human peer review.
+
+
+## 5. Center the actual residue vectors and remove all complete conic degeneracies
+
+Here restrict to the actual prime/prime dispersion family of §§1–4. For fixed a,s write m_s=sum_b M_{b,s-b}(n) (with the actual bounded compact interval/smooth weight). Since s prime >n, the inverse-square complete bound and interval completion give |m_s|<<X^epsilon sqrt B. Define the centered residue vector
+   Utilde_s(j)=U_s(j)−m_s/a.
+Its sum over j mod a is exactly zero; its additive Fourier transform coincides with Uhat_s at nonzero modes k and vanishes at k=0. Also sum_j |Utilde_s|² <=sum_j|U_s|²<<X^epsilon B by the already proved signed shift estimate in §2, and unnormalized Parseval gives sum_k|Utildehat_s(k)|²<<X^epsilon a B.
+
+The map j->j(s−j) sends the constant vector m_s/a to
+      V_s^mean(t)=(m_s/a)[1+chi_a(s²−4t)],
+where chi_a is the quadratic character with chi_a(0)=0; this is the exact number of roots of the quadratic. For any c,c' mod a the elementary complete character identity is
+  sum_{t mod a} chi_a(c−4t)chi_a(c'−4t)
+     = a−1 if c=c', and −1 otherwise.
+The unequal case follows by reducing to the sum of the quadratic character of X(X+d), d!=0 (equivalently the elementary hyperbola count after completing a square). Also each linear chi sum over t is zero. Thus writing M_c=sum_{actual s:s²=c mod a} m_s, we have the exact upper bound
+  a sum_t |sum_s V_s^mean(t)|²
+      <= |sum_s m_s|² + sum_c |M_c|²
+      << X^epsilon (B³+B³/a).
+Indeed each square residue class contains O(B/a) actual s since a~A<<B, and sum_s|m_s|²<<X^epsilon B². Sum over the smaller prime a to get O(X^epsilon A B³)=A^(11/2+epsilon), strictly smaller than the fixed-n target A^(45/8). The actual uncentered dispersion norm is therefore bounded by a constant times this budget plus the squared norm of the centered family Utilde pushed forward by the same map; conversely their centered norm is bounded by a constant times the original norm plus the mean budget. This is an orthogonal subtraction in the residue j and an explicit deterministic quadratic-character correction, not an assumption that q residues are uniformly distributed.
+
+For the centered field use exactly (5)–(6), now only k,k'!=0, and h=0 contributes zero. There are two further complete degeneracy unions that can be controlled inside the centered Gram.
+* If s²=s'² mod a (same or opposite larger-prime residue), there are O(B²/a) choices of (s,s') for each a. The map j->j(s−j) has at most two preimages, so each centered V vector retains squared norm O(X^epsilon B). By Parseval and Cauchy, the full sum over h of its cross product with another row is O(X^epsilon a B) in absolute value. Total over these actual distinct and equal s pairs and all a is O(X^epsilon A B³). No assumption about s-class cancellation is needed for this selected complete contribution.
+* If s²≠s'² but k²=k'², the exact complete kernel in (6) is S_a(D,0)=−1, since D=(s²−s'²)/4!=0. Thus for each such s,s' the normalized 1/a sum of the absolute products of coefficients with k'=±k is at most 2/a times the product of the two Utildehat L2 norms, i.e. O(X^epsilon B). Summing O(B²) actual pairs per a and all a gives again O(X^epsilon A B³).
+The cases are disjoint, and any unit phase factors in (6) preserve these estimates. This proves that every complete-conic degeneracy (and the h=0, k=0 or k'=0 contributions after centering) is already within the endpoint budget. The exact residual expression to be estimated is the signed aggregate
+   sum_{a prime~A} (1/a) sum_{s,s':s²!=s'² mod a}
+      sum_{k,k'!=0;k²!=k'^2 mod a}
+       Utildehat_s(k) conj(Utildehat_s'(k')) e_a((-s k+s' k')/2)
+       S_a((s²−s'^2)/4,(k²−k'^2)/4).                       (9)
+This aggregate is real by conjugate pairing in both labels, though individual terms are complex. A one-sided bound by A^(45/8+epsilon) would suffice; its negative part is also controlled if the entire original nonnegative norm is used with the removed contributions. A fixed-n bound or the corresponding n-average from (2) is sought. The proof so far bounds the removed sectors, not (9).
+
+There is an exact spectral reason why simply applying the norm to the nondegenerate Kloosterman entries does not improve the generic result. Push the actual centered coefficients with their unit factors onto square labels x=s²/4, y=k²/4 in F_a²:
+     Z_a(x,y)=sum_{s,k:s²/4=x,k²/4=y} Utildehat_s(k)e_a(−s k/2).
+The normalized convolution on this plane in (9), before omitting equal square labels, has kernel K(D,T)=sum_{h units}e_a(Dh+T/h) divided by a. Its unnormalized two-dimensional Fourier transform is exactly a² times the indicator of the hyperbola uv=1, by joint additive orthogonality in D,T. For the kernel K_nd(D,T)=1_{D T!=0}K(D,T), direct subtraction of the two lines gives its unnormalized eigenvalues at a Fourier frequency (u,v):
+  a² 1_{uv=1} − a 1_{u!=0} − a 1_{v!=0} + (a−1).
+Indeed the D=0 line transform is a1_{v!=0}, the T=0 line transform is a1_{u!=0}, and K(0,0)=a−1. On the hyperbola these eigenvalues remain a²−a−1, order a², so even after removing the genuine finite-field degeneracies the normalized operator still has norm of order a. This is a statement about the convolution operator, not the size or alignment of the actual Z_a. To finish (9) it is necessary to control the actual projection of this varying-modulus inverse-square field onto the hyperbola Fourier modes, not just its full L2 norm. This is the exact joint arithmetic content of the remaining cross-s problem. 
+
+
+**Independent audit §5: PASS within the actual prime/prime family.** The deterministic mean and degenerate Gram sectors are bounded by A B³, below the stated target; the exact nondegenerate Kloosterman convolution spectrum still has large eigenvalues on the hyperbola. No claim that the actual centered field aligns, or that its projection is small. Root checked algebra and scope. Internal AI audit, no human peer review.
