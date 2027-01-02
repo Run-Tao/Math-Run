@@ -163,6 +163,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-424](carmichael/research/2027-01-02/C3-424-hybrid-modular-real-denominator-differencing.md): true coupled modular/real fixed-order d differences with exact gcd and powerful numerator averages, K^(-3/8+ε) gain near Q and selected smooth low-denominator extension; no full outer diagonal or arbitrary overlap-normalized partition.
 - [C3-425](carmichael/research/2027-01-02/C3-425-worst-vertex-quartic-second-root-projection.md): actual low-height quartic cubic-coefficient rarity and primitive second-rational-root projection at the n176 worst vertex, under inherited determinant/rare-center inputs; selected large-root branch only, small root and global transfer open.
 
+- [C3-426](carmichael/research/2027-01-02/C3-426-sparse-rational-dispersion-cross-s-conic.md): true sparse-rational dispersion, same-s deletion and deterministic centered conic-degeneracy removal, exact hyperbola spectrum; generic actual distinct-s highpass remains.
+- [C3-427](carmichael/research/2027-01-02/C3-427-reciprocal-Farey-cell-contraction.md): true averaged Farey-cell square function, repeated-cell square-root contraction; four distinct cells remain open, no full recurrence.
+- [C3-428](carmichael/research/2027-01-02/C3-428-gemini-v2-far-gap-tail-audit.md): independent partial Gemini V2 audit; genuine balanced large-divisor Möbius tail and pointwise b-Poisson bounds, unresolved factor-dependent Mellin and missing cross-divisor terms.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
