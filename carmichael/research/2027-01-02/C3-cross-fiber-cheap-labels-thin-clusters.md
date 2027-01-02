@@ -1,0 +1,39 @@
+# Divisor projection and forced cheap labels in thin clusters
+
+Independently internally cross-checked working note, 2 January 2027. These are scoped arithmetic and geometric transfer lemmas, not an estimate for all nonpersistent points and not an unconditional new global exponent.
+
+## 1. Hypotheses and a fixed-label count across the two physical base coordinates
+
+Let 1<=A<=B<=C; let a,b range in fixed dyads of lengths O(A),O(B), with (a,b)=1. Let L=a+b, v=ab, D=v², E=L²-v, and Q(x)=Lx+v. For a horizontal position x in a positive O(C)-length dyad of size comparable to C, retain integral points (x,R,k) satisfying Q(x)R=Dk+E and the actual masks. Assume each k range has diameter smaller than Q(x) (as in the global paper's certified domains) so that at most one k and R exist at fixed a,b,x. Every Q(x) is coprime to D. All integers defining the problem have height polynomial in X; all fixed arities and dyadic comparison constants are independent of X.
+
+Fix distinct integer offsets t_1=0,t_2,...,t_m, integer weights w_i not all zero, and integer h, of polynomial height. Count (a,b,c) with x_i=c+t_i all positive and in the stated physical dyad, all m points on their common (a,b) fiber, and sum w_i R_i=h. The count is O_{m,epsilon}((AC+AB) X^epsilon), hence O_{m,epsilon}(AC X^epsilon). The constant is uniform for any fixed common polynomial height exponent.
+
+Indeed Q(x) ≡ a x and E ≡ a² mod b. Since (a,b)=1, x_i R_i ≡ a mod b. Multiply the label relation by the product of the x_i. Then b divides
+   N=h product_i(c+t_i) - a sum_i w_i product_{j!=i}(c+t_j).
+For fixed a,c, if N is nonzero there are at most X^epsilon choices for b by the divisor bound. If N=0, choose any fixed index i with w_i nonzero. Reduction modulo x_i gives
+   c+t_i divides a*w_i*product_{j!=i}(t_j-t_i),
+a nonzero integer of polynomial size which is independent of c. For each a there are X^epsilon exceptional c, each costing at most O(B) values of b. This proves the count. Positivity of all x_i and their distinctness are essential for this exception argument. The graph masks only remove tuples. For a specified list of J independently fixed labels the union is O(AC J X^epsilon). As a variant, for fixed t_i,w_i any lists of candidate h(a,c) of uniformly bounded polynomial height with at most J entries per a,c also give O((AC J+AB)X^epsilon): the N=0 divisor bound in the proof does not depend on h. No such variant is asserted for offsets chosen adaptively from b or weights depending arbitrarily on c.
+
+A parallel identity for the original m-variable is m(x) ≡ -1/L-1/x mod ab. Its individual shift versions may be projected in the same way: b divides (a h+sum w_i) product_i x_i + a sum_i w_i product_{j!=i}x_j when sum w_i m(x_i)=h. The exceptional zero is treated by the same nonzero divisor. Here the label sum w_i is an ordinary fixed integer, not a sum over projective root factors.
+
+## 2. Forcing small labels in a prescribed family of genuinely thin clusters
+
+Fix a nonnegative integer d (independent of X) and m=d+2. Within each (a,b) fiber consider a family of finite clusters of graph points with overlap bounded by a fixed L0, i.e. each individual point belongs to at most L0 of the chosen clusters. Each cluster has N>=N0>=2m distinct points, its abscissae lie in an interval of diameter at most T, and there is a real polynomial P of degree at most d, which may vary arbitrarily between clusters and fibers, such that |R-P(c)|<=V throughout that cluster. The polynomial itself is never enumerated. Set H=1+T/N0.
+
+Then all these clusters together have total membership at most
+   O_{d,L0,epsilon}(AC H^{d+1}(1+V H^{d(d+1)/2}) X^epsilon).
+This is a valid deletion at the endpoint scale on the sectors where the right-hand side is <=X^{1/3+epsilon}. It says nothing about points not in a provably thin, sufficiently populated family. One cannot presume nonpersistent root intersections have this shape.
+
+Proof. Order the points in one cluster by c. These coordinates are distinct by the graph property and N<=T+1. Group consecutive m points into floor(N/m)>=N/(2m) disjoint m-tuples. The sum of their horizontal spans is <=T. Consequently at least half of the groups have span <=2T/floor(N/m)<=4mT/N<=4mH. They witness a fixed positive fraction (>=1/4) of the original point mass; ungrouped tails and wide groups are paid by this fraction. This works also when T is close to N0. For a good group anchor the smallest c and write the remaining displacements as distinct integers 1<=t_2<...<t_m<=4mH. On rows t_i take the alternating signed maximal minors w_i of the Vandermonde matrix (1,t_i,...,t_i^d). Each minor is a product of d(d+1)/2 horizontal differences, hence is a nonzero integer of magnitude O_d(H^{d(d+1)/2}) (for d=0 it is an empty product). These integers depend only on the ordered displacements. Their linear combination of all columns is zero, hence sum_i w_i P(c+t_i)=0 for any unknown chosen P. The integer h=sum_i w_i R_i therefore has at most O_d(1+V H^{d(d+1)/2}) possible values, including zero. There are O_d(H^{d+1}) admissible tuples of offsets. Section 1 gives the total possible anchored groups for each label. Their multiplicity as selected groups is at most L0 because the same anchor point in one fiber cannot belong to more clusters and each cluster groups it at most once. Multiplying by at most m points per group and the preceding constant fraction proves the claim.
+
+For d=1, weights for offsets 0,r,s can be taken (s-r,-s,r) and h=r(R(c+s)-R(c))-s(R(c+r)-R(c)) is the signed doubled area. Thus an arbitrarily sheared strip of height V can be used with number of labels O((1+T/N0)^2(1+V(1+T/N0))). In this setting any integral difference (h=0 included) is accounted for. For d=0 the condition is a flat strip and the witness is a first difference. For d>=2 the higher Vandermonde forces a small integer despite unknown and unbounded real polynomial coefficients.
+
+## 3. Separate short-fiber arithmetic for triangles
+
+For fixed a,b and three positions c,c+r,c+s with nonzero distinct r,s in a single U window, the area h above satisfies
+   h Q(c)Q(c+r)Q(c+s) ≡ E L² r s (s-r) mod D.
+This is obtained by subtracting the two first reciprocal differences. Hence g=gcd(h,D)=gcd(rs(s-r),D). If h !=0, after dividing by g and inverting h/g we obtain a monic cubic in Q(c) modulo q=D/g. At each p^e||q the three-root-class argument by Lagrange interpolation (now four distinct candidate classes) gives at most 3 classes modulo p^ceil(e/3). CRT and invertibility of L thus bound the number of anchors c by O_epsilon(D^epsilon(1+U/q^{1/3})). If 0<|h|<=O(D/U³), then it is O_epsilon(D^epsilon). If h=0 then D|rs(s-r); when U³<D there are no such distinct positions. The global mesh has strictly positive minimum of D0−3u on the 18 uncut vertices, hence this exclusion applies for sufficiently large X. This per-(a,b) statement is distinct from the sharper cross-fiber caps for a restricted list of labels.
+
+## Provenance and limitations
+
+The graph and reciprocal congruences are inherited, not new. A targeted default-branch search identified C3-159 as a prior integral-fiber Sidon property obtained under a horizontal-times-vertical width hypothesis, and C3-442 already records the underlying reciprocal formula for m. C3-324 concerns variable offsets for a radial analytic carrier rather than this cross-(a,b) sparse label count; C3-383 concerns different shifted-reciprocal spacing. No exact prior copy of the cross-fiber statement and forced polynomial-cluster count was located in that search. This is not an exhaustive branch or external prior-art review. No assertion of worldwide novelty is made.
