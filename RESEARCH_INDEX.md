@@ -208,6 +208,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-463](carmichael/research/2027-01-02/C3-463-short-k-dual-h-gap-involution.md): exact short-k dual h-gap reparameterization, no independent saving.
 - [C3-464](carmichael/research/2027-01-02/C3-464-cheap-leading-root-infinity-counterexample.md): exact cheap-leading-root counterexample to inferring projective multiplicity from the top coefficient alone.
 - [C3-465](carmichael/research/2027-01-02/C3-465-noncollinear-local-full-factor-trace.md): local good-prime skeleton trace including the true factor equation, no short-interval global transfer.
+- [C3-466](carmichael/research/2027-01-02/C3-466-cap-raw-rank-one-rich-strip.md): actual rich-vertex deletion in the critical cap geometry.
+- [C3-467](carmichael/research/2027-01-02/C3-467-cap-raw-short-gap-spacing.md): cap short denominator and short-a raw spacing at target, other gaps open.
+- [C3-468](carmichael/research/2027-01-02/C3-468-actual-q-numerator-gcd-pruning.md): quadratic divisor recovery for actual q-phase numerator gcds; whole physical-factor cancellations removable before pair transfer.
+- [C3-469](carmichael/research/2027-01-02/C3-469-q-only-distinct-cross-autocorrelation-repair.md): exact signed same-frequency and small harmonic-gap removal, repairing the invalid Pólya–Vinogradov inference; large cross-frequency mean open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
