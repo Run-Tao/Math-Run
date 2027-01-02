@@ -40,3 +40,6 @@ The full single-neighbor divisor bound and pointwise M/A neighbor cap imply BM²
 ## Conclusion
 
 Several restricted arithmetic identities are useful, but the raw R5/R6 documents contain false witnesses and unjustified universal claims. Preserve them locally, retain only this reviewed scope and its exact repairs. The most direct current endpoint target is the C3-448 low-gcd distinct pair estimate, not the old K-lift stronger requirement. No 1/3 proof or external human peer review.
+
+
+[Reproducible finite diagnostic](check_gemini_r6_actual_trace.py), run exit 0 for p=3,5,7; the exact theorem remains the mathematical proof, not the numerical FFT.
