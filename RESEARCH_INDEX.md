@@ -218,6 +218,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-472](carmichael/research/2027-01-02/C3-472-joint-short-k-all-gcd-phase-cancellation.md): exact joint short-gap phase cancellation for all mutual gcds on the coprime branch, with overlapping prime-power description; no high mean bound.
 - [C3-473](carmichael/research/2027-01-02/C3-473-raw-cap-gcd-curvature-quadratic-norm-sectors.md): structured cap near-pair counts via gcd, curvature, and uniform quadratic norm recovery; generic spacing open.
 
+- [C3-474](carmichael/research/2027-01-02/C3-474-exact-rational-lift-involution-and-integral-window.md): exact rational-lift denominator and integral gap period, physical affine window and selected two-carrier Fourier involution; proves coordinate equivalence, not a signed gain.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
