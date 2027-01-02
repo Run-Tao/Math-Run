@@ -1,13 +1,16 @@
 # Research index / 研究成果索引
-Updated 1 January 2027. This index distinguishes proof candidates, restricted unconditional lemmas, conditional reductions, finite checks, and unreviewed collaboration submissions. AI cross-review does not imply external human peer review. All original branches, commits and historical files are retained.
+Updated 2 January 2027. This index distinguishes proof candidates, restricted unconditional lemmas, conditional reductions, finite checks, and unreviewed collaboration submissions. AI cross-review does not imply external human peer review. All original branches, commits and historical files are retained.
 
 ## 1. Global result and target
-- [C3-136: 178/525 proof candidate](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md), currently the best internally reviewed whole-set candidate. The target `1/3 + ε` remains open.
+- [PR #14 integral-quotient proof candidate](https://github.com/Run-Tao/Math-Run/pull/14) with [independent internal review](carmichael/review/codex/PR14-independent-global-transfer-audit.md): `29/86 + ε`, fixed-budget limiting candidate `104208155/309034224 + ε`; external mathematical review pending. The target `1/3 + ε` remains open.
+- [C3-136: 178/525 earlier proof candidate](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md).
+- [C3-448: direct distinct-pair endpoint reduction](carmichael/research/2027-01-02/C3-448-direct-light-fiber-pair-transfer.md); the high-conductor signed pair mean is unproved.
+- [C3-446: degree-linear Mahler height](carmichael/research/2027-01-02/C3-446-linear-degree-projective-mahler-height.md) and [C3-450: weighted auxiliary kernel height](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md): new structural mechanisms, not global-count claims.
 - [C3-38: 12/35 earlier candidate](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md).
 - [Detailed earlier chronology and certificate commands](RESEARCH_HISTORY.md).
 
 ## 2. Reviewed current research, grouped by mechanism
-All entries below have independent AI mathematical cross-checks. Each result is valid only within its stated scope. None is a new global bound.
+All entries below have independent AI mathematical cross-checks. Each result is valid only within its stated scope. The additional global candidate is separately identified above; the restricted mechanisms do not independently prove the global bound.
 
 | Theme | Results | Remaining obstruction |
 | --- | --- | --- |
@@ -23,6 +26,179 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-314 · exact additive energy](carmichael/research/2027-01-01/C3-314-all-distinct-chirp-exact-additive-energy.md): at diagonal scale for exact radical-frequency collisions; no approximate spacing theorem follows.
 - [C3-315 · filtered discrepancy](carmichael/research/2027-01-01/C3-315-centered-filtered-discrepancy-criterion.md): exact signed reduction and explicit excluded resonance; the needed estimate is conditional.
 - [C3-321 · corrected fixed-s energy](carmichael/research/2027-01-01/C3-321-h-first-dual-fixed-s-spacing.md): only the named fixed-s top-frequency sector; no inter-s transfer.
+
+### New reviewed branch results · after the main consolidation
+
+- [C3-322](carmichael/research/2027-01-01/C3-322-radial-mixed-shifted-gcd-lattice.md): fixed-family shifted gcd lattice and resonant-line deletion.
+- [C3-323](carmichael/research/2027-01-01/C3-323-centered-bilinear-transfer-y-variance.md): centered bilinear transfer with the y-side variance unconditionally bounded; the weighted x variance is the precise remaining hypothesis.
+- [C3-324](carmichael/research/2027-01-01/C3-324-variable-offset-radial-carrier-deletion.md): growing-offset exact divisor sector.
+- [C3-325](carmichael/research/2027-01-01/C3-325-dual-x-center-diagonal-pair-sectors.md): equal, same-label, close-label and tiny rational target x-center pair bounds; no full centered estimate.
+- [C3-326](carmichael/research/2027-01-01/C3-326-radial-small-slope-denominator.md): adaptive exact slope denominator count.
+
+- [C3-327](carmichael/research/2027-01-01/C3-327-dual-x-spectral-gap-near-m-covariance.md): unconditional smooth x spectral gap and near-dual-index covariance at the target scale; generic separated covariance unproved.
+
+- [C3-328](carmichael/research/2027-01-01/C3-328-centered-x-small-a-gap-fourier-covariance.md): centered x near-label Fourier covariance and all-gap small Fourier product-kernel pairs.
+- [C3-329](carmichael/research/2027-01-01/C3-329-dual-x-low-t-integral-resonance.md): low-t exact integral resonance.
+- [C3-330](carmichael/research/2027-01-01/C3-330-dual-x-far-m-small-reconstructed-denominator.md): far-m shared-residual small-denominator sector.
+- [C3-331](carmichael/research/2027-01-01/C3-331-centered-x-signed-quadratic-a-gap.md): signed quadratic averaging extends the controlled a-gap.
+- [C3-332](carmichael/research/2027-01-01/C3-332-x-rational-fourier-comb-covariance.md): exact dual-frequency coincidences and nonresonant signed progressions.
+- [C3-333](carmichael/research/2027-01-01/C3-333-actual-x-major-arc-peak.md): genuine pointwise coherent peaks; no obstruction to the integrated variance.
+
+- [C3-334](carmichael/research/2027-01-01/C3-334-far-m-centered-common-residual-kernel.md): exact separated covariance reduction to a common-residual zero-integral kernel with product congruences retained.
+- [C3-335](carmichael/research/2027-01-01/C3-335-x-rational-fourier-major-arcs.md): integrated control of rational Fourier major arcs, including integer spikes.
+- [C3-336](carmichael/research/2027-01-01/C3-336-centered-x-signed-joint-denominator-average.md): joint homogeneous Poisson and divisor averaging extends the signed centered x gap sector to scale T^(5/3) at balance.
+
+- [C3-337](carmichael/research/2027-01-01/C3-337-x-outer-determinant-large-common-divisor-cancellation.md): signed outer determinant cancellation in coherent long inner progressions.
+- [C3-338](carmichael/research/2027-01-01/C3-338-weighted-root-short-divisor-fourth-moment-chart.md): centered rectangular divisor moment equivalence and exact fourth-frequency diagonal; near unequal sums open.
+- [C3-339](carmichael/research/2027-01-01/C3-339-centered-x-all-gap-lower-product-dyads.md): all-gap covariance in lower product dyads.
+- [C3-340](carmichael/research/2027-01-01/C3-340-far-quadratic-rational-carrier-energy.md): exact far quadratic carrier transform and unconditional reciprocal-side energy.
+- [C3-341](carmichael/research/2027-01-01/C3-341-x-affine-hecke-joining-obstruction.md): affine Hecke joining, cover and arbitrary-test mixing obstruction, not a specific-test counterexample.
+- [C3-342](carmichael/research/2027-01-01/C3-342-x-homogeneous-diagonal-small-pair-squareclass.md): homogeneous exact center and small pair squareclass sectors.
+
+- [C3-343](carmichael/research/2027-01-01/C3-343-centered-x-far-gap-mixed-radical-fourth.md): lower product dyads of the mixed far-gap fourth moment; generic weighted fourth moment open.
+- [C3-344](carmichael/research/2027-01-01/C3-344-affine-x-joining-exact-haar-mean.md): exact all-gcd Haar covariance mean, not the finite horocycle-to-Haar transfer.
+- [C3-345](carmichael/research/2027-01-01/C3-345-product-radical-y-low-mid-variance.md): unconditional product-radical low/intermediate centered Fourier variance.
+- [C3-346](carmichael/research/2027-01-01/C3-346-x-quartic-weil-narrow-rational-arcs.md): signed quartic-Weil cancellation on selected narrow rational arcs.
+- [C3-347](carmichael/research/2027-01-01/C3-347-x-center-small-primitive-denominator-ratio.md): direct centered large denominator gcd sector, restricted nonzero residuals and exact center equality.
+- [C3-348](carmichael/research/2027-01-01/C3-348-thin-siegel-zero-frequency-gap-character.md): actual thin Siegel exact Fourier resonance, inverse-square trace character; nonzero near gaps open.
+
+- [C3-349](carmichael/research/2027-01-01/C3-349-x-quartic-weil-prime-powers-four.md): averaged quartic completion at prime-power exponents at most four.
+- [C3-350](carmichael/research/2027-01-01/C3-350-weighted-short-product-distinct-shift-trace.md): exact repeated-shift deletion and conditional four-distinct-shift trace, with relaxed-input obstruction.
+- [C3-351](carmichael/research/2027-01-01/C3-351-x-modular-frame-shear-discrepancy.md): individual modular shear discrepancy and its joint-constraint limitation.
+- [C3-352](carmichael/research/2027-01-01/C3-352-x-kloosterman-sheaf-squarefree-natural-arcs.md): four-variable Kloosterman sheaf cancellation, strict saving on all squarefree natural-width arcs without gcd masks.
+- [C3-353](carmichael/research/2027-01-01/C3-353-thin-siegel-determinant-hecke-disjoint-lifts.md): exact determinant-level Hecke lift factorization and disjoint support norm, not a short-path restriction theorem.
+
+- [C3-354](carmichael/research/2027-01-01/C3-354-polynomial-prime-power-linear-twist-average.md): fixed-degree stationary-tree average of additive linear twists at arbitrary prime powers.
+- [C3-355](carmichael/research/2027-01-01/C3-355-x-all-denominator-broadened-sheaf-arcs.md): all denominator and label masks removed, with integrated submersion power widening of sharp rational arcs.
+- [C3-356](carmichael/research/2027-01-01/C3-356-product-y-mixed-moment-equivalence.md): two-sided Fresnel equivalence to a separated mixed root moment, not a bound for that moment.
+- [C3-357](carmichael/research/2027-01-01/C3-357-x-sharp-cone-broadened-arcs.md): conic homogeneity and modulated tangent patches widen sharp and smooth rational arcs by up to T^(1/2−2δ/3) over natural width, still far from full Dirichlet width.
+
+- [C3-358](carmichael/research/2027-01-01/C3-358-x-centered-determinant-zero-arc.md): exact common centered determinant-frequency partition and negligible zero arc.
+- [C3-359](carmichael/research/2027-01-01/C3-359-mixed-short-product-crt-centered-pairs.md): per-displacement zero mean and exact mixed CRT pair-train correlation.
+- [C3-360](carmichael/research/2027-01-01/C3-360-thin-affine-determinant-spectral-twist.md): exact geometric determinant twist, uniform Haar Riemann formula for selected frequency masks.
+- [C3-361](carmichael/research/2027-01-01/C3-361-product-y-exact-reduced-farey-diagonal.md): full-period reduced-Farey fourth diagonal for actual weighted rational combs.
+- [C3-362](carmichael/research/2027-01-01/C3-362-x-cone-fourier-l1-sharpness.md): sharpness of the absolute conormal Fourier norm loss for admissible weights; no arithmetic counterexample.
+
+- [C3-363](carmichael/research/2027-01-01/C3-363-x-small-d-determinant-t-sparse-k-resonance.md): selected small-gap determinant frequency estimates from sparse k resonances.
+- [C3-364](carmichael/research/2027-01-01/C3-364-x-intermediate-joint-quadratic-poisson.md): joint four-variable quadratic Poisson and signed removal of the dual near-pair density, controlling a wider intermediate band.
+- [C3-365](carmichael/research/2027-01-01/C3-365-x-finite-field-parabolic-shear-trace.md): exact modular parabolic shear correlations and complete graph-line cancellation for all linear twists except one explicit possible degeneracy via Salié curve; real conormal graph transfer unproved.
+- [C3-366](carmichael/research/2027-01-01/C3-366-x-low-determinant-frequency-signed-t-stationary.md): uniform off-diagonal low determinant frequency signed t integration.
+- [C3-367](carmichael/research/2027-01-01/C3-367-x-larger-denominator-selected-arcs.md): selected larger-denominator arcs and the absolute-completion coverage limitation.
+
+- [C3-368](carmichael/research/2027-01-01/C3-368-x-intermediate-self-dual-transfer.md): verified exact smooth intermediate self-duality and weight transfer; all-gap U≤T^(5/2−2δ), larger far-gap scale; generic highest-frequency covariance remains open.
+- [C3-369](carmichael/research/2027-01-01/C3-369-strong-shared-crt-fourth-finite-period-sector.md): finite-interval mixed fourth bound under strong singleton shared-modulus conditions, not a weak-cut bound.
+
+- [C3-370](carmichael/research/2027-01-01/C3-370-x-affine-shear-all-linear-twist.md): uniform modular affine shear correlation for nonzero linear twists.
+- [C3-371](carmichael/research/2027-01-01/C3-371-weighted-root-pair-sum-small-denominator-near-sector.md): divisor completion of selected near-frequency rational pair sums, including small raw numerator at large reduced denominator.
+- [C3-372](carmichael/research/2027-01-01/C3-372-localized-mixed-radical-spacing.md): localized aggregate spacing and ordinary B-process at smaller gap dyads; extends the far-gap product cutoff to a specified small-gap band, refined using asymmetric and phase-compatible subblocks.
+
+- [C3-373](carmichael/research/2027-01-01/C3-373-one-weak-singleton-signed-average.md): signed finite-progression average of one weak shared modulus, uniform in its size in the top sector.
+- [C3-374](carmichael/research/2027-01-01/C3-374-short-product-large-pair-gcd-signed-finite-sector.md): signed large-pair gcd sector controlled by a divisor-averaged second moment, with actual finite interval retained.
+
+- [C3-375](carmichael/research/2027-01-01/C3-375-x-real-conormal-signed-carrier-averages.md): signed real-parabola double carrier-stationary transform, strict selected broad-branch saving.
+- [C3-376](carmichael/research/2027-01-01/C3-376-x-shared-k-gcd-carrier-bessel.md): integer carrier shift and real quadratic chirp Gram estimate for the large shared-k gcd sector.
+
+- [C3-377](carmichael/research/2027-01-01/C3-377-global-base-gap-all-gap-bridge.md): global base/difference separation and refined self-dual weights expand the smooth intermediate all-gap band to T^(8/3) at balance.
+- [C3-378](carmichael/research/2027-01-01/C3-378-rational-reversal-actual-radial-resonance.md): exact actual-factor radial-zero resonance and reviewed weighted nonzero repair on a restricted composite-denominator sector; generic residual remains open.
+- [C3-379](carmichael/research/2027-01-01/C3-379-short-product-paired-shared-divisor-sector.md): retained shared divisors and scaled second moments control all configurations with at least two strong singleton shares at the top sector.
+
+- [C3-380](carmichael/research/2027-01-01/C3-380-mixed-root-comb-seminorm-sector-transfer.md): actual weighted mixed root stationary transfer for selected rational sectors with growing modulation seminorms.
+- [C3-381](carmichael/research/2027-01-01/C3-381-local-congruence-cover-obstruction.md): obstruction to economical covers of relaxed row-adaptive congruence survivors; not an obstruction to covering exact solutions.
+
+- [C3-382](carmichael/research/2027-01-01/C3-382-two-disjoint-medium-pair-gcds-period-average.md): actual finite signed period average controls selected all-weak configurations with two medium disjoint pair gcds; reciprocal-denominator mean removes the upper frequency side condition.
+- [C3-383](carmichael/research/2027-01-01/C3-383-shifted-reciprocal-spacing-all-gap.md): uniform common real shift reciprocal four-spacing via ordinary root spacing, removing the additional gap-bridge restriction.
+
+- [C3-384](carmichael/research/2027-01-01/C3-384-x-cross-q-reciprocal-carrier-stationary.md): exact reciprocal completion and signed average over the actual smooth q dyad, obtaining a further broad separated-sector gain via q-Gaussian and two-dimensional dual-carrier stationary differences.
+
+- [C3-385](carmichael/research/2027-01-01/C3-385-x-cross-q-nonunit-d-extension.md): exact nonunit d congruence-lattice completion, cancelling the trace multiplicity and preserving the selected signed bound.
+- [C3-386](carmichael/research/2027-01-01/C3-386-mixed-ordinary-product-two-pair-period-average.md): forward/reverse selected mixed period estimates and integrated compatible derivative mass by sampled Parseval; corrected actual moderate-gap extension with true product modulation cost.
+- [C3-387](carmichael/research/2027-01-01/C3-387-comb-near-quotient-rotation-sector.md): weighted rational shift rotation controls selected mixed reciprocal near-quotient sectors with true adjacent seminorm costs.
+- [C3-388](carmichael/research/2027-01-01/C3-388-symmetric-jet-cover-obstruction.md): exhaustive rectangular downward-jet budget obstruction in the exact symmetric chart; not an obstruction to economical occupied-cell or other methods.
+
+- [C3-389](carmichael/research/2027-01-01/C3-389-square-character-local-l1-sharpness.md): exact local square-character Kloosterman pullback, sharp Fourier L1 and complete shift autocorrelation; signed mixed-modulus correlation still open.
+- [C3-390](carmichael/research/2027-01-01/C3-390-x-zero-q-mode-outer-ad-divisor-average.md): independent actual a,d divisor mean in the zero q-Poisson mode, relative T^-3 saving on that selected mode only.
+
+- [C3-391](carmichael/research/2027-01-01/C3-391-x-all-gcd-union-general-q-mode-ad-average.md): exact gcd-class union and signed independent a,d mean for every fixed q-Poisson mode, actual separated broad sector only.
+- [C3-392](carmichael/research/2027-01-01/C3-392-real-conormal-carrier-averaged-shear.md): modular coefficient relation and signed carrier-averaged real strip lemma under joint smoothness hypotheses.
+- [C3-393](carmichael/research/2027-01-01/C3-393-continuous-gap-modulation-diagonal-mixed-fourth.md): actual continuous gap Fourier modulation and two-coordinate spacing give diagonal mixed root bound, reaching the highest product scale on small-gap balanced dyads; reciprocal curvature refines the gap bound.
+
+- [C3-394](carmichael/research/2027-01-01/C3-394-global-gap-pair-spacing-top-medium.md): global comparable-gap pair spacing and direct radial-shell transfer reaches the highest product scale through G≤K² at balance and the stated uniform adjacent gap sector; explicit positive-density obstruction beyond the natural balanced boundary.
+
+- [C3-395](carmichael/research/2027-01-01/C3-395-gap-retained-product-pair-l2.md): independent alias-free retained-gap Fourier pair L2 and reciprocal curvature proof, matching the balance range but weaker than C3-394 on skew rays.
+
+- [C3-396](carmichael/research/2027-01-01/C3-396-x-cross-q-all-positive-d-scales.md): all positive nonzero d-scales in the selected smooth separated broad branch, retaining the signed stationary improvement.
+- [C3-397](carmichael/research/2027-01-01/C3-397-x-cross-q-all-separated-signs.md): exact sign orientations of the reviewed nonzero d branch, including the potentially resonant short-d deletion.
+- [C3-398](carmichael/research/2027-01-01/C3-398-x-cross-q-shrinking-conormal-angle.md): actual compressed normal patch extends to shrinking separation θ≥T^(-1/2), still excluding the remaining angular degeneration.
+- [C3-399](carmichael/research/2027-01-01/C3-399-x-outer-single-approximant-mean.md): one rational approximant per d provides stronger selected top-d all-mode arithmetic averaging.
+
+- [C3-400](carmichael/research/2027-01-01/C3-400-x-swapped-normal-all-angle-broad.md): nonsingular swapped-normal chart controls all matched conormal angles at the stated broad height; exact d=0 endpoint branch.
+- [C3-401](carmichael/research/2027-01-02/C3-401-actual-center-exceptional-dirichlet-arcs.md): true inverse-square centers and restricted determinant Hölder average remove the exceptional approximation rows in the narrow HB residual; generic well-conditioned centers remain open.
+- [C3-402](carmichael/research/2027-01-02/C3-402-actual-broad-conormal-height-transport.md): actual common carrier height transport with exact smaller physical amplitude / larger q-mode compensation; upper heights only.
+- [C3-403](carmichael/research/2027-01-02/C3-403-positive-center-broad-arc-all-height.md): all-frequency exhaustion and moving approximant cutoff give T^(120/11+2δ/3+ε) for the entire fixed smooth positive-center broad rational-arc discrete–discrete term, including d=0; still above T^8 and not the full covariance.
+
+- [C3-404](carmichael/research/2027-01-02/C3-404-direct-whole-band-curved-strip-benchmark.md): direct curved thin-strip discrepancy gives T^(32/3−δ/9+ε)/C₀ for the smoothly unmasked full t ≍ 1/H band; not transferable to arbitrary selected rational arc weights.
+- [C3-405](carmichael/research/2027-01-02/C3-405-additive-conductor-primitive-gap-signed.md): exact short-factor additive-frequency conductor fibres and shifted root vector estimate, with separate Möbius and finite Fourier inversion allowing sharp primitive-gap and content masks on selected harmonics; generic dense harmonic sector remains open.
+
+- [C3-406](carmichael/research/2027-01-02/C3-406-HB-signed-top-frequency-equivalence.md): exact two-sided Fejér-stack and smooth lowpass reduce the HB positive majorant to one fixed weighted signed high-frequency real-part sum J<n≤H, J=X^(3/32); no estimate for that remaining sum.
+- [C3-407](carmichael/research/2027-01-02/C3-407-mixed-bilinear-rescaled-rational-arcs.md): exact product-denominator rescaling and signed bilinear completion control the natural rational arcs with denominator through K^(5/2) at balance; full unmasked denominator sums, not isolated conductor-one or the complementary arcs.
+- [C3-408](carmichael/research/2027-01-02/C3-408-residue-star-rational-and-conic-rigidity.md): true enlarged residue-star divisor labels on fixed rational graphs, integer-parametric families and conics, with prime-power rigidity appendix; no small curve cover or bound for the physical zero-residue star.
+
+- [C3-409](carmichael/research/2027-01-02/C3-409-physical-zero-star-square-sieve-completion.md): physical nonzero-square discriminant with Gauss/Salié and reciprocal graph completion; pointwise unit modulus and aggregate all-gcd square sieve (HB 41/120), not global.
+- [C3-410](carmichael/research/2027-01-02/C3-410-gemini-far-gap-balanced-box-audit.md): independent partial audit of the local Gemini far-gap handoff, valid balanced sufficient L² lemma and precise corrections to unproved mixed sharpness, uncentered Voronoi, numerical and skew scopes; original local branch not merged.
+- [C3-411](carmichael/research/2027-01-02/C3-411-signed-a-square-sieve-all-gcd.md): signed outer-a three-dimensional CRT completion and square sieve across all gcd classes, with primary curve and toric inputs; HB 27/80 and v78 23/68 locally below the 179/528 candidate, no general box or global improvement.
+
+- [C3-412](carmichael/research/2027-01-02/C3-412-native-reciprocal-radical-double-sieve.md): exact native-band reciprocal and radical double-sieve, weighted coefficient-family estimate T^(17/2+7δ/3), intermediate range U≤T^(8/3−11δ/9) uniformly, and improved retained skew gap cutoff G≤T^(2−19δ/9); remaining larger-gap centered energy open.
+- [C3-413](carmichael/research/2027-01-02/C3-413-factorized-conductor-signed-differencing.md): signed differencing and frequency averages on specified factorized/squarefree conductor sectors; improves broader bounded-frequency-weight completion, not existing positive majorant or endpoint.
+- [C3-414](carmichael/research/2027-01-02/C3-414-prime-prime-shared-harmonic-covariance.md): exact shared dual integer harmonic and complete twisted prime/prime covariance using actual local curves; incomplete joint signed average remains.
+
+- [C3-415](carmichael/research/2027-01-02/C3-415-signed-denominator-reciprocal-progression.md): third actual signed average on smooth high-detuning reciprocal denominator progressions, fixed power contraction even on wider denominator dyads; generic complement open.
+- [C3-416](carmichael/research/2027-01-02/C3-416-stationary-H-hybrid-gram.md): true real stationary-action spacing plus selected modular-gcd and generic near/medium action-difference Gram sector; very far differences remain unresolved.
+- [C3-417](carmichael/research/2027-01-02/C3-417-dense-harmonic-cell-energy.md): diagonal-size one- and two-cell dense harmonic envelope energies at balance, plus artificial coefficient/shift diagnostics that preclude norm-only cross-cell transfer.
+- [C3-418](carmichael/research/2027-01-02/C3-418-signed-cross-cell-crt-product-fourth.md): signed actual product-reciprocal fourth in selected coprime raw/dual labels through internal gap H≤K² and selected large near-equal gaps HΔ≤K⁴ via joint stationary CRT and curved-strip averaging; not mixed covariance or physical gap G.
+- [C3-419](carmichael/research/2027-01-02/C3-419-auxiliary-local-t-frequency-transform.md): exact local auxiliary four-dimensional square-character transform off explicit exceptional Newton face; no justified transfer to the moving physical modulus.
+
+- [C3-420](carmichael/research/2027-01-02/C3-420-cross-s-cubic-conductor-switch.md): actual shared-harmonic cross-s CRT congruence with cubic center and exact reverse completion to the original trace pair; no automatic short-rectangle cancellation.
+- [C3-421](carmichael/research/2027-01-02/C3-421-prime-square-quartic-local-correlations.md): dominant prime-square quartic complete parameter-shift correlations and genuine isolated incomplete parameter average, with exact complementary-CRT cancellation caveat; full coupled real phase remains open.
+
+- [C3-422](carmichael/research/2027-01-02/C3-422-swapped-x-modulus-Kloosterman-mean.md): exact physical swapped-modulus graph and sufficient signed weighted Kloosterman mean; actual varying-modulus mean remains unproved.
+- [C3-423](carmichael/research/2027-01-02/C3-423-native-centered-radical-reciprocal-bootstrap.md): exact forward conditional centered bootstrap, unconditional reverse centered reciprocal energy A²K⁵ at balance (diagonal A²K⁴ for G≤K²), and exact two-way smooth gap-retained comb kernel equivalence. The generic high-gap factor K is open; no global exponent improvement.
+
+- [C3-424](carmichael/research/2027-01-02/C3-424-hybrid-modular-real-denominator-differencing.md): true coupled modular/real fixed-order d differences with exact gcd and powerful numerator averages, K^(-3/8+ε) gain near Q and selected smooth low-denominator extension; no full outer diagonal or arbitrary overlap-normalized partition.
+- [C3-425](carmichael/research/2027-01-02/C3-425-worst-vertex-quartic-second-root-projection.md): actual low-height quartic cubic-coefficient rarity and primitive second-rational-root projection at the n176 worst vertex, under inherited determinant/rare-center inputs; selected large-root branch only, small root and global transfer open.
+
+- [C3-426](carmichael/research/2027-01-02/C3-426-sparse-rational-dispersion-cross-s-conic.md): true sparse-rational dispersion, same-s deletion and deterministic centered conic-degeneracy removal, exact hyperbola spectrum; generic actual distinct-s highpass remains.
+- [C3-427](carmichael/research/2027-01-02/C3-427-reciprocal-Farey-cell-contraction.md): true averaged Farey-cell square function, repeated-cell square-root contraction; four distinct cells remain open, no full recurrence.
+- [C3-428](carmichael/research/2027-01-02/C3-428-gemini-v2-far-gap-tail-audit.md): independent partial Gemini V2 audit; genuine balanced large-divisor Möbius tail and pointwise b-Poisson bounds, unresolved factor-dependent Mellin and missing cross-divisor terms.
+
+- [C3-429](carmichael/research/2027-01-02/C3-429-pair-anchor-true-center-density.md): actual prime-pair anchor, true center cube CRT, repeated-label and small/large shift dyad deletion; middle tau density target not proved.
+- [C3-430](carmichael/research/2027-01-02/C3-430-d-dual-root-carrier-trace-recursion.md): actual denominator B-process to rank-two Kloosterman trace, selected medium ordinary gap and recursive prime-unit very-far kernel contraction; full coupled Gram not proved.
+
+- [C3-431](carmichael/research/2027-01-02/C3-431-critical-leading-discriminant-rarity.md): actual repeated-leading-root rarity for the critical cubic family; local structural gain.
+- [C3-432](carmichael/research/2027-01-02/C3-432-gemini-swarm-selected-cell-audit.md): scoped independent Gemini R1–3 audit.
+- [C3-433](carmichael/research/2027-01-02/C3-433-averaged-reciprocal-modulation-cell-twist.md): actual affine cell contractions after average twist; no fixed zero-twist conclusion.
+- [C3-434](carmichael/research/2027-01-02/C3-434-general-projective-leading-discriminant-rarity.md): uniform full-multiplicity curve height rarity.
+- [C3-435](carmichael/research/2027-01-02/C3-435-projective-subdiscriminant-taper-rarity.md): exact projective taper, subdiscriminant valuations, degree-growing uniform height in stated regimes.
+- [C3-436](carmichael/research/2027-01-02/C3-436-determinant-content-product-crt.md): actual determinant-content product CRT and large-content deletion.
+- [C3-437](carmichael/research/2027-01-02/C3-437-anchor-two-label-excess.md): enlarged low raw anchor frequency removal, two genuine excess labels required.
+- [C3-438](carmichael/research/2027-01-02/C3-438-full-joint-anchor-conductor.md): one joint full-equation qL window, exact phases and adaptive total/raw q conductor cutoffs.
+- [C3-439](carmichael/research/2027-01-02/C3-439-lifted-hyperbola-trace.md): actual non-anchor prime-power lifts, flat local Fourier hyperbola trace; coupled signed mean remains.
+- [C3-440](carmichael/research/2027-01-02/C3-440-common-binary-form-affine-rigidity.md): common positive binary pencil, uniform singular-prime affine-line fibers, no overall label average.
+- [C3-441](carmichael/research/2027-01-02/C3-441-complementary-D-taper-rarity.md): complementary dual taper and all-center repeated-linear rarity.
+- [C3-442](carmichael/research/2027-01-02/C3-442-surface-local-saturation-shear.md): purely local determinant saturation and exact shear limitation, not an actual short-box lower bound.
+- [C3-443](carmichael/research/2027-01-02/C3-443-gemini-round4-independent-audit.md): audited valid parts and explicit exact-graph counterexample to a CRT claim, plus moving-gap and phase corrections.
+- [C3-444](carmichael/research/2027-01-02/C3-444-full-triple-local-conductor-pruning.md): exact full-window modular conductor and one-pivot relative conductor removal; high-conductor correlation open.
+- [C3-445](carmichael/research/2027-01-02/C3-445-noncollinear-primitive-content-height.md): exact noncollinear primitive content D²|E³, area fibers and matrix gap divisibility; [Lean algebra](carmichael/research/2027-01-02/C3NoncollinearContentAlgebra.lean) kernel-checked.
+- [C3-446](carmichael/research/2027-01-02/C3-446-linear-degree-projective-mahler-height.md): degree-linear height gain using exact Mahler measure and factor deficit allocation, no repeated-root requirement in stated regimes; nonpersistent surface still open.
+- [C3-447](carmichael/research/2027-01-02/C3-447-shared-s-and-product-conductor-pruning.md): exact auxiliary shared-s and product raw conductor removal with all phase masks; high joint signed mean open.
+- [C3-448](carmichael/research/2027-01-02/C3-448-direct-light-fiber-pair-transfer.md): direct light-fiber pair endpoint transfer with both raw q/local labels on residual.
+- [C3-449](carmichael/research/2027-01-02/C3-449-high-anchor-absolute-obstruction.md): independently reviewed relaxed absolute high anchor obstacle, not an actual pair lower bound.
+- [C3-450](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md): exact saturated auxiliary coefficient/image lattice and degree-uniform weighted Siegel height; no nonpersistent count.
+- [C3-451](carmichael/research/2027-01-02/C3-451-direct-pair-universal-gcd-clip.md): simultaneous raw gcd clip with both actual reciprocal lifted traces on coprime-s branch.
+- [C3-452](carmichael/research/2027-01-02/C3-452-prime-pair-cubic-flat-trace.md): exact prime-pair cubic harmonic support and bounded difference-label recovery; signed coupling remains open.
+
+[PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
+
+All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
