@@ -213,3 +213,55 @@ Concrete numerical limitation: even if the static one-full anchor+gap mask suppo
 
 
 Independent internal review passed Section 7, including exact reciprocity, first-anchor reconstruction and short-offset projector. No full signed estimate follows.
+
+
+## 8. Large normalized gcd: positive deletion and a constrained primitive slope count (reviewed restricted result)
+
+The individual large gcd can sometimes be removed before the direct pair transfer, rather than counting all its pairs. Arithmetic gave the following elementary bound, which we can prove internally here. Let \(d=\gcd(a,s)\ge D\) for an actual tuple. Since \(q h=s(am+1)+a\) with q a unit modulo d, d divides h; since \(m+h=ak\), d divides m too. Thus fixing \(m'=m/d,\ h'=h/d\) has O(MH/d²) choices (H=AM/B covers actual positive h). Then \(a' k=m'+h'\) where \(a'=a/d\), so positive divisor recovery gives divisor-many a,k; the original m,h are fixed. Finally
+\[
+ (h b-n)(h c-n)=n^2+a h,\qquad n=am+1
+\]
+is exact, has nonzero positive right side, and each factor pair recovers b,c. Hence summing d≥D (positive multiples with no endpoint +1) yields
+\[
+ N_{\gcd(a,s)\ge D}\ll_\epsilon X^\epsilon \frac{A M^2}{BD}. \tag{19}
+\]
+With \(D=c Q/(AM)\) for a sufficiently small fixed c from the support constants in (17)–(18) (or a similarly reduced power-margin threshold), this is \(X^\epsilon A^2 M^3/(B Q)\). At the maximal-G cap this equals Z33, the individual endpoint \(X^{1/3}\). Thus **all larger normalized individual gcds** \(g=\gcd(a/r,s)\ge D\) can be paid for by (19) on that benchmark before the light-fibre pair transfer. On the remaining graph, every orientation has the small gcd needed for automatic matching in §7.3, and AM/Q=Z^-1 gives the archimedean integer equality. This resolves the large-gcd issue **at that specific box** and on adjacent boxes satisfying \(A^2M^3/(BQ)\ll X^{1/3}\); it is not a uniform global implication of the live-box caps. For example on the arch boundary \(x=.1,y=2/15,z=1/6,w=.2\), objective \(2x+3w-2y-z=11/30>1/3\). In remaining arch-margin boxes with larger individual gcd, the short-J projector remains exact and has coefficient l1 one; no free positive deletion asserted.
+
+A separate all-r positive enlarged row estimate strengthens the high-second-gcd sector if needed, using the actual primitive first-anchor slope of Arithmetic's note 2027-01-02-primitive-dirichlet-short-slope-divisor-recovery.md (reviewed source exact identities). Fix a genuine first full vertex and label-gap dyad \(U\), first label \(a_1=\alpha_0\). Use their convention \(r\mid\alpha_0,\ R=\alpha_0/r,\ P_0=a_2/r,\ (R,P_0)=1,\) primitive difference content \(c_*=g_1=\gcd(t/r,m_2-m_1)\), primitive numerator \(e\) and \(v=(P_0-R)/c_*\). The first exact lift satisfies
+ \(q x'-\alpha_0 z'=1,\ z'=m_1+\ell_s,\ \ell_s=(q y+1)/s,\ y=\bar b^2_s\).
+Arithmetic's identity
+ \(c_*q e+R z'=P_0(m_2+\ell_s)\)
+holds exactly on the positive one-full first-anchor enlargement (q-only second \(m_2\), bounded |m2|), independently of full k2. This is its reviewed starting point, not a fresh assumption of independent e,v.
+
+Now fix \(g_2\mid P_0,s\) (e.g. \(g_2=(P_0,s)\)) and retain \(g_2\mid m_2\). This last condition holds for actual second full tuples, because \(m_2q+s\equiv0\bmod a_2\). It even holds for any shifted conic hit in §7.3 under exact equality (17) when the first anchor is full: the normalized α,β are coprime, \(g=\gcd(\alpha,s)\) is coprime to \(g_2=\gcd(\beta,s)\); from (17) and (18), \(a_2(\kappa-\kappa^*)=(s/g)J\) divisible by g2, since g2 divides s/g. Therefore \(h_2+m_2\equiv0\bmod g_2\), and \(h_2\equiv a_2\bar q_s\bmod s\) already gives \(g_2\mid h_2\). This explains why imposing the m2-divisibility also preserves the relevant true conic enlargement. We require \(\alpha_0,m_1,k_1\) actual throughout.
+
+Choose a single constrained Dirichlet rational \(k_h/h\) for this fixed first vertex, gap U, and g2, with
+\[
+ q k_h\equiv h\ell_s\pmod{g_2^2},\quad
+ 1\le h\lesssim H_D,\quad
+ |h x'/\alpha_0-k_h|\ll g_2^2/H_D,\quad
+ H_D=\max(1,g_2\sqrt{A U/T}).
+\]
+To construct it, take \(c=\ell_s\bar q_{g_2^2}\bmod g_2^2\) (q coprime to g2), apply Dirichlet to the real number \((x'/\alpha_0-c)/g_2^2\), and set \(k_h=c h+g_2^2 j_h\). Neither primitivity of (h,k_h) nor uniformity of c across rows is assumed or required. Require the explicit margin \(H_D<q/O(1)\), true throughout the cap (U≤A, g2≤A and inherited individual gcd cap suffice there).
+
+Put \(\zeta=h e-k_h v\), \(Z_1=c_*\zeta\), and \(W_0=h z'-q k_h\). The exact primitive slope relation \(\tau_0=\alpha_0 e-v x'\) with \(|c_*\tau_0|\lesssim T/r,\ |c_* v|\lesssim U/r\) gives
+\[
+ |Z_1|\ll r^{-1}\left(g_2\sqrt{UT/A}+T/A\right).
+\]
+This also covers H_D=1, since then U g2²≤T/A. Arithmetic's exact linear identity gives
+\[
+ q Z_1+R W_0=P_0[h(m_2+\ell_s)-q k_h].                 \tag{20}
+\]
+Because \(g_2\mid P_0,m_2\) and \(h\ell_s-q k_h\equiv0\bmod g_2^2\), the right side is divisible by g2². Therefore the **product** \(Z_1=c_*\zeta\) lies in a single residue class mod g2² independent of c_*. This is precisely why the additive 1 in the interval count is paid only once, NOT for each primitive content. Number of products \(Z_1\) (including zero) is
+\[
+ \ll 1+\frac{\sqrt{UT/A}}{r g_2}+\frac{T}{A r g_2^2}.
+\]
+For every compatible product, the integer \(qZ_1+R W_0\) is nonzero: otherwise \(h(m_2+\ell_s)=q k_h\), but \(m_2+\ell_s\equiv-\bar a_{2,q}\) is a unit, forcing \(q\mid h\), impossible. Hence \(P_0\) is a divisor of a fixed nonzero integer for each such product, giving divisor-many a2, each with at most boundedly many q-only lifts in the fixed positive interval M<q. This argument also handles Z1=0 without any count of c_* (we count recovered a2, not an artificial multiplicity of primitive representations; for actual lift all labels are deterministic). No division into spurious integer t bins occurs. Summing r|a1 and g2|s with g2≥D costs only divisor factors, and yields
+\[
+ \#\{\text{second rows per genuine first, gap }U,\ g_2\ge D\}
+ \ll_\epsilon X^\epsilon[1+\sqrt{UT/A}/D+(T/A)/D^2].     \tag{21}
+\]
+Multiplying by total first mass BM, or by (19) if first also has gcd≥D1, gives a new positive large-second-gcd estimate. In general it remains sectional; at cap D=Z1, U~A, (21)×BM gives Z38, still above direct pair target Z34, whereas (19) already removes the *individual* high gcd tuples there at the desired individual endpoint. The value of (21) is the actual constrained modulus \(g_2^2\) and the exact PRODUCT \(Z_1\) combining content and short numerator before counting, not an arbitrary independent first-anchor projection. No claim of a signed high-conductor estimate from it.
+
+
+Independent internal audit passed (19)–(21), including exact constrained approximation and individual-deletion vs pair-count scope. No high signed mean or all-box endpoint asserted.
