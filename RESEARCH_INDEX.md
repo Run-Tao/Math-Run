@@ -306,7 +306,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-537](carmichael/research/2027-01-02/C3-537-actual-h0-anchored-gcd-bootstrap.md): simpler direct all-r anchored shared gcd divisor recovery; self-consistent g≥Z10 absorption at cap, already implied in coprime case by C3-533.
 - [C3-538](carmichael/research/2027-01-02/C3-538-prime-total-sum-dual-mismatch-divisor-trace.md): exact Hensel dual mismatch trace and short divisor mask, moving Fourier weights block complete ν transfer.
 - [C3-539](carmichael/research/2027-01-02/C3-539-two-probe-finite-field-high-digit-sampling-contraction.md): selected prime physical-label sum-filter Gram and corrected multilevel sampling, Σ_c mass² ≤Z^(143/5), individual ≤Z^(179/5), short of target.
-- [C3-540](carmichael/research/2027-01-02/C3-540-fixed-full-anchor-Dc-polynomial-projection.md): frozen actual full second anchor, fixed modulus Ls′ polynomial short second determinant; per-anchor zero Z7 fits self-dependent Z8 target, high signed mean open.
+- [C3-540](carmichael/research/2027-01-02/C3-540-fixed-full-anchor-Dc-polynomial-projection.md): fixed full-anchor polynomial zero Z7 with Z8 row target, direct partial-u and exact joint one-physical-factor reconstruction; generic signed/positive mean open.
+- [C3-541](carmichael/research/2027-01-02/C3-541-single-physical-factor-k-gap-projection.md): exact b-only/c-only k-gap necessary projections, zero Z8/Z6 per a pair and correct short harmonic phase; nonzero mean unproved.
+- [C3-542](carmichael/research/2027-01-02/C3-542-fixed-physical-second-cross-local-polynomial-trace.md): exact selected prime-square local cubic trace and composite single-label q² partial-u anchor; no absolute completion gain.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
