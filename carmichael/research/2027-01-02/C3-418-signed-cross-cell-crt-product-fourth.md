@@ -174,3 +174,68 @@ Multiply t count by Ltol=K²H²/Δ and subpower n/short-factor multiplicities. T
 Final independent Review FULL PASS §7 through H≤K², including exact inverse scales, lower |m²−j²| from X stationary, anti-diagonal tolerance, true Farey slope spacing and both near/far derivative estimates with all dyadic sums. Low V Farey and zero branches verified. Choose all Fourier localization/truncation margin exponents much smaller than the high-V stationary threshold, so X^small/V remains power-small on enlarged inverse windows. Internal AI audit only. No general H>K², other gcd configurations, or generic mixed/physical gap endpoint claimed.
 
 Root review: PASS for the final selected internal H≤K² bound relative to the stated smooth reciprocal stationary input. The inverse-product localization and curved-strip averaging use exact physical short-factor labels from long-factor-first Poisson; later dual gcd masks are separate. Do not confuse internal H in this product-fourth estimate with the primal physical gap G or the generic mixed signed covariance. No new global exponent or external novelty claim.
+
+
+## 8. Reviewed extension: hyperbolic near-equal far internal gaps
+January 2, 2027. Extension to C3-418's selected actual long-first product fourth. Balance A=K³,N=K⁴,y=K. Internal gap magnitude H>K² up to comparable A remains generic open when the two positive gaps a,b differ by ≍H. Here we prove a bound for smooth dyads with Δ≈|a−b| and H Δ≲K⁴. In particular at highest H≈A this requires nearly equal internal gaps with difference ≲K. This is not the mixed physical G-sector, not all far internal gaps, and not a generic endpoint theorem. Same original physical odd pairwise-coprime short-factor masks and later dual gcd(j,m)=gcd(jm,de)=1 as C3-418. All statements use actual raw smooth symbols (subpower losses only). 
+
+### 8.1. Inherit exact signed phase and eliminate the subpower-curvature branch
+
+Use C3-418's reviewed joint transform: J=K H, original gap arguments x,x+a,z,z+b all ~A positive, original midpoint variables X=x+a/2,Z=z+b/2. Partition low interval |a−b|≤Δ₀=A/(JH)=K²/H² and signed dyads Δ≈|a−b|≥Δ₀, with V=1+JHΔ/A≈1+H²Δ/K². The prior smooth t,Z stationary, X Poisson and exact radical stationary action apply as long as a,b~H≲A; normalized Hessians are nondegenerate on compact positive support and all retained symbols smooth. If V≤X^ζ (choose ζ arbitrarily small) then the exact X linearized phase localizes |m−jc|≲X^{small} V/A, c=sqrt(b/a), while |c−1|≲Δ/H, Δ≲X^ζ K²/H². Thus |m−j|≲X^{O(ζ)}(K³/H²+1/A)≪1 for H>K². Since actual m,j positive integers ≍J and gcd(m,j)=1, equality m=j is impossible. Hence the subpower curvature sector has no retained modes, up to negligible remote nonstationary errors. This argument also covers the entire central low difference interval including a=b. In high V, stationary relation
+ m=j c² X/Z_*,   Z_*²=c² X²+b(b−a)/4
+ implies |m²−j²|≈J² Δ/H uniformly EVEN at H≈A: exactly
+  m²/j² = c⁴ X²/Z_*², and cancellation of c² gives the explicit formulas
+ m²/j² = (b/a) * (X²)/(X²+a(b−a)/4);
+ m²/j²−1 = (b−a)(X²−a²/4)/(a[X²+a(b−a)/4]).
+Here X²−a²/4=x(x+a)≍A², and X²+a(b−a)/4=(a/b) Z_*²≍A². This second exact formula proves fixed sign and comparability without relying on the rough inequality. Use this formula for all H≲A. Thus β=α−1=(m/j)^2−1 has magnitude B=Δ/H and same sign as b−a, even with H/A bounded rather than small. Distinct m,j imply B≳1/J.
+
+All exact CRT relations from C3-418 hold: d=k₁k₃,e=k₂k₄,P=m²j²de, R=j² d B0−m² e A0; the signed joint z,r Fourier integral (z now normalized difference variable) localizes |l|≈H⁴, |W′|≈W0=A J³/H≈K⁶H², |n/j²+l/m²|≲X^ε/H, together with
+  |l W′ + m⁴ j²/8|≲X^small V m²P/(Δ R0), where R0=V H J K⁴/A.
+The sign is plus in lW′+m⁴ j²/8 in this orientation: joint integral has phase ±V_* sqrt(zr)−η z+ω r, and quadratic action −z(η+V_*²/(4ω)); reflecting both signed z,r changes both η,ω signs and preserves their product. Thus centered relation lW′≈−m⁴j²/8. Common stationary prefactor A/J, actual weighted mode coefficient ≍Δ/(K⁶H) as reviewed. Zero divisor tests impossible since W0≫J³+H⁴ for H≲A, so actual k choices divisor-many per m,j,l,n,W′. No arbitrary coefficients or physical-base masks inserted.
+
+### 8.2. Physical stationary support excludes inverse degeneration at H≈A
+
+In C3-418's joint z,r Fourier, the u=sqrt(r/z) stationary point is ±V_*/(2ω), with normalized V_*²=ΔR0/(4de), ω=R0 W′/(2P). The evaluated symbol has support only where this point is in enlarged positive compacts, and the previously evaluated original X,Z midpoints have positive original bases and endpoints ~A. Substituting the stationary ratio into R=R0 r yields exact critical support relation
+ W′²=(b−a)m⁴j⁴/[4(bj²−am²)].
+Here a,b,R are the values where the retained evaluated amplitude is nonzero, and the explicit off-relation extension of X_* was defined by these same identities. Since at X stationarity
+ bj²−am²=b² j²(b−a)/(4 Z_*²),
+ this gives |W′|=m² j Z_*/b. Although R is independent in the Fourier integral, the evaluated original stationary coordinates X_*,Z_* defined by that R and the given a,b satisfy this algebraic relation; no false off-relation differentiation of the original phase is used. Combining with lW′≈−m⁴j²/8 gives
+ |l|/(m²j/4) = [b/(2Z_*)] (1+O(X^small/V)) ≤ 1−c₀
+with fixed c₀>0, because Z_*=z_original+b/2 and z_original≳A>0,b≲A. Choose all small localization exponents below the high-V threshold, so the relative error is power-small. Thus the potentially singular inverse branch is absent on the actual stationary support, including H≈A. This conclusion depends on original physical positive base cutoffs; it is not a universal claim for arbitrary harmonic coefficients.
+
+Write W′=2l+m²t0. Then the exact product localization forces t0 near
+ f(l)=−m²j²/(8l)−2l/m²
+within O(X^small T), T≈K⁶/(Δ H²). On the retained branch |l|< (1−c₀)m²j/4, f′(l)>0 and has magnitude ≍K⁴/H⁴, since
+ f′(l)=(m²j²/(8l²))(1−16l²/(m⁴j²)).
+Second derivative f″=−m²j²/(4l³) has magnitude ≍K⁴/H⁸ and fixed sign on each sign dyad. f itself is comparable in magnitude to K⁴. Enlarge intervals preserving the margin on |l|; the actual t0 has real inverse l_*(t0)~H⁴ and |l−l_*|≲X^small Ltol with Ltol≈K²H²/Δ. All previous compact inverse derivative and sign assertions now hold uniformly at H≲A. Indeed |l_*′|≈H⁴/K⁴, |l_*″|≈H⁴/K⁸. The relative inverse perturbation Ltol/H⁴≈1/V remains power-small.
+
+As before anti-diagonal condition forces
+ ||α t0+g(t0)||≲X^ε/H, α=(m/j)², C=2/j²−2/m², g(t)=C l_*(t),
+since l replacement changes phase by |C|Ltol≲1/H. The exact derivative formula is stronger:
+ λ=16 l_*²/(m⁴j²)≤(1−c₀)²,
+ g′=(α−1) λ/(1−λ).
+Thus integer t0 can be analyzed using fractional phase F(t)=(α−1)t+g(t); its derivative β/(1−λ) has same sign as β=α−1, magnitude ≍B=Δ/H. Also F″=g″ has fixed sign and magnitude ≍Q/K^10 with Q=ΔH; g′ magnitude ≍Q/K⁶ (λ≈H²/A² up to fixed constants). These formulae are exact on the inverse branch, not perturbative requiring H≪A.
+
+For each t0 counted there are O(X^ε Ltol) l and X^ε n choices, W′ determined, then X^ε short factors by the actual divisibilities. Combining coefficient Δ/(K⁶H) and A/J, the normalized total is at most X^ε K^-2 times the number of (m,j,t0) satisfying the displayed curved condition, since (A/J)*(Δ/(K⁶H))*Ltol=K^-2. To reach A² it suffices to count them by X^ε K⁸.
+
+### 8.3. Monotone near-equal branch Δ≲K for all H≲A
+
+The actual coprime m,j have α distinct spaced ≫J^-2 and |α−1|≈B; because m−j nonzero, B≳1/J. Thus eligible pair count ≲J²B and NB≳A/H≫constant. On a t0 interval of length O(N=K⁴), F(t)=(α−1)t+g(t) monotone with derivative ≈B and same sign. At most O(1+NB) integer levels can be approached and each preimage interval of distance X^ε/H has O(1+X^ε/(HB)) integer t0. Their product is ≪X^ε N(1+Δ)/H, using NB≥constant and HB≈Δ. Summing J²B pairs gives ≪X^ε K⁶ Δ(1+Δ)≤X^ε K⁸ for Δ≲K. Then normalized signed selected sector ≤X^ε A² as desired. This includes all comparable H≈A with ΔH≲K⁴, since there Δ≲K.
+
+### 8.4. Hyperbolic band for H≤cA, K≲Δ≲K⁴/H
+
+Choose a sufficiently small fixed c>0 depending on the original compact constants. Remaining H≤cA; if H≥cA use §3 since Δ≲K⁴/H≲_c K. Let Q=Δ H≲K⁴, B=Δ/H, M=ceil(Q/K²)≈HΔ/K²≤O(K²). Apply Erdős–Turán to F(t0) on length O(N), width X^ε/H, harmonic cutoff M. Density and truncation summed over at most J²B≈K²Q pairs cost X^ε[J² B N/H+J² B N/M]≪X^ε K⁸ because Δ≤K² and M=Q/K². For each ν≤M consider Sν=Σ_t e(να t+ν g(t)), with derivative ν α+ν g′, variation ≲δν=νQ/K⁶ and second derivative magnitude ≍νQ/K^10. The near set ||να||≤Cδν+K^-4 now excludes p=ν: δν/(ν B)=H²/A²≤c² small enough relative to β comparability, and K^-4/(ν B)≪1 since Δ≳K. Any possible p differs from ν with |p−ν|≍ν B; there are O(ν B) choices, including the fact there are none when ν B below a sufficiently small constant. Distinct actual coprime slopes α spaced J^-2 imply near count ≪B[ν+J²(δν+K^-4)] (sum at most 1+J² u/ν per p). Bound each by ordinary second derivative
+ Bν=min(CK⁴, C[K^-1 sqrt(νQ)+K⁵/sqrt(νQ)]).
+On the complement the derivative separated from integers by ≫||να|| and monotone; use first derivative and the generic spacing count O(ν+J²u), without needing B there. It gives averaged far cost ≪X^ε[J²+ν/(δν+K^-4)] for each ν, with empty complement if threshold≥1/2.
+
+Sum both with factor 1/ν per ET. Σ Bν≪K^-1√Q M^(3/2)+K⁵√M/√Q≈Q²/K⁴+K⁴≪K⁴. Near terms:
+ B Σ Bν ≪K⁴,
+ B J² Q/K⁶ Σ Bν ≪Q²≤K⁸ (since B J²≈K²Q),
+ B J² K^-4 Σ Bν/ν≪X^ε K²Q≤X^εK⁶.
+Far sum ≪X^ε[J²+M K⁴]≤X^ε K⁸ since H≤A=K³, M≤K². Thus total t0 count ≤X^ε K⁸. Multiply the exact K^-2 conversion to obtain selected normalized bound A².
+
+The selection is smooth in a,b gap dyads and actual stationary stages. Summing dyad H,Δ and finite sign branches costs subpowers. Combined with C3-418's H≤K², this extension additionally deletes the full hyperbolic near-equal band at large internal H: HΔ≲K⁴, including far H≈A when Δ≲K. No generic far Δ≈H theorem. 
+Independent Review FULL PASS. Verified actual positive midpoint support W′²=m⁴j²Z_*²/b², margin b/(2Z_*)<1−c, fixed-sign inverse derivative, low V m=j exclusion, monotone Δ≲K including T<1, and scaled Farey ET with M=ceil(Q/K²) and non-near estimates. Exact conversion K^-2 to A² and all actual staged masks confirmed. Still only selected near-equal internal HΔ≤K⁴ sector, not generic far or mixed. Internal AI audit; no external human review.
+
+
+Root cross-check: PASS within the inherited smooth physical and dual gcd hypotheses; the signed near-equal bound includes H comparable to A with Δ at most a constant times K. It does not include generic far Δ comparable to H, nor establishes the mixed cross term.
