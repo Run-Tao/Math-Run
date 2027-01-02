@@ -154,6 +154,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-418](carmichael/research/2027-01-02/C3-418-signed-cross-cell-crt-product-fourth.md): signed actual product-reciprocal fourth in selected coprime raw/dual labels through internal gap H≤K² via joint stationary CRT and curved-strip averaging; not mixed covariance or physical gap G.
 - [C3-419](carmichael/research/2027-01-02/C3-419-auxiliary-local-t-frequency-transform.md): exact local auxiliary four-dimensional square-character transform off explicit exceptional Newton face; no justified transfer to the moving physical modulus.
 
+- [C3-420](carmichael/research/2027-01-02/C3-420-cross-s-cubic-conductor-switch.md): actual shared-harmonic cross-s CRT congruence with cubic center and exact reverse completion to the original trace pair; no automatic short-rectangle cancellation.
+- [C3-421](carmichael/research/2027-01-02/C3-421-prime-square-quartic-local-correlations.md): dominant prime-square quartic complete parameter-shift correlations and genuine isolated incomplete parameter average, with exact complementary-CRT cancellation caveat; full coupled real phase remains open.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
