@@ -265,3 +265,53 @@ Multiplying by total first mass BM, or by (19) if first also has gcd≥D1, gives
 
 
 Independent internal audit passed (19)–(21), including exact constrained approximation and individual-deletion vs pair-count scope. No high signed mean or all-box endpoint asserted.
+
+
+## 9. Cross-physical-row resultant Gram; fixed genuine first label removes shared-root exceptions
+
+This uses the actual factorization q=bc in a different direction from the complete within-row Gram. Fix nonzero integer t and κ (short gap selection can retain κ≠0, and t≠0 actual), and the positive dyads \(a_i\asymp A\), \(M<Q\) with \(T\ll A^2\). For each distinct ordered pair \(a=(a_1,a_2)\), put \(u=a_2-a_1\ne0, P_*=a_1a_2\), and define the actual conic integer polynomial
+\[
+ {\cal P}_a(S)=P_*t S^2+\{u(a_1+a_2)-P_*^2\kappa\}S+P_*u.
+\]
+Every true row \(q=bc,s=b+c\) satisfies \(q\mid {\cal P}_a(s)\). If another pair \(a'\) has \(\gcd_{\mathbb Q[S]}({\cal P}_a,{\cal P}_{a'})=1\), their integer resultant \({\cal R}\ne0\) has polynomial height (bounded degree, polynomial coefficients). The Sylvester adjugate gives an integer linear polynomial combination equal to R. Consequently any common true row satisfies \(q\mid{\cal R}\). Factoring q=bc recovers at most divisor-many true rows. Thus the actual cross-row incidence matrix, with rows physical pairs (b,c) and columns label pairs at fixed t,κ, has off-diagonal Gram entries \(\ll_\epsilon X^\epsilon\) whenever the two conics are coprime. Arbitrary bounded pointwise weights preserve these absolute cross-row Gram bounds, by summing over actual common row support.
+
+For **a fixed first label** \(a_1=a_0\), distinct second labels \(\beta,\beta'\) both in the A dyad, and κ≠0, the two polynomials in S are coprime over Q for all sufficiently power-large A, uniformly \(|t|\ll A^2\). No nonsingular prime or generic resultant assumption is needed. To see this, divide by \(P_*=a_0\beta\) over Q to obtain
+\[
+ F_\beta(S)=t S^2+[(1/a_0-\kappa a_0)\beta-a_0/\beta]S+\beta-a_0.
+\]
+Suppose \(S_0\) were a common complex root of F_beta and F_beta'. It is not zero since \(\beta,\beta'\ne a_0\). Multiplication by β shows β and β' are distinct roots of the same quadratic in the label variable X,
+\[
+ [1+S_0(1/a_0-\kappa a_0)]X^2+(tS_0^2-a_0)X-a_0 S_0=0.
+\]
+Its quadratic coefficient cannot vanish: otherwise a nonzero constant and a linear polynomial cannot have two distinct roots (if both linear and constant coefficients vanish this would force S0=0). Product of roots gives
+\[
+ S_0=-\frac{\beta\beta'}{a_0+(1/a_0-\kappa a_0)\beta\beta'}.
+\]
+The denominator is nonzero and of size \(\asymp|\kappa| A^3\), because |\kappa|≥1 and β,β',a0 comparable positive labels; the minor terms \(a_0+\beta\beta'/a_0\) are O(A). Hence S0 is real with \(|S_0|\ll 1/(|\kappa|A)\). The sum of the two roots gives
+\[
+ t S_0^2-a_0= a_0 S_0(\beta+\beta')/(\beta\beta').
+\]
+But \(|tS_0^2|\ll1/\kappa^2=O(1)\), whereas the right side is \(O(1/(|\kappa| A))\) and a0~A. This is impossible for large A. Thus no shared root even over the algebraic closure, and the resultant is nonzero.
+
+For a fixed column (a0,β), #actual physical rows ≤X^ε C: for each integer s~C with \({\cal P}_a(s)\ne0\), q and its positive physical factors b,c have divisor-many choices; if the polynomial vanishes as an integer there are at most two such s, for each of which b has O(B) choices. Since B≤C this is absorbed. Hence the cross-row operator on second labels at fixed first a0,t,κ, with arbitrary bounded row weights including true h/m2 masks, satisfies
+\[
+ \sum_{b,c}\left|\sum_{\beta\asymp A} z_\beta\,w_{b,c,\beta}\,
+            1_{bc\mid{\cal P}_{(a_0,\beta)}(b+c)}\right|^2
+ \ll_\epsilon X^\epsilon(C+A)\sum_\beta |z_\beta|^2
+ \ll_\epsilon X^\epsilon C\sum_\beta |z_\beta|^2.        \tag{22}
+\]
+Here each physical row is counted once, or up to bounded multiplicity by dyadic cutoffs; all coprimality and true first-anchor masks can be retained in the weights. This is a second actual signed-family orthogonality, in the cross-q direction, with norm squared C rather than complete modulus q~Q. It uses the first fixed label exactly and avoids any unsupported generic resultant claim.
+
+For comparison, the more general pairs with varying first label may share a root. Under \(|\kappa|\gg1\), \(|\kappa| A^2/|t|\gg A\), the large root of each normalized conic \(F_a(S)=tS^2+(u(a_1+a_2)/(a_1a_2)-\kappa a_1a_2)S+u\) has size \(\asymp|\kappa| A^2/|t|\gg A\), and the small root has size \(\ll1/(|\kappa|A)\). If two distinct pairs share the large root, subtract equations to get \(\kappa(P_*-P_*')=D_a-D_{a'}+(u-u')/S_0\), where \(D_a=u(a_1+a_2)/P_*\asymp O(1)\); this forces equal integer P_* if |\kappa| sufficiently large. For equal products, \(D_a=u\sqrt{u^2+4P_*}/P_*\) has positive derivative \(\asymp A^{-1}\) as a function of signed gap u; if u differs, equality would force \(|S_0|\asymp A\), contrary to its large size. Thus same ordered pair only. If the small root is shared and the normalized polynomials not identical, it is rational by subtraction; its reduced denominator d divides t times gcd(P_*,P_*') by rational root theorem on the two integral quadratics, while d≫|\kappa|A from the small size. Therefore a shared small root necessarily has \(\gcd(P_*,P_*')\gg |\kappa|A/|t|\). These remarks are only a conditional exceptional-size characterization for varying first label. The cleaner (22), used for a fixed first label, requires neither these additional margins nor classification of cross-first exceptions.
+
+### Current coupling limitation with actual static first anchor
+
+At fixed a0,t,κ, a genuine full first anchor indicator \(I_1(b,c;a_0)\) and the static q-only second window can be inserted as weights: the first is common in β, the second bounded pointwise. Let \(N_{a_0}\) count genuine first vertices at label a0. (22) gives directly
+ \(\sum_{b,c} I_1 \sum_\beta C_{t,\kappa}W_{b,c,\beta}\ll_\epsilon X^\epsilon\sqrt{C A N_{a_0}}\).
+Summing t,κ and a0 via Cauchy and genuine total first mass \(\sum N_{a_0}\ll X^\epsilon BM\), gives \(X^\epsilon T K A\sqrt{C B M}\). At cap exponent 17+13+(17+33)/2=55, much larger than the direct target 34. Flattening all t,κ into row space yields the mixed bound \(X^\epsilon A\sqrt{TK\,BM\,(Q+ATK)}\), since on the static conic-line injectivity sector a fixed β has at most one gap pair per q,s and distinct-β row codegree for each t,κ is divisor-many. At cap \(ATK=Z30< Q=Z32\), giving Z54 (still far too large). These demonstrate exact cross-row Gram usable against the static first anchor, but **not** a proof of cross-q signed cancellation at required scale. A stronger contraction than absolute row-sum/Cauchy is needed because the genuine anchor and inverse-gap window are highly sparse deterministic masks. This is the remaining research problem, not hidden inside an operator-norm claim.
+
+Request independent hostile check of fixed-first-label coprime resultant identity and (22). No global claim.
+
+
+
+Independent internal review passed the restricted statements in Section 9; no aggregate endpoint is inferred.
