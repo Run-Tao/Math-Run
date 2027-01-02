@@ -151,7 +151,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-415](carmichael/research/2027-01-02/C3-415-signed-denominator-reciprocal-progression.md): third actual signed average on smooth high-detuning reciprocal denominator progressions, fixed power contraction even on wider denominator dyads; generic complement open.
 - [C3-416](carmichael/research/2027-01-02/C3-416-stationary-H-hybrid-gram.md): true real stationary-action spacing plus selected modular-gcd and generic near/medium action-difference Gram sector; very far differences remain unresolved.
 - [C3-417](carmichael/research/2027-01-02/C3-417-dense-harmonic-cell-energy.md): diagonal-size one- and two-cell dense harmonic envelope energies at balance, plus artificial coefficient/shift diagnostics that preclude norm-only cross-cell transfer.
-- [C3-418](carmichael/research/2027-01-02/C3-418-signed-cross-cell-crt-product-fourth.md): signed actual product-reciprocal fourth in selected coprime raw/dual labels through internal gap H≤K² via joint stationary CRT and curved-strip averaging; not mixed covariance or physical gap G.
+- [C3-418](carmichael/research/2027-01-02/C3-418-signed-cross-cell-crt-product-fourth.md): signed actual product-reciprocal fourth in selected coprime raw/dual labels through internal gap H≤K² and selected large near-equal gaps HΔ≤K⁴ via joint stationary CRT and curved-strip averaging; not mixed covariance or physical gap G.
 - [C3-419](carmichael/research/2027-01-02/C3-419-auxiliary-local-t-frequency-transform.md): exact local auxiliary four-dimensional square-character transform off explicit exceptional Newton face; no justified transfer to the moving physical modulus.
 
 - [C3-420](carmichael/research/2027-01-02/C3-420-cross-s-cubic-conductor-switch.md): actual shared-harmonic cross-s CRT congruence with cubic center and exact reverse completion to the original trace pair; no automatic short-rectangle cancellation.
@@ -159,6 +159,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-422](carmichael/research/2027-01-02/C3-422-swapped-x-modulus-Kloosterman-mean.md): exact physical swapped-modulus graph and sufficient signed weighted Kloosterman mean; actual varying-modulus mean remains unproved.
 - [C3-423](carmichael/research/2027-01-02/C3-423-native-centered-radical-reciprocal-bootstrap.md): exact forward conditional centered bootstrap, unconditional reverse centered reciprocal energy A²K⁵ at balance (diagonal A²K⁴ for G≤K²), and exact two-way smooth gap-retained comb kernel equivalence. The generic high-gap factor K is open; no global exponent improvement.
+
+- [C3-424](carmichael/research/2027-01-02/C3-424-hybrid-modular-real-denominator-differencing.md): true coupled modular/real fixed-order d differences with exact gcd and powerful numerator averages, K^(-3/8+ε) gain near Q and selected smooth low-denominator extension; no full outer diagonal or arbitrary overlap-normalized partition.
+- [C3-425](carmichael/research/2027-01-02/C3-425-worst-vertex-quartic-second-root-projection.md): actual low-height quartic cubic-coefficient rarity and primitive second-rational-root projection at the n176 worst vertex, under inherited determinant/rare-center inputs; selected large-root branch only, small root and global transfer open.
 
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
