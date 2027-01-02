@@ -187,7 +187,7 @@ Use C3-418's reviewed joint transform: J=K H, original gap arguments x,x+a,z,z+b
   m²/j² = c⁴ X²/Z_*², and cancellation of c² gives the explicit formulas
  m²/j² = (b/a) * (X²)/(X²+a(b−a)/4);
  m²/j²−1 = (b−a)(X²−a²/4)/(a[X²+a(b−a)/4]).
-Here X²−a²/4=x(x+a)≍A², and X²+a(b−a)/4=(a/b) Z_*²≍A². This second exact formula proves fixed sign and comparability without relying on the rough inequality. Use this formula for all H≲A. Thus β=α−1=(m/j)^2−1 has magnitude B=Δ/H and same sign as b−a, even with H/A bounded rather than small. Distinct m,j imply B≳1/J.
+Here X²−a²/4=x(x+a)≍A², and X²+a(b−a)/4=(a/b)Z_*²≍A². This exact formula on actual stationary labels proves β=α−1=(m/j)^2−1 has magnitude B=Δ/H and same sign as b−a, even with H/A bounded. Before extending R independently, insert a fixed smooth enlarged dyadic mask in β/(Δ/H) away from zero and with the correct sign, equal to one on all actual stationary evaluations. For each fixed m,j this is an independent scalar selection, does not increase derivatives in a,b,R or change the Fourier support. Thus this necessary support persists in the off-relation extension. Distinct m,j imply B≳1/J.
 
 All exact CRT relations from C3-418 hold: d=k₁k₃,e=k₂k₄,P=m²j²de, R=j² d B0−m² e A0; the signed joint z,r Fourier integral (z now normalized difference variable) localizes |l|≈H⁴, |W′|≈W0=A J³/H≈K⁶H², |n/j²+l/m²|≲X^ε/H, together with
   |l W′ + m⁴ j²/8|≲X^small V m²P/(Δ R0), where R0=V H J K⁴/A.
@@ -195,13 +195,11 @@ The sign is plus in lW′+m⁴ j²/8 in this orientation: joint integral has pha
 
 ### 8.2. Physical stationary support excludes inverse degeneration at H≈A
 
-In C3-418's joint z,r Fourier, the u=sqrt(r/z) stationary point is ±V_*/(2ω), with normalized V_*²=ΔR0/(4de), ω=R0 W′/(2P). The evaluated symbol has support only where this point is in enlarged positive compacts, and the previously evaluated original X,Z midpoints have positive original bases and endpoints ~A. Substituting the stationary ratio into R=R0 r yields exact critical support relation
- W′²=(b−a)m⁴j⁴/[4(bj²−am²)].
-Here a,b,R are the values where the retained evaluated amplitude is nonzero, and the explicit off-relation extension of X_* was defined by these same identities. Since at X stationarity
- bj²−am²=b² j²(b−a)/(4 Z_*²),
- this gives |W′|=m² j Z_*/b. Although R is independent in the Fourier integral, the evaluated original stationary coordinates X_*,Z_* defined by that R and the given a,b satisfy this algebraic relation; no false off-relation differentiation of the original phase is used. Combining with lW′≈−m⁴j²/8 gives
- |l|/(m²j/4) = [b/(2Z_*)] (1+O(X^small/V)) ≤ 1−c₀
-with fixed c₀>0, because Z_*=z_original+b/2 and z_original≳A>0,b≲A. Choose all small localization exponents below the high-V threshold, so the relative error is power-small. Thus the potentially singular inverse branch is absent on the actual stationary support, including H≈A. This conclusion depends on original physical positive base cutoffs; it is not a universal claim for arbitrary harmonic coefficients.
+In C3-418's joint z,r Fourier, the u=sqrt(r/z) stationary point is ±V_*/(2ω), with V_*²=ΔR0/(4de), ω=R0 W′/(2P). The evaluated symbol is supported where the original X,Z midpoints and bases lie within enlarged positive comparable intervals. Substituting the exact critical ratio into the independently extended variable R=R0 r yields
+ W′²=(b−a)m⁴j⁴de/(4R) = m² j⁴ X_*²/a²,
+where the second equality uses the chosen explicit off-relation extension X_*²=m² a²(b−a)de/(4R). This is valid at independent R; we do NOT substitute the original integer relation R=de(bj²−am²) at extension points. Combining with lW′≈−m⁴j²/8 gives
+ |l|/(m²j/4) = [(m/j)a/(2X_*)](1+O(X^small/V)).
+In the hyperbolic sector at H≈A (more precisely H≥cA fixed), Δ≲K and the independent necessary m,j dyadic support of §1 implies m/j=1+O(Δ/H)=1+o(1). Since X_*=x+a/2 with original positive base x≳A, a≲A, the ratio is bounded above by 1−c₀ for fixed c₀>0. In H≤cA for sufficiently small fixed c the ratio is ≪H/A by the same formula and compact bounds on m/j. These cases cover the whole claimed hyperbolic sector. Choose small localization exponents below the high-V threshold so relative errors power-small. Thus the inverse singular branch is absent with fixed margin using only true extended support. The previous shortcut writing b/(2Z_*) directly would require the actual R relation at the extension point, so the present independent-R identity is the one used.
 
 Write W′=2l+m²t0. Then the exact product localization forces t0 near
  f(l)=−m²j²/(8l)−2l/m²
@@ -235,7 +233,6 @@ Sum both with factor 1/ν per ET. Σ Bν≪K^-1√Q M^(3/2)+K⁵√M/√Q≈Q²/
 Far sum ≪X^ε[J²+M K⁴]≤X^ε K⁸ since H≤A=K³, M≤K². Thus total t0 count ≤X^ε K⁸. Multiply the exact K^-2 conversion to obtain selected normalized bound A².
 
 The selection is smooth in a,b gap dyads and actual stationary stages. Summing dyad H,Δ and finite sign branches costs subpowers. Combined with C3-418's H≤K², this extension additionally deletes the full hyperbolic near-equal band at large internal H: HΔ≲K⁴, including far H≈A when Δ≲K. No generic far Δ≈H theorem. 
-Independent Review FULL PASS. Verified actual positive midpoint support W′²=m⁴j²Z_*²/b², margin b/(2Z_*)<1−c, fixed-sign inverse derivative, low V m=j exclusion, monotone Δ≲K including T<1, and scaled Farey ET with M=ceil(Q/K²) and non-near estimates. Exact conversion K^-2 to A² and all actual staged masks confirmed. Still only selected near-equal internal HΔ≤K⁴ sector, not generic far or mixed. Internal AI audit; no external human review.
 
 
-Root cross-check: PASS within the inherited smooth physical and dual gcd hypotheses; the signed near-equal bound includes H comparable to A with Δ at most a constant times K. It does not include generic far Δ comparable to H, nor establishes the mixed cross term.
+**Independent re-audit and root check: PASS.** The earlier shortcut writing b/(2Z*) off the actual integer relation is replaced by the exact independent-R expression (m/j)a/(2X*), with a necessary fixed scalar m,j mask inserted before extension. Original positive base support gives the strict margin at H≈A and small H is direct. The inverse and Farey estimates are unchanged; selected HΔ≤K⁴ theorem and scope are preserved. Internal AI review, not external human review.
