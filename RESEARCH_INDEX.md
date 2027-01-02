@@ -195,6 +195,13 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-450](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md): exact saturated auxiliary coefficient/image lattice and degree-uniform weighted Siegel height; no nonpersistent count.
 - [C3-451](carmichael/research/2027-01-02/C3-451-direct-pair-universal-gcd-clip.md): simultaneous raw gcd clip with both actual reciprocal lifted traces on coprime-s branch.
 - [C3-452](carmichael/research/2027-01-02/C3-452-prime-pair-cubic-flat-trace.md): exact prime-pair cubic harmonic support and bounded difference-label recovery; signed coupling remains open.
+- [C3-453](carmichael/research/2027-01-02/C3-453-direct-pair-near-label-pruning.md): actual sparse-fiber near labels and lift-independent gap selectors.
+- [C3-454](carmichael/research/2027-01-02/C3-454-distinct-pair-square-chart-conic.md): exact pair short chart and conic converse under stated masks.
+- [C3-455](carmichael/research/2027-01-02/C3-455-direct-pair-low-character-conductor.md): genuine signed grouped low multiplicative-conductor t–n average on selected coprime branch.
+- [C3-456](carmichael/research/2027-01-02/C3-456-unconditional-dual-height-and-root-rigidity.md): unconditional complementary height and uniqueness of cheap projective roots; no exceptional pair set for the stated dual increment.
+- [C3-457](carmichael/research/2027-01-02/C3-457-short-k-anchored-symmetric-traces.md): alternative exact short-k reciprocal two-label trace, no coupled mean.
+- [C3-458](carmichael/research/2027-01-02/C3-458-prime-pair-spectral-shift-covariance.md): signed local spectral shift covariance and exact enlarged degeneracies.
+- [C3-459](carmichael/research/2027-01-02/C3-459-joint-nt-local-fourier-and-fixed-s-pooling.md): exact joint n,t local transform and fixed-s quartic pooling; actual signed global transfer open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
