@@ -139,3 +139,77 @@ where M_t is the exact first-difference congruence (1) plus original a labels, a
 For example the Gram bound by itself yields only a nuclear-norm upper estimate for arbitrary t-specific vectors: after summing κ, the operator norm is O_eps(sqrt(K[q+q_bad^(2/3)TK])). Its contraction with the exact disjoint mask matrix is bounded by that factor times Σ_t sqrt(#mask_t) (trace/operator-nuclear inequality), which is much larger than the full unweighted difference count at the cap. Hence an additional cross-arithmetic estimate is genuinely needed. In the Fourier expansion of the first constraint, coefficients group by m/d with d|a1a2 and exact phase e_d(mv), while the t modulation is e_d(m q τ). The exact divisibility d|r²αβ was used to prove (11),(13), but the dense high-d phase does not admit a free common-weight assumption. Seeking a joint bound on that specific coefficient-family contraction is the next task.
 
 No high-d cancellation, no claim of generic actual pair sparsity, and no full endpoint. An independent internal audit checked (2)–(13), including the prime-power multiple-root count, the off-diagonal row sum, line occupancy, and the composite-s inverse-square completion. The scope is only the stated low projection and common-vector Gram bound; no external peer review is claimed. 
+
+
+## 7. Exact common-vector factorization of the t-specific first mask, and short offset projector with a genuine first vertex
+
+### 7.1 Weighted-row Gram does not require the row weights to separate.
+
+For any family of pointwise weights \(\omega_{t,\kappa}(x,y)\) with absolute values at most 1, the weighted curve-row matrix has Gram entries bounded in modulus by the same intersection counts in §§2–3. Indeed its row inner product is a sum over the intersection of the two original supports with terms of modulus at most one. This applies to its diagonal and arbitrary masks/zero extensions just as to the off-diagonal. Consequently (8) with identical norm upper bound holds for these weighted rows. Only the *outside* vector against which the operator is contracted must be common across t,κ. No smoothness of the artificial row weights is needed for this Gram argument; do not extrapolate that fact to unrelated stationary phase estimates.
+
+The first exact congruence (1) can in fact be expressed with a common outside-vector for each integer frequency, without Fourier families grouped by variable denominator. Put \(N_*=rP=a_1a_2\), let \(\nu=mq\bmod N_*\) in the exact first Fourier expansion. Because \((q,N_*)=1\), this is a bijection including zero and preserving \(N_*/(\nu,N_*)=N_*/(m,N_*)\). Reciprocity gives the exact identity
+\[
+ e_{N_*}(m(q\tau+v))=
+ e(\nu\tau/N_*)\,
+ e_q(-\nu\,\bar r_q(x-y))\,
+ e(\nu v/(qN_*)).                                       \tag{14}
+\]
+Indeed \(m\equiv\nu\bar q_{N_*}\), and
+\(\bar q_{N_*}/N_*\equiv-\bar N_{*,q}/q+1/(qN_*)\), while \(v\bar N_{*,q}=\bar r_q(x-y)\). All bars are invertible because the original a labels are units modulo q. Choose \(\nu\) as least nonnegative residue; include exact indicator \(0\le\nu<N_*(a)\), and the actual high reduced-denominator condition \(N_*/(\nu,N_*)>D\) in the outside common vector. The only t-dependent exponential is \(e(\nu\tau/N_*)\), placed into the conic row as above (t=rτ). The normalized outside coefficients have size \(1/N_*\asymp A^{-2}\); the h mask, a supports, gcd masks and any t-independent actual factor/center masks may all be included. For variable t,κ masks the weighted row stays bounded and the same Gram proof applies.
+
+Since \(rP=a_1a_2\ll A^2\), the full integer range has O(A²) frequencies; for fixed r, outside vector norm \( \ll A^{-2}(A/r)=1/(Ar)\) by the two positive label lengths. Consequently summing the signed high first projection for this actual row and fixed r costs
+\[
+ \ll_\epsilon X^\epsilon \frac A r
+ \sqrt{(q+q_{\rm bad}^{2/3}TK/r)(TK/r)} .                  \tag{15}
+\]
+This uses the actual arbitrary bounded t-dependent row weights without assuming separability, and no additional nuclear-norm factor \(\sqrt{T/r}\). It is not competitive by itself at the hard box: q~Z32, T=Z12,K=Z5,A=Z13 and small q_bad yield Z^(75/2)r^(-3/2) per row, whereas the total unweighted necessary difference count averaged over the row at r=1 is only about Z12. Thus the norm alone is nowhere near the endpoint; a true joint signed ν-average is essential rather than summing (15) in absolute value.
+
+### 7.2 The exact inverse-gap broad support is a common mask.
+
+A compatible first congruence means \(q\tau+v=N_* d\) for an integer \(d=m_2-m_1\) divided by r. Modulo q,
+\[
+ d\equiv\bar N_{*,q}v=\bar r_q(x-y),\quad |d|\ll M/r.     \tag{16}
+\]
+On M<q, for a fixed compact positive pair-m dyad actual |m2−m1|<M (up to a harmless fixed enlargement), one may include all integer lifts in |d|≲M/r; their multiplicity is bounded by a fixed constant. On a stricter range M/r<q/2 use the centered unique residue directly. This is a static common inverse-gap window on a labels independent of τ,κ, hence may be included *before* the first Fourier split. It is exactly satisfied by every actual pair. Given a lift d, the possible first-constraint τ must be \(\tau_0=(N_*d-v)/q\) (integer); the range T/r≲A²M/(rQ) then automatically holds up to fixed constants. This is the same necessary difference-set parameterization, not an independent density restriction. Summed over actual rows its support at fixed r, counting the bounded lift multiplicity, is \(\ll_\epsilon X^\epsilon A^2M/r^3\) by the proved full difference count. If \(D_{q,s,r}\) is the support size at fixed row, (15) improves its factor \(A/r\) to \(\sqrt{D_{q,s,r}}\), since the outside vector norm is \(\ll A^{-2}\sqrt{D_{q,s,r}}\). The ordinary h-window mask is also static and can further decrease it. These structural reductions do not solve the high projection numerically.
+
+### 7.3 Exact matching by a genuine first anchor in the small individual-gcd sector.
+
+New genuine step: keep a full actual first vertex \((a_1,m_1,k_1)\) in the row. For every other a2 retained by (16), use its *actual* lift \(d\) in the common inverse-gap window, and put
+\[
+ m_2=m_1+r d,\quad h_2=((a_2m_2+1)s+a_2)/q,\quad
+ k_2^*=(h_2+m_2)/a_2,\quad
+ \kappa^*=k_2^*-k_1 .
+\]
+The integer q-only lift is exact: \(m_2\equiv-\bar a_2-\bar s\bmod q\) by (16) and the first actual m congruence. Thus h2 is an integer. Require the original relevant m2 interval, and all a2 physical masks independent of t,κ. Then |h2|≪AM/B, |κ*|≪K, both genuine scale bounds (no assumption k2* integral). The first h1 is genuine as well. Set \(L'=\beta m_1-\alpha m_2\) and \(\tau_0=(N_*d-v)/q\). Integer identities give
+\[
+ s\tau_0=\alpha h_2-\beta h_1,\quad
+ P\kappa^*=s\tau_0-L',\quad
+ L'\equiv -v[(a_1+a_2)\overline{a_1a_2}_q+\bar s_q]\pmod q.
+\]
+For every conic hit \((\tau,\kappa)\) in the original gap ranges we therefore have
+\[
+ s(\tau-\tau_0)-P(\kappa-\kappa^*)\equiv0\pmod q.
+\]
+Assume the genuine size margin \(AM/(rQ)\ll1\) with sufficiently small fixed constant compared to the chosen interval enlargements (or by a fixed power), so absolute size of the left side is <q. We obtain the INTEGER equality
+\[
+              s(\tau-\tau_0)=P(\kappa-\kappa^*).         \tag{17}
+\]
+Since k1 is integer, \(P\kappa^*=\alpha(h_2+m_2)-Pk_1\) is an integer divisible by α. Hence \(s(\tau-\tau_0)\) is divisible by α. Put \(g=\gcd(\alpha,s)\). The only possible discrepancy is
+\[
+ \ J=\frac{g(\tau-\tau_0)}{\alpha}\in\mathbb Z,\qquad
+ |J|\ll Tg/A\asymp (AM/Q)g.                             \tag{18}
+\]
+If \((AM/Q)g\ll1\) with the corresponding fixed constant/power, the only possibility is J=0, so τ=τ0 and κ=κ*. In particular k2*=k1+κ is integer; the actual second full equation follows by definition of h2,k2*, and positivity/boxes may be retained. Conversely every actual pair satisfies the static windows/first anchor/conic relation with its actual τ,κ. Thus on this sector the actual full ordered pair count is exactly the conic-family count against the COMMON outside vector of actual first anchors, static inverse-gap lift, and second positive m/size/gcd masks. No t-specific first constraint or first Fourier expansion is required. At cap AM/Q=Z^-1, the regime includes all first normalized gcd g≪Z^{1-\eta}; this does not cover the entire individual gcd mask.
+
+Even outside that small g subcase (but keeping archimedean equality (17)), the remaining first-congruence projector can be applied on the short integer J, not τ or the variable denominator N_*. In a dyad g~G0 choose one integer \(L_J> 2C T G_0/A+1\), with C the fixed support constant. Then on all conic hits
+\[
+ 1_{\tau=\tau_0}=L_J^{-1}\sum_{m\bmod L_J}e(m J/L_J)
+ =L_J^{-1}\sum_m e\bigl(-m g\tau_0/(L_J\alpha)\bigr)
+                  e\bigl(m g\tau/(L_J\alpha)\bigr).
+\]
+The first factor is a common outside coefficient and the second a unit conic row weight, so weighted Gram applies with coefficient l1 EXACTLY ONE, no loss for the number of modes. This yields a deterministic common-vector coupling even for larger g in the archimedean line regime, rather than naively paying a nuclear norm or sqrt(T) due to varying masks. When AM/(rQ) not small, retain the integer multiple qℓ in (17), giving ℓ bound O(AM/(rQ)); the simple J=0 equivalence then does not hold without including ℓ. We explicitly restrict the present mechanism to the stated margin. It is a structural reformulation, not the needed final mean.
+
+Concrete numerical limitation: even if the static one-full anchor+gap mask support is bounded by the proved positive one-full cap BM sqrt(T) at the maximal-G box (Z39, or smaller on selected gaps), applying only the complete weighted Gram to it and Cauchy in q remains vastly larger than Z34. The benefit is removal of the t-dependent mask from the signed family, not an automatic endpoint estimate. To finish still need actual signed q,s average or genuinely sharper Gram projection to the static first-anchor/gap coefficient vector. No illegitimate use of arbitrary independent first-anchor or inverse-gap weights.
+
+
+Independent internal review passed Section 7, including exact reciprocity, first-anchor reconstruction and short-offset projector. No full signed estimate follows.
