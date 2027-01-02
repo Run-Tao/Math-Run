@@ -64,4 +64,34 @@ because J≈Q0 P_s/M and N≈P_s/K at cap. Therefore actual entire positive proj
   ≪ X^epsilon Z^(45−4)=X^epsilon Z41.
 This is a genuine JOINT signed average over the largest physical companion x, ν and remaining label r (enabling low/high high-digit count), not independent multiplication of one-variable savings. It handles arbitrary composite physical labels, keeps coprimality in each actual phase, and controls both positive axes and nonzero terms together. It improves the previous one-shift modulus-lowering attenuation but is still eight powers above the direct Z33 target (and worse than known BM cap tie); no new global exponent. In other boxes retain literal J,N,H and ratio (1+R/P_s)(K+1)/R, and the actual ν derivative M/p² vs K/p; the cap equivalence p≍M/K was used for that uniform ν scale. No uniform neighboring endpoint claim.
 
-Independent mathematical AI cross-check passed Sections 1–4, including actual joint frequency order, shift mask, composite gcd average and normalization. Further frequency cancellation must retain the exact same coupled residuals. The direct target and neighboring-box transfer remain open; no external peer review is claimed.
+Independent mathematical AI cross-check passed the stated section.
+
+## 5. Joint j,ν combination yields a stronger divisor recovery: square the LARGEST factor
+
+The ordinary-shift correlation in §2 actually admits a stronger joint harmonic cancellation, without the separate high-digit r count. Choose C3-550 squared factor p≈C=Z17, remaining r≈A=Z13, moving physical companion x=q0≈B=Z15. Keep the same exact phase (1), with all labels permuted as allowed in C3-550. Write H_x≈B for the ordinary nonzero x-shift range h, X_h=x(x+h) (a positive integer on the actual double support), D=overline((x+p)(x+h+p))_(p²). At cap J=q/M+q0/K≈Z14, N=p/K=Z12, so J≥N, and M/p²≤K/p=1/N. The original smooth weight now has uniform mixed derivatives in j/J and ν/N on the actual dyadic support, including both shifted x values: derivatives in j bring M/(x p)=O(1/J), derivatives in ν bring M/p²≤1/N or K/p=1/N, etc. Rapid decay, cutoff/alias justification identical to §1, and the real reciprocal term depends only on j with tiny derivative. Thus ordinary 2D Poisson in j,ν (instead of ν alone) bounds the absolute harmonic sum at fixed p,h,x,r by
+  ≪ X_total^epsilon J N (1+J||α_r||)^(-D0) (1+N||β_r||)^(-D0),
+for arbitrary fixed high order D0, where the EXACT two correlation frequencies are
+  α_r=h D/p²+h overline(p X_h)_r/r,
+  β_r=−h D(1−p rbar_p)/p².                                    (6)
+Indeed frozen ν term cancels, moving r inverse difference contributes +j h overline(p X_h)_r, inverse (x+p) difference is −hD, and no missing modular ν terms. All inverse masks require x,x+h units p,r, as in the original correlation. Product Fourier decay can be bounded by O((1+N||α_r+β_r||)^(-D0)) (change fixed exponent if desired), since J≥N, circle triangle inequality and 1+x+y≤(1+x)(1+y). This USES both actual harmonic sums before absolute values, while it is a necessary combined selector, not a claim of independent density.
+
+The decisive EXACT simplification is
+  α_r+β_r ≡ h D rbar_p/p + h pbar_r overline(X_h)_r/r
+          ≡ h overline(X_h)_(pr)/(pr) (mod 1),                 (7)
+because D modulo p is overline(x(x+h))_p and actual CRT uses only gcd(p,r)=1. Equivalently this is (xbar−overline(x+h))_(pr)/(pr). Thus introduce the centered integer ℓ≡h overline(X_h)_(pr) modulo pr. The effective decay is (1+N|ℓ|/(pr))^(-D0), giving dyadic windows |ℓ|≲Λ R K because pr/N≈rK for all actual p,r in their dyads. Crucially its LOW p residue is fixed independently of r:
+  ℓ≡h overline(X_h)_p (mod p).
+Hence at fixed p,h,x there are O(1+Λ R K/P_s) possible integer ℓ in this window. For EACH such ℓ, the other congruence of (7) gives
+  r | X_h ℓ−h.
+This is an actual divisor test, no unit cancellation of h. The integer is NONZERO: h≥1, |h|≲B, while X_h≈B²≫|h| on actual double support; if ℓ=0 the integer is −h, if |ℓ|≥1 its first term dominates. All relevant heights polynomial; divisor-many positive r, whether composite or prime. No arbitrary free period and no independence of the two frequency selectors. When bounding by the positive divisor count we may drop any *remaining* physical r unit/dyad masks (or retain them); (7) itself required the true units for the original summands and is applied only there. Dyadic Schwartz tail summation gives for fixed p,h,x
+  Σ_{r~R, actual units} (1+N||α_r+β_r||)^(-D0)
+   ≪ X_total^epsilon (1+R K/P_s).
+This replaces prior §3 high-digit r estimate by a stronger joint divisor count. No gcd(h,p) term is needed, even if h shares physical factors. No black-box composite complete character bound.
+
+Repeat the SAME outer Cauchy and ordinary van der Corput of §2 with H_x≈B, retaining the signed combined off correlations across the actual p,r,j,ν labels until the two harmonic sums above. The diagonal is P_s R J N B²/H_x; the absolute off sum after harmonic recovery bounded X_total^epsilon P_s J N B²(1+R K/P_s). Thus after restoring MK/(B P_s²), the actual direct positive count is
+  ≪ X_total^epsilon (R P_s J N B MK/(B P_s²))
+      ×[H_x^(−1)+(1+R K/P_s)/R]^(1/2).
+At cap J N≈Z26, MK/(B P_s²)=Z^(23−15−34)=Z^−26; raw normalization R P_s B=ABC=Z45. The new per-shift fixed p,x admissible integer ℓ width R K/P_s=Z^(13+5−17)=Z1 gives divisor recovery of r. The second bracket term equals O(1/R+K/P_s)=O(Z^(−12)), diagonal H_x^−1=Z^(−15). Hence cap bound
+  ≪ X_total^epsilon Z39,
+a genuine signed joint gain of six powers over raw Z45, and two more than the prior ν-only gain. All-composite, any overlaps of h with factors, actual coprime physical masks. Same proof p=B,r=A,x=C gives Z40 and p=A,r=B gives Z41; we choose p=C because the exact LOW p congr is strongest, not by multiplying their estimates. This remains SIX powers above direct Z33 and worse than already known BM tie on cap, so no global exponent or endpoint. Adjacent uniform boxes need literal J,N, derivative scale M/p²≤O(1/N), and actual J≥N, polynomial ranges/shift margins. Independent mathematical AI cross-check passed the stated section.
+
+Independent mathematical AI cross-check passed Sections 1–5, including the largest-square actual joint j,ν-before-absolute divisor mechanism and exact nonzero integer recovery. The cap improves to normalized Z39, six powers above Z33; no neighboring-box transfer, global bound or external peer review is claimed.
