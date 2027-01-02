@@ -357,11 +357,11 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [Symmetric two-square reciprocity and full-gcd signed pruning](carmichael/research/2027-01-02/C3-pure-signed-reciprocity-full-gcd-pruning.md): exact nilpotent-shift reciprocal, symmetric harmonic gcd deletion at endpoint budget and coupled high digit; 5,855 actual coprime-label finite checks rerun, remaining signed mean open, no global exponent change.
 
-- [PR19 Note 38 adjacent short-k transfer](carmichael/research/2027-01-02/C3-PR19-adjacent-short-k-transfer.md): true fixed-(b,c) near-pair/diameter-triple counts at short k scale on the entire adjacent δ∈[0,1/10] line, strict margins and 12,025 exact degree types verified. Inherits determinant inputs; remaining separated moment open.
+- [PR19 Note 38 adjacent short-k transfer](carmichael/research/2027-01-02/C3-PR19-adjacent-short-k-transfer.md): true fixed-(b,c) near-pair/diameter-triple counts at short k scale on the entire adjacent δ∈[0,1/10] line, strict margins and 12,025 exact degree types verified. Inherits determinant inputs; subsequent elementary comparison supersedes this near-k bound on the stated line; remaining separated moment open.
 
 - [Mixed rectangle and central rank-one obstruction](carmichael/research/2027-01-02/C3-mixed-rectangle-central-rank-one-obstruction.md): exact coupled two-coordinate difference, 2,781 composite/signed checks; all three rotation lattices of every genuine central anchor are rank one on hard small-K boxes, so generic rank-two positive spacing cannot control those true pairs. Remaining signed mean open.
 
-- [Affine adjacent short-k width refinement](carmichael/research/2027-01-02/C3-PR19-adjacent-affine-short-k-transfer.md): symbolic optimization of the surface-width budget, κ=11/20+3δ/5 for δ∈[0,1/10] verified over 12,025 types. Restricted separation rule under inherited determinant estimates, no full far-moment bound.
+- [Affine adjacent short-k width refinement](carmichael/research/2027-01-02/C3-PR19-adjacent-affine-short-k-transfer.md): symbolic optimization of the surface-width budget, κ=11/20+3δ/5 for δ∈[0,1/10] verified over 12,025 types. Valid determinant method comparison; elementary fixed-k divisor bound is stronger on this line. No full far-moment bound.
 
 - [High-contact second pencil and prime-pool limitation](carmichael/research/2027-01-02/C3-high-contact-second-pencil-and-prime-pool.md): conditional fixed-pool/label good-prime counting via two-level arithmetic lattice, with exact repeated-jet and bad-content safeguards. Relaxed high-contact model's quadratic prime-pool requirement uses oversized k,m; not a counterexample to actual C3. Generic coverage unresolved.
 
