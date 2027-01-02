@@ -128,6 +128,11 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-398](carmichael/research/2027-01-01/C3-398-x-cross-q-shrinking-conormal-angle.md): actual compressed normal patch extends to shrinking separation θ≥T^(-1/2), still excluding the remaining angular degeneration.
 - [C3-399](carmichael/research/2027-01-01/C3-399-x-outer-single-approximant-mean.md): one rational approximant per d provides stronger selected top-d all-mode arithmetic averaging.
 
+- [C3-400](carmichael/research/2027-01-01/C3-400-x-swapped-normal-all-angle-broad.md): nonsingular swapped-normal chart controls all matched conormal angles at the stated broad height; exact d=0 endpoint branch.
+- [C3-401](carmichael/research/2027-01-02/C3-401-actual-center-exceptional-dirichlet-arcs.md): true inverse-square centers and restricted determinant Hölder average remove the exceptional approximation rows in the narrow HB residual; generic well-conditioned centers remain open.
+- [C3-402](carmichael/research/2027-01-02/C3-402-actual-broad-conormal-height-transport.md): actual common carrier height transport with exact smaller physical amplitude / larger q-mode compensation; upper heights only.
+- [C3-403](carmichael/research/2027-01-02/C3-403-positive-center-broad-arc-all-height.md): all-frequency exhaustion and moving approximant cutoff give T^(120/11+2δ/3+ε) for the entire fixed smooth positive-center broad rational-arc discrete–discrete term, including d=0; still above T^8 and not the full covariance.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
