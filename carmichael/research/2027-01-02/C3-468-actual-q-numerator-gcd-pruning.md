@@ -51,3 +51,31 @@ This is a genuine arithmetic sharpening of the raw/actual conductor distinction 
 
 
 Independent internal mathematical cross-audit FULL PASS within the stated original actual vertex / exact smooth q-only pair scopes. The remaining generic large coupled harmonic difference has not been bounded. No global endpoint or external human peer review.
+
+
+## 3. Stronger joint numerator gcd recovery (d divides q and m)
+
+There is a further exact bound for the PRODUCT of the physical q CRT numerator gcds, without treating the two factors separately. Let d|gcd(q,m), d>=D. The full equation modulo d implies d|a+s. Write
+
+  q=d q',   m=d m',   s=d ℓ−a,
+
+with q',m',ℓ positive integers. Here ℓ=(a+s)/d≲C/D, m'≲M/D. Divide the full equation by d:
+
+  a k q' = m' d q' + a m' d ℓ − a² m' + ℓ.
+
+Set h=ak−d m'=ak−m; h is positive on the actual full equation since h q=(am+1)s+a>0. Rearranging gives the exact divisor identity
+
+  h(q'+aℓ) = ℓ(a² k+1)−a² m' =: N_**.                (4)
+
+The right side is a nonzero positive integer of polynomial height on actual solutions, as the left side is positive. Thus for fixed (a,k,m',ℓ), h is a positive divisor of N_**, with divisor-many choices. Each h then recovers
+
+  d=(ak−h)/m',   q'=N_**/h−aℓ,
+
+and hence q=d q', s=dℓ−a, m=d m'. Finally b,c are the positive roots of u²−s u+q=0, at most two possible orderings. All integrality and positivity can be checked at reconstruction. As in §1, we do not need to sum over d and do not assume any d squarefreeness. Taking d=gcd(q,m) if desired, and counting the O(A K (M/D)(C/D)) fixed labels, proves the stronger joint vertex bound
+
+  N_q(D):=# actual full vertices with gcd(q,m)>=D
+      ≪_ε X^ε C M²/D².                                  (5)
+
+This directly controls gcd(q,m)=gcd(b,a+c)·gcd(c,a+b), the exact total numerator gcd at the physical q factors. It may be combined with the separate stronger bound of §1 for the b-primary large gcd. The joint vertex sector can be removed globally once D≳(C M²/X^(1/3))^(1/2), or with D=1 if that bound already fits; no pair K factor. At the cap X=Z^99, this gives deletion at D=Z^10 for the total gcd, as opposed to the product Z^(9+10) from independent individual thresholds. For a retained actual anchor with this numerator gcd <D and any raw q-frequency denominator e_q=q/gcd(n,q), the actual q phase conductor is at least e_q/D, because gcd(q,n r_q)≤gcd(q,n)gcd(q,r_q) and gcd(q,r_q)=gcd(q,m). At cap high e_q scale Z^22 gives actual total conductor at least scale Z^12 (up to margins). This does not itself ensure separate full b- and c-factor conductors in the composite case. The whole-factor prime-b,c conclusion of §2 remains in force.
+
+This stronger joint bound uses only the actual full integer k equation and exact positive divisor reconstruction. It is not a bound on arbitrary relaxed q-only differences without an actual first vertex. Independent internal mathematical cross-audit of (4)–(5) completed (FULL PASS).
