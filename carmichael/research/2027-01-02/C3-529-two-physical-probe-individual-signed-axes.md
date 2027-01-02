@@ -1,5 +1,5 @@
 # Two physical probes for an individual full vertex: exact CRT and signed axes
-Status: independently cross-checked by mathematical AI review in Sections 1–5; no external peer review. This is a positive enlargement of the individual set, not the actual pair count or an unrestricted covariance estimate.
+Status: independently cross-checked by mathematical AI review in Sections 1–6; no external peer review. This is a positive enlargement of the individual set, not the actual pair count or an unrestricted covariance estimate.
 
 ## 1. Exact graph and projection
 Write q=bc, s=b+c, E=s²−q and physical label a=β. Assume positive dyadic β~A, b~B, c~C with B≤C, all three pairwise coprime. The ordinary C3 variables satisfy
@@ -89,4 +89,34 @@ The zero second-probe mode K/C·Σβ Dβ≪X^ε Z^{23.5} is also harmless. Howev
  ≪ X^ε Z^{23} per β (or an appropriately averaged version). The unweighted divisor bound gives Z35, and simple intersection with the filter gives no proven factor saving. No assertion that the positive weighted estimate is true or needed globally; signed energy can be smaller than this sufficient bound.
 
 
-The checked single-axis estimates rely on the second probe coefficient; removing that probe does not give the claimed two-probe scale. Weighted off-diagonal inverse collisions, or a signed substitute, remain open.
+## 6. Exact weighted inverse-bin hyperbola and small collision sectors (candidate)
+Keep physical β fixed and c~C, units β,b,b',c; write 
+ L(b,c) ≡ bbar+cbar−β(bbar²+cbar²+bbar cbar) mod β²,
+where bars in the leading terms are mod β² and in the β multiples mod β. The real correction from (3) on its frequency diagonal is negligible compared with the sum probe width in the cap neighborhood: after multiplying by β² it has size O(β/B²+1/B+β/C²+1/C+β/(BC)). Enlarge the centered L window by a constant and choose the unique integer L in that window, |L|≲W=β²/N_b<β²/2. Put L_c≡overline(c+β) mod β², using any fixed integer representative. Exact inverse expansions give
+ L−L_c ≡ (1−β cbar) overline(b+β) mod β²,                    (7)
+ equivalently (b+β)(c+β)L≡b+c+β mod β².
+Thus the sum phase is a linear fractional chart in each physical factor, not a quadratic inverse. At fixed (β,c), b↦L is injective on b modulo β². In the benchmark B≪β² this excludes all distinct b,b' with equal L.
+
+For an inverse bin with y≡bbar mod βc, choose y in the actual bin of width D_y≈βc/N_c≈βK, with intervals lifted in the standard way even at the wrap. Then
+ z=(y−(L−L_c))/β ∈ Z,
+and z varies in an interval of length O(K+W/β)≪K around a fixed real center associated to the bin (the constant L_c is shared). The two exact congruences at the original moduli are
+ b y≡1 mod c, (b+β)(L−L_c)≡1−β cbar mod β².
+Let P=β²c and λ the CRT projector 0 mod β², 1 mod c. Their combination is exactly
+ [b+(1−λ)β][L−L_c+λ β z]≡R_* mod P,                        (8)
+ R_*≡1−β cbar mod β² and 1 mod c (a unit).
+Conversely (8) together with integer z and the identity y=L−L_c+β z enforces both congruences, including y≡bbar mod β (from (7)). It is a true modular hyperbola on an anisotropic three-variable grid: b length B, L width W, z length K with fixed translated centers. Modulus P has exponent Z43 at benchmark, leading monomial bL exponent Z31 and mixed term bz exponent Z20. No bounded occupancy theorem follows solely from these numerical weights; in particular do not apply a two-variable hyperbola theorem while ignoring z or its large CRT coefficient. This is a reformulation of the weighted inverse-bin offdiagonal arithmetic, not a solution.
+
+### 6.1 Rigorous positive deletions within the weighted near-collision sum
+All of the following concern the actual physical sum (the candidate sufficient weighted correlation of §5); no independent density factors. Denote by d the centered difference y−y' mod βc, |d|≲D_y, and by Δ=L−L' the signed grid difference (|Δ|≲W); then Δ≡d modβ, and
+ βc | d b b'+b−b'.                                         (9)
+The divisibility integer is nonzero for b≠b', as in §3. If d=0, βc|b−b' forces equality since B≪βc. For every admissible b,b', d lies in one residue class mod β. At fixed β, b,b' and d in that class, divisor recovery gives X^ε choices for c. All differences and divisibility heights are polynomial. Consequently:
+- Pairs with |b−b'|≤J contribute O(X^ε B(1+J)(1+K)), because there are B(1+J) label pairs and O(1+K) choices d. At cap J≤Z³ is harmless (≤Z23), excluding the exact diagonal separately.
+- Pairs with b≡b' modβ contribute O(X^ε B(1+B/β)(1+K)), cap Z22. More generally, (b−b',β)≥G contributes O(X^ε B(1+B/G)(1+K)) by a divisor witness of β, hence G≥Z12 also fits Z23. These are positive deletions on the weighted correlation, not on the actual individual count by themselves.
+- Small centered d, 0<|d|≤D0, contribute O(X^ε D0 B(1+B/β)). Fix d,b: the mod-β equation in (9) gives b' uniquely modβ since the required unit b' implies 1−d b is unit; then recover c by divisors. At cap D0≤Z6 fits Z23.
+- Small grid difference 0<|Δ|≤L0 contributes O(X^ε L0 B(1+B/β)(1+C/β)) even if the inverse-gap condition is omitted. For fixed Δ,b, the modulo-β difference Δ≡bbar−b'bar determines the unique unit b' residue if it exists. There are O(1+B/β) actual b'. Subtract (7) at the two factors:
+  Δ (b+β)(b'+β) ≡ (b'−b)(1−β cbar) mod β².
+Write g=(b'−b,β)=(Δ,β). After subtracting the already vanishing mod-β piece and dividing β, the remaining linear congruence in cbar has coefficient b'−b, fixes c mod β/g if soluble, hence O(1+Cg/β) possibilities. Summing g|β,g|Δ with nonzero Δ gives X^ε L0 (1+C/β) since there are O(L0/g) nonzero multiples of g. At cap L0≤Z² fits Z23; Δ=0 was already excluded by injectivity. No unit assumption on Δ,β or b−b'.
+
+These sector counts and exact hyperbola are actual weighted near-offdiagonal progress, but the unrestricted far Δ,d,b−b' with low normalized gcd remains. Direct additive determinant estimates or a divisor count on (8) with z treated as an arbitrary independent label do not bound it at Z23. The modular hyperbola uses the true z defined from the shared inverse-bin lift, not an extra free variable in the original count.
+
+The selected weighted inverse-bin bounds do not settle the generic off-diagonal sector; the signed transfer remains open.
