@@ -167,6 +167,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-427](carmichael/research/2027-01-02/C3-427-reciprocal-Farey-cell-contraction.md): true averaged Farey-cell square function, repeated-cell square-root contraction; four distinct cells remain open, no full recurrence.
 - [C3-428](carmichael/research/2027-01-02/C3-428-gemini-v2-far-gap-tail-audit.md): independent partial Gemini V2 audit; genuine balanced large-divisor Möbius tail and pointwise b-Poisson bounds, unresolved factor-dependent Mellin and missing cross-divisor terms.
 
+- [C3-429](carmichael/research/2027-01-02/C3-429-pair-anchor-true-center-density.md): actual prime-pair anchor, true center cube CRT, repeated-label and small/large shift dyad deletion; middle tau density target not proved.
+- [C3-430](carmichael/research/2027-01-02/C3-430-d-dual-root-carrier-trace-recursion.md): actual denominator B-process to rank-two Kloosterman trace, selected medium ordinary gap and recursive prime-unit very-far kernel contraction; full coupled Gram not proved.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
