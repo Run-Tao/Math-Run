@@ -332,6 +332,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-563](carmichael/research/2027-01-02/C3-563-squarefree-rough-Weil-shear-and-relative-tensor-contraction.md): strict local Weil/shear and relative tensor contraction extends to odd rough squarefree modulus with bounded prime-factor count; generic masked frequency average remains open.
 - [C3-564](carmichael/research/2027-01-02/C3-564-clamped-single-shifted-inverse-c-completion.md): clamped single shifted-inverse completion exactly returns full equation, limited one-multiplier envelope diagnostic; no density saving.
 - [C3-565](carmichael/research/2027-01-02/C3-565-defect-progression-boundary-Mahler-rigidity.md): direct defect progression fixed low-boundary-height curve and uniform affine-line rigidity, no low-cost curve cover.
+- [C3-566](carmichael/research/2027-01-02/C3-566-direct-square-factor-joint-nu-bin-gram.md): independent actual ν-bin Gram contraction, cap Z41 at smallest square; weaker than C3-562 Z39, no independence or stackable savings.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
