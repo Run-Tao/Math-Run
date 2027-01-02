@@ -1,0 +1,141 @@
+# Actual conic incidence family: all-composite Gram bound and first-anchor projection with the true inverse-square h window
+
+2027-01-02. Independently cross-checked internal research note (Sections 1–5 passed a separate mathematical audit). Goal is C3-448 direct low-gcd actual pair target X^(2/3)/Q; no global proof obtained. This is a genuinely different approach to the *same necessary pair conic*, not an additional coordinate-equivalent full m anchor. It exploits its exact incidence geometry in the gap coordinates and the actual q=bc factor via the h-window on s=b+c.
+
+## 1. Exact parameter and conic identities (all mutual gcds)
+
+Use the actual full equation
+ k_i a_i q=m_i(q+a_i s)+a_i+s, q=bc, s=b+c, h_i=a_i k_i-m_i, n_i=a_i m_i+1.
+Dyads A,B,C,M, with A<=B<=C, Q=BC, M<Q, K=M/A and T=5A²M/Q, as in C3-448. Actual a_i coprime to q and (b,c)=1. For distinct a_i write
+ r=gcd(a1,a2), a1=rα,a2=rβ, (α,β)=1,
+ P=a1a2/r=rαβ, u=a2−a1=rv, t=rτ,
+ κ=k2−k1.
+Here t=(a1a2(m2−m1)+a1−a2)/q is the actual nonzero determinant, |t|<=T, r|t, and |κ|<<K. The full Codex24 necessary pair congruence q t≡−u mod a1a2r is equivalently
+                 qτ≡−v (mod rP),                        (1)
+where rP=a1a2. Exact conic necessity from eliminating m1,h1 is
+ q | a1a2 t s² + [u(a1+a2)−a1²a2² κ]s + a1a2 u.
+Because gcd(a1a2 s,q)=1, division is legitimate modulo q. If x=overline(a1)_q,y=overline(a2)_q and c0=sbar_q, it becomes
+     C_{t,κ}: x²−y²+c0(x−y)+t s x y=κ mod q.             (2)
+In particular x,y are units. Equation (2) is valid for all r; unlike actual reconstruction it does not need (r,s)=1. Multiplying by a1a2 and then dividing by the unit r mod q gives
+ sτ−Pκ ≡ −v[(a1+a2) overline(a1a2)_q+sbar_q] mod q.      (3)
+Thus for each fixed actual row q,s and pair a1,a2 the allowed gap coordinates lie on an exact affine modular LINE. Both (1) and (3) are necessary for an actual pair. We use their positive enlargement; never claim their arbitrary solutions represent actual original full lifts. All additional bounded masks may be retained when taking absolute values of the low-mode projection. The proof below does not use full pair reconstruction.
+
+The integer L=sτ−Pκ=(a2 m1−a1 m2)/r on actual pairs. This explains why (3) is a genuine determinant, not a spurious independent variable. The line geometry is the new ingredient rather than the mere rewriting.
+
+## 2. Complete curve-family Gram: squarefree q, actual physical factors
+
+Fix a row q=bc,s=b+c, (b,c)=1 (thus s unit mod q). Consider integer parameters t∈I_T, κ∈I_K, intervals of lengths O(T), O(K) (either sign allowed), say T,K≳1 and diameters < q; the latter follows with fixed margins on relevant boxes, otherwise state as explicit hypothesis. Define matrix C with rows indexed by (t,κ) and columns by ordered (x,y)∈(Z/q)^××(Z/q)^×, with 0–1 entries 1_{(2)}. Column permutations x=a1bar,y=a2bar are exact. Complete additive Fourier in both columns is unitary (on all residues, extend by zero on nonunits); hence the same spectral estimate holds for complete Fourier transforms including the exact CRT factorization into the physical b- and c-moduli.
+
+For prime p|q, identical parameter residues give identical curve, with at most 2p points since for each x the equation in y is quadratic with unit leading coefficient. If t≡t' mod p but κ≠κ' mod p there are no shared points. If t≠t', subtract equations: s(t−t') x y=κ−κ'. On the torus xy unit, so κ−κ' must be unit mod p. Put J=(κ−κ')/(s(t−t')) mod p. Then y=J/x and the common points correspond exactly to unit roots of
+ F(X)=X^4+c0 X^3+(t s J−κ)X²−c0 J X−J².                (4)
+This polynomial is monic of degree four with unit constant coefficient; hence at most four roots, including all singular curve parameters. No irreducibility of a conic is assumed and no generic Weil estimate used. For squarefree q, CRT therefore gives
+ |C_{t,κ}∩C_{t',κ'}| ≪ X^ε gcd(q,t−t',κ−κ')             (5)
+for two nonidentical integer parameter pairs, with the further *necessary* equality gcd(q,t−t')=gcd(q,κ−κ') in any nonempty intersection (derived from the exact product relation and sxy a unit); in particular if one difference is zero and the other is not, the intersection is empty since both diameters < q. The exact Gram entry is the actual nonnegative intersection count, not a bound on a guessed random model. For each row (t,κ), sum (5) over all distinct pairs. Since both differences are nonzero,
+ Σ gcd(q,t−t',κ−κ')
+ ≤ Σ_{d|q} d · #{0≠Δt∈I_T−t:d|Δt} · #{0≠Δκ∈I_K−κ:d|Δκ}
+ ≪ TK Σ_{d|q} 1/d ≪ X^ε TK.
+The counts of nonzero multiples use O(T/d), O(K/d), with no added 1. Thus the complete row Gram has maximum row sum ≪X^ε(q+TK). Schur's test gives, for arbitrary complex coefficients w_{t,κ},
+ Σ_{x,y mod q} |Σ_{t,κ} w_{t,κ} 1_{C_{t,κ}}(x,y)|²
+ ≪ X^ε(q+TK) Σ_{t,κ}|w_{t,κ}|².                        (6)
+The dual inequality also holds; no independent choice of local physical factors occurs, because CRT uses common actual t,κ and q=bc. This is a signed two-parameter family estimate, not an absolute sum of individual complete trace bounds. At the cap X=Z^99, A=Z13,B=Z15,C=Z17,M=Z18,Q=Z32,K=Z5,T=Z12, TK=Z17≪q, near-orthogonality at the true complete diagonal q.
+
+## 3. All prime powers, singular rows included
+
+Let p^e||q. Put T0=t s, c0=sbar mod p^e, and D0=4+T0². The diagonal count of (2), even dropping the unit mask, is O((e+1)p^e) uniformly.
+
+Proof: the gradient in x,y is (2x+T0 y+c0,T0 x−2y−c0). Its linear part A0=[[2,T0],[T0,−2]] satisfies A0²=D0 I. If p|D0, no gradient can vanish mod p: for odd p multiplication of the zero-gradient equations by A0 would give c0(T0−2,−T0−2)=0, impossible; for p=2, T0 even and both gradient entries are odd. Thus every mod-p solution is smooth, at most 2p solutions, each lifting to p^(e−1) solutions. If p∤D0, translate to the unique stationary center over Z_p using invertible A0. The equation becomes a nondegenerate integral homogeneous quadratic Q(X,Y)=constant. All solutions with (X,Y) not both divisible by p are smooth and number O(p^e); if both divisible by p, for e≥2 the constant must be divisible by p², and scaling by p leaves the same type at exponent e−2 with p² terminal-lift multiplicity. Iteration gives O((e+1)p^e). At exponent 1 the center contributes at most one extra solution; exponent 0 is trivial. The argument also covers p=2 when D0 is odd, since the gradient matrix is invertible, so the unique stationary center over Z_2 can be translated integrally and scaling a homogeneous quadratic by 2 squares the scale. This proves the claimed bound including singular κ.
+
+For an off-diagonal pair on the unit torus, let v=min(e,v_p(t−t'),v_p(κ−κ')). If their truncated valuations are unequal, the intersection is empty, by the product identity. If both equal e use the diagonal bound. Otherwise v<e, put m=e−v≥1. Divide the difference by p^v to determine unit J=xy mod p^m. Reducing either conic mod p^m yields (4) with y=J/x. Each root x mod p^m determines y, and each pair lifts to at most p^(2v) residue pairs mod p^e (we deliberately discard the last two conditions on these lifts).
+
+**Uniform multiple-root bound for (4).** At every odd prime, the mod-p quartic has no root of multiplicity four even over the algebraic closure of F_p: if F=(X−z)^4 then comparing c0=−4z and −c0 J=−4z³ forces J=−z², while the constant −J²=z⁴ forces 2z⁴=0, impossible since p odd and J a unit. At p=2, c0,J are odd, the only possible unit root mod 2 is 1. Writing B0=T0J−κ mod 2, the quartic at that root vanishes iff B0=0; then the polynomial mod 2 is (X+1)^2(X²+X+1) and the multiplicity is exactly two. Thus every unit root mod p has multiplicity at most three in all characteristics. For any integral lift to Z_p of the monic quartic, all four algebraic roots are integral over Z_p. Fix a residue class root mod p of multiplicity m0≤3. For x in this class, at most m0 of the four algebraic roots reduce to that class in the algebraic closure of the residue field, by reduction of the factorization. All other root distances have valuation zero. If F(x) is divisible by p^m, the sum of those at most m0 valuations is at least m, so one root z has v_p(x−z)≥m/m0≥m/3. For each such fixed algebraic root, the ultrametric inequality implies all integer x with this property lie in one residue class modulo p^ceil(m/3). Thus their number mod p^m is at most p^(m−ceil(m/3)), and summing the four algebraic roots gives O(p^(2m/3)). This argument uses only the extension of the p-adic valuation to a splitting field and reductions of integral roots; it does not assume simple Hensel lifting or squarefreeness. It remains valid for zero F(x) at an exact root. Consequently off-diagonal local intersections for v<e are
+                  ≤4 p^(2v+2(e−v)/3)=4 p^(2e/3+4v/3).  (7)
+When e=1 and v=0 use the stronger exact ≤4 bound. When v=e use O((e+1)p^e), bounded by the same power expression with a divisor factor. Let q_bad=product_{p^e||q,e≥2}p^e (entire powerful part, with q_bad=1 if squarefree). CRT and (7) give away from identical integer parameters
+ |C_{t,κ}∩C_{t',κ'}|≪X^ε q_bad^(2/3) gcd(q,t−t',κ−κ')^(4/3).
+Again one zero difference but not both gives no intersection if parameter diameters <q. The same no-plus-one divisibility count gives
+ Σ_{(t',κ')≠(t,κ)} gcd(q,Δt,Δκ)^(4/3)
+ ≪ TK Σ_{d|q}d^(-2/3)≪X^ε TK.
+Together with diagonal O(X^ε q), this proves for every actual q=bc, not assuming squarefree:
+ Σ_{x,y} |Σ w_{t,κ} 1_C(x,y)|²
+ ≪ X^ε(q+q_bad^(2/3)TK) Σ|w|².                         (8)
+At the cap, q_bad≤Z^(45/2) is enough for the q-diagonal since TK=Z17. This is merely a statement on the complete norm, not a new direct endpoint; no assumption that all q satisfy this cutoff.
+
+## 4. Actual line occupancy couples the first-anchor projection: all-r positive deletion
+
+Keep actual q,s,a1,a2 and (3). If the line family has one solution (τ0,κ0), every other solution satisfies
+ s(τ−τ0)−P(κ−κ0)=q j, |j|≪(s T/r+P K)/q≪AM/(rQ).
+For each such *integer* j, difference coordinates lie on an affine arithmetic progression of direction (P/g,s/g), g=gcd(P,s). Number in the full gap rectangle is
+ ≪1+min((T/r)g/P,K g/s)≪1+(M/Q)g.
+Hence the total line occupancy, uniformly including all singular q, is
+ L_line(a1,a2;q,s,r)≪(1+AM/(rQ))(1+(M/Q)gcd(P,s)).       (9)
+If AM/(rQ) is sufficiently small and (M/Q)g also sufficiently small, this proves true injectivity (at most one (τ,κ) per label pair) by the same difference argument. For general constants (9) suffices.
+
+Expand only the first exact congruence (1): 
+ 1_{qτ+v≡0 mod rP}=(rP)^-1 Σ_{m mod rP} e_{rP}(m(qτ+v)).
+For reduced denominators d=(rP)/gcd(m,rP)≤D, the normalized absolute coefficient mass is ≤(rP)^-1 Σ_{d|rP,d≤D} φ(d). Insert the conic line indicator BEFORE absolute values. Any additional bounded masks only reduce this bound. No second independent anchor is introduced.
+
+Write d'=d/gcd(d,r²). Then d|rP=r²αβ iff d'|αβ. For fixed r,d, by divisor splits and positivity of the label multiples,
+ # {(a1,a2): gcd=r, a_i~A, d|a1a2} ≪X^ε A²/(r²d').
+The weighted sum with gcd(P,s)=gcd(rαβ,s) is
+ ≪X^ε [A²/(r²d')] gcd(r,s) gcd(d',s).                  (10)
+Indeed gcd(P,s)≤gcd(r,s)gcd(αβ,s); expand gcd(αβ,s)=Σ_{e|s,e|αβ}φ(e), and count with lcm(d',e)|αβ. This gives Σ_{e|s} φ(e)gcd(d',e)/e≪X^ε gcd(d',s). All excluded divisibility configurations cost zero and there is no extraneous +1 for multiples.
+
+Since φ(d)/(rP)≪d/A², take (9), sum (10) and the unweighted bound. The identity
+ gcd(d,r²) gcd(d',s)=gcd(d,r²s)
+holds prime by prime (exponents min(v_p(d),2v_p(r))+min(max(0,v_p(d)−2v_p(r)),v_p(s))). For every N of polynomial height, Σ_{d≤D}gcd(d,N)≪X^ε D by divisor expansion and floor counting, with no +1. Thus per fixed row and r the absolute mass of this low reduced-denominator projection is
+ ≪X^ε (D/r²)(1+AM/(rQ))[1+(M/Q)gcd(r,s)].
+On r~R, Σ1/r²≪1/R and Σ gcd(r,s)/r²≪X^ε/R by the same divisor count of nonzero multiples in a dyad. Sum all O(Q) actual physical rows, obtaining
+            low mass ≪X^ε (D/R)(Q+AM/R).                 (11)
+This is a new projection on the first determinant congruence in the exact conic chart, not the low q-conductor or low joint-m projection. It includes the zero mode and meets the direct target X^(2/3)/Q for D≲X^(2/3)R/[Q(Q+AM/R)] (at maximal-G cap D≲Z²R). These estimates apply on the actual low-GCD masks and also the enlarged physical conic sample. The high first-congruence additive frequencies remain signed and open. The crucial saving in (11) compared with charging TK per pair is the exact line occupancy (9), not an independence assumption.
+
+## 5. Actual q=bc supplies a two-dimensional h-window improvement in the low projection
+
+This is further genuine use of both physical factors, not a new CRT coordinate equivalence. It improves (11) using the exact short h_i= a_i k_i−m_i, which are determined modulo s by the inverse square of b:
+ q h_i ≡a_i mod s, q=bc≡−b² mod s ⇒ h_i≡−a_i overline(b²)_s mod s.
+Set H~AM/B (a sufficiently large fixed multiple covers all actual h_i in the stated dyads). Work in the range H≳A, H≲C, T/R≳1 (otherwise no actual nonzero t/r in the corresponding dyad or use a bounded enlargement). These conditions include the cap. Assume only the actual individual mask gcd(a_i,s)≤S0, with S0=X^(1/39) on the inherited live domain. Then (9) on the retained labels gives the uniform factor
+    \mathcal L=(1+AM/(RQ))(1+(M/Q) S0²).
+The actual h-window mask is independent of τ,κ. Extract \mathcal L before discarding the individual gcd and a-coprime-b,c masks in the following positive majorization; never discard (b,s)=1. A smooth nonnegative fixed compact weight w≥1 on a fixed interval covering h_i/H, periodized as
+ W_s(z)=Σ_{j∈Z}w((z+js)/H)=(H/s) Σ_{n∈Z} hat w(nH/s)e_s(nz),
+majorizes the presence of each actual h_i. All relevant |h_i|≤O(H), and H≲C∼s gives bounded overlaps. Write W0=max(1,C/H). Uniform absolute Fourier coefficients have sum O(1), and restrict |n|≤W0 X^η for arbitrarily small η>0 at negligible cost since all heights polynomial.
+
+We use the following complete inverse-square bound, available as the explicitly named input PR13 Theorem 2.2 (as in the manuscript HB high-frequency argument):
+ for any s, integers n and l,
+ |Σ_{b mod s}^* e_s(n bar b²+l b)| ≪_ε X^ε sqrt(s gcd(n,s)).
+Completion of the physical b interval at fixed s costs only logarithms (B≤s, at most boundedly many intervals from the dyads). This is the sole additional analytic input in this subsection. No arbitrary incomplete square-root estimate is assumed.
+
+Multiply the two W_s(-a_i overline(b²)) and expand. For the combined zero frequency n1 a1+n2 a2≡0 mod s, the coefficient sum is exactly the positive mass s^-1 Σ_{z mod s} W_s(a1 z) W_s(a2 z), by Fourier inversion. We claim it is ≪(H/s)^2 uniformly for the stated occupied dyads. Put g0=gcd(r,s), a_i=rα_i. Every pair of represented integers h_i in the O(H) support is divisible by g0 and satisfies α2 h1−α1 h2≡0 mod s. Write h_i=g0 h_i'. Each integer equation α2 h1'−α1 h2'= (s/g0)j has |j|≪A H/(r s)~T/r, and #solutions in the box O(1+H r/(A g0)) by the primitive direction (α1,α2). At most g0 values of z mod s give a particular pair since g0 is the common gcd of a1,a2,s. Since T/r≳1 and H≥A and g0≤r,
+ #z, including boundedly many possible h lifts, ≪g0(1+T/r)(1+Hr/(Ag0))≪H²/s.
+Dividing by s proves the mass claim. This uses exact joint geometry even though the two h masks have a common multiplier; it is not a product equidistribution assumption.
+
+For nonzero combined frequency N=n1a1+n2a2 nonzero mod s, complete the actual inverse-square in b to get ≪X^ε √s√gcd(N,s), and expand the sqrt gcd by Σ_{e|s,e|N}√e. Now sum over s∼C and label pairs with d|a1a2, as needed by the low Fourier projection. Fix r,d, put d'=d/gcd(d,r²) and split d'=d1 d2 with d_i|α_i (at most divisor-many, disjoint prime parts since (α1,α2)=1). Write α1=d1 x, α2=d2 y; x,y have lengths O(A/(r d1)), O(A/(r d2)), respectively. If both n_i≠0, fix the shorter variable, say d1≥d2. The congruence e|r(n1 d1 x+n2 d2 y) gives at most
+ ≪ A²/(r² d') · gcd(e,n2 r d2)/e + A/(r max(d1,d2))      (12)
+solutions. Indeed the y progression period is e/gcd(e,n2 r d2), and the x count needs no additive 1. If either n_i=0 (but not both), then the nonzero term forces a divisibility of x or y alone, so only the first type of term of (12) is needed, using the corresponding nonzero coefficient; no additive 1 in count of positive multiples. Thus the factor N0 in the first term is nonzero and polynomial height.
+
+For the actual nonzero combined frequency, N≠0 implies e≤|N|≪A W0 X^η; always e≤2C. We may enlarge the label sets to include N=0 only after imposing this bound on e (the exact zero-mod-s term was handled separately). Sum s∼C first in the positive majorant; each e has O(C/e) multiples and √s≪√C. For the first term of (12),
+ Σ_{s∼C}√s Σ_{e|s}√e · gcd(e,N0)/e
+ ≪ C^(3/2) Σ_{e≥1}gcd(e,N0)/e^(3/2)
+ ≪ X^ε C^(3/2),
+by divisor expansion of gcd and the convergent sum (N0≠0). For the additive term, use the retained e cutoff to obtain
+ Σ_{s∼C}√s Σ_{e|s,e≲min(C,A W0 X^η)}√e
+ ≪ C^(3/2) sqrt(min(C,A W0 X^η)).
+The preceding estimates are uniform for each Fourier n1,n2; summing their absolute coefficient product costs O(1), using the s-uniform Schwartz envelope and absorbing X^η into X^ε.
+
+The low-mode coefficient φ(d)/(rP)≤O(d/A²) is the same as in §4. For the zero-combined-frequency main use #b=O(B), (H/C)^2 and Σ pairs bound A²/(r²d'). For the progression part of the nonzero frequency use the first term in (12). Their d sum uses Σ_{d≤D} d/d'≪X^ε D, then r~R gives 1/R. For the additive term use
+ d/max(d1,d2) ≤sqrt(d gcd(d,r²)),
+ Σ_{d≤D}sqrt(d gcd(d,r²))≪X^ε D^(3/2),
+the latter follows by bounding sqrt d by sqrt D and divisor expansion of sqrt gcd. Summing r~R of 1/r costs O(1). Restoring \mathcal L from exact conic line occupancy, we obtain the following actual low first-congruence projection, not a bound for its dense complement:
+ \boxed{ {\cal P}_{low}(R,D)\ll_\epsilon X^\epsilon {\cal L}
+  [ (D/R) Q(H/C)^2 + (D/R) C^{3/2}
+       + C^{3/2} sqrt(min(C,A W0))\, D^{3/2}/A ]. }        (13)
+Here the true h windows are kept independently of t,κ; there is no assumption that b or c is prime. Individual gcd masks and positivity were used before dropping them to the enlarged positive h counts. Other physical masks on t,κ may be retained in the projection's absolute upper bound; the line count bounds the cardinality of every such subset.
+
+**At the maximal-G box** X=Z^99, A=Z13,B=Z15,C=Z17,M=Z18,Q=Z32,K=Z5,T=Z12, H=Z16,W0=Z1 and R≤G=Z5. The actual S0=X^(1/39) has square Z^(66/13)≪Q/M, and AM/(RQ)≪1, so \mathcal L=O(1). Choose D≲Z^4 R. The three terms of (13) are bounded by Z34, Z^(59/2), and Z^(51/2)R^(3/2)≤Z33, respectively. Thus the entire first-anchor reduced-denominator band D≲Z^4R meets the new direct pair target Z34, improving the elementary line-only D≤Z²R from (11). This is a new actual q=bc factor averaging coupled to the conic occupancy mechanism, not merely numerical optimization. It neither proves a global signed endpoint nor assumes the same h distribution for independently varying centers.
+
+## 6. Exact remaining signed obstruction / proposed next transfer
+
+For each q,s the combined conic first-mask count can be written in actual residues as
+ Σ_{t,κ}\sum_{a1,a2} M_t(a1,a2) C_{t,κ}(a1bar,a2bar),
+where M_t is the exact first-difference congruence (1) plus original a labels, all necessary masks, and optionally exact h windows; we may sum all bounded κ or keep additional actual restrictions. The count is positive. A direct Fourier expansion of (1) at high reduced denominators remains signed after deletion of §§4–5. The Gram estimate (8) genuinely controls sums over arbitrary signed parameter coefficients against a **common** function of the inverse labels. But the first mask M_t varies with t and cannot simply be viewed as an independent common function: for fixed a1,a2 within a given gcd class, the congruence qτ≡−v mod a1a2 chooses at most one τ in the actual length T/r≪a1a2. Thus its t-specific columns are disjoint, a highly nontrivial graph projection. On the cap good h-window sector the conic line map also has at most one gap label tuple per a pair, by (9) with strict small inequalities. The remaining count is the coincidence of these two deterministic graph maps, not an arbitrary complete-conic norm.
+
+For example the Gram bound by itself yields only a nuclear-norm upper estimate for arbitrary t-specific vectors: after summing κ, the operator norm is O_eps(sqrt(K[q+q_bad^(2/3)TK])). Its contraction with the exact disjoint mask matrix is bounded by that factor times Σ_t sqrt(#mask_t) (trace/operator-nuclear inequality), which is much larger than the full unweighted difference count at the cap. Hence an additional cross-arithmetic estimate is genuinely needed. In the Fourier expansion of the first constraint, coefficients group by m/d with d|a1a2 and exact phase e_d(mv), while the t modulation is e_d(m q τ). The exact divisibility d|r²αβ was used to prove (11),(13), but the dense high-d phase does not admit a free common-weight assumption. Seeking a joint bound on that specific coefficient-family contraction is the next task.
+
+No high-d cancellation, no claim of generic actual pair sparsity, and no full endpoint. An independent internal audit checked (2)–(13), including the prime-power multiple-root count, the off-diagonal row sum, line occupancy, and the composite-s inverse-square completion. The scope is only the stated low projection and common-vector Gram bound; no external peer review is claimed. 
