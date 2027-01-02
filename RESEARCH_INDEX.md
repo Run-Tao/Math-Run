@@ -267,7 +267,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-504](carmichael/research/2027-01-02/C3-504-observable-directional-centering.md): exact primitive linear observable centering for a q-unit k coefficient, signed scale and height hypotheses; no uniform directional aggregate.
 
 - [C3-505](carmichael/research/2027-01-02/C3-505-physical-high-digit-affine-line-discrepancy.md): exact all-gcd positive high-digit line chart, strict prime low contribution and actual rich directions; generic singleton incidence remains open.
-- [C3-506](carmichael/research/2027-01-02/C3-506-transposed-near-R-shear-quotient.md): actual all-a near-R |ΔR|≲Z^33 pair deletion at Z^(34−161/654), using only archimedean inverse shear on unchanged integer quotient; includes diagonal far m/k.
+- [C3-506](carmichael/research/2027-01-02/C3-506-transposed-near-R-shear-quotient.md): actual all-a near-R |ΔR|≲Z^33 pair at Z^(34−161/654), extended to |ΔR|≲Z^34 at Z^(34−5/218), using only archimedean inverse shear on unchanged integer quotient; includes diagonal far m/k.
 - [C3-507](carmichael/research/2027-01-02/C3-507-gemini-round11-independent-audit.md): corrected Round 11 true full-row recovery, far region and restricted cell scope, covering-cost (not universal lower-bound) diagnostics, total-sum counterexample.
 - [C3-508](carmichael/research/2027-01-02/C3-508-actual-full-difference-resultant-rigidity.md): exact actual full-difference resultant and physical row recovery, restricted multiplicity; no aggregate endpoint.
 - [C3-509](carmichael/research/2027-01-02/C3-509-prime-high-kernel-exact-second-norm.md): physical prime high kernel exact norm and artificial phase-aligned norm-only limitation, not a Carmichael countermodel.
@@ -275,6 +275,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-510](carmichael/research/2027-01-02/C3-510-dual-Sylvester-index-row-gcd-obstruction.md): exact dual Sylvester determinant k², noncanonical matrix counterfamily and extreme actual gcd sector; no free integer descent.
 - [C3-511](carmichael/research/2027-01-02/C3-511-monotone-profile-surface-limitation.md): variational root budget for monotone diagonal-closed 1-Lipschitz profiles; architecture restriction only.
 - [C3-512](carmichael/research/2027-01-02/C3-512-primitive-weighted-jet-dual-lattice-diagnostic.md): exact weighted primitive jet dual q-saturation and specific auxiliary-cover cost limitation, not a global obstruction.
+
+- [C3-513](carmichael/research/2027-01-02/C3-513-fixed-first-ab-short-t-affine-lift-resultant.md): genuine fixed-first affine lift line and nonzero resultant, selected unit branch; no aggregate high mean.
+- [C3-514](carmichael/research/2027-01-02/C3-514-mixed-shifted-inverse-combined-numerator-conductor.md): actual static inverse-gap support and mixed local ν-affine conductor clipping; combined nonunits removed on prime physical-factor branch, high mean open.
+- [C3-515](carmichael/research/2027-01-02/C3-515-cyclic-row-singleton-reconstruction.md): exact cyclic primitive row identities and finite actual singleton reconstruction, no aggregate matrix/ideal count.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
