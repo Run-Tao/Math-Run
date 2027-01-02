@@ -119,3 +119,83 @@ Independent Arithmetic FULL PASS §§1–5: exact d B-process/root residual and 
 
 
 **Independent mathematical review §§1–5: FULL PASS in the selected stated scope.** Checked the d stationary action, all dual ranges and aggregate errors, fixed residual Fourier-mode treatment, weighted medium ordinary-difference Gram bound, prime trace identity, projective monodromy and Goursat independence using standard Katz Kloosterman monodromy and [Fouvry–Kowalski–Michel, A study in sums of products](https://arxiv.org/abs/1405.2293), multi-shift Deligne bound, and second signed reciprocal contraction K^(-3/8+ε) for prime a≈T and unit t,t′ in the very-far kernel. This is not the full joint norm; neither scalar trace separation nor multiplication of earlier contraction factors is justified. Root checked the proof scope. Internal AI audit, not human peer review.
+
+
+## 6. Squarefree composite numerators and the actual averaged far modular residues
+
+The very-far hybrid m-step can be extended beyond a prime numerator and unit t,t′. We state this on the same balance high-D and U=|δξ|≈T family, so the approximant modulus q=|a|≈T and S=U K/T≈K, R₁=qS, P=S T². As before the ell Poisson stationary leading phase is −q C δξ²/m with m≈R₁, and its uniformly bounded smooth amplitude derivative scale V is subpower. Its errors have already been separated. We first prove a shift-collision mean that replaces the prime h₁=h₂ exception.
+
+Let q′ squarefree with all primes ≥5, and H_s≥1. For positive distinct h₁,h₂≤H_s,
+    H_s^-2 Σ sqrt(gcd(q′, h₁h₂(h₁−h₂)(h₁+h₂)))
+        ≪ X^ε(1+sqrt(q′)/H_s).                         (10)
+To prove this, write h₁=z x,h₂=z y with gcd(x,y)=1, x,y positive distinct and max(x,y)≤H_s/z. For every squarefree divisor f|q′, conditions f|x y(x−y)(x+y) can be assigned prime by prime to one of four linear forms. Each assignment defines a lattice of index f in Z², since the primes are distinct and every imposed linear form is nonzero modulo its prime. There are at most 4^ω(f) assignments. A determinant-f lattice has O(1+B²/f) AMBIENT primitive integer points in a centered square of sidelength O(B): if its second successive minimum exceeds a fixed multiple of B all points in the box are collinear and only two ambient primitive vectors can lie on that line; otherwise the ordinary successive-minima lattice count is ≪B²/f (the product of minima is comparable to f). This is a statement about primitive in Z², as needed here. Thus divisor expansion gives uniformly
+    Σ_{primitive x,y≤B, x≠y} sqrt(gcd(q′, x y(x−y)(x+y)))
+          ≪ X^ε (sqrt(q′)+B²).
+Because q′ is squarefree, the extra common factor z⁴ contributes at most sqrt(gcd(q′,z)). Elementary divisor expansion yields
+    Σ_{z≤H_s} sqrt(gcd(q′,z))≪X^ε H_s,
+    Σ_{z≤H_s} sqrt(gcd(q′,z))/z²≪X^ε.
+For the first use floors counting positive multiples, for the second write z=g k and sum g^-3/2. Combining with B=H_s/z gives (10). Bad global shifts h₁=h₂ form fraction O(H_s^-1) and are handled trivially.
+
+Now suppose first q is squarefree (ignore fixed primes 2,3 by placing them in a bounded bad factor). More generally the argument below permits a powerful bad component, but its size is recorded explicitly. Split q=b q_g into coprime factors, with q_g the product of exponent-one primes p≥5 of q for which both t,t′ are units; put every other prime power in b. CRT factors C_q into its complete local inverse-difference correlations with parameters scaled by the CRT units; the unit restrictions and bounds are unchanged. For all bad local moduli in b use only trivial magnitude at most the modulus; no prime-power correlation is assumed. 
+
+Partition actual m by g=gcd(m,q_g), and set m=g n, q′=q_g/g. On local good primes dividing g the exact zero-residue value C_p(t,t′;0) is a Ramanujan sum of size at most p; treat its product trivially by g. On good primes in q′, n is a unit in the actual mask, and the local weight is
+    C_p(t_p,t′_p;g n) / sqrt p
+       = G_p(g n) − p^(-1/2),
+with G_p as in §4; extend this expression by zero at n=0 mod p to impose the actual n unit mask. Its pointwise magnitude is O(1) uniformly. At bad primes in b normalize their C local factors trivially by the corresponding modulus, giving size≤1. Hence the raw amplitude prefactor for this fixed-g residue family is at most
+    b g sqrt(q′)=sqrt(q) sqrt(b g).
+The remaining normalized trace sequence is periodic modulo q/g=b q′. Its n length is R₁/g, real action −q C δ²/(g n) has the same normalized phase parameter P, and complete additive dual spacing remains (R₁/g)/(q/g)=S. All smooth normalized n weights retain the prior V derivative bounds.
+
+Take two positive shifts in n of length H_s≈H₀/g when this grows at least one by the integer margin, where H₀≈(q/T) S^(3/2) K^(-ζ₀)≈sqrt q K^(-ζ₀). As before the real double-difference scale is P H_s²/(R₁/g)²≲S², so the sum of absolute central real Fourier integrals after completion is O(1). At each good prime p|q′ with all four shifted residues 0,h₁,h₂,h₁+h₂ distinct modulo p, the complete normalized four-factor correlation with any additive linear twist is O(sqrt p). Indeed expand the bounded clipped local trace G_p−p^(-1/2) on the unit mask. Each nonempty subset of distinct G_p shifted factors has the sheaf correlation proved in §4 (a missing conjugate is simply absent); unit-mask deletions change only finitely many points of bounded size. The all-constant term has extra factor p^-2, hence also harmless. Unit scaling n→g n does not alter the nontrivial projective singularity separation. At primes dividing h₁h₂(h₁−h₂)(h₁+h₂) use the trivial complete p bound. At all bad moduli b use their normalized trivial bounds. CRT and additive twists therefore give complete normalized correlation
+    ≪ X^ε b sqrt(q′) sqrt(gcd(q′,h₁h₂(h₁−h₂)(h₁+h₂))).
+Divide by the period b q′ and use (10), handling equal integer shifts trivially as O(1/H_s) in the averaged vdc inequality. Two differencing steps yield for the normalized n sum the contraction
+    ≪ X^ε [1/H_s + 1/sqrt(q′)]^(1/4).                 (11)
+All genuine real stationary integrations and the CRT factors have been kept coupled in this estimate. In particular no prime-square isolated local factor was used to infer it.
+
+Restoring raw amplitude and n count, relative to the generic uncontracted √q R₁ scale, the fixed-g contribution is at most
+    X^ε sqrt(b/g) · [(g/H₀) + sqrt(b g/q)]^(1/4)
+      ≪ X^ε q^(-1/8) [ b^(1/2) g^(-1/4) + b^(5/8) g^(-3/8) ],
+absorbing the fixed small margin as an arbitrarily small loss, since H₀≈sqrt q. If H_s<1 (so g large ≳H₀), use trivial normalized sum instead; its raw factor sqrt(b/g) is already within the same conservative bound. Summing over all g|q_g by divisor bounds proves
+    signed stationary m sum ≪ X^ε sqrt(q) R₁ · q^(-1/8) b^(5/8).   (12)
+Thus at squarefree q with all t,t′ units, b is bounded and this is the same K^(-3/8) far contraction as the prime case, now including all m residue classes and all composite shift collisions. For arbitrary t,t′ it isolates the exact bad-prime loss.
+
+We can remove the unit modular t,t′ restriction in the AVERAGE over actual ordinary pairs at fixed a,b_i. Recall from the earlier actual mean-gcd lemma that for the true central residual labels
+    Σ_i sqrt(gcd(q,t_i)) ≪ X^ε T²,
+with the same bound for the actual selected leading stationary subset. Put g_i=gcd(q,t_i). For squarefree q, apart from bounded small primes b≤C g_i g_i′. Select initially g_i,g_i′≤G=q^(1/12). Then (12) gives gain at least q^(-1/8)G^(5/4)=q^(-1/48) over the generic √q R₁ kernel scale. For the complementary pairs use the prior ABSOLUTE completed central estimate: the raw uncontracted very-far m weight is bounded by
+    X^ε sqrt(q) R₁ sqrt(gcd(q,t_i,t_i′)),
+after summing nonzero m gcd factors by divisor expansion (all central m nonzero). This is the previous (8) before the real stationary prefactor; it requires no unit residue assumption. Its pair-dependent gcd factor is at most (g_i g_i′)^(1/4). For indices with g_i>G,
+    Σ g_i^(1/4) ≤ G^(-1/4) Σ sqrt(g_i) ≪ X^ε T² G^(-1/4),
+while the unrestricted partner sum is O(X^ε T²). Therefore all complementary pairs combined get the same q^-1/48 saving on their positive weighted far mass. The very-far restriction only reduces these positive pair bounds. The separate real ell-Poisson stationary prefactor N/sqrt P and its prior tiny errors remain unchanged.
+
+This proves a genuine averaged far Gram CONTRACTION by q^(-1/48) on all actual very-far ordinary/residual pairs, at each large squarefree q≈T (without imposing units on t or t′). For small powerful component B₀ of q one can also retain the group of numerators with B₀≤q^θ for any fixed θ<1/25: good b≤B₀ G², and the previous absolute raw bad-pair bound incurs at worst sqrt(B₀). Balance the two by G=q^((1−θ)/12); the resulting signed factor is q^(-(1−25θ)/48), up to subpowers. This treats the specified small powerful subset only; no power-saving average of large powerful parts in this transformed far Gram is claimed.
+
+These extra contractions are still much smaller than the far U≈T density deficit relative to the desired full joint norm. They extend the actual trace recursion beyond prime unit residues, but do not prove (3), a full far Gram bound, or a global outer cutoff. No independent d contraction on the same original sum is multiplied into these estimates. The named balance scales, exact Fourier-mode treatment and smooth component scope remain unchanged.
+
+
+
+Independent Review14 second FULL PASS on §§1–5, including primary-standard projective monodromy independence and bounded conductor, exact signed d and ell stationary transforms/error scales, generic medium Gram selected orientation, and prime unit very-far second hybrid contraction. Independent Arithmetic FULL PASS on §6 composite far extension, primitive lattice collision mean, CRT clipped trace and m residue split, q^-1/8 b^5/8 raw factor and averaged bad modular residue q^-1/48 / small powerful threshold. No full joint norm.
+
+
+## 7. Recursive trace contraction at intermediate ξ separations
+
+The second hybrid signed contraction of §5 need not be confined to very far U≈T. Keep the selected PRIME approximant q=p≈T and unit t,t′, with high-D original chart and subpower normalized weights. For any fixed-frequency mode and signed ξ-pair dyad U=|δ|, the actual nonzero ell-Poisson stationary dual has
+    S=U K/T,   R₁=p S,   P=S T²,
+and phase −p C δ²/m as in (6). We seek cancellation of its normalized trace sum G(m) with real reciprocal phase. When p is prime the m≡0 term and C_p−sqrt p G are still bounded separately as before (central m interval length R₁; if R₁<p there may be no nonzero multiples of p, otherwise O(R₁/p) exact count). The following statements concern growing central ranges and the stated prime unit trace only.
+
+For K^(1/2+eta₁)≤U≤K² with any fixed eta₁>0, take THREE van der Corput differences in m, with positive shifts ≤H_s, where
+    H_s≈(p³ S²/T²)^(1/3) K^(−ζ₀)
+        ≈ K^(-1/3) U^(2/3) K^(−ζ₀)
+for small fixed ζ₀>0 depending on eta₁. Here S≤1, R₁=pS and H_s grows by a fixed power. The real normalized three-difference phase and all its fixed derivatives are bounded by
+    P H_s³/R₁³≲K^(−3ζ₀),
+so after these actual differences the derivative scale is only subpower. Complete modulo p. The normalized additive dual spacing is R₁/p=S, possibly <1; ordinary Fourier derivative bounds give total absolute completed real integrals O(X^ε/S). Indeed the smooth amplitude normalized derivatives are subpower, and summing their Fourier transform at spacing S costs at most that factor, with far tails by enough derivatives. The completion factor is R₁/p=S.
+
+For the eight shifted trace factors, all subset shifts are distinct modulo p except O(H_s^-1) fraction: all 3 shifts are positive and their total <p, and any integer equality between two different subset sums is a nontrivial signed linear relation in the three shifts, with at most O(H_s²) solutions when two are fixed. Good shifts have complete correlation O(sqrt p) with every additive twist by §4's fixed-number projective monodromy argument. Bad shifts are bounded trivially. Thus each good completed triple-difference sum is O(X^ε sqrt p), normalized by R₁; three van der Corput recursions yield
+    |J| ≪ X^ε R₁ [ H_s^-1 + sqrt p/R₁ ]^(1/8)
+         ≈ X^ε R₁ [ K^(1/3+ζ₀)/U^(2/3) + K^(1/2)/U ]^(1/8). (15)
+This is a genuine signed contraction throughout U>K^(1/2) by a fixed-power margin. Stationary ell errors remain tiny since P=U K T is still large. The threshold U≈K^(1/2) is exactly R₁≈sqrt p; complete sqrt-p correlation and absolute dual completion cannot by themselves give saving when the physical m summation is shorter than that length.
+
+For S≥1 bounded or subpower, the same triple-difference choice still works (dual Fourier mass O(X^ε(1+1/S)), normalized bound O(X^ε /sqrt p) after completion), so there is no missing transition at S≈1. For growing S≤K, one may combine with the two-difference version H_s≈(p/T) S^(3/2) K^(−ζ₀) and arbitrary S² real derivative completion as in §5. Taking the better valid bounds yields scale-dependent contractions up to the macro far regime U≈T. The positive near/medium Gram result in §3 reaches U≈K^(1/3) at q≈T; the intermediate interval between that and the new complete-correlation threshold is NOT thereby closed. More importantly the new local contractions in (15) do not compensate the entire actual far pair density. No full joint norm follows.
+
+
+
+
+**Independent mathematical audit §§6–7: FULL PASS** for the explicit squarefree composite extension and intermediate prime-unit gap contraction. The primitive homogeneous index-f lattice bound and divisor collision mean, CRT clipped/zero residues and averaged gcd/powerful terms give q^(-1/48) at all squarefree residues in the selected very-far kernel, with the stated small-powerful scope. For intermediate U>K^(1/2+η), three genuine differences and completion of spacing S≤1 give (15). Separate stationary errors and overall pair density remain; no full joint norm or endpoint. Root checked scope and arithmetic. Internal AI review.
