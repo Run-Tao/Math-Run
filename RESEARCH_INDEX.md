@@ -311,6 +311,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-542](carmichael/research/2027-01-02/C3-542-fixed-physical-second-cross-local-polynomial-trace.md): exact selected prime-square local cubic trace and composite single-label q² partial-u anchor; no absolute completion gain.
 - [C3-543](carmichael/research/2027-01-02/C3-543-c-local-shifted-reciprocal-centered-square-axes.md): exact c-local centered reciprocal square and both signed axes Z32/Z34; all-r and composite masks retained, double nonzero open.
 - [C3-544](carmichael/research/2027-01-02/C3-544-label-weighted-bootstrap-shifted-product-singular-sector.md): label-weighted and gap-adaptive bootstrap, prime d singular and selected large composite shifted-factor deletions; balanced composite split and nonsingular remain in this note.
+- [C3-545](carmichael/research/2027-01-02/C3-545-restricted-quadratic-fourier-weil-shear-flattening.md): strict local selected prime restricted quadratic Fourier power gain via exact Weil shears and Bourgain–Gamburd flattening with explicit subgroup escape; coupled other-label mask unresolved.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
