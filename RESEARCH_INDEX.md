@@ -320,6 +320,11 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-551](carmichael/research/2027-01-02/C3-551-single-factor-boundary-scaled-Mahler-rigidity.md): physical fixed-curve scaled Mahler boundary criterion even rational factors, no low-cost cover established.
 - [C3-552](carmichael/research/2027-01-02/C3-552-joint-first-h-other-label-integral-residue.md): true joint first-h projection mod p²p′ retaining separable other-label lifted phase, zero per labels Z^-5; no high signed estimate.
 - [C3-553](carmichael/research/2027-01-02/C3-553-one-factor-integer-graph-weighted-hilbert-diagnostic.md): exact weighted Gröbner/Hilbert multiplicity1956, limitation of ordinary dense archimedean full-monomial certification only; no arithmetic cover barrier.
+- [C3-554](carmichael/research/2027-01-02/C3-554-largest-square-clamped-defect-and-joint-hk-fourier.md): largest-square defect eliminated by true h window; exact correlated h,k Fourier and improved axes, generic high open.
+- [C3-555](carmichael/research/2027-01-02/C3-555-single-row-projection-defect-divisor-bound.md): actual positive defect family divisor bound ABK(1+Zdef), unconditional nonzero resultant including negative defects; cap projection Z34, no full-box transfer.
+- [C3-556](carmichael/research/2027-01-02/C3-556-single-row-actual-h-window-square-projection.md): narrow h-window small-square exact Fourier and both signed axes; generic double nonzero still needs Z12.
+- [C3-557](carmichael/research/2027-01-02/C3-557-fixed-short-tuple-arc-weak-occupancy-equivalence.md): fixed short coordinate and narrow physical arc recover weak lifts, rigorous dependency not independent density; actual h0 count open.
+- [C3-558](carmichael/research/2027-01-02/C3-558-joint-first-h-CRT-low-fourier-deletions.md): exact elementary low CRT Fourier band deletions for joint h projection, generic high remains.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
