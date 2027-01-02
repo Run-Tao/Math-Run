@@ -302,6 +302,11 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-533](carmichael/research/2027-01-02/C3-533-actual-off-factorial-self-consistent-bootstrap.md): self-consistent true full off-covariance bootstrap absorbs Z^8 S selected sectors (near δ and H, high first/second wedge contents) without old S cap; generic low-content residual open.
 - [C3-534](carmichael/research/2027-01-02/C3-534-prime-total-sum-rational-t-chart-weighted-h-completion.md): exact prime total-sum rational t chart with actual interval weights; signed one-variable completion Kp^(3/2) logs, no full mixed transfer.
 - [C3-535](carmichael/research/2027-01-02/C3-535-pure-physical-full-h0-cross-modulus-anchor.md): pure both-lift-omitted h0 short cross projection, same symplectic phase as full-anchor ξ′=0, raw zero Z34; high signed mean unproved.
+- [C3-536](carmichael/research/2027-01-02/C3-536-actual-low-g-common-H-anchor-factorial-energy.md): actual shared-q-gcd H projection factors into physical L² minus diagonal; zero fits selected range, nonzero mean open.
+- [C3-537](carmichael/research/2027-01-02/C3-537-actual-h0-anchored-gcd-bootstrap.md): simpler direct all-r anchored shared gcd divisor recovery; self-consistent g≥Z10 absorption at cap, already implied in coprime case by C3-533.
+- [C3-538](carmichael/research/2027-01-02/C3-538-prime-total-sum-dual-mismatch-divisor-trace.md): exact Hensel dual mismatch trace and short divisor mask, moving Fourier weights block complete ν transfer.
+- [C3-539](carmichael/research/2027-01-02/C3-539-two-probe-finite-field-high-digit-sampling-contraction.md): selected prime physical-label sum-filter Gram and corrected multilevel sampling, Σ_c mass² ≤Z^(143/5), individual ≤Z^(179/5), short of target.
+- [C3-540](carmichael/research/2027-01-02/C3-540-fixed-full-anchor-Dc-polynomial-projection.md): frozen actual full second anchor, fixed modulus Ls′ polynomial short second determinant; per-anchor zero Z7 fits self-dependent Z8 target, high signed mean open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
