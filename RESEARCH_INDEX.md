@@ -293,6 +293,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-524](carmichael/research/2027-01-02/C3-524-distinct-q-short-cross-plane-determinant.md): exact simultaneous distinct-q short determinant and second physical plane, including primitive/saturation content; no aggregate bound.
 - [C3-525](carmichael/research/2027-01-02/C3-525-shared-norm-E0-square-physical-mixed-collision-average.md): actual physical mixed complete collision mean Q·Z^(197/5) vs Q·Z^42 through exact recovery and genuine outer second-derivative discrepancy; short signed transfer open.
 - [C3-526](carmichael/research/2027-01-02/C3-526-shared-norm-high-digit-integer-arch-absorption.md): exact high-digit phase descent from E² to E with integer real-phase absorption and rigorous one/two-window Taylor remainders; coupled high digits and signed mean open.
+- [C3-527](carmichael/research/2027-01-02/C3-527-cross-modulus-weak-covariance-anchor.md): actual nonzero cross covariance weak-positive qq′L projection with zero budget Z34, exact stronger first weak lift; signed high modes unresolved.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
