@@ -1,0 +1,62 @@
+==============================================================================
+SECTION 1: EXACT RATIONAL EXPONENT LEDGER (BALANCE & SKEW ADJACENT RAYS)
+==============================================================================
+
+1A. Native C3-412 Bounds vs Targets across (delta, C_0):
+ delta         C0 |  NatDS(§5) AKH*rho^-1/3 Excess(Nat) |  All-U(§6)     G*(§7) | SkewPref(U=B)
+-----------------------------------------------------------------------------------------------
+     0          1 |       17/2            8         1/2 |        8/3          2 |             0
+     0   rho^-1/3 |       17/2            8         1/2 |        8/3          2 |             0
+  1/20          1 |   1031/120            8      71/120 |    469/180     103/54 |          1/30
+  1/20   rho^-1/3 |     517/60            8       37/60 |     157/60    341/180 |          1/60
+  1/10          1 |     521/60            8       41/60 |     229/90      49/27 |          1/15
+  1/10   rho^-1/3 |     131/15            8       11/15 |      77/30     161/90 |          1/30
+
+[PASS] All C3-412 §5-§7 and C3-410 §1 exact rational identities verified.
+
+1B. Balanced Box (A=B=U=T^3, K=T, N=T^4, rho=C_0=1) across g in [5/2, 3]:
+    g  L=NG/A Tar<|P|^2>  PosBench  SaveNeed   H_vor  H/X0^(1/3) |  C3-412  Cont-w*
+-----------------------------------------------------------------------------------
+  5/2     7/2       17/2      17/2         0     7/2         1/6 |    17/2     15/2
+  8/3    11/3       25/3      26/3       1/3    10/3           0 |    17/2     23/3
+ 11/4    15/4       33/4      35/4       1/2    13/4       -1/12 |    17/2     31/4
+    3       4          8         9         1       3        -1/3 |    17/2        8
+(*Cont-w = hypothetical discrete-to-continuous w-transfer on gap-retained E_{y,G} ~ N^2 L/A;
+ hits T^8 at g=3 and < T^8 for g<3, proving the exact T^{1/2} gap is X_1 Y_1 / (AG) = N/A = K.)
+
+==============================================================================
+SECTION 2: EXACT MOBIUS INCLUSION-EXCLUSION ON ACTUAL SHORT-FACTOR LABELS
+==============================================================================
+Verifies C3-410 §2 & §3 fix: counting ONLY actual factorized product pairs
+N_1 = k_1 n_1, N_2 = k_2 n_2 (k_i in [K,2K), n_i in [U,2U), N_1-N_2 in [L,2L))
+with exact Mobius alpha_{D0}(d) = sum_{m|d, m<=D0} mu(d/m).
+
+    (K,U,L,D0) |  Total | BF(g=1) IE(g=1) | BF(<=D0) IE(<=D0) | Diff | 6/pi^2*Tot
+---------------------------------------------------------------------------------
+  (3, 5, 4, 1) |     27 |       5       5 |        5        5 |    0 |      16.41
+  (4, 6, 8, 1) |     79 |      14      14 |       14       14 |    0 |      48.03
+  (4, 6, 8, 3) |     79 |      14      14 |       26       26 |    0 |      48.03
+ (5, 7, 10, 1) |    144 |      37      37 |       37       37 |    0 |      87.54
+ (5, 7, 10, 2) |    144 |      37      37 |       49       49 |    0 |      87.54
+ (6, 8, 15, 2) |    286 |      52      52 |       86       86 |    0 |     173.87
+
+[PASS] Exact 0 discrepancy on all actual short-factor product-label IE tests.
+
+==============================================================================
+SECTION 3: FINITE DIAGNOSTIC ONLY — UNCENTERED vs CENTERED VORONOI AT t = 0
+==============================================================================
+DISCLAIMER: Finite numerical diagnostic (NOT an asymptotic proof!).
+Illustrates C3-410 §2: at t=0 (tau_0(h)=tau(h)>0), nonnegative bump g_+
+blows up to ~ c*H^4*(log X)^4, whereas a far-gap zero-mean kernel g_osc
+(with int g_osc(u) du = chi_2(0) = 0) annihilates the t=0 main term.
+
+   H |  E[|S+|^4]/H^4 | E[|S_zm|^4]/H^2 | E[|S_fg|^4]/H^2 | Ratio S+/S_fg
+-------------------------------------------------------------------------
+  20 |       595.7428 |        179.9966 |          0.0411 |      5.80e+06
+  40 |       591.5515 |         28.5412 |          0.0119 |      7.94e+07
+  80 |       591.2309 |          3.2120 |          0.0039 |      9.76e+08
+ 160 |       591.2913 |          0.2829 |          0.0008 |      1.85e+10
+
+[DIAGNOSTIC OK] Uncentered g_+ confirms ~H^4 blowup (C3-410 §2);
+both zero-mean g_zm and far-gap g_fg suppress the t=0 main term by >10^6 at H=160.
+(Finite diagnostic only — NOT an asymptotic proof of Hypothesis (H).)
