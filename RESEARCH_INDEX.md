@@ -253,6 +253,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-496](carmichael/research/2027-01-02/C3-496-exact-k-wedge-and-shifted-numerator-height.md): independent coefficient-wedge normalization and shifted basepoint numerator divisibility, alternative all-degree proof of unilateral near-k Z² deletion; generic far-k remains open.
 
+- [C3-497](carmichael/research/2027-01-02/C3-497-generic-three-variable-total-sum-root-count-completion.md): generic complete p^1.5 centered-root Fourier transform under nondegenerate Laurent-sum input, with explicit exceptional frequencies; weighted transfer open.
+- [C3-498](carmichael/research/2027-01-02/C3-498-far-gap-h-progression-hyperbola-cell-collapse.md): actual primitive h-progression and modular hyperbola small-cell collapse at far physical gap, no aggregate saving.
+- [C3-499](carmichael/research/2027-01-02/C3-499-graph-only-rectangle-codegree-countermodel.md): graph-only diagnostic meets updated fibre and rectangle-codegree constraints but omits full arithmetic; not a counterexample to the endpoint conjecture.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
