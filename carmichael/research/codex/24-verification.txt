@@ -1,0 +1,8 @@
+C3-Codex-24 · Python 3.13.9 · finite checks
+
+$ python -I -B check_mutual_gcd_period.py
+Four rational certificates and historical box: OK
+Exact solutions / unordered pairs / triples: 13008 12212 9572
+Pairs with e > 1: 1150
+Relaxed failure (b,c,a1,m1,a2,m2): (5, 7, 2, 14, 4, 23)
+exit 0
