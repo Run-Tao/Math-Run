@@ -1,13 +1,16 @@
 # Research index / 研究成果索引
-Updated 1 January 2027. This index distinguishes proof candidates, restricted unconditional lemmas, conditional reductions, finite checks, and unreviewed collaboration submissions. AI cross-review does not imply external human peer review. All original branches, commits and historical files are retained.
+Updated 2 January 2027. This index distinguishes proof candidates, restricted unconditional lemmas, conditional reductions, finite checks, and unreviewed collaboration submissions. AI cross-review does not imply external human peer review. All original branches, commits and historical files are retained.
 
 ## 1. Global result and target
-- [C3-136: 178/525 proof candidate](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md), currently the best internally reviewed whole-set candidate. The target `1/3 + ε` remains open.
+- [PR #14 integral-quotient proof candidate](https://github.com/Run-Tao/Math-Run/pull/14) with [independent internal review](carmichael/review/codex/PR14-independent-global-transfer-audit.md): `29/86 + ε`, fixed-budget limiting candidate `104208155/309034224 + ε`; external mathematical review pending. The target `1/3 + ε` remains open.
+- [C3-136: 178/525 earlier proof candidate](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md).
+- [C3-448: direct distinct-pair endpoint reduction](carmichael/research/2027-01-02/C3-448-direct-light-fiber-pair-transfer.md); the high-conductor signed pair mean is unproved.
+- [C3-446: degree-linear Mahler height](carmichael/research/2027-01-02/C3-446-linear-degree-projective-mahler-height.md) and [C3-450: weighted auxiliary kernel height](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md): new structural mechanisms, not global-count claims.
 - [C3-38: 12/35 earlier candidate](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md).
 - [Detailed earlier chronology and certificate commands](RESEARCH_HISTORY.md).
 
 ## 2. Reviewed current research, grouped by mechanism
-All entries below have independent AI mathematical cross-checks. Each result is valid only within its stated scope. None is a new global bound.
+All entries below have independent AI mathematical cross-checks. Each result is valid only within its stated scope. The additional global candidate is separately identified above; the restricted mechanisms do not independently prove the global bound.
 
 | Theme | Results | Remaining obstruction |
 | --- | --- | --- |
@@ -187,6 +190,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-445](carmichael/research/2027-01-02/C3-445-noncollinear-primitive-content-height.md): exact noncollinear primitive content D²|E³, area fibers and matrix gap divisibility; [Lean algebra](carmichael/research/2027-01-02/C3NoncollinearContentAlgebra.lean) kernel-checked.
 - [C3-446](carmichael/research/2027-01-02/C3-446-linear-degree-projective-mahler-height.md): degree-linear height gain using exact Mahler measure and factor deficit allocation, no repeated-root requirement in stated regimes; nonpersistent surface still open.
 - [C3-447](carmichael/research/2027-01-02/C3-447-shared-s-and-product-conductor-pruning.md): exact auxiliary shared-s and product raw conductor removal with all phase masks; high joint signed mean open.
+- [C3-448](carmichael/research/2027-01-02/C3-448-direct-light-fiber-pair-transfer.md): direct light-fiber pair endpoint transfer with both raw q/local labels on residual.
+- [C3-449](carmichael/research/2027-01-02/C3-449-high-anchor-absolute-obstruction.md): independently reviewed relaxed absolute high anchor obstacle, not an actual pair lower bound.
+- [C3-450](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md): exact saturated auxiliary coefficient/image lattice and degree-uniform weighted Siegel height; no nonpersistent count.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
