@@ -1,0 +1,54 @@
+2 January 2027 · CPython 3.13 · Lean 4.19.0 · finite checks only
+
+$ python -I -B check_integral_transfer.py
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 14, 'VR1': 15} distinct 39
+  opposing slopes 5547/23447 -9713131/27104732 combined z coefficient -6438213/6776183
+  exact fixed-budget pin 104208155/309034224 u 142394675/1622429676 corner 94634179/721079856 1/7 1/7 420422861/2163239568
+target 29/86 gain over PR11 41/22704
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+  types 6370 refined 44 tests 6487
+  max curve minus budget (Fraction(-19769257867247, 1939514334411600000), (6, 3, 3, 0), 'large', (Fraction(79, 602), Fraction(1, 7), Fraction(1, 7), Fraction(117, 602)))
+  surface and large-degree slacks 5547/2344700000 2786641118909/86126069059800000
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 12, 'VR1': 13} distinct 37
+  types 6370 refined 44 tests 6487
+  max curve minus budget (Fraction(-19769257867247, 1939514334411600000), (6, 3, 3, 0), 'large', (Fraction(79, 602), Fraction(1, 7), Fraction(1, 7), Fraction(117, 602)))
+  surface and large-degree slacks 5547/2344700000 2786641118909/86126069059800000
+target 104208155/309034224 gain over PR11 3075211/1699688232
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+  types 6370 refined 44 tests 6487
+  max curve minus budget (Fraction(0, 1), (6, 3, 3, 0), 'large', (Fraction(94634179, 721079856), Fraction(1, 7), Fraction(1, 7), Fraction(420422861, 2163239568)))
+  surface and large-degree slacks 0 707075/35693452872
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 14, 'VR1': 15} distinct 39
+  types 6370 refined 44 tests 6487
+  max curve minus budget (Fraction(0, 1), (6, 3, 3, 0), 'large', (Fraction(94634179, 721079856), Fraction(1, 7), Fraction(1, 7), Fraction(420422861, 2163239568)))
+  surface and large-degree slacks 0 707075/35693452872
+PASS. Finite transfer only.
+exit 0
+
+The second check works directly with two larger uncut regions.
+It recovers the coefficients via finite differences of the exact dimension
+and weight polynomials, then tests all leading degrees through i.
+
+$ python -I -B check_curve_quotient.py
+integral quotient minors with common good-prime class 27
+29/86 clipped U,V union 14 types 6370 curve equalities []
+104208155/309034224 clipped U,V union 14 types 6370 curve equalities [(6, 3, 3, 3, 6)]
+PASS. Finite checks only.
+exit 0
+
+$ lean C3IntegralQuotient.lean
+'C3IntegralQuotient.first' does not depend on any axioms
+'C3IntegralQuotient.limiting' does not depend on any axioms
+'C3IntegralQuotient.opposite_slopes' does not depend on any axioms
+'C3IntegralQuotient.examples' does not depend on any axioms
+exit 0
+
+Independent AI review (2 January, before publication):
+The first review rederived the divisor after removing the j times relation
+dimension term, checked 26,565 parameter tuples for the exact remainder
+and verified the repeated-root height induction. The second review reran
+check_pr11_recut.py, check_integral_transfer.py and check_curve_quotient.py
+successfully and checked the proof and interval coverage, including the
+positive part of K-beta. No fatal error reported. The local auxiliary
+examples and Lean excerpt were run separately by the author.
+No assertion here formalizes any analytic estimate or external peer review.
