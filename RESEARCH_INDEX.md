@@ -136,6 +136,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-404](carmichael/research/2027-01-02/C3-404-direct-whole-band-curved-strip-benchmark.md): direct curved thin-strip discrepancy gives T^(32/3−δ/9+ε)/C₀ for the smoothly unmasked full t ≍ 1/H band; not transferable to arbitrary selected rational arc weights.
 - [C3-405](carmichael/research/2027-01-02/C3-405-additive-conductor-primitive-gap-signed.md): exact short-factor additive-frequency conductor fibres and shifted root vector estimate, with separate Möbius and finite Fourier inversion allowing sharp primitive-gap and content masks on selected harmonics; generic dense harmonic sector remains open.
 
+- [C3-406](carmichael/research/2027-01-02/C3-406-HB-signed-top-frequency-equivalence.md): exact two-sided Fejér-stack and smooth lowpass reduce the HB positive majorant to one fixed weighted signed high-frequency real-part sum J<n≤H, J=X^(3/32); no estimate for that remaining sum.
+- [C3-407](carmichael/research/2027-01-02/C3-407-mixed-bilinear-rescaled-rational-arcs.md): exact product-denominator rescaling and signed bilinear completion control the natural rational arcs with denominator through K^(5/2) at balance; full unmasked denominator sums, not isolated conductor-one or the complementary arcs.
+- [C3-408](carmichael/research/2027-01-02/C3-408-residue-star-rational-and-conic-rigidity.md): true enlarged residue-star divisor labels on fixed rational graphs, integer-parametric families and conics, with prime-power rigidity appendix; no small curve cover or bound for the physical zero-residue star.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
