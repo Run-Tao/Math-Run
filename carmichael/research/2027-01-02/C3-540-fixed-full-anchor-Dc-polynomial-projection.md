@@ -33,6 +33,17 @@ At cap X_total=Z99, A=Z13, L~Z26, s'~Z17, U0=Z16, Q=Z32, M=Z18, T=Z12. Modulus L
 
 Useful exact coordinate options for further analysis: fix t and write q=q0(t)+L j (j length Q/L), hence δ=δ0(t)+t j; the phase is quadratic in X and linear in δ, but X=s t must retain genuine q=bc,s=b+c. Alternatively fix b and set Y=c t in its single residue class modulo L (width C T/L); then δ=(bY+d)/L and X=b t+Y, with t divisor of the actual Y. This gives a short physical quotient (Z3 at cap; fixing c gives width B T/L=Z1), not an arbitrary unconstrained summation. Dropping actual factor shape and allowing independent s would inflate the zero mode and destroy the target. No signed completion is justified solely by these coordinate changes.
 
-Independent mathematical AI cross-check passed the stated scope.
+Independent mathematical AI cross-check passed this projection and its scale.
 
-Internal independent mathematical AI review passed the stated scope; no full signed transfer or external peer review is claimed.
+## Fixed rational polynomial and direct partial-u projection
+
+Using the explicit common slope ρ=Dbar/(a1L), β/(Ls')=t'ρ+u1'/(a1Ls') exactly. Therefore (4) equivalently uses
+  D_R/(Ls') ≡ t' A_raw − X u1'/(a1Ls') (mod 1),
+  A_raw=−[t dbar_L+X dbar_L²(Hδ+X)]/L−ρ X.
+Here A_raw is a rational polynomial with fixed denominator a1L, independent of the primed sample. The remaining real phase n X u1'/(a1Ls') is O(1) at the actual N_D=Z11 and |X|≲C T=Z29. It may be retained exactly or separated with a justified smooth symbol; it is NOT negligible. On genuine full first rows, A_raw≡u1/(a1L) modulo 1 by the exact J0 class. Thus all |t'|≲T naturally give t' A_raw close to zero (O(Z^−11)); no generic alias sparsity of t' follows on this true subset.
+
+There is a direct necessary projection independent of any second anchor: from J0 reduce its modulus a1 L s to a1 L and substitute D_int modulo L. Every genuine full first u1 therefore satisfies
+  u1 ≡ U_R:=−a1[t dbar_L+X dbar_L²(Hδ+X)]−Dbar X (mod a1 L).
+This is an exact integer residue (indeed a1 L A_raw=U_R). At fixed a labels the enlarged raw population is unchanged and physical u1~U0. Smooth positive counting of integer u in this one class modulo a1L majorizes the actual full pair count, with exact polynomial phase e_{a1L}(n U_R), harmonic length a1L/U0=Z23. Over all coprime a pairs, cap raw population ≪X_total^epsilon A²M=Z44, so zero mode ≤Z21, strictly below the DIRECT pair target Z34. This drops the s-factor of the exact full-u residue and does not imply actual full lifts; nonzero harmonics remain OPEN. The two projections are distinct: D_c version shorter harmonics N_D and self-dependent genuine second anchor, direct one longer harmonics but no primed mask/weight. Neither creates independent oscillators or a proved aggregate gain.
+
+Independent AI cross-check passed both the fixed polynomial anchor and direct partial-u projection; neither proves the needed signed estimate, and no external peer review is claimed.
