@@ -251,6 +251,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-494](carmichael/research/2027-01-02/C3-494-primitive-lattice-two-jet-height-rarity.md): exact two-jet persistence at a rational lattice basepoint, q² leading divisibility and physically rare low-height curve sectors; uniform curve cover still absent.
 - [C3-495](carmichael/research/2027-01-02/C3-495-multiplicative-centering-transposed-quotient.md): exact determinant-one multiplicative center eliminates horizontal spill, proving actual pairs over all a gaps with |Δk|≲Z at Z^(34−71/436), extended by reciprocal shifted-height to |Δk|≲Z² at Z^(34−5/218); inherited PR14 chain.
 
+- [C3-496](carmichael/research/2027-01-02/C3-496-exact-k-wedge-and-shifted-numerator-height.md): independent coefficient-wedge normalization and shifted basepoint numerator divisibility, alternative all-degree proof of unilateral near-k Z² deletion; generic far-k remains open.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
