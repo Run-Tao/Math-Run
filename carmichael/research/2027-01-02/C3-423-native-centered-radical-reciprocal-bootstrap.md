@@ -96,3 +96,131 @@ Independent review of §§1–5: PASS for the conditional structural reduction. 
 
 
 Root review: PASS for the stated **conditional** centered transfer, exact CRT bijection, preserved band and finite derivative-norm recursion. CD is precisely the additional unproved estimate; deterministic continuum subtraction alone is insufficient. No unconditional centered reciprocal diagonal or global bound is claimed.
+
+
+## 6. Reverse signed chart and an unconditional centered reciprocal-carrier saving
+This additional reverse transform clarifies the strength/limitation of the conditional hypothesis (CD). It actually proves a nontrivial centered reciprocal-carrier variance using the known uncentered radical pair spacing, but falls short of its generic diagonal. In particular, simply cycling the two exact Poisson transforms is no substitute for a new signed estimate.
+
+We can use the same balance scales A∼B∼T³, K∼T, F∼A, N∼A K and the same positive native gap parameter 1≤G≤c' A (with fixed comparability margins, allowing also bounded-fraction top gaps), σ=G/A, X₁=A/σ, Y₁=Nσ². Both the forward and reverse expansion estimates remain valid even for the smaller positive G: in §§2–3 a principal m window now may have O(X^ζ) rather than O(1) integer points if G=O(1), which is already absorbed in the displayed X^{Oζ} power-small Taylor error; L=N G/A≫1 and NG power-large uniformly. Thus the conditional transfer was only needed in larger gaps, but its estimates and this reverse calculation apply all the way down to G=1.
+
+### 6.1 Linearized equality center and true bandpass Poisson in z
+For a genuine smooth reciprocal-side amplitude β on the actual normalized coordinates of §4, denote by E_γ(β;Ω) its normalized high-band mean-square with smooth nonnegative Ω supported on a fixed compact positive η/Y₁ interval. Subtracting the continuous x/z pushforward at fixed short b,c is negligible by the high-frequency derivative check of §4. Expand this signed energy; let γ₀=−C<0 (C~X₁) be the first fixed actual carrier. For the second carrier γ(x,z)=−xz/(b z-c x) with b,c~K, actual x,z~AK and p=z/c−x/b~G>0, the exact positive equality-center is
+          z_*(x)=c C x/(b C−x).
+The physical comparability of x/b,z/c and p/G implies x/(b C)≍σ and is separated below 1 by a fixed positive margin. Work on fixed smooth enlarged positive margins where this holds and z_*~AK, or the high-band kernel rapidly decays. In these regions the implicit positive center is unique and the derivative ∂z γ=c x²/(b z−c x)² has fixed positive magnitude ≍1/(Kσ²). Hence the second carrier must be within |z−z_*|≪X^ζ/F for the kernel to be principal, since Y₁∂z γ≍N/K=F.
+
+Set Λ_z=Y₁∂z γ(x,z_*)~F, and let K₂(u)=∫ Ω(v)e(vu)dv be the signed bandpass kernel. Replace the principal kernel by K₂(−Λ_z(z−z_*)), freezing the actual smooth second weight at z_*. This approximation costs X^{Oζ}/(NG) per candidate: the genuine second derivative of γ on the enlarged principal shape is O(1/(A K² σ³)), and Y₁ times this derivative times (X^ζ/F)² is O(X^{Oζ}/(NG)); a smooth amplitude derivative in z costs at most 1/(K G), so its freezing error has the same size. The first actual carrier list has O(A G K⁴) labels (fix b,c,x and the z/c−x/b interval), the second short labels K², the second x interval AK and O(1) principal z. The crude absolute accumulated error is thus
+       O(X^{Oζ} A² G K⁷/(NG))
+       =O(X^{Oζ} A K⁶)
+       =O(X^{Oζ}(A²K⁴)(K²/A)),
+strictly power-smaller than the reciprocal diagonal scale A²K⁴ at balance. All further tails can be made arbitrary power-small by Schwartz decay.
+
+Now ordinary Poisson in the full integer z is exact after freezing. By the Fourier convention above, K₂(−Λ_z(z−z_*)) has frequency support of negative dual sign; writing that dual as −m with m>0 gives
+         Λ_z^(-1) Σ_m Ω(m/Λ_z) e(m z_*(x)),
+with m~F, times the frozen normalized weight. The zero mode is exactly absent. No integer modulus restriction on z is present because these are the physical long labels of the transformed reciprocal chart.
+
+### 6.2 Exact inverse stationary action in x and reciprocal band preservation
+Poisson in x, subtracting integer n x. Put u=b C−x>0. The phase is exactly
+      m z_*(x)−n x
+      =−C(m c+n b)+n u + m c b C²/u .
+Its stationary point is u_*=C sqrt(m c b/n) and
+       x_*=b C−u_*,
+       z_*=c C(sqrt(n b/(m c))−1).
+On any occupied physical shape n>0, n~F, n b>m c, both products positive comparable N and their gap comparable to Nσ. Indeed x_*/(b C)=1−sqrt(m c/(n b)) ≍σ with positive compact margin, by the physical x support; the z expression gives the same positive ratio condition. Central n modes not obeying this enlarged shape have zero coefficients, and noncentral tails are summably negligible by nonstationary integration. The exact stationary action is
+       −C(m c+n b)+2 C sqrt(m n b c)
+       =γ₀ y_*,   y_*=(sqrt(n b)−sqrt(m c))².
+No finite product-label replacement is made.
+
+The exact phase difference from stationarity is n(u−u_*)²/u. Substituting (u−u_*)/sqrt(u u_*) and scaling this by σ gives an exactly quadratic phase of parameter n u_* σ² ≍N G, with bounded normalized weight derivatives (x intervals O(AK), u comparable AK/σ). All finite stationary coefficients have common scalar AK/sqrt(NG)~sqrt(K/σ), same fixed signature and same action. Their extra bounded inverse powers and all mixed normalized weight derivatives are harmless; taking enough terms makes the aggregate errors power-small. Smooth extension by zero handles absent saddle points as in the forward transformation. Hence combining with the z-Poisson scalar gives
+             S_rev ≍ sqrt(K/σ)/F ≍ sqrt K/(A sqrt σ).      (4)
+
+There is exact reverse preservation of the original band too. At z=z_*, one has b z_*−c x=c x²/(b C−x), hence ∂z γ=u²/(c x²). Evaluate at x=x_*:
+    m/Λ_z = m c x_*²/(Y₁ u_*²)
+          = (sqrt(n b)−sqrt(m c))²/Y₁ = y_*/Y₁ .
+Thus Ω becomes Ω(y_*/Y₁) exactly, with all higher differentiated stationary coefficient supports in its fixed closed band. The transformed second-side labels are exactly the ordinary product pairs (n b,m c), with their true short b,c arbitrary original integers; there is no missing arithmetic residue, and their necessary positive gap is retained.
+
+For smooth weight separation retain first-side coordinates (x/(A b),p/G,b/K,c/K) of the fixed carrier and second-side coordinates (m c/N,(n b−m c)/L,b/K,c/K). Use separately named first and second short factors in these groups. C/X₁ and y_*/Y₁ have bounded positive derivatives. The ratios x_*/(A b)=C/A·(1−sqrt(m c/(n b))) and z_*/(A c)=C/A·(sqrt(n b/(m c))−1) are smooth with all normalized derivatives bounded since the bracket factors have the scale σ. The physical p_*/G=(C/G)(sqrt(n b/(m c))+sqrt(m c/(n b))−2) has bracket and derivatives O(σ²), canceling C/G~σ^{-2}. Likewise Λ_z/F, the x Gaussian curvature and normalized Jacobian factors have bounded derivatives on the compact shapes after extracting their explicit powers. Original smooth weights, fixed enlarged support, bandpass factors, and higher stationary coefficients preserve these properties. Thus separating only the first-side normalized coordinates by ordinary Fourier expansion, with arbitrarily rapid fixed-order decay and mixed derivative control on the second product-side coefficients, is legitimate just as in §3. Actual b,c factors and all true integer product labels remain explicit.
+
+### 6.3 Unconditional consequence and exact normalized reciprocity
+Apply the same signed high-band double-smoothing sieve to the transformed expression of E_γ(β;Ω). Its fundamental scalar times sqrt(X₁Y₁) is
+          S_rev sqrt(X₁Y₁) ≍ sqrt K/(A sqrtσ) · sqrt(A N σ) ≍ K.
+Thus after normalized smooth separation the useful reverse inequality is
+       E_γ(β;Ω) ≲ K sqrt(E_γ(first weight) E_y(second weight))
+with the actual finite Fourier coefficient family handled by the finite-derivative recursion below, and an additive O(A²K⁴) error. Both smoothed energies may be genuinely centered, by the mixed continuous deletion and the signed bandplateaus; alternatively the radical side may be upper bounded by its absolute root-spacing pair energy. The exact forward identity in §4 has factor 1/K times this same double-sieve square-root product before inserting any radical or reciprocal diagonal hypothesis (because S_forward sqrt(X₁Y₁)=1/K), so the two normalized variances are paired at their natural diagonal scales.
+
+Unconditionally, the earlier global Robert–Sargos root spacing bounds E_y for every smooth genuine product weight on this band by
+         R_y≪X^ε (N²+N³/A) ≪ X^ε N² K.
+In restricted gaps one can use the better C3-394 retained-gap bound instead. Let r→R be finite derivative orders for a supremum M_γ(r) of reciprocal centered energies in our fixed smooth class and compact band ranges. Smooth separation as just verified, Cauchy and summable Fourier-modulation derivative losses prove
+       M_γ(R) ≪ X^ε K sqrt(M_γ(r) R_y) + O(A²K⁴),
+choosing R large enough relative to r and the fixed product-side derivative norms. The additive error here includes the rigorously power-small Taylor remainder, stationary errors and smoothing tails. This is the same finite derivative bookkeeping of §4, with roles reversed. Starting at any trivial polynomial-height positive bound for M_γ(0), iterate the inequality a finite number of times for each desired ε, since upon normalizing by A²K⁴ it reads
+       M̃_γ(R) ≪ X^ε sqrt(M̃_γ(r) · (R_y/N²)) + O(1).
+The limits of the exponents are given by R_y/N², with no assumption of a diagonal reciprocal variance and no infinite iteration in seminorms.
+
+Consequently at balance we have the **unconditional signed reciprocal-carrier bound**
+ \[
+      E_\gamma(\beta;\Omega)
+         \ll_\epsilon X^\epsilon A²K⁴\,(R_y/N²)
+         \ll_\epsilon X^\epsilon A² K⁵.                    (5)
+ \]
+In the medium/small gaps G≲K², C3-394 §2's retained root-pair bound gives R_y≪X^ε N² (put L=NG/A≲A), so in that sector **(CD) holds for the actual smooth reciprocal list**. At larger gaps the generic signed reciprocal variance (5) still has a factor K above its diagonal target. For G~A its positive uncentered density lower bound A³K⁸/N=A²K⁷ is two powers of K larger than (5). Thus (5) is a genuine centered cancellation result in the reciprocal carrier, not deduced from a positive spacing bound on that list. It does NOT improve the radical high-gap bound: applying forward and reverse inequalities without a further signed estimate only compares the two normalized variances, and cannot give a contraction. If a diagonal estimate on either side is established uniformly in the finite derivative class, the other follows by the corresponding finite recursion. The exact balance scales, actual smooth gap supports and all product/rational masks are required; no general arbitrary-weight or global C3 conclusion is claimed. 
+## 7. Explicit deterministic reference densities
+To make the centered issue quantitative, compute the actual smooth continuous long-coordinate references while retaining the short integer factor labels.
+
+For the radical list, at fixed n=k₁ j₁ and k₁,k₂, replace the second long coordinate by integration, using
+     j₂(y)=(sqrt n+sqrt y)²/k₂,   dj₂/dy=(sqrt n+sqrt y)/(k₂ sqrt y)≍1/(Kσ).
+Then integrating the first long j₁ over its O(F) interval and summing the K² possible short labels gives a continuous pushforward density f_y(y) with every fixed derivative bounded by
+      |f_y^(r)|≪_r (N/σ) Y₁^{-r}
+on its compact y-support of size O(Y₁). The exact normalized h/L=(2 sqrt(ny)+y)/L, both normalized long coordinates and all smooth weights have bounded derivatives in y/Y₁ before these estimates, so no hidden derivatives of the factor count are assumed. In particular its total variation/mass is O(N²σ). For an admissible nonnegative smooth subpatch weight, the density is also of this order pointwise on a fixed inner y interval, so its square-mean is ≍ N³. Thus an ordinary positive local averaging kernel of width 1/X₁ and nonzero integral would produce the deterministic continuum term of size
+       X₁^{-1} ∫ |f_y|² ≍ N³ σ/A,
+precisely the density scale in the earlier uncentered root-pair count (for σ~1 this is N³/A).
+
+For the reciprocal list, write C=−γ, use the exact z_*(x)=c C x/(b C−x) at fixed x,b,c. Its continuous Jacobian is
+      |∂z_*/∂C|= c x²/(b C−x)² ≍ Kσ².
+Integrating x over O(AK) and summing b,c over O(K²) genuine short labels gives continuous density f_γ(C) with
+     |f_γ^(r)|≪_r A K⁴ σ² X₁^{-r}
+on size O(X₁), because the normalized p/G=(x/b)²/((C−x/b)G) and other shape parameters vary smoothly in C/X₁. Its total mass is O(A² K⁴ σ); on suitable nonnegative subpatches it has square-mean ≍ A³ K⁸ σ³. Thus the nonzero-mean positive kernel of width 1/Y₁ would yield
+        Y₁^{-1} ∫ |f_γ|² ≍ A³ K⁸ σ/N,
+the same scale as the elementary binning lower bound for suitable positive actual reciprocal-label boxes. These are actual smooth-reference computations, not generic iid density assumptions.
+
+In the actual proof, however, both high-frequency kernels are bandpass: their Fourier transforms vanish on a neighborhood of zero. Therefore their real-space integrals, and indeed every fixed polynomial moment, are exactly zero (each is a constant multiple of a derivative of the Fourier transform at zero). Equivalently repeated smooth IBP gives
+       |f̂_y(ξ)|≪_J N²σ·(X₁Y₁)^{-J} for ξ≍X₁,
+       |f̂_γ(η)|≪_J A²K⁴σ·(X₁Y₁)^{-J} for η≍Y₁.
+Together with the mixed continuous-label deletion already checked, this proves the deterministic smooth continuum contribution, including the leading density scale and all fixed Taylor orders, disappears in the *actual signed centered frequency energies*. The result does not prove that the arithmetic discrete correlation equals this smooth continuum plus a diagonal-sized fluctuation. Such a claim would be exactly the still-open signed generic large-gap estimate. This explicit calculation distinguishes the successful continuum subtraction from the unresolved arithmetic correlation.
+Independent review §§6–7: FULL PASS for the reverse exact band-preserving transfer, unconditional centered Eγ≪X^ε A²K⁵ (and diagonal ≤A²K⁴ in G≤K² from the retained root-pair bound) at balance, and explicit continuum-reference density calculations. Checked the positive equality-center and Taylor remainder AK⁶, Poisson signs, compressed reciprocal Gaussian, actual β/y physical supports, exact reverse band factor, scale and finite derivative recursion. This is a real signed reciprocal carrier energy gain beyond its generic positive density, but it does not improve the remaining generic high radical bound. No unconditional CD at larger gaps or global C3 proof.
+## 8. Exact connection of (CD) to the weighted reciprocal comb
+For the hardest σ comparable to one at balance, there is an exact link to the high weighted short-product CRT problem rather than an assumption that their frequency partitions coincide. In fact the following kernel identity works at every σ, with the caveat on shrinking separated bands below.
+
+Let λ₁=b/x, λ₂=c/z, r=λ₁−λ₂>0 (write r′ for a second actual pair), γ=−1/r. Set s=X₁ r, s′=X₁ r′, so s,s′ range in fixed compact positive intervals. Put T₀=Y₁ X₁²=N A², independently of σ. In the expanded γ high-band energy the exact kernel identity is
+ \[
+   K_2(Y₁(\gamma-\gamma')) =
+        K_2\!\left(\frac{T₀(r-r')}{ss'}\right)
+      =ss'\int_{\mathbb R}\Omega(w ss')\,e(w T₀(r-r'))\,dw.       \tag{6}
+ \]
+This follows simply by change of variable in the defining Fourier integral of K₂. There is NO freezing or Taylor error here. The smooth joint weight in w,s,s′ is compactly supported with w bounded away from zero because Ω is a compact positive band and s,s′ are positive comparable.
+
+The actual reciprocal-side weight can be extended smoothly to the independent normalized variables
+    t₁=Aλ₁, t₂=Aλ₂, s=X₁(λ₁−λ₂), b/K,c/K.
+Indeed x/(A b)=1/t₁ and p/G=s/(t₁ t₂), so normalized derivatives of the original true coefficient remain bounded uniformly in these independent coordinates. Keep fixed enclosing compact cutoffs, with t₁,t₂ positive comparable and s supported away from zero. Evaluate the extended amplitude only at its actual labels, where the s identity holds. No frequency band or arithmetic gap is discarded. Do the same for the primed list. Fourier-expand the full smooth coefficient of (6), including Ω(wss′), in these independent variables and w on a fixed larger periodic rectangle. Coefficients have rapid decay of all required fixed seminorms. The mode in s produces exactly e(m X₁(λ₁−λ₂)/c₀) for a fixed period constant c₀, and the mode in s′ similarly. Thus each separated term of the expanded energy is a bounded smooth integral over t=wT₀ of a product
+   [D₁(t+m X₁/c₀) conjugate(D₂(t+m X₁/c₀))]
+     · conjugate([D₁′(t+m′ X₁/c₀) conjugate(D₂′(t+m′ X₁/c₀))])
+up to a harmless unit Fourier modulation in t and the overall 1/T₀ normalization. Here each D_i is an actual weighted rational comb
+        D_i(t)=Σ_{b~K,x~AK} smooth_normalized_weight(b/K,x/(AK)) e(t b/x).
+The t_i=A b/x Fourier modulations are smooth bounded factors in these same individual normalized labels. The actual kinematic gap support originally encoded by s and s′ is represented exactly by the Fourier expansion; no arbitrary sharp subset of fraction labels is used. Since T₀/X₁=NG is polynomially large, on all retained subpower Fourier modes the shifted t variables remain in the same fixed comparable positive T₀ band. The remote Fourier indices are negligible by their rapid decay and polynomial label bounds.
+
+Cauchy in t gives a product of two mixed fourth reciprocal comb norms. Thus the following uniform smooth-weight mixed fourth bound (with harmless fixed band enlargements and finite seminorm dependence) suffices for (CD):
+ \[
+    \frac1{T₀}\int_{t\asymp T₀}
+       |D_1(t)/K|² |D_2(t)/K|²\,dt
+         \ll_\epsilon X^\epsilon A².                       \tag{7}
+ \]
+At σ comparable to one the actual λ₁,λ₂ ranges can be covered by finitely many fixed normalized interval pairs separated by ≫1/A, since s is bounded away from zero. Insert that finite partition before the expansion. On each such pair the individual weights keep those disjoint frequency bands. Cross terms among the finitely many partitions are bounded by the energy L² triangle inequality. Thus in these largest gaps (7) needs only the **actual separated mixed weighted two-product reciprocal comb**, not a fully unrestricted fourth moment. Its scales T₀=N A², short numerators K, denominators A K and coefficient normalization 1/K coincide with the underlying genuine rectangular short-product comb of C3-350/359 at their corresponding balanced high scale. This is precisely why their unresolved four-distinct-shift signed correlation remains relevant. At smaller σ the frequency separation is only σ/A; a separate quantitative treatment of shrinking band partitions/derivative losses is needed if importing a theorem stated only for fixed separated bands, while an unrestricted uniform weighted fourth estimate would suffice directly by the exact expansion above.
+
+This identity is a structural connection, not permission to insert a later arbitrary α arc selection from another proof: the exact mask on those arcs must first be transferred through (6) and all t shifts. It is also not a proof of (7). The reverse theorem §6 gives a genuine upper bound for the corresponding nonlinear centered γ energy, not automatically the exact reciprocal comb fourth moment in the other direction. The generic high large-gap CD hypothesis and thus the missing native balanced endpoint remain unresolved. 
+The same connection is actually two-way for the true **gap-retained** reciprocal pair sum P(t)=Σ_{actual λ} β(...) e(t r), with β a smooth weight on the stated actual compact shape and p/G gap coordinates (do not replace it by unrestricted independent factor masks at small σ). For a fixed smooth positive high cutoff W, its normalized energy at T₀ is expanded with kernel K_W(T₀(r-r′)). Since T₀(r-r′)=Y₁ s s′ (γ−γ′), the inverse exact identity is
+ \[
+ K_W(T₀(r-r'))=(ss')^{-1}\int W(w/(ss'))\, e(wY₁(\gamma-\gamma'))\,dw.
+ \]
+Here again w is in a fixed compact band away from zero. Smooth Fourier separation in s,s′,w (and true weights) produces cross high-band γ energies with permissible smooth modulations e(m s) on the γ side; s=X₁ r is a smooth uniformly normalized function of (x/(Ab),p/G,b/K,c/K), so their fixed derivative norms grow only polynomially in the mode and are absorbed by Fourier decay. Applying Cauchy and the already proved unconditional reverse bound (5) gives
+        T₀^{-1}∫ W(t/T₀)|P(t)|² dt ≪ X^ε A² K⁵,
+and in G≲K² the bound is instead X^ε A²K⁴ by the verified diagonal CD there. If P is the separated product of two individual rational combs (hard σ~1, fixed nonzero band separation), normalization P/K² gives the corresponding mixed fourth bound X^ε A² K, not the desired X^ε A². For small G this statement with P/K² retains the actual smooth gap mask and must not be asserted for a full unrestricted product. This gives exact equivalence of the diagonal CD hypothesis to the genuine smooth gap-retained reciprocal-comb diagonal class (in the same finite derivative sense), and a conditional implication from the fixed separated mixed fourth at the largest gaps. It does not claim a stronger published reciprocal-comb exponent than earlier root/comb transforms; the value is the direct two-way identification of the actual centered weights and bands.
+
+**Independent audit of §8: PASS within exact smooth gap-retained scope.** The two kernel substitutions and Jacobians, uniform derivatives, band-preserving frequency shifts, and weighted Cauchy estimates have been checked. The resulting equivalence is not an unconditional diagonal bound in the largest gaps, and no global upper exponent is changed. This is an internal AI cross-audit, not human peer review.
