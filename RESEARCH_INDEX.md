@@ -140,6 +140,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-407](carmichael/research/2027-01-02/C3-407-mixed-bilinear-rescaled-rational-arcs.md): exact product-denominator rescaling and signed bilinear completion control the natural rational arcs with denominator through K^(5/2) at balance; full unmasked denominator sums, not isolated conductor-one or the complementary arcs.
 - [C3-408](carmichael/research/2027-01-02/C3-408-residue-star-rational-and-conic-rigidity.md): true enlarged residue-star divisor labels on fixed rational graphs, integer-parametric families and conics, with prime-power rigidity appendix; no small curve cover or bound for the physical zero-residue star.
 
+- [C3-409](carmichael/research/2027-01-02/C3-409-physical-zero-star-square-sieve-completion.md): physical nonzero-square discriminant with Gauss/Salié and reciprocal graph completion; pointwise unit modulus and aggregate all-gcd square sieve (HB 41/120), not global.
+- [C3-410](carmichael/research/2027-01-02/C3-410-gemini-far-gap-balanced-box-audit.md): independent partial audit of the local Gemini far-gap handoff, valid balanced sufficient L² lemma and precise corrections to unproved mixed sharpness, uncentered Voronoi, numerical and skew scopes; original local branch not merged.
+- [C3-411](carmichael/research/2027-01-02/C3-411-signed-a-square-sieve-all-gcd.md): signed outer-a three-dimensional CRT completion and square sieve across all gcd classes, with primary curve and toric inputs; HB 27/80 and v78 23/68 locally below the 179/528 candidate, no general box or global improvement.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
