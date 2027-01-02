@@ -262,6 +262,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-502](carmichael/research/2027-01-02/C3-502-prime-averaged-natural-fourth-total-sum-carrier.md): natural complete fourth moment averaged over prime total sums, including joint carry completion, all denominator gcds and exceptional Fourier/tuple strata under standard cited local Fourier inputs. Actual weighted H_p transfer and composite-S branch open.
 
+- [C3-503](carmichael/research/2027-01-02/C3-503-fixed-first-normalized-short-t-q-square-trace.md): exact all-r genuine-first short-t square-modulus projection and weighted first-center phase; local complete trace and Farey central diagnostic, no weighted high mean.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
