@@ -105,4 +105,43 @@ Here A0 is the exact number of a, r_A(z) counts a³=z modulo p, and if exactly o
 The persistent term has the natural size (O_\epsilon(X^\epsilon A_0H^2K^2\Phi)). The centered, nonpersistent sum is genuinely signed and remains unknown: the raw low product congruence can have up to O(H³K⁴) tuples, and a divisor bound on its separate persistent subfamily is not a transfer. This fourth is for shifted ratios only; it does not resolve the mixed (B_aT_a) high signed term.
 
 
-Independent mathematical AI cross-check passed Sections 1–4 (including the persistent fourth-moment sector) within the stated prime/unit, size and positive-enlargement assumptions. No mixed weighted transfer or external peer review is claimed.
+## 5. Centered cross-a primitive ratio covariance on the actual short windows
+
+This is a genuinely signed estimate after independently summing the same physical a window on both sides. It still omits the essential b-dependent character weight, so it is not the physical high-digit transfer.
+
+Let \(\mathcal T(\chi)=\sum_a W_A(a)T_a(\chi)\), with the previous assumptions and \(H\gg K\), dyadic k comparable to K, h comparable to H. We show
+\[
+\sum_{\chi\ {\rm primitive}\ (p^2)}|\mathcal T(\chi)|^2
+\ll_\epsilon X^\epsilon\Phi\left(AHK+H^2K^2/\sqrt p\right).
+\tag{5.1}
+\]
+At the cap the second term is \(Z^{33.5}\), below the diagonal \(AHK=Z^{34}\).
+
+By primitive-character orthogonality, divide the left by \(\Phi\). Summing over h1,h2,k1,k2 with their actual separable weights, low collisions require
+\[
+h_1k_2-h_2k_1=pj,\quad |j|<p.
+\]
+For each low tuple the primitive kernel summed over a1,a2 is exactly
+\[
+\sum_{a_1,a_2} W_A(a_1)W_A(a_2)
+\left[1_{h_1/a_2^3-h_2/a_1^3=j\ (p)}-\frac1p\right].
+\tag{5.2}
+\]
+This follows by expanding shifted factors modulo p² with their respective c_{a_i}. On j=0, the integer equality \(h_1k_2=h_2k_1\) holds. Divisor recovery bounds this low tuple family by \(O_\epsilon(X^\epsilon HK)\) (integer products h1k2 of polynomial height). Each a1 admits at most three a2 in the positive interval below p, so both the actual positive part and the centering part of (5.2) are \(O(A)\); the latter uses A<p. The full persistent contribution in absolute value is \(O_\epsilon(X^\epsilon AHK)\).
+
+For j nonzero, the bound on |j| implies j nonzero in the field. In reciprocal coordinates X=1/a1, Y=1/a2, the equation in (5.2) is the nonsingular Fermat-type plane cubic
+\[
+h_1Y^3-h_2X^3=j
+\]
+over \(\mathbb F_p\). Its projective homogenization has all three coefficients nonzero; p>3 ensures no projective singular point. A smooth plane cubic is geometrically irreducible by Bezout (distinct positive-degree components would meet), of genus 1. Removing the finitely many infinity points and the points with X or Y zero leaves \(p+O(\sqrt p)\) unit points. All implicit constants are absolute. For any nonzero additive frequency pair (u,v) modulo p, the phase \(u/X+v/Y\) on this curve has a simple pole: at a point with X=0 if u is nonzero, or with Y=0 if v is nonzero. Indeed those affine intersections are simple since the companion coordinate is nonzero, as follows directly from the partial derivative and j being a unit. The poles of the two terms are disjoint. In particular the rational function is not of Artin–Schreier type (a nonconstant function of the form F^p−F+constant has each pole order a multiple of p). The standard Weil additive character-sum bound on a curve (genus 1, simple poles, bounded number, with finitely many points removed) gives \(O(\sqrt p)\), uniformly in the nonzero frequency pair. For zero frequencies the Hasse–Weil point estimate just noted gives the same centered bound.
+
+For the actual interval weights on a1,a2, use their normalized additive Fourier coefficients modulo p. For indicator intervals the sum of their absolute values is \(O(\log p)\) by the geometric progression; smooth bounded weights of uniformly bounded total variation have the same bound by summation by parts. Excluding residue zero is already automatic because the supports are positive and below p. The Fourier expansion of the expected density term \(\frac1p\sum_{a_1,a_2}W_A(a_1)W_A(a_2)\) is just its zero mode (one may sum over the whole affine plane, not the punctured torus, since the weights vanish on 0). Thus (5.2) is \(O(\sqrt p \log^2p)\) uniformly for nonzero j. No equidistribution of short a intervals is assumed; this is an explicit complete-curve bound with full Fourier losses.
+
+There is a sharper elementary count of the nonzero-j low tuples than fixing h1 and using a free k pair. Set \(g=\gcd(k_1,k_2)\). Since k_i<p, necessarily \(g\mid j\). The range \(|j|\ll HK/p\) admits \(O(HK/(pg))\) nonzero multiples (no +1, since only nonzero j). For each such j the integer solutions to the linear equation in h1,h2 have step vector \((k_1/g,k_2/g)\). Their count in the actual dyads is \(O(1+Hg/K)\ll Hg/K\), using H≫K. Thus per fixed k pair there are \(O(H^2/p)\) nonzero-j low tuples, and in aggregate \(O(H^2K^2/p)\). Combined with the centered Fermat-curve estimate this proves (5.1). All h,k weights are bounded and only used positively in the absolute sum over these low tuple sectors; the a weights remain inside the centered complete sum.
+
+This controls the actual a-window cross-covariance of the shifted ratios, not just a pointwise complete transform. It does not control \(\sum_a W_A B_a(\chi)T_a(\chi)\), since \(B_a(\chi)\) depends on both a and chi and is not a bounded-variation weight in the a completion. Replacing it by an independent scalar is not valid.
+
+Primary additive curve-sum reference for §5: Perel'muter, *Estimation of a sum along an algebraic curve* (1969), Theorem 1, pp. 373–380, https://www.mathnet.ru/eng/mzm6857 (primary full Russian PDF linked); use constant multiplicative function 1 with any nonprincipal multiplicative character. The additive term has a simple pole even geometrically, so the theorem's non-Artin–Schreier condition holds. This is the same primary theorem previously verified in the prime total-sum fourth-moment note.
+
+
+Independent mathematical AI cross-check passed Sections 1–5 including weighted bounded-variation or smooth a-window centering, the nonsingular cubic additive completion and low tuple counts. The chi-dependent B_a row weight is not covered. No mixed weighted transfer or external peer review is claimed.
