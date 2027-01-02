@@ -36,3 +36,6 @@ Consequently genuine near pairs and diameter-near triples at cutoff \(T^{11/20+3
 
 
 Independent algebraic review and separate exact finite reruns passed all 12,025 types and both endpoints. The result remains a conditional analytical transfer to the stated boxes using the inherited determinant inputs; no global count or far-moment bound follows.
+
+## Elementary comparison (added after independent review)
+The determinant transfer above is valid within its stated inherited inputs, but it is **redundant as a near-k pruning estimate on this adjacent line**. Fixing actual `(b,c,k)`, the exact relation `Q=q+s a | Dk+E` gives divisor-many `a` (and unique `m`). Hence a multiplier-window of width `T^κ` contains `O_ε(T^{κ+ε})` true rows, which is stronger than the displayed determinant block bound for the selected κ. Multiplying by the elementary total mass `T^{7+δ/3+ε}` gives the near-pair exponent `7+δ/3+κ` and diameter-triple exponent `7+δ/3+2κ`. In particular any fixed κ<1−δ/3 is admissible uniformly with a positive margin for both bounds; dense-fibre removal alone can use κ<1 subject to the other edge thresholds. The symbolic determinant width calculation is retained as a method comparison, not a stronger actual pruning result or independent global advance.
