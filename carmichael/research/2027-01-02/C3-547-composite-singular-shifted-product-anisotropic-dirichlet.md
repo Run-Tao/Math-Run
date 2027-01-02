@@ -91,3 +91,43 @@ Summing O((log X_total)^3) occupied E,J,F dyads proves the direct positive pair 
 For a neighbouring/general dyadic box use the exact scale-parametric bounds (5),(6),(8),(10), and check their own margins and target arithmetic; equality at the hard cap does not assert a uniform neighbouring-box endpoint. No assertion about the entire global conjecture follows from this positive deletion.
 
 Independent mathematical AI cross-check passed Sections 1–4, including nonunit t, retained cofactor CRT, anisotropic Dirichlet and complementary resultant, and exact cap ranges. No generic nonsingular or global bound and no external peer review are claimed.
+
+## 5. Coherent shifted CRT: simpler near-singular counting corollary
+
+January 2, 2027. Exact one-denominator corollary of the independently reviewed composite singular/near-singular shifted-product theorem. This is an actual positive selected sector, not generic endpoint. Use the same genuine parameters α<β≈A coprime, d=β−α≈A, L=αβ, q=bc with physical b≈B,c≈C coprime, actual signed nonzero t and κ≠0 of sizes T=A²M/Q and K=M/A, T≪A. Put e=(|t|,d)|κ, τ=t/e, κ₀=κ/e, d₀=d/e, h=(τ+α κ₀,d₀), ℓ=d₀/h, v=(τ+ακ₀)/h, f g=h actual split with f|(b+α), g|(c+α). All earlier actual masks retained. Set x=(b+α)/f, y=(c+α)/g, P=Lℓ,
+ U≡−ℓ τbar_L mod L, U≡α² v τbar_ℓ mod ℓ (unit P),
+ λ_x=αℓ l_x≡eℓ g mod β,
+ λ_y=αℓ l_y≡eℓ f mod β.
+The checked exact necessary product congruence is
+ (x+λ_x)(y+λ_y)≡U mod P.
+Here x≈B/f, y≈C/g, α,β unit d and its divisors. No coprimality between f,g is needed; U is a unit because τ unit d₀,L and v unit ℓ.
+
+## 1. Exact coherent residues and fixed integer product
+
+The two shifts are not arbitrary: cancel actual ℓ modulo β (unit), to find α l_x≡e g mod β. Since α≡−d≡−eℓ f g mod β and e,g are units β, this implies ℓ f l_x≡−1 mod β. Similarly ℓ g l_y≡−1 mod β. Therefore choose the SAME integer
+ ν=ℓ f g=d/e>0,
+ r_x=−αℓ g, r_y=−αℓ f.
+One has ν λ_x≡r_x mod P and ν λ_y≡r_y mod P, since the asserted equality after dividing actual αℓ is exactly the congruence modulo β above. This does not use simultaneous Dirichlet approximation, small ratio of x,y or small ℓ.
+
+Multiplying the expanded product congruence by ν yields a fixed integer j:
+ νxy+r_x y+r_y x=ν(U−λ_x λ_y)+P j.
+For each j,
+ (ν x+r_x)(ν y+r_y)
+   =ν²(U−λ_x λ_y)+ν P j+r_x r_y.             (1)
+The fixed right side is congruent to ν² U mod P. Since ν|d is a UNIT modulo L and U is unit P, its reduction modulo L is nonzero. Hence (1) has nonzero right side even if ν is NOT a unit ℓ; no requirement ν²<P is necessary. All coefficients and variables are polynomial height, and divisor-many signed factorizations give divisor-many x,y at each j. In fact on genuine physical rows νx+r_x=ℓ g(b+α−α)=ℓ g b and νy+r_y=ℓ f c, so both are positive. The argument does not assume any independent physical factor spacing.
+
+The range length of j is at most a constant times
+ ν(B/f)(C/g)/P + |r_x|(C/g)/P + |r_y|(B/f)/P
+ ≪ Q/L+C/β+B/β ≪ Q/A²
+since A≤B≤C, L≈A². This range length uses the actual bounded x,y boxes, irrespective of their centers or widths ratio. With O(1) boundary terms, the uniform per-parameter number of physical pairs is therefore
+ ≪ X^ε(1+Q/A²) ≪ X^ε Q/A².                   (2)
+The proof merely fixes j and uses (1), then reconstructs b,c from x,y. Every actual m,k is unique up to O(1) once physical row and a labels fixed, because short M≪Q and exact full equations. Static actual masks are kept only on their appropriate positive subset.
+
+## 2. Actual population and cap consequence
+
+On e~E, ℓ~J dyads, independently checked parameter population is X^ε A T K J/E: enumerate α,e, nonzero τ≲T/E and κ₀≲K/E, with e≤K; the integer τ+ακ₀ never vanishes by T≪A. Then divisor-many h|τ+ακ₀, divisor-many f,g splitting h, and O(J) possibilities ℓ; these fix d=e h ℓ, β=α+d. The nonzero τ,κ₀ ranges need no spurious +1 when their nominal lengths are smaller than one (the occupied branch then is empty). This counting retains units on actual tuples; missing full lifts after reconstruction only decrease count. Multiplying by (2), using T=A²M/Q and K=M/A, gives the unconditional selected actual full-pair bound
+ X^ε M² J/E.                                (3)
+
+At cap X_total=Z99, M=Z18, direct pair target Z34. Thus all actual top-gap rows in dyads E≳Z² J (up to fixed constants) are absorbed directly, without any self-dependent bootstrap or anisotropic ratio split. For example E≈Z5,J≤Z3 lies here and is not included by the earlier condition J⁴≤min(E,Z). The prior ℓ=1 and small remaining cofactor theorem remains stronger when E is small, so these are complementary, NOT replacements. More generally (3) can be used in actual boxes where the hypothesis and target scale hold, by direct comparison M²J/E with X^(2/3)/Q. For E small and J large the bound is insufficient. No generic nonsingular, doubly nonzero off, or global C3 bound follows. The useful general mechanism is that the actual d-parameter dictates a coherent simultaneous numerator, making the shifted product a nonzero divisor identity independent of the split anisotropy.
+
+Independent mathematical AI cross-check passed. The per-fixed-tuple Q/L bound also follows directly from the raw congruence qt≡−d mod L and divisor recovery of q; the coherent identity is not an independent improvement of that per-tuple bound. The selected E≥Z²J deletion follows from summing actual tuple counts. No external peer review is claimed.
