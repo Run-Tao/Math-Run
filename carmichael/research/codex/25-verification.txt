@@ -1,0 +1,6 @@
+C3-Codex-25 · Python 3.13.9 · finite checks
+
+$ python -I -B check_wave54_tail.py
+HB / restricted HB / v78: 13/30 69/160 23/51
+Triples / gcd(a,s)>1 / far at H=7 / m in (0,q/2): 6859 3135 4894 474
+exit 0
