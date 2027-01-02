@@ -288,6 +288,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-519](carmichael/research/2027-01-02/C3-519-modular-only-full-weak-anchor.md): pure modular short-Y integrality equivalence on genuine weak pairs even L,s overlap; factorial off-diagonal collision suffices, same-q sector divisor-small, distinct-q covariance open.
 - [C3-520](carmichael/research/2027-01-02/C3-520-weak-pair-same-t-residue-collision-rigidity.md): exact fixed-(s,t,h) two-point rigidity by short lattice determinants and grouped same-t, same-s-residue energy; cross-group covariance remains open.
 - [C3-521](carmichael/research/2027-01-02/C3-521-shared-norm-E0-square-h-reciprocity-collision.md): shared physical norm-square shifted inverse; unit mixed complete collision cap Z42, exact fixed-k diagonal; actual short signed h mean unproved.
+- [C3-522](carmichael/research/2027-01-02/C3-522-full-ak-conic-boundary-rigidity.md): actual matching-coordinate conic/sparse cubic exclusion via rational boundary and primitive cofactor; no auxiliary cover or aggregate count.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
