@@ -170,7 +170,23 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-429](carmichael/research/2027-01-02/C3-429-pair-anchor-true-center-density.md): actual prime-pair anchor, true center cube CRT, repeated-label and small/large shift dyad deletion; middle tau density target not proved.
 - [C3-430](carmichael/research/2027-01-02/C3-430-d-dual-root-carrier-trace-recursion.md): actual denominator B-process to rank-two Kloosterman trace, selected medium ordinary gap and recursive prime-unit very-far kernel contraction; full coupled Gram not proved.
 
-All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
+- [C3-431](carmichael/research/2027-01-02/C3-431-critical-leading-discriminant-rarity.md): actual repeated-leading-root rarity for the critical cubic family; local structural gain.
+- [C3-432](carmichael/research/2027-01-02/C3-432-gemini-swarm-selected-cell-audit.md): scoped independent Gemini R1–3 audit.
+- [C3-433](carmichael/research/2027-01-02/C3-433-averaged-reciprocal-modulation-cell-twist.md): actual affine cell contractions after average twist; no fixed zero-twist conclusion.
+- [C3-434](carmichael/research/2027-01-02/C3-434-general-projective-leading-discriminant-rarity.md): uniform full-multiplicity curve height rarity.
+- [C3-435](carmichael/research/2027-01-02/C3-435-projective-subdiscriminant-taper-rarity.md): exact projective taper, subdiscriminant valuations, degree-growing uniform height in stated regimes.
+- [C3-436](carmichael/research/2027-01-02/C3-436-determinant-content-product-crt.md): actual determinant-content product CRT and large-content deletion.
+- [C3-437](carmichael/research/2027-01-02/C3-437-anchor-two-label-excess.md): enlarged low raw anchor frequency removal, two genuine excess labels required.
+- [C3-438](carmichael/research/2027-01-02/C3-438-full-joint-anchor-conductor.md): one joint full-equation qL window, exact phases and adaptive total/raw q conductor cutoffs.
+- [C3-439](carmichael/research/2027-01-02/C3-439-lifted-hyperbola-trace.md): actual non-anchor prime-power lifts, flat local Fourier hyperbola trace; coupled signed mean remains.
+- [C3-440](carmichael/research/2027-01-02/C3-440-common-binary-form-affine-rigidity.md): common positive binary pencil, uniform singular-prime affine-line fibers, no overall label average.
+- [C3-441](carmichael/research/2027-01-02/C3-441-complementary-D-taper-rarity.md): complementary dual taper and all-center repeated-linear rarity.
+- [C3-442](carmichael/research/2027-01-02/C3-442-surface-local-saturation-shear.md): purely local determinant saturation and exact shear limitation, not an actual short-box lower bound.
+- [C3-443](carmichael/research/2027-01-02/C3-443-gemini-round4-independent-audit.md): audited valid parts and explicit exact-graph counterexample to a CRT claim, plus moving-gap and phase corrections.
+
+[PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
+
+All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
 - [PR #7](https://github.com/Run-Tao/Math-Run/pull/7), reviewed snapshot `3f524b20f25f715513f61667020a2a4a627434de`.
