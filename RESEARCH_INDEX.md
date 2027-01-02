@@ -193,6 +193,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-448](carmichael/research/2027-01-02/C3-448-direct-light-fiber-pair-transfer.md): direct light-fiber pair endpoint transfer with both raw q/local labels on residual.
 - [C3-449](carmichael/research/2027-01-02/C3-449-high-anchor-absolute-obstruction.md): independently reviewed relaxed absolute high anchor obstacle, not an actual pair lower bound.
 - [C3-450](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md): exact saturated auxiliary coefficient/image lattice and degree-uniform weighted Siegel height; no nonpersistent count.
+- [C3-451](carmichael/research/2027-01-02/C3-451-direct-pair-universal-gcd-clip.md): simultaneous raw gcd clip with both actual reciprocal lifted traces on coprime-s branch.
+- [C3-452](carmichael/research/2027-01-02/C3-452-prime-pair-cubic-flat-trace.md): exact prime-pair cubic harmonic support and bounded difference-label recovery; signed coupling remains open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
