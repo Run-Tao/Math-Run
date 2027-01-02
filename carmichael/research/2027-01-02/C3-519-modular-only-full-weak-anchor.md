@@ -51,6 +51,20 @@ For completeness raw e_n=Ls/gcd(n,Ls), divisor sampling of modes e_n<=F gives co
   F≈X^(2/3)/(B M)
 with fixed sufficiently large constants, since F M/C=X^(2/3)/Q. This is a raw total threshold, not a product of independent L,s conductors. At cap F=Z^33. The inequalities e_n<=s·(L/gcd(n,L)) and <=L·(s/gcd(n,s)) hold even when L,s overlap, hence remaining raw label conductor >Z^16 and physical s conductor >Z^7 at cap; since a1,a2 coprime and each size Z13, both actual local raw a factors are nontrivial. No assertion that every phase numerator is a unit. The low clipping is a consequence of the simplification, not the desired high mean.
 
-The generic nonzero high signed sum in (4) remains the exact actual pair difficulty. At fixed a pair, genuine weak tuples with residue h as in (5) have same-h collision energy; a sufficient averaged energy bound is the previously noted ≤Z^42 over all a pairs. Distinct h cannot yield this by themselves because the diagonal weak population and same-h incidences still need control. This note removes extra real/modular phase complexity AND makes the short integer test exact even on L,s overlap, but provides no high signed estimate, no far pair closure, no global C3 claim.
+The generic nonzero high signed sum in (4) remains the exact actual pair difficulty. At fixed a pair, genuine weak tuples with residue h as in (5) have same-h collision energy; a sufficient averaged energy bound is the previously noted ≤Z^42 over all a pairs. Distinct h cannot yield this by themselves because same-h incidences still need control. Section 4 below removes the weak diagonal from the sufficient condition. This note removes extra real/modular phase complexity AND makes the short integer test exact even on L,s overlap, but provides no high signed estimate, no far pair closure, no global C3 claim.
 
-Independent internal Review passed the PRODUCT congruence including overlaps, short uniqueness, both rational denominators, Poisson normalization and low weights. Genuine weak-mask equivalence only; no signed high mean claimed.
+Independent mathematical AI cross-check passed §§1–3, within the stated hypotheses.
+
+
+## 4. Factorial covariance target and exact same-q off-diagonal deletion
+
+For each fixed coprime (a1,a2), let n_{a,h} count genuine weak physical tuples with residue h from (5). Full selected pair count uses h=0. We do not actually need the FULL square energy, whose diagonal is the entire weak population. Since every integer n>=0 satisfies n<=1+sqrt(n(n−1)), summing over O(A²) a pairs and using Cauchy gives
+  L2(actual selected pairs) <= O(A²)+O(A sqrt(E_off)),
+  E_off=Σ_{a1,a2} Σ_{h mod L} n_{a,h}(n_{a,h}−1).
+Thus at cap it suffices to prove the genuinely off-diagonal factorial collision count E_off≪Z^42 (no separate upper bound Z^42 for the weak diagonal population). Even E_off≪Z^44 would suffice for a Z^35 improvement. This does not make the off-diagonal estimate automatic.
+
+One exact off sector is already small. Suppose two DISTINCT genuine weak physical tuples at the fixed a pair have the SAME q but different s,s'. (If both q,s equal, the unordered b,c coincide; in the fixed increasing order and within the short m<q windows, weak lifts then coincide, so this is diagonal.) At cap the m intervals have width M≪q. For each a_i, the difference m_i−m_i' has residue −sbar_q+s'bar_q modulo q independent of a_i; since its possible signed interval has length O(M)≪q, it is the SAME signed integer H_m for both anchors, determined solely by (q,s,s') when any tuple exists. The equality of h residues is equivalent componentwise to
+  a_i | q'^2(q m_i+s)−q²(q' m_i'+s').
+With q'=q and q unit a_i this gives a_i | q H_m+s−s' for both i. The right-hand integer is nonzero: s−s'≠0 of size O(C)≪q, so cannot equal a nonzero integer multiple of q; if H_m=0 it is still nonzero. Thus each fixed q,s,s' has divisor-many a1,a2. For each q~Q there are divisor-many ordered physical coprime factorizations b,c and hence divisor-many s; fixing q,s,a_i yields at most one m_i in a short M-window, so at most constant multiplicity. Summing yields same-q off collision count ≪_epsilon X^epsilon Q, cap Z^32≪Z^42. No fake weak population density or removal of the full arithmetic residue is used.
+
+This leaves the genuinely distinct-q same-h covariance problem, not the diagonal or same-q factorization sector. Independent mathematical AI cross-check passed §4, including the factorial reduction, signs and recovery. This is not external peer review.
