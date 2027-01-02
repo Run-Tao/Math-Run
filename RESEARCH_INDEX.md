@@ -272,6 +272,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-508](carmichael/research/2027-01-02/C3-508-actual-full-difference-resultant-rigidity.md): exact actual full-difference resultant and physical row recovery, restricted multiplicity; no aggregate endpoint.
 - [C3-509](carmichael/research/2027-01-02/C3-509-prime-high-kernel-exact-second-norm.md): physical prime high kernel exact norm and artificial phase-aligned norm-only limitation, not a Carmichael countermodel.
 
+- [C3-510](carmichael/research/2027-01-02/C3-510-dual-Sylvester-index-row-gcd-obstruction.md): exact dual Sylvester determinant k², noncanonical matrix counterfamily and extreme actual gcd sector; no free integer descent.
+- [C3-511](carmichael/research/2027-01-02/C3-511-monotone-profile-surface-limitation.md): variational root budget for monotone diagonal-closed 1-Lipschitz profiles; architecture restriction only.
+- [C3-512](carmichael/research/2027-01-02/C3-512-primitive-weighted-jet-dual-lattice-diagnostic.md): exact weighted primitive jet dual q-saturation and specific auxiliary-cover cost limitation, not a global obstruction.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
