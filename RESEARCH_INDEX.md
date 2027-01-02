@@ -148,6 +148,12 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-413](carmichael/research/2027-01-02/C3-413-factorized-conductor-signed-differencing.md): signed differencing and frequency averages on specified factorized/squarefree conductor sectors; improves broader bounded-frequency-weight completion, not existing positive majorant or endpoint.
 - [C3-414](carmichael/research/2027-01-02/C3-414-prime-prime-shared-harmonic-covariance.md): exact shared dual integer harmonic and complete twisted prime/prime covariance using actual local curves; incomplete joint signed average remains.
 
+- [C3-415](carmichael/research/2027-01-02/C3-415-signed-denominator-reciprocal-progression.md): third actual signed average on smooth high-detuning reciprocal denominator progressions, fixed power contraction even on wider denominator dyads; generic complement open.
+- [C3-416](carmichael/research/2027-01-02/C3-416-stationary-H-hybrid-gram.md): true real stationary-action spacing plus selected modular-gcd and generic near/medium action-difference Gram sector; very far differences remain unresolved.
+- [C3-417](carmichael/research/2027-01-02/C3-417-dense-harmonic-cell-energy.md): diagonal-size one- and two-cell dense harmonic envelope energies at balance, plus artificial coefficient/shift diagnostics that preclude norm-only cross-cell transfer.
+- [C3-418](carmichael/research/2027-01-02/C3-418-signed-cross-cell-crt-product-fourth.md): signed actual product-reciprocal fourth in selected coprime raw/dual labels through internal gap H≤K² via joint stationary CRT and curved-strip averaging; not mixed covariance or physical gap G.
+- [C3-419](carmichael/research/2027-01-02/C3-419-auxiliary-local-t-frequency-transform.md): exact local auxiliary four-dimensional square-character transform off explicit exceptional Newton face; no justified transfer to the moving physical modulus.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
