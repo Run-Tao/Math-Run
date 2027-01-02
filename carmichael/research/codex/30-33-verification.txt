@@ -1,0 +1,53 @@
+Python 3.13.9
+python -I -B check_lattice_transfer.py
+limit 206842485/613688768 width 13324625/153422192 slopes 5547/23447 -603275062/1721971127 -1665726656/1721971127
+target 272/807 gain vs 29 12890719/83130206256
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(-315646926557702407, 26978985215229190500000), (7, 4, 4, 0), -1, 2, Fraction(49, 25), (Fraction(248, 1883), Fraction(1, 7), Fraction(1, 7), Fraction(1097, 5649)))
+surface 5547/23447000000 degree 7786057169509841/22041354460230000000
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 14, 'VR1': 15} distinct 39
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(-315646926557702407, 26978985215229190500000), (7, 4, 4, 0), -1, 2, Fraction(49, 25), (Fraction(248, 1883), Fraction(1, 7), Fraction(1, 7), Fraction(1097, 5649)))
+surface 5547/23447000000 degree 7786057169509841/22041354460230000000
+target 206842485/613688768 gain vs 29 1872963456025/11853177012274752
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(0, 1), (7, 4, 4, 0), -1, 2, Fraction(49, 25), (Fraction(80831137, 613688768), Fraction(1, 7), Fraction(1, 7), Fraction(119172661, 613688768)))
+surface 0 degree 44675/131504736
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 14, 'VR1': 15} distinct 39
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(0, 1), (7, 4, 4, 0), -1, 2, Fraction(49, 25), (Fraction(80831137, 613688768), Fraction(1, 7), Fraction(1, 7), Fraction(119172661, 613688768)))
+surface 0 degree 44675/131504736
+PASS. Exact exponent transfer only.
+exit 0
+python -I -B check_lattice_clipping.py
+homogeneous vector samples 7800
+272/807 clipped U,V union 14 types 16646 curve equalities []
+206842485/613688768 clipped U,V union 14 types 16646 curve equalities [(7, 4, 4, 4)]
+PASS. Arithmetic only.
+exit 0
+python -I -B check_small_label_triples.py
+types 8349 surface 1063/2180 large 37/80
+peak curve (Fraction(1849, 4000), (6, 4, 3, 3, Fraction(84, 1))) block 1063/1090 near pair 37033/1090 cluster triple 19048/545
+PASS. The far separated moment is open.
+exit 0
+python -I -B check_centered_traces.py
+fold and short covariance [('collisions', 8), ('fourth_terms', 2652), ('gap_nonunit', 46), ('mutual_nonunit', 72), ('rows', 360), ('window', 5324)]
+physical rectangle tests [(6, 8, Counter()), (20, 38, Counter()), (46, 110, Counter()), (26, 56, Counter()), (15, 135, Counter({'col': 3, 'both': 0})), (15, 135, Counter({'row': 3, 'both': 0})), (40, 210, Counter({'row': 1, 'both': 1, 'col': 1}))]
+sixth: p,other,sign,hits,local [(11, 13, 1, 2696, 3924), (11, 13, -1, 2624, 3924), (15, 17, 1, 1032, 1580), (15, 17, -1, 1032, 1580), (16, 21, 1, 256, 352), (16, 21, -1, 256, 352), (25, 27, 1, 2528, 3164), (25, 27, -1, 2528, 3208)]
+PASS. No proof of the asymptotic short-window inequality.
+exit 0
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+lean C3LatticeShortWindow.lean
+'C3LatticeShortWindow.latticePoint' depends on axioms: [propext, Quot.sound]
+'C3LatticeShortWindow.cubicValue' depends on axioms: [propext]
+'C3LatticeShortWindow.clearDenom' depends on axioms: [propext]
+'C3LatticeShortWindow.transposedExponent' depends on axioms: [propext, Quot.sound]
+'C3LatticeShortWindow.areaLine' depends on axioms: [propext, Quot.sound]
+'C3LatticeShortWindow.gapFactor' depends on axioms: [propext, Quot.sound]
+'C3LatticeShortWindow.smallMultiple' depends on axioms: [propext, Quot.sound]
+'C3LatticeShortWindow.rectangleMultiple' depends on axioms: [propext, Quot.sound]
+'C3LatticeShortWindow.corners' does not depend on any axioms
+'C3LatticeShortWindow.localBudgets' does not depend on any axioms
+exit 0
