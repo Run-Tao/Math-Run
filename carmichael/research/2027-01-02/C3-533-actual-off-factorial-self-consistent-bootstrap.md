@@ -63,4 +63,14 @@ Use L≈A² uniformly on the pair blocks. At cap \(CT=Z^{29}, B/\sqrt L=Z^2\), c
 
 Thus after the self-consistent reduction (1), these positive sectors may all be set aside for bounding the remaining factorial target: near inter-row \(\delta\)-gap ≤Z^8; small fixed H_i window ≤Z³; first content G0≥Z^10; second content G1≥Z^23 (or prime labels ≥Z^21). Their union remains bounded by \(X^\epsilon Z^8 S\) after fixed-factor and dyadic costs. Other previously proved off sectors (same-q, actual h0 high shared gcd g, weak C=0 etc.) may be added to \(E_{\rm rem}\) at their checked absolute costs. No control of generic low-content, large-gap cross rows asserted.
 
-Independent mathematical AI cross-check passed Sections 1–3, including self-consistent algebra, fixed-row multiplicities, and composite root classes. The remaining off-factorial sector is not bounded, and this is not external peer review.
+Independent mathematical AI cross-check passed this section.
+
+## 4. Near signed cross-t difference
+
+Fix the actual first full row and a pair. For each fixed integer t' in the original signed short window, the necessary congruence \(q't'\equiv-d\pmod L\) has either no solution or one q' residue modulo L: actual t' is a unit L under coprime labels and a_i units q'. Thus at most \(O(1+Q/L)\) q' in the dyad, then divisor-many ordered physical b',c', and m_i' unique in the original M<q' windows. It follows that the positive off sector
+\[
+ |t'-t|\lesssim H_t
+\]
+costs \(\ll_\epsilon X^\epsilon(1+H_t)(1+Q/L)S\). At cap Q/L=Z^6, so \(H_t\le Z^2\) suffices in the same self-consistent algebra (1). This includes the entire same-t branch, without any Dirichlet-coordinate collapse or prior S bound. The signed t windows and all actual full masks are retained; this is a sufficient selected coefficient, not an independent global cap.
+
+Independent mathematical AI cross-check passed the direct near signed t-gap addition. No generic residual estimate or external peer review is claimed.
