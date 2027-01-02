@@ -291,6 +291,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-522](carmichael/research/2027-01-02/C3-522-full-ak-conic-boundary-rigidity.md): actual matching-coordinate conic/sparse cubic exclusion via rational boundary and primitive cofactor; no auxiliary cover or aggregate count.
 - [C3-523](carmichael/research/2027-01-02/C3-523-weak-residue-cross-plane-zero-sector.md): exact distinct-physical cross-plane, complete zero-cross off-diagonal sector bounded by Z^(73/2) at cap; nonzero cross determinant open.
 - [C3-524](carmichael/research/2027-01-02/C3-524-distinct-q-short-cross-plane-determinant.md): exact simultaneous distinct-q short determinant and second physical plane, including primitive/saturation content; no aggregate bound.
+- [C3-525](carmichael/research/2027-01-02/C3-525-shared-norm-E0-square-physical-mixed-collision-average.md): actual physical mixed complete collision mean Q·Z^(197/5) vs Q·Z^42 through exact recovery and genuine outer second-derivative discrepancy; short signed transfer open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
