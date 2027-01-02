@@ -14,7 +14,7 @@ Math-Run develops mathematical proofs, restricted theorems, conditional reductio
 
 | Problem | Status | Goal |
 | --- | --- | --- |
-| Three-prime Carmichael numbers | Latest internally reviewed whole-set proof candidate: $178/525=1/3+1/175$ | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
+| Three-prime Carmichael numbers | Latest internally reviewed whole-set proof candidate: $29/86=1/3+1/258$ | $C_3(X)\ll_\varepsilon X^{1/3+\varepsilon}$ |
 | Strong Goldbach conjecture | Open; conditional and restricted results only | Every even integer ≥ 4 is the sum of two primes |
 
 Let $C_3(X)$ count Carmichael numbers at most $X$ with exactly three distinct prime factors. By Korselt's criterion, they are products $n=pqr$ of distinct primes with $p-1,q-1,r-1\mid n-1$.
@@ -23,18 +23,19 @@ Let $C_3(X)$ count Carmichael numbers at most $X$ with exactly three distinct pr
 | --- | ---: | --- |
 | [Heath-Brown (2007)](https://hrj.episciences.org/156) | $7/20=0.350000$ | Published result |
 | [C3-38](carmichael/research/2026-12-30/Dot-C3-38-global-12-over-35-subdivision.md) | $12/35\approx0.342857$ | Earlier internal proof candidate |
-| [C3-136](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md) | **$178/525\approx0.339048$** | Latest internally cross-reviewed candidate; external review pending |
+| [C3-136](carmichael/research/2026-12-31/C3-136-no-lattice-178-over-525.md) | $178/525\approx0.339048$ | Earlier internally cross-reviewed candidate |
+| [PR #14 integral quotient](https://github.com/Run-Tao/Math-Run/pull/14) ([independent audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md)) | **$29/86\approx0.337209$** | Current internally cross-reviewed proof candidate; external review pending |
 | Research target | $1/3\approx0.333333$ | Open |
 
-## Latest proof mechanisms · 1 January 2027
+## Latest proof mechanisms · 2 January 2027
 
-- [C3-318](carmichael/research/2027-01-01/C3-318-signed-primitive-carrier-ray-cancellation.md): an exact primitive-carrier ray and genuine smooth signed cancellation in the power-high, large-multiplier sector.
-- [C3-320](carmichael/research/2027-01-01/C3-320-small-primitive-homogeneous-denominator.md): complementary direct-carrier count for smaller primitive denominators.
-- [C3-317](carmichael/research/2027-01-01/C3-317-filtered-small-reduced-denominator.md): restricted rational-carrier estimate using exact homogeneous Poisson and divisor structure.
-- [C3-314](carmichael/research/2027-01-01/C3-314-all-distinct-chirp-exact-additive-energy.md): diagonal-scale exact radical additive energy, not finite-scale near-spacing.
-- [C3-315](carmichael/research/2027-01-01/C3-315-centered-filtered-discrepancy-criterion.md): exact filtered signed discrepancy criterion, still unproved in the general region.
+- **Global proof candidate:** [PR #14 independent audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md) checks the new integral curve quotient determinant and complete finite parameter transfer under the inherited analytic inputs. Its fixed-budget limiting candidate is $104208155/309034224\approx0.337206$. Neither finite computation nor AI review alone certifies the analytic chain.
+- **Uniform height, not fraction tuning:** [C3-446](carmichael/research/2027-01-02/C3-446-linear-degree-projective-mahler-height.md) establishes a degree-linear projective Mahler-height gain in the specified taper regimes, including simple roots. [C3-450](carmichael/research/2027-01-02/C3-450-weighted-integral-auxiliary-kernel-height.md) supplies an exact weighted auxiliary kernel height and rank mechanism; the nonpersistent surface count still needs additional information.
+- **Direct endpoint reduction:** [C3-448](carmichael/research/2027-01-02/C3-448-direct-light-fiber-pair-transfer.md) reduces the target to an actual low-mutual-gcd distinct-pair bound $L_2(G)\ll_\varepsilon X^{2/3+\varepsilon}/Q$, with the established high-gcd fiber deletions. The remaining high-conductor signed pair mean is **open**. This route avoids the previous additional triple-moment loss.
+- **Actual local structure:** [C3-445](carmichael/research/2027-01-02/C3-445-noncollinear-primitive-content-height.md) proves exact primitive normal-content and affine-area identities, with a [Lean-checked algebraic component](carmichael/research/2027-01-02/C3NoncollinearContentAlgebra.lean). [C3-438](carmichael/research/2027-01-02/C3-438-full-joint-anchor-conductor.md), [C3-439](carmichael/research/2027-01-02/C3-439-lifted-hyperbola-trace.md) and [C3-447](carmichael/research/2027-01-02/C3-447-shared-s-and-product-conductor-pruning.md) preserve complete integer anchors and give exact local Fourier restrictions.
+- **Independent corrections and obstructions:** [C3-443](carmichael/research/2027-01-02/C3-443-gemini-round4-independent-audit.md) includes a concrete full-integer counterexample to a claimed CRT period and identifies the remaining analytic gaps. [C3-449](carmichael/research/2027-01-02/C3-449-high-anchor-absolute-obstruction.md) explains why absolute-value methods on enlarged difference data alone cannot close the direct pair estimate.
 
-All these are scoped results with independent AI mathematical cross-checks. They do **not** change the whole-set candidate or prove the target. The generic centered signed discrepancy, large rational denominators, isolated carrier rays and cross-label correlations remain open.
+All linked advances distinguish proved restricted statements from conditional reductions and unresolved estimates. The final exponent $1/3$ is **not proved**. The current candidate has internal AI cross-audit only, not external human peer review.
 
 ## Repository layout
 
@@ -53,4 +54,4 @@ Unreviewed or partially reviewed collaboration submissions remain on their origi
 
 Distinguish unconditional proofs (with exact hypotheses), conditional statements, counterexamples, finite computations and open problems. Lean and Python checks substantiate the named finite algebraic components; they do not by themselves establish the analytic counting estimates. Independent AI review is not external human peer review.
 
-**中文说明：** 本仓库以三素因子卡迈克尔数的计数上界为主线。最新全局候选指数为 $178/525$，目标 $1/3$ 尚未证明。主分支收录经过独立审查、明确适用范围的成果；原始协作报告和未解决路线保留在独立分支，并提供可追溯的索引。
+**中文说明：** 本仓库以三素因子卡迈克尔数的计数上界为主线。最新经内部交叉审查的全局候选指数为 $29/86$，目标 $1/3$ 尚未证明。最新统一结构进展为线性次数高度定理及实际二元组直接端点归约；高频有符号联合平均仍待证明。主分支收录经过独立审查、明确适用范围的成果；原始协作报告和未解决路线保留在独立分支，并提供可追溯的索引。
