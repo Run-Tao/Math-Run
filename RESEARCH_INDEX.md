@@ -144,6 +144,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-410](carmichael/research/2027-01-02/C3-410-gemini-far-gap-balanced-box-audit.md): independent partial audit of the local Gemini far-gap handoff, valid balanced sufficient L² lemma and precise corrections to unproved mixed sharpness, uncentered Voronoi, numerical and skew scopes; original local branch not merged.
 - [C3-411](carmichael/research/2027-01-02/C3-411-signed-a-square-sieve-all-gcd.md): signed outer-a three-dimensional CRT completion and square sieve across all gcd classes, with primary curve and toric inputs; HB 27/80 and v78 23/68 locally below the 179/528 candidate, no general box or global improvement.
 
+- [C3-412](carmichael/research/2027-01-02/C3-412-native-reciprocal-radical-double-sieve.md): exact native-band reciprocal and radical double-sieve, weighted coefficient-family estimate T^(17/2+7δ/3), intermediate range U≤T^(8/3−11δ/9) uniformly, and improved retained skew gap cutoff G≤T^(2−19δ/9); remaining larger-gap centered energy open.
+- [C3-413](carmichael/research/2027-01-02/C3-413-factorized-conductor-signed-differencing.md): signed differencing and frequency averages on specified factorized/squarefree conductor sectors; improves broader bounded-frequency-weight completion, not existing positive majorant or endpoint.
+- [C3-414](carmichael/research/2027-01-02/C3-414-prime-prime-shared-harmonic-covariance.md): exact shared dual integer harmonic and complete twisted prime/prime covariance using actual local curves; incomplete joint signed average remains.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
