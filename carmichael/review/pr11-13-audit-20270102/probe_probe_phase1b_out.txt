@@ -1,0 +1,25 @@
+=== 1. FRONT 2: TYPE I INNER SUM S_TypeI(b; n) = sum_{c~B} M'_{b,c}(n) ===
+B= 60, n=1 | RMS(|S_TypeI|)/sqrt(B)=0.7560, max/sqrt(B)=1.4942, max/B=0.1929
+B= 60, n=2 | RMS(|S_TypeI|)/sqrt(B)=0.7564, max/sqrt(B)=1.7989, max/B=0.2322
+B= 60, n=3 | RMS(|S_TypeI|)/sqrt(B)=0.7476, max/sqrt(B)=1.9507, max/B=0.2518
+B=120, n=1 | RMS(|S_TypeI|)/sqrt(B)=0.7581, max/sqrt(B)=2.9130, max/B=0.2659
+B=120, n=2 | RMS(|S_TypeI|)/sqrt(B)=0.7419, max/sqrt(B)=1.8895, max/B=0.1725
+B=120, n=3 | RMS(|S_TypeI|)/sqrt(B)=0.7829, max/sqrt(B)=1.8125, max/B=0.1655
+B=240, n=1 | RMS(|S_TypeI|)/sqrt(B)=0.7410, max/sqrt(B)=2.1740, max/B=0.1403
+B=240, n=2 | RMS(|S_TypeI|)/sqrt(B)=0.7612, max/sqrt(B)=1.9983, max/B=0.1290
+B=240, n=3 | RMS(|S_TypeI|)/sqrt(B)=0.7847, max/sqrt(B)=1.9181, max/B=0.1238
+B=480, n=1 | RMS(|S_TypeI|)/sqrt(B)=0.8186, max/sqrt(B)=2.1743, max/B=0.0992
+B=480, n=2 | RMS(|S_TypeI|)/sqrt(B)=0.7778, max/sqrt(B)=2.3477, max/B=0.1072
+B=480, n=3 | RMS(|S_TypeI|)/sqrt(B)=0.7460, max/sqrt(B)=2.5665, max/B=0.1171
+
+=== 2. FRONT 2: SMOOTH-WEIGHTED UNWEIGHTED SUM sum w(b/B)w(c/B) M'_{b,c}(n) ===
+B= 40: n=1:|S|/B^1.5=0.1659(/B=1.05) n=2:|S|/B^1.5=0.1933(/B=1.22) n=3:|S|/B^1.5=0.1808(/B=1.14) n=4:|S|/B^1.5=0.0850(/B=0.54) n=5:|S|/B^1.5=0.1523(/B=0.96) n=7:|S|/B^1.5=0.1391(/B=0.88) n=9:|S|/B^1.5=0.2244(/B=1.42)
+B= 80: n=1:|S|/B^1.5=0.0977(/B=0.87) n=2:|S|/B^1.5=0.1213(/B=1.08) n=3:|S|/B^1.5=0.1152(/B=1.03) n=4:|S|/B^1.5=0.1310(/B=1.17) n=5:|S|/B^1.5=0.0779(/B=0.70) n=7:|S|/B^1.5=0.1060(/B=0.95) n=9:|S|/B^1.5=0.1636(/B=1.46)
+B=160: n=1:|S|/B^1.5=0.0926(/B=1.17) n=2:|S|/B^1.5=0.0771(/B=0.98) n=3:|S|/B^1.5=0.0494(/B=0.63) n=4:|S|/B^1.5=0.0759(/B=0.96) n=5:|S|/B^1.5=0.0342(/B=0.43) n=7:|S|/B^1.5=0.0732(/B=0.93) n=9:|S|/B^1.5=0.1455(/B=1.84)
+B=320: n=1:|S|/B^1.5=0.0754(/B=1.35) n=2:|S|/B^1.5=0.0449(/B=0.80) n=3:|S|/B^1.5=0.0661(/B=1.18) n=4:|S|/B^1.5=0.0436(/B=0.78) n=5:|S|/B^1.5=0.0614(/B=1.10) n=7:|S|/B^1.5=0.0466(/B=0.83) n=9:|S|/B^1.5=0.1047(/B=1.87)
+
+=== 3. FRONT 1: MAX FIBER SIZE N(q, theta; R) vs DIRICHLET BOUND A*sqrt(R/Q) ===
+A= 8, B= 23, R=  66, sampled_fibers= 164 | max_n_true= 2, max_n_any_theta= 4, Dirichlet A*sqrt(R/Q)=2.83 | S4_diff/S3_diff=0.56, S4_true=0
+A=12, B= 42, R= 147, sampled_fibers= 541 | max_n_true= 3, max_n_any_theta= 6, Dirichlet A*sqrt(R/Q)=3.46 | S4_diff/S3_diff=0.85, S4_true=0
+A=16, B= 64, R= 256, sampled_fibers= 417 | max_n_true= 4, max_n_any_theta= 7, Dirichlet A*sqrt(R/Q)=4.00 | S4_diff/S3_diff=0.98, S4_true=72
+A=20, B= 89, R= 396, sampled_fibers= 402 | max_n_true= 4, max_n_any_theta= 6, Dirichlet A*sqrt(R/Q)=4.47 | S4_diff/S3_diff=0.92, S4_true=24

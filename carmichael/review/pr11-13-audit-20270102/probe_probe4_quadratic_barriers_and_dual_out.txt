@@ -1,0 +1,86 @@
+=== 1. Simplified D = at Conic Identity Verification ===
+  a=5, t=7, D=35, c=101, m=2: max_err=4.955e-11
+  a=7, t=11, D=77, c=103, m=3: max_err=7.176e-11
+  a=5, t=7, D=35, c= 33, m=2: max_err=3.482e-12
+  a=5, t=7, D=35, c= 27, m=4: max_err=4.960e-12
+  a=5, t=7, D=35, c=121, m=0: max_err=8.754e-11
+
+=== 2. Shift-Correlation / Deligne Monodromy Check on f(V) ===
+  p=101, D=35, m=1, (-m/p)=+1: diag/p=0.962, generic max|C(r)|/sqrt(p)=2.048, mean=0.712, bad_shifts=[(40, 0.026), (61, 0.026)]
+  p=101, D=35, m=2, (-m/p)=-1: diag/p=1.068, generic max|C(r)|/sqrt(p)=1.974, mean=0.843, bad_shifts=[]
+  p=103, D=77, m=1, (-m/p)=-1: diag/p=0.887, generic max|C(r)|/sqrt(p)=2.258, mean=0.819, bad_shifts=[]
+  p=199, D=55, m=3, (-m/p)=+1: diag/p=0.961, generic max|C(r)|/sqrt(p)=2.988, mean=0.768, bad_shifts=[(56, 0.027), (143, 0.027)]
+  p=307, D=77, m=2, (-m/p)=+1: diag/p=0.959, generic max|C(r)|/sqrt(p)=2.664, mean=0.821, bad_shifts=[(125, 0.025), (182, 0.025)]
+  p=307, D=77, m=1, (-m/p)=-1: diag/p=0.923, generic max|C(r)|/sqrt(p)=2.899, mean=0.774, bad_shifts=[]
+
+=== 3. Exact 2D Poisson (with g=gcd(c,t)) Verification ===
+  c=15, t=10, g=5, h=3: lhs=-1.669090+0.638507j, err=3.020e-14
+  c=12, t=18, g=6, h=5: lhs=-3.409658-4.673348j, err=1.479e-13
+  c=11, t= 7, g=1, h=2: lhs=-1.610785+9.259710j, err=1.347e-13
+  c=21, t=14, g=7, h=7: lhs=-0.797195+0.094898j, err=3.867e-14
+
+=== 4. Ramanujan (m2=0) vs Kloosterman (m2=1) for d=2 vs d=t (prime t) ===
+  a= 5, t=10, h= 5 (d= 2): |m2=0|/K=0.156, |m2=1|/K=0.180
+  a= 5, t=10, h= 1 (d=10): |m2=0|/K=0.160, |m2=1|/K=0.126
+  a= 5, t=10, h= 3 (d=10): |m2=0|/K=0.163, |m2=1|/K=0.292
+  a= 5, t=11, h= 1 (d=11): |m2=0|/K=0.697, |m2=1|/K=0.114
+  a= 5, t=11, h= 3 (d=11): |m2=0|/K=0.605, |m2=1|/K=0.147
+  a= 5, t=11, h= 5 (d=11): |m2=0|/K=0.565, |m2=1|/K=0.248
+  a= 7, t=14, h= 7 (d= 2): |m2=0|/K=0.019, |m2=1|/K=0.042
+  a= 7, t=14, h= 1 (d=14): |m2=0|/K=0.020, |m2=1|/K=0.035
+  a= 7, t=14, h= 3 (d=14): |m2=0|/K=0.020, |m2=1|/K=0.082
+  a= 7, t=19, h= 1 (d=19): |m2=0|/K=0.058, |m2=1|/K=0.042
+  a= 7, t=19, h= 3 (d=19): |m2=0|/K=0.056, |m2=1|/K=0.164
+  a= 7, t=19, h= 5 (d=19): |m2=0|/K=0.064, |m2=1|/K=0.141
+
+=== 5. Joint (a, t)-Averaged Cancellation of K_{p,t}(m, h) (fixed prime p ~ A^3) ===
+  A=5, T=11, p= 251, K=5, #at=55: RMS/(K*sqrt(p))=0.423, RMS/sqrt(K*p)=0.947, |sum_at|/sqrt(#at*K*p)=0.115
+  A=7, T=19, p= 683, K=7, #at=45: RMS/(K*sqrt(p))=0.371, RMS/sqrt(K*p)=0.980, |sum_at|/sqrt(#at*K*p)=1.452
+  A=9, T=27, p=1459, K=9, #at=41: RMS/(K*sqrt(p))=0.302, RMS/sqrt(K*p)=0.907, |sum_at|/sqrt(#at*K*p)=0.778
+
+=== 6. Exact Fraction Barrier Ledger (Track C) ===
+
+  [HB 7/20] a=1/10, b=3/20, c=3/20, m=1/5 | K=1/10, T=3/20, D1=3/10, L=1/5, delta_req=1/60
+    1. CS(mu|c) diag = D1/2 = 3/20 vs K = 1/10  (excess 1/20)
+    2. CS(k|c) c1!=c2 Weil (sqrt) = (K+D1)/2 = 1/5 vs K = 1/10  (excess 1/10)
+    3. Additive mod-a^2 detection + sqrt(D1) = D1/2 = 3/20 vs K = 1/10  (excess 1/20)
+    4. Shift lam+r (l=1) = L/2+D1/4 = 7/40 vs Weil D1/2 = 3/20 (excess 1/40); inf-l lim = 1/5
+    5. Shift k+r on K_{p,t}: log(p^(1/2)/K) = 1/20 > 0 (LOSES for all l!)
+    6. Single-(m,R) Gamma_0(t) Kuz = K+T/2 = 7/40 vs K=1/10; w/ sqrt(K): 1/8 vs K=1/10
+    7. Discriminant gap D1 - (a+T) = 1/20 (0.05000)
+    8. Free small-denom cutoff H0 <= 1/3 - M = 2/15 (0.13333)
+    9. Idealized (t-indep) Farey LS: 7/20 vs 5/12 (margin 1/15; penalty for t-dep via CS(t) = +3/20)
+   10. log(L)/log(D1) = 2/3 = 0.6667; log(K)/log(D1) = 1/3 = 0.3333
+   11. Joint (c,lam) sqrt=(D1+L)/2=1/4 vs target D1-delta_req=17/60 (margin 1/30)
+   12. E_1(a,m) length J = T - a = 1/20 (0.05000), J/2 = 1/40 vs delta_req=1/60
+   13. Conic divisor swap: rhs size 5a+2T = 4/5 vs c=D1=3/10 (comp c'=1/2 >> D1!)
+
+  [v_78] a=5/51, b=8/51, c=8/51, m=10/51 | K=5/51, T=7/51, D1=5/17, L=10/51, delta_req=0
+    1. CS(mu|c) diag = D1/2 = 5/34 vs K = 5/51  (excess 5/102)
+    2. CS(k|c) c1!=c2 Weil (sqrt) = (K+D1)/2 = 10/51 vs K = 5/51  (excess 5/51)
+    3. Additive mod-a^2 detection + sqrt(D1) = D1/2 = 5/34 vs K = 5/51  (excess 5/102)
+    4. Shift lam+r (l=1) = L/2+D1/4 = 35/204 vs Weil D1/2 = 5/34 (excess 5/204); inf-l lim = 10/51
+    5. Shift k+r on K_{p,t}: log(p^(1/2)/K) = 5/102 > 0 (LOSES for all l!)
+    6. Single-(m,R) Gamma_0(t) Kuz = K+T/2 = 1/6 vs K=5/51; w/ sqrt(K): 2/17 vs K=5/51
+    7. Discriminant gap D1 - (a+T) = 1/17 (0.05882)
+    8. Free small-denom cutoff H0 <= 1/3 - M = 7/51 (0.13725)
+    9. Idealized (t-indep) Farey LS: 6/17 vs 22/51 (margin 4/51; penalty for t-dep via CS(t) = +7/51)
+   10. log(L)/log(D1) = 2/3 = 0.6667; log(K)/log(D1) = 1/3 = 0.3333
+   11. Joint (c,lam) sqrt=(D1+L)/2=25/102 vs target D1-delta_req=5/17 (margin 5/102)
+   12. E_1(a,m) length J = T - a = 2/51 (0.03922), J/2 = 1/51 vs delta_req=0
+   13. Conic divisor swap: rhs size 5a+2T = 13/17 vs c=D1=5/17 (comp c'=8/17 >> D1!)
+
+  [Ridge] a=2/15, b=2/15, c=2/15, m=1/5 | K=1/15, T=1/5, D1=1/3, L=4/15, delta_req=1/15
+    1. CS(mu|c) diag = D1/2 = 1/6 vs K = 1/15  (excess 1/10)
+    2. CS(k|c) c1!=c2 Weil (sqrt) = (K+D1)/2 = 1/5 vs K = 1/15  (excess 2/15)
+    3. Additive mod-a^2 detection + sqrt(D1) = D1/2 = 1/6 vs K = 1/15  (excess 1/10)
+    4. Shift lam+r (l=1) = L/2+D1/4 = 13/60 vs Weil D1/2 = 1/6 (excess 1/20); inf-l lim = 4/15
+    5. Shift k+r on K_{p,t}: log(p^(1/2)/K) = 1/10 > 0 (LOSES for all l!)
+    6. Single-(m,R) Gamma_0(t) Kuz = K+T/2 = 1/6 vs K=1/15; w/ sqrt(K): 2/15 vs K=1/15
+    7. Discriminant gap D1 - (a+T) = 0 (0.00000)
+    8. Free small-denom cutoff H0 <= 1/3 - M = 2/15 (0.13333)
+    9. Idealized (t-indep) Farey LS: 2/5 vs 1/3 (margin -1/15; penalty for t-dep via CS(t) = +1/5)
+   10. log(L)/log(D1) = 4/5 = 0.8000; log(K)/log(D1) = 1/5 = 0.2000
+   11. Joint (c,lam) sqrt=(D1+L)/2=3/10 vs target D1-delta_req=4/15 (margin -1/30)
+   12. E_1(a,m) length J = T - a = 1/15 (0.06667), J/2 = 1/30 vs delta_req=1/15
+   13. Conic divisor swap: rhs size 5a+2T = 16/15 vs c=D1=1/3 (comp c'=11/15 >> D1!)

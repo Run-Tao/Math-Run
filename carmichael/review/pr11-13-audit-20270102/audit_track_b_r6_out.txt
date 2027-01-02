@@ -1,0 +1,11 @@
+  a2=0: got=+0.118047+0.117895i | true_pred=+0.117836+0.117836i | err=0.00022
+  a2=1: got=-0.000541+0.000360i | true_pred=+0.000000+0.000000i | err=0.00065
+  a2=2: got=+0.029299+0.029482i | true_pred=+0.029459+0.029459i | err=0.00016
+  a2=3: got=+0.029459+0.029994i | true_pred=+0.029459+0.029459i | err=0.00054
+  a2=4: got=+0.000000+0.000000i | true_pred=+0.000000+0.000000i | err=0.00000
+[DEFECT CONFIRMED] Track B Thm 2.2(2) proof sketch had TWO cancelling errors: a2=2 gives 1/(2*pi^2) (not 1/pi^2) and a2=3 coheres to 1/(2*pi^2) (does NOT cancel; missing (2/m) twist)!
+[PASS] Thm 2.2(1) at p^e=64: max ratio=1.4142 <= 2.8284
+[PASS] Thm 2.2(1) at p^e=243: max ratio=1.7321 <= 5.1962
+[PASS] Thm 1.4 verified across full r in [31.5, 33]: n=0 clears by >= 1/160, note n=0 is X^{(2r-2)/160} (not flat X^{62/160} on r in (32, 33))!
+[PASS] Thm 1.2 Dirichlet approximation existence & 1 <= r < q verified on all small q, R, theta
+ALL TRACK B HOSTILE AUDIT CHECKS COMPLETED.

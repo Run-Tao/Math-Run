@@ -1,0 +1,13 @@
+=== PROBE: MAX_theta N(q, theta; A, R) AT HB SCALING (A = Q^{1/3}, R = Q^{2/3}) ===
+
+  Q=  1000, A=10, R= 100: avg(max_theta N)= 4.27, max_q,theta N= 5 | Q^(1/6)= 3.16, Q^(1/12)=1.78, log(Q)=6.91
+  Q=  4000, A=16, R= 252: avg(max_theta N)= 5.27, max_q,theta N= 7 | Q^(1/6)= 3.98, Q^(1/12)=2.00, log(Q)=8.29
+  Q= 16000, A=25, R= 635: avg(max_theta N)= 5.73, max_q,theta N= 6 | Q^(1/6)= 5.02, Q^(1/12)=2.24, log(Q)=9.68
+  Q= 64000, A=40, R=1600: avg(max_theta N)= 6.00, max_q,theta N= 8 | Q^(1/6)= 6.32, Q^(1/12)=2.51, log(Q)=11.07
+  Q=200000, A=58, R=3420: avg(max_theta N)= 6.07, max_q,theta N= 8 | Q^(1/6)= 7.65, Q^(1/12)=2.77, log(Q)=12.21
+  Composite q=bc near Q=64000 (186 pairs): avg(max_theta N)=3.62, max=7
+
+--- Targeted adversarial test: theta = -inv(u, q) with u ~ Q^{1/6} ---
+  p= 16001, A=25, R= 635, U= 5: max over u<=2U is N=3 at u=1 (Q^(1/6)=5.02)
+  p= 64007, A=40, R=1600, U= 6: max over u<=2U is N=4 at u=1 (Q^(1/6)=6.32)
+  p=200003, A=58, R=3420, U= 8: max over u<=2U is N=3 at u=4 (Q^(1/6)=7.65)

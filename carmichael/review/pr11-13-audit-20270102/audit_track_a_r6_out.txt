@@ -1,0 +1,5 @@
+[PASS] Thm 2.1 (e=0) hostile audit: 2262 ordered triples verified (neg r0/k0=1419, c_l>1 & l1>1=30); relaxed counterexample confirmed
+[PASS] Thm 3.1(b) independent 5D polytope check: max gamma = 1/30, y+z <= 1/3 - gamma everywhere
+[PASS] Thm 3.1(c) independent 5D polytope check: max gamma = 1/24 (U), 1/21 (V), y+z <= 1/3 everywhere
+[PASS] Barrier B2 independent 4D check: min U_4 = 1/3 uniquely at (Fraction(2, 21), Fraction(1, 7), Fraction(4, 21), Fraction(4, 21)), min U_5 = 12/35 > 1/3
+ALL INDEPENDENT HOSTILE AUDIT CHECKS FOR TRACK A PASSED.

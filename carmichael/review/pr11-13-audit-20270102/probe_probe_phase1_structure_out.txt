@@ -1,0 +1,16 @@
+Synthetic box (b<c<=125): total triples=3681, coprime=1216
+  e==0: all=349, coprime=22
+  Exact mod a1*a2^2 & a1*a3^2 Hensel identity verified: 3681/3681
+  Exact CRT reciprocity for q0/(a1*a2*a3) verified:     1216/1216
+  Distribution of #fibers (b,c) per fixed coprime (a1,a2,a3): [(1, 673), (2, 106), (3, 42), (4, 5), (5, 9), (6, 4), (7, 5), (8, 1), (9, 1), (10, 2), (12, 1), (15, 1), (17, 1)]
+  Top coprime (a1,a2,a3) fiber multiplicities: [((2, 3, 5), 17), ((2, 3, 7), 15), ((2, 5, 7), 12), ((3, 5, 7), 10), ((2, 3, 19), 10)]
+
+c3_1e14.csv (with m < bc): fibers=1384, triples=0, coprime=0
+
+=== Extrema of A^3 - L_tgt, A^3/C, A^3/M, and saving needed on surviving polytope ===
+  A^3 - L_tgt = 3x + 2y + 2z - 1    : min=-2/9     at (Fraction(1, 9), Fraction(1, 9), Fraction(1, 9), Fraction(2, 9)) | max=2/39     at (Fraction(5, 39), Fraction(2, 13), Fraction(7, 39), Fraction(7, 39))
+  A^3 M^3/Q^2 - L_tgt = 3x+3w-1     : min=-1/7     at (Fraction(2, 21), Fraction(1, 7), Fraction(4, 21), Fraction(4, 21)) | max=0        at (Fraction(1, 7), Fraction(1, 7), Fraction(1, 7), Fraction(4, 21))
+  M^3/Q^2 = 3w - 2y - 2z            : min=-5/39    at (Fraction(5, 39), Fraction(2, 13), Fraction(7, 39), Fraction(7, 39)) | max=2/9      at (Fraction(1, 9), Fraction(1, 9), Fraction(1, 9), Fraction(2, 9))
+  A2T2 - L_tgt (max saving need)    : min=-1/21    at (Fraction(2, 21), Fraction(1, 7), Fraction(4, 21), Fraction(4, 21)) | max=5/21     at (Fraction(1, 7), Fraction(1, 7), Fraction(1, 7), Fraction(4, 21))
+  QT2/A - L_tgt                     : min=-1/30    at (Fraction(1, 10), Fraction(2, 15), Fraction(2, 15), Fraction(1, 5)) | max=2/21     at (Fraction(1, 7), Fraction(1, 7), Fraction(1, 7), Fraction(4, 21))
+  3x + 2y + 2z - 1 (on g>0)         : min=-16/123  at (Fraction(13, 123), Fraction(17, 123), Fraction(17, 123), Fraction(8, 41)) | max=2/39     at (Fraction(5, 39), Fraction(2, 13), Fraction(7, 39), Fraction(7, 39))

@@ -1,0 +1,10 @@
+[PASS] Codex 24 prime-power / lcm / valuation audit: 5018 triples
+[PASS] Codex 25 exact lcm period & divisibility audit: 10013 triples
+[PASS] Edge cases a=1 (2090 full sols) & u=0 (1 hits) verified
+[PASS] C3-25 ��1 pre-square-sieve domain (11 vertices): min x=1/11, min w=1/6, min(w-z)=0, max(y+z)=1/3, min(3x-(F-E0))=3/14
+       Diagnostic on pre-SS domain: min(K - log P0)=-1/36, min(H - log P0)=5/42
+[PASS] Codex 26 exact polytope max gamma = 5/99, unique maximizer = {(Fraction(13, 99), Fraction(5, 33), Fraction(17, 99), Fraction(2, 11))}
+[PASS] Codex 24 5D polytope branch U: max gamma = 1/39, argmax = {(Fraction(3, 26), Fraction(11, 78), Fraction(1, 6), Fraction(5, 26), Fraction(1, 39))}
+[PASS] Codex 24 5D polytope branch V: max gamma = 1/42, argmax = {(Fraction(5, 42), Fraction(1, 7), Fraction(1, 6), Fraction(4, 21), Fraction(1, 42))}
+[PASS] Codex 26 fiber-splitting adversarial check (incl. G=1): 360 cases
+ALL INDEPENDENT ADVERSARIAL CHECKS FOR CODEX 24-26 PASSED.

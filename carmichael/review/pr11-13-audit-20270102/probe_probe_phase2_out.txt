@@ -1,0 +1,27 @@
+=== 1. MODULAR HYPERBOLA CONCENTRATION: max_{theta} N(q, theta; R) AT A=q^{1/3}, R=q^{2/3} ===
+A= 8, Q=  512, R= 64 | avg_max=2.62, best_200= 6 (q=619), special= 6 (q=449) | sqrt(A)=2.83, A^0.25=1.68
+A=12, Q= 1728, R=144 | avg_max=3.20, best_200= 6 (q=1783), special= 7 (q=1679) | sqrt(A)=3.46, A^0.25=1.86
+A=16, Q= 4096, R=256 | avg_max=3.61, best_200= 8 (q=4189), special= 7 (q=4049) | sqrt(A)=4.00, A^0.25=2.00
+A=20, Q= 8000, R=400 | avg_max=3.68, best_200= 7 (q=8023), special=11 (q=7559) | sqrt(A)=4.47, A^0.25=2.11
+A=24, Q=13824, R=576 | avg_max=3.92, best_200=10 (q=13859), special= 9 (q=13441) | sqrt(A)=4.90, A^0.25=2.21
+A=30, Q=27000, R=900 | avg_max=4.11, best_200= 9 (q=27109), special= 9 (q=26401) | sqrt(A)=5.48, A^0.25=2.34
+
+=== 2. FRONT 2: EXACT h=0 QUADRATIC GAUSS-SUM PREDICTION VS ACTUAL sum M'_{b,c}(n) ===
+B= 80, n=1 | actual/B^1.5 = +0.3100+0.1291i | h0_pred/B^1.5 = +0.1688+0.1755i | |diff|/B^1.5 = 0.1487 (|diff|/B = 1.33)
+B= 80, n=2 | actual/B^1.5 = +0.2149+0.1288i | h0_pred/B^1.5 = +0.0872+0.1076i | |diff|/B^1.5 = 0.1294 (|diff|/B = 1.16)
+B= 80, n=4 | actual/B^1.5 = +0.1665+0.2159i | h0_pred/B^1.5 = +0.2140+0.1662i | |diff|/B^1.5 = 0.0687 (|diff|/B = 0.61)
+B= 80, n=9 | actual/B^1.5 = +0.4508+0.2186i | h0_pred/B^1.5 = +0.2126+0.1775i | |diff|/B^1.5 = 0.2417 (|diff|/B = 2.16)
+B=160, n=1 | actual/B^1.5 = +0.2292+0.1248i | h0_pred/B^1.5 = +0.1908+0.1624i | |diff|/B^1.5 = 0.0538 (|diff|/B = 0.68)
+B=160, n=2 | actual/B^1.5 = +0.1374+0.1217i | h0_pred/B^1.5 = +0.0776+0.0918i | |diff|/B^1.5 = 0.0669 (|diff|/B = 0.85)
+B=160, n=4 | actual/B^1.5 = +0.1946+0.2430i | h0_pred/B^1.5 = +0.1892+0.1867i | |diff|/B^1.5 = 0.0566 (|diff|/B = 0.72)
+B=160, n=9 | actual/B^1.5 = +0.4461+0.1910i | h0_pred/B^1.5 = +0.2059+0.1741i | |diff|/B^1.5 = 0.2408 (|diff|/B = 3.05)
+B=320, n=1 | actual/B^1.5 = +0.2805+0.1614i | h0_pred/B^1.5 = +0.1805+0.1699i | |diff|/B^1.5 = 0.1004 (|diff|/B = 1.80)
+B=320, n=2 | actual/B^1.5 = +0.1713+0.0075i | h0_pred/B^1.5 = +0.0872+0.0729i | |diff|/B^1.5 = 0.1065 (|diff|/B = 1.91)
+B=320, n=4 | actual/B^1.5 = +0.1116+0.2102i | h0_pred/B^1.5 = +0.1759+0.1782i | |diff|/B^1.5 = 0.0718 (|diff|/B = 1.29)
+B=320, n=9 | actual/B^1.5 = +0.2567+0.1598i | h0_pred/B^1.5 = +0.1807+0.1740i | |diff|/B^1.5 = 0.0773 (|diff|/B = 1.38)
+
+=== 3. FRONT 1 SPARK B: sum_q |F_1(q)|^2 vs S3^2/Q (HB SCALING) ===
+A= 8, B= 23, fibers=164 | S3=    384 | L1: sum|F1|/S3=0.8951 | CS: sqrt(Q*sum|F1|^2)/S3=2.7544 | sum|F1|^2 / sum S3(q)^2 = 0.8310
+A=12, B= 42, fibers=541 | S3=   2454 | L1: sum|F1|/S3=0.9002 | CS: sqrt(Q*sum|F1|^2)/S3=2.7074 | sum|F1|^2 / sum S3(q)^2 = 0.8589
+A=16, B= 64, fibers=312 | S3=   1530 | L1: sum|F1|/S3=0.8925 | CS: sqrt(Q*sum|F1|^2)/S3=2.4969 | sum|F1|^2 / sum S3(q)^2 = 0.8498
+A=20, B= 89, fibers=345 | S3=   2904 | L1: sum|F1|/S3=0.7899 | CS: sqrt(Q*sum|F1|^2)/S3=2.4370 | sum|F1|^2 / sum S3(q)^2 = 0.6254

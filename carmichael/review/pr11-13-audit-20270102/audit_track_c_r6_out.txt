@@ -1,0 +1,11 @@
+[PASS] Thm 2.4(3) brute force 2v<r<=4v at p=3,v=2,r=5 (s=1<2v): 140 cases exact
+[PASS] Thm 2.4(3) brute force 2v<r<=4v at p=5,v=1,r=3 (s=1<2v): 500 cases exact
+[PASS] Thm 2.4(3) exact r>4v stationary phase at p=5,v=1,r=5 (5v=5): exact match
+[PASS] Thm 2.4(3) exact r>4v stationary phase at p=5,v=1,r=6 (5v=5): exact match
+[PASS] Thm 2.4(3) exact r>4v stationary phase at p=3,v=2,r=9 (5v=10): exact match
+[PASS] Thm 2.4(3) exact r>4v stationary phase at p=3,v=2,r=10 (5v=10): exact match
+[PASS] Thm 2.4(3) exact r>4v stationary phase at p=3,v=2,r=11 (5v=10): exact match
+[PASS] Thm 3.1 high prime-power root bound audit: 391 cases, max_ratio=1.0000
+[PASS] Thm 3.1 bonus check: k >= 1 ALONE forbids qs = -1 unconditionally (even without y >= 1)!
+[PASS] All Track C ��1 and ��5 exact Fraction assertions verified independently
+ALL INDEPENDENT HOSTILE AUDIT CHECKS FOR TRACK C PASSED.

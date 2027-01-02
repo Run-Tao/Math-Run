@@ -1,0 +1,10 @@
+=== PROBE: SMALL-ALPHA BQF GENERALIZATION OF TRACK C THEOREM 3.1 ===
+
+  Verified general-alpha identities & b0 recovery on 497 exact tuples: 0 failures (triple-gcd(al,a,qs)>1 count: 0).
+  Root count check (7302 cases): max cnt / (gcd(2*al,a) * gcd(al+4qs,a)^0.5) = 2.0000 at (4, 1, 2, 1, 4)
+  Verified p|s & 0<v_p(al)<e impossibility with v_p(U^2)=v_p(al): 0 counterexamples!
+
+--- Exact Small-Alpha Thresholds ---
+  [HB 7/20] base(alpha=1)=1/4, max log_X(alpha_0)=1/30 (0.03333) out of bulk sqrt(at)=1/8 (0.12500) -> 26.7% of exponent range
+  [v_78] base(alpha=1)=25/102, max log_X(alpha_0)=3/85 (0.03529) out of bulk sqrt(at)=2/17 (0.11765) -> 30.0% of exponent range
+  [Ridge] base(alpha=1)=7/30, max log_X(alpha_0)=1/25 (0.04000) out of bulk sqrt(at)=1/6 (0.16667) -> 24.0% of exponent range

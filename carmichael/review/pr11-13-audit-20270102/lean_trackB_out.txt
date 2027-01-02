@@ -1,0 +1,6 @@
+'TrackBIdentities.wave54_factorization' depends on axioms: [propext, Quot.sound]
+'TrackBIdentities.relaxed_mod_a_congruence' depends on axioms: [propext, Quot.sound]
+'TrackBIdentities.strategy_b2_mod_a' depends on axioms: [propext, Quot.sound]
+'TrackBIdentities.dirichlet_syzygy' depends on axioms: [propext, Quot.sound]
+'TrackBIdentities.strategy_b2_syzygy' depends on axioms: [propext, Quot.sound]
+'TrackBIdentities.jensen_cube_floor' depends on axioms: [propext]

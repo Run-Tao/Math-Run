@@ -1,0 +1,25 @@
+=== 1. Exact Dual Rational Certificates ===
+  [PASS] Thm 1 (AM <= X/Q^2): 2*V0 + O1 + (-B1) + 2*(-B2) == (1,2,2,1) <= 1
+  [PASS] Thm 2(b) (d=gcd(h,am) <= 1/30): U0 weights (24,10,2,8,3)/30, V0 weights (27,10,3,7,6)/30; tight at (3,4,5,6)/30
+  [PASS] Thm 2(c) (d_*=gcd(a^2 k, a+s) <= 1/21): V0 weights [27, 10, 3, 7, 6]/21 (tight at (2,3,4,4)/21); U0 gives 1/24 with [24, 10, 2, 8, 3]/24
+  [PASS] Barrier B2 (U_4 >= 1/3 on Branch V): weights on (V0, -B1, -B2, -V) = (Fraction(3, 4), Fraction(1, 2), Fraction(1, 2), Fraction(9, 4)), RHS = -1/3 (tight at (2,3,4,4)/21)
+  [PASS] Codex 24 (a,s) cap 1/39 stays tight even with G_2 (53/156>1/3) & R (163/468>1/3)
+
+=== 2. Exact Codex 26 Polytope, Barriers & Thresholds ===
+  [PASS] Global polytope extrema: max g=5/99, min(lcm/C)=7/99, min(lcm/M)=2/33, min(QK)=1/3, max(A^3-L_tgt)=2/39
+  [PASS] Key vertices (max-G, equilateral, (5,6,7,7)/39) exact excesses verified
+  [PASS] Barrier B1 (AM>=Q Jensen region): max g = 1/20 at (Fraction(2, 15), Fraction(3, 20), Fraction(1, 6), Fraction(11, 60))
+  [PASS] Hypothetical BMK/G^1/2: max g = 5/99 at (Fraction(13, 99), Fraction(5, 33), Fraction(17, 99), Fraction(2, 11))
+  [PASS] Hypothetical BMK/G^1: max g = 5/108 at (Fraction(7, 54), Fraction(11, 72), Fraction(19, 108), Fraction(13, 72))
+  [PASS] Hypothetical BMK/G^2: max g = 23/735 at (Fraction(89, 735), Fraction(38, 245), Fraction(127, 735), Fraction(9, 49))
+
+=== 3. Exhaustive Finite Verification (Synthetic b<c<=160 & c3_1e14.csv) ===
+  [PASS] Full identities + Hensel + CRT reciprocity: 8765 total triples, 4580 coprime (b<c<=125)
+  [PASS] Thm 1 (e=0): 7152 ordered full triples (noncoprime=5286, l>1=2206, prime-power=1596); relaxed fails at (5, 39, 1, 2, 4)
+  [PASS] Relaxed-vs-full coprime survival (b<c<=100, m<q/2): 86/273945 (0.0314%)
+  [PASS] c3_1e14.csv: 299 distinct-a triples verified; m<bc triples = 0
+
+=== 4. Quaternary Quadric Determinant & Mod-p Rank Drop (Barrier B5) ===
+  [PASS] det(2*M_Q) == q^4, vertex (0,0,1,0) in ker(2*M_Q mod q), 3x3 (a,m,z) minor == 2*s^3 (rank 3 mod odd p|q)
+
+ALL TRACK A VERIFICATION CHECKS PASSED (EXIT 0).

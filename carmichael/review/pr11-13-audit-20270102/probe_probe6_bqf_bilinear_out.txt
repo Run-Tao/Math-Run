@@ -1,0 +1,29 @@
+=== [1] Exact BQF Collapse Identity & Small-Alpha Distribution ===
+  Verified 65/65 exact tuples (0 failures). alpha=1: 7/65 (10.8%)
+  log(alpha)/log(sqrt(at)) quartiles [0..0.25, 0.25..0.5, 0.5..0.75, 0.75..1.0+]: {0: 9, 1: 7, 2: 21, 3: 28}
+
+=== [2] Exact Fraction Analysis of Small-alpha Counting & Generic-alpha Barriers ===
+
+  [HB 7/20] f_max=at/2=1/8 (0.1250), B2=7/20, delta_req=1/60
+    Expected small-alpha cutoff f < 13/120 (0.1083)
+    Rigorous f=0 (alpha=1) count (using pr==1(a), t mod a): 9/40 (0.2250) vs 1/3 (margin 13/120)
+    Rigorous (1)-only (gamma mod a^2, assuming f>=at-2a=1/20): beats 1/3 for f < 7/240 (0.0292)
+    Note at f=7/240: alpha*gamma=1/4 (at - 2a = 1/20); gap left to f_max: 23/240 (0.0958)
+    Generic f=f_max (fix p,q,gamma mod a^2): 21/40 (0.5250) vs 1/3 (excess 23/120)
+    WAIT: check gcd(qs + alpha, a^2) > 1 trap & alpha*gamma - b0^2 == 0 (mod a)!
+
+  [v_78] f_max=at/2=2/17 (0.1176), B2=1/3, delta_req=0
+    Expected small-alpha cutoff f < 2/17 (0.1176)
+    Rigorous f=0 (alpha=1) count (using pr==1(a), t mod a): 11/51 (0.2157) vs 1/3 (margin 2/17)
+    Rigorous (1)-only (gamma mod a^2, assuming f>=at-2a=2/51): beats 1/3 for f < 1/34 (0.0294)
+    Note at f=1/34: alpha*gamma=4/17 (at - 2a = 2/51); gap left to f_max: 3/34 (0.0882)
+    Generic f=f_max (fix p,q,gamma mod a^2): 26/51 (0.5098) vs 1/3 (excess 3/17)
+    WAIT: check gcd(qs + alpha, a^2) > 1 trap & alpha*gamma - b0^2 == 0 (mod a)!
+
+  [Ridge] f_max=at/2=1/6 (0.1667), B2=2/5, delta_req=1/15
+    Expected small-alpha cutoff f < 1/10 (0.1000)
+    Rigorous f=0 (alpha=1) count (using pr==1(a), t mod a): 7/30 (0.2333) vs 1/3 (margin 1/10)
+    Rigorous (1)-only (gamma mod a^2, assuming f>=at-2a=1/15): beats 1/3 for f < 1/60 (0.0167)
+    Note at f=1/60: alpha*gamma=1/3 (at - 2a = 1/15); gap left to f_max: 3/20 (0.1500)
+    Generic f=f_max (fix p,q,gamma mod a^2): 19/30 (0.6333) vs 1/3 (excess 3/10)
+    WAIT: check gcd(qs + alpha, a^2) > 1 trap & alpha*gamma - b0^2 == 0 (mod a)!

@@ -1,0 +1,3 @@
+Verified ALL ordered e=0 full triples: 7152 (noncoprime=5286, l'>1=2206, prime-power=1596)
+Relaxed counterexample to Claim 3 (k0 % l'_1 == 0): (5, 39, 1, 2, 4, 30, 128, 177, 2, 2, 49)
+Exact dual certificate for AM <= X/Q^2: 2*V0 + O - B1 - 2*B2 == (1,2,2,1) <= 1: OK!

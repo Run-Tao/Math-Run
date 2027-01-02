@@ -1,0 +1,41 @@
+=== 1. Exact universal cap on d = gcd(h, am) = gcd(h, a^2 k) (using B2/D & B3/D) ===
+  With R>=1/3 (Codex 26 domain): max delta(d) = 1/30 (0.033333) at (x,y,z,w)=(Fraction(1, 10), Fraction(2, 15), Fraction(1, 6), Fraction(1, 5))
+  WITHOUT R>=1/3 (elementary + V2.1 only): max delta(d) = 1/30 (0.033333) at (x,y,z,w)=(Fraction(1, 10), Fraction(2, 15), Fraction(1, 6), Fraction(1, 5))
+
+=== 2. Exact universal cap on d_* = gcd(a^2 k, a+s) (using B3/D = CM/D only) ===
+  With R>=1/3: max (CM - 1/3) = 1/21 (0.047619) at (Fraction(2, 21), Fraction(1, 7), Fraction(4, 21), Fraction(4, 21))
+  WITHOUT R>=1/3: max (CM - 1/3) = 1/21 (0.047619) at (Fraction(2, 21), Fraction(1, 7), Fraction(4, 21), Fraction(4, 21))
+
+=== 3. Full-equation triple bound BMK^2 = B*M^3/A^2 vs Codex 24 ===
+  g=5/99    v=(13/99,5/33,17/99,2/11):
+    excess over L_tgt: A2T2=5/33    | QT2/A=8/99    | BMK2=8/99    | B2K2=1/11   
+    Fejer n=0 (H1=Q/M): A2T2->1/99   , QT2/A->-2/33   | CS-diag: 2/33   , 5/198   | AM/Q=-1/99
+  g=1/21    v=(1/7,1/7,1/7,4/21):
+    excess over L_tgt: A2T2=5/21    | QT2/A=2/21    | BMK2=0       | B2K2=1/21   
+    Fejer n=0 (H1=Q/M): A2T2->1/7    , QT2/A->0       | CS-diag: 1/21   , -1/42   | AM/Q=1/21
+  g=5/117   v=(5/39,2/13,7/39,7/39):
+    excess over L_tgt: A2T2=5/39    | QT2/A=1/13    | BMK2=4/39    | B2K2=4/39   
+    Fejer n=0 (H1=Q/M): A2T2->-1/39  , QT2/A->-1/13   | CS-diag: 5/78   , 1/26    | AM/Q=-1/39
+  g=1/26    v=(5/39,2/13,7/39,7/39):
+    excess over L_tgt: A2T2=5/39    | QT2/A=1/13    | BMK2=4/39    | B2K2=4/39   
+    Fejer n=0 (H1=Q/M): A2T2->-1/39  , QT2/A->-1/13   | CS-diag: 5/78   , 1/26    | AM/Q=-1/39
+  g=13/375  v=(3/25,19/125,19/125,24/125):
+    excess over L_tgt: A2T2=13/125  | QT2/A=6/125   | BMK2=12/125  | B2K2=13/125 
+    Fejer n=0 (H1=Q/M): A2T2->-1/125 , QT2/A->-8/125  | CS-diag: 1/125  , -1/50   | AM/Q=1/125
+  g=1/114   v=(2/19,3/19,3/19,11/57):
+    excess over L_tgt: A2T2=1/57    | QT2/A=1/57    | BMK2=3/19    | B2K2=8/57   
+    Fejer n=0 (H1=Q/M): A2T2->-2/19  , QT2/A->-2/19   | CS-diag: -1/57  , -1/57   | AM/Q=-1/57
+  g=1/123   v=(13/123,17/123,17/123,8/41):
+    excess over L_tgt: A2T2=1/41    | QT2/A=-2/123  | BMK2=8/123   | B2K2=11/123 
+    Fejer n=0 (H1=Q/M): A2T2->-7/123 , QT2/A->-4/41   | CS-diag: -3/41  , -23/246 | AM/Q=1/41
+  g=1/171   v=(2/19,3/19,3/19,11/57):
+    excess over L_tgt: A2T2=1/57    | QT2/A=1/57    | BMK2=3/19    | B2K2=8/57   
+    Fejer n=0 (H1=Q/M): A2T2->-2/19  , QT2/A->-2/19   | CS-diag: -1/57  , -1/57   | AM/Q=-1/57
+
+=== 4. Subregion analysis: A*M >= Q (unconditional Jensen) vs A*M <= Q ===
+  AM >= Q (Jensen forces mu>=1): max g = 1/20 (0.05000) at (Fraction(2, 15), Fraction(3, 20), Fraction(1, 6), Fraction(11, 60)) | max(QT2/A - L_tgt) = 2/21 at (Fraction(1, 7), Fraction(1, 7), Fraction(1, 7), Fraction(4, 21))
+  AM <= Q (mu<=1): max g = 5/99 (0.05051) at (Fraction(13, 99), Fraction(5, 33), Fraction(17, 99), Fraction(2, 11)) | max(QT2/A - L_tgt) = 1/12 at (Fraction(2, 15), Fraction(3, 20), Fraction(1, 6), Fraction(11, 60))
+
+=== 5. Check CS-diagonal Q^{1/2}*(QT2/A)^{1/2} - L_tgt over ALL surviving points with QT2/A >= L_tgt ===
+  Branch U (U>=1/3): min(CS_diag - L_tgt) = -1/9 (-0.111111) at (Fraction(1, 9), Fraction(1, 9), Fraction(1, 9), Fraction(2, 9))
+  Branch V (V>=1/3): min(CS_diag - L_tgt) = -1/9 (-0.111111) at (Fraction(1, 9), Fraction(1, 9), Fraction(1, 9), Fraction(2, 9))

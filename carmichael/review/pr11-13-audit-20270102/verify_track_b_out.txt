@@ -1,0 +1,21 @@
+=== SECTION 1: EXACT FRACTION EXPONENT IDENTITIES ===
+All exact Fraction exponent assertions PASSED (HB, v78, Ridge).
+
+=== SECTION 2: EXACT ALGEBRAIC & MODULAR IDENTITIES ===
+Front 1 identities: 2035 triples (1673 violate Codex 24), 80 Dirichlet pts, 26 syzygies/reciprocity checks PASSED.
+Front 2 quadruple identity: 674 coprime pairs; K_1(u; c) closed form: 3480 cases, max err = 1.08e-13 PASSED.
+
+=== SECTION 3: PRIME-POWER K_s^{(2,1)} BOUND & EXACT GAUSS-SUM CONSTANT ===
+Prime-power K_{p^e}^{(2,1)}(n,h) / sqrt(gcd(n,p^e)*p^e): max(p>=5)=2.7374 (<=3), max(all)=2.7374 at (49, 1, 16, np.float64(2.73741591561257)) (<=9) PASSED.
+B= 500: h0_pred/B^1.5 = 0.173253 + 0.183578i (analytic c1 = 0.176754 + 0.176754i, err = 0.00767)
+B=2000: h0_pred/B^1.5 = 0.177938 + 0.174626i (analytic c1 = 0.176754 + 0.176754i, err = 0.00243)
+B=8000 slices / B^1.5: a2=0:+0.1180+0.1179i, a2=1:-0.0005+0.0004i, a2=2:+0.0293+0.0295i, a2=3:+0.0295+0.0300i
+B=8000: h0_pred/B^1.5 = 0.176264 + 0.177732i (analytic c1 = 0.176754 + 0.176754i, err = 0.00109)
+
+=== SECTION 4: M'_{b,c} SVD & FRONT 1 JENSEN BARRIER CHECK ===
+Theoretical E[(phi(b)/b)^2] = 0.428268
+B=100, n=1: s1/sqrt(B)=1.6324 (rand=1.6527, Frob_floor=0.7838), D4/B^3=0.4379, O4/D4=0.9553
+B=250, n=1: s1/sqrt(B)=1.7173 (rand=1.6569, Frob_floor=0.7804), D4/B^3=0.4300, O4/D4=1.0072
+Front 1 prime-a, g=1 Jensen lower bound verified on 155 coprime (b,c) fibers PASSED.
+
+ALL TRACK B VERIFICATION CHECKS PASSED (EXIT 0).
