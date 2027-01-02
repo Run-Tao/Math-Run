@@ -62,3 +62,13 @@ Independent mathematical cross-audit completed, §§1–3 PASS within stated sco
 An especially concise signed integer proof of (1) is as follows: from (2), D|E² since E²=E(E+a_*²K_r)−(E a_*)a_*K_r. Then D²|E³ since E³=E²(E+a_*²K_r)−(E a_*)²K_r and both right-hand terms are multiples of D². The valuation argument above gives the optional sharper exponent involving κ. This two-step identity is Lean-friendly and does not require valuations.
 
 External human peer review pending. No global endpoint claim.
+
+
+## 4. Further matrix content and actual short-k gap congruence (independently reviewed)
+
+For pairwise-coprime r_i, one has cont(M_r)=gcd(|E|,|r_1 r_2 r_3|). Work locally over Z_(p), choose unit r_1 by relabeling, and take the saturated basis with columns (−r_2/r_1,1,0) and (−r_3/r_1,0,1). Any other saturated basis changes M_r by a local unimodular congruence and preserves its coefficient content. The entries of M_r in this basis are r_2(r_1+r_2)/r_1, r_2 r_3/r_1 (off diagonal), and r_3(r_1+r_3)/r_1. If all r_i are p-units the middle entry is unit. Otherwise only one r_i is nonunit; relabel as r_2. The first and off-diagonal entries have valuation α=v_p(r_2), and the last has valuation v_p(r_1+r_3)=v_p(E−r_2). Their minimum is min(α,v_p(E)), proving the formula (including p=2).
+
+For c_i=gcd(|E|,|r_i|), the other r_j,r_k are units mod c_i, and r_j+r_k≡0 mod c_i. The relation r·a=0 thus gives a_j≡a_k mod c_i. Since c_i|cont M_r and c_i|E, the full relation A^T M_r H=Σ r_i a_i² k_i+E implies c_i|a_j²(k_j−k_k). Equivalently c_i/gcd(c_i,a_j²) divides the actual short-k gap. If k_j≠k_k this quotient is O(K); equal k is not discarded. This is an additional structural divisibility, not a global count.
+
+
+Lean 4.19.0 kernel check of the algebraic implication: [C3NoncollinearContentAlgebra.lean](C3NoncollinearContentAlgebra.lean), exit 0, standard axioms propext and Quot.sound; the derivation from actual graph labels and counting arguments are not formalized.
