@@ -68,3 +68,28 @@ This is uniformly centred on each actual first full neighbour. Summing its local
 No count of horizontal/vertical centers is incurred: each first label specifies its own actual center. This genuinely covers diagonal cancellation across far k and far m. At full a-width equation (1) allows κ of scale Z³ despite R' only Z³³; qκ=s Δm+ΔR then permits |Δm| of scale Z¹⁸. In particular the sector is not simply contained in either audited |Δk|≤Z² or |Δm|≤Z¹⁵ by scale alone. These are scale implications, not an existence assertion about actual integer pairs.
 
 Strict margin persists for a small neighbourhood of cap logs. The result is conditional on inherited PR14 arithmetic/refinement/smooth-prime chain as before, and SECTIONAL ONLY. Generic far-R/far-m/far-k pairs remain. Independent internal Review passed Sections 1–3, including inverse-shear norm, original scalar invariance, all degree inequalities, and actual first-label transfer. Generic far-R/m/k remains open.
+
+
+## 4. Wider near-R strip via the already verified shifted-height mechanism (independently reviewed)
+
+Use the same actual first-anchor inverse shear, full u=13, now η=2. Then J'=34, V still 3, Rs,R=52/109. This widens the physical R gap by a whole Z power. Apply the reciprocal root/leading coefficient lower height from the independently checked multiplicative k note §4 to H_old in the original κ coordinate at radius V=3: since |κ_*|~Z^5 and its reduced denominator D=Z^64, with f the highest specialized index and n_f=deg P_f,
+  H_old>=3 f+66 r−17 n_f−2i.
+Precisely the reciprocal Taylor at 1/κ_* with multiplicity r gives a lower coefficient at least |P_f(x_*)| |κ_*|^(f-h), h<=f−r; denominator D^r|s^{n_f} P_f(x_*) and x-evaluation at |x_*|~Z^15 yield the displayed exponent. The earlier ordinary/simple constant leading coefficient heights remain valid.
+
+For p=3/2, the bound (3) has numerator
+  64r+33j/4−4ℓ−2H_old.
+If n_f=2r, combine H_old>=3f+max(26r,30r−2ℓ). If n_f<2r combine >=3f+max(26r+19,30r+17−2ℓ). If n_f>2r use >=3f+26r+13 and ℓ>=r+1. These are all six true degree/specialization cases; no s-numerator cancellation.
+
+If f=j:
+- n_f=2r: either new bound dominates or ℓ>=2r, in both cases numerator<=4r+9j/4 and denominator >=(r+3j/2)^2. For j>=3, maximize over real r>=0 at r=3j/8 to obtain <=16/(15j)<1/2. For j=2,r=2 gives <=1/2. For j=2,r=1, ℓ>=2 gives <=17/50<1/2. The single remaining r=1,j=2,ℓ=1 type uses the permitted alternative fixed shape p=7/4: H_old>=3j+30r−2ℓ=34, numerator becomes 80r+69j/16+5ℓ/2−(5/2)H_old=49/8, denominator 81/4, ratio49/162<1/2.
+- n_f<2r: new-bound dominance, or ℓ>=2r−1 in the other branch, gives numerator<=4r+9j/4−34<=(25/4)j−34. Positive part divided by 9j²/4 has maximum <=(25/4)^2/(9·34)<1/2.
+- n_f>2r: numerator<=12r+9j/4−26−4ℓ<=8r+9j/4−30<=(41/4)j−30. Ratio<= (41/4)^2/(9·30)<1/2.
+
+If f<j lower f to r (j>=r+1):
+- n_f=2r: same maximum branch gives numerator<=−2r+33j/4. For r=1 use independent H_old>=3j+32, which bounds numerator by 9j/4−4ℓ and ratio<=1/j<=1/2. For r>=2, ratio (−2r+33j/4)/(r+3j/2)^2 decreases for positive numerator as r increases (derivative sign 2r−39j/2<0). At r=2,j>=3, (−4+33j/4)/(2+3j/2)^2 decreases in j (derivative sign 57/2−99j/8<0); max at j=3 is 83/169<1/2.
+- n_f<2r: combining the maximum branch yields numerator<=−2r+33j/4−34; upper ratio (33/4)^2/(9·34)<1/2.
+- n_f>2r: numerator<=6r+33j/4−26−4ℓ<=2r+33j/4−30<=(41/4)j−32; upper ratio(41/4)^2/(9·32)<1/2.
+
+All j>=2 types satisfy P_R<=1/2. The j=1 divisor/linear-y cap still zero (V=3<γ), as before. Hence local genuine occupancy not more than X^epsilon Z^(52/109+1/2)=X^epsilon Z^(213/218). At each first actual label use its own R1, one full-a block; then true ordered pairs satisfy
+  L2(|R2−R1|≲Z³⁴) ≪ X^epsilon Z^(34−5/218).
+This extends §3 across the thicker near-cancellation strip and remains conditional on the same PR14 chain, no generic far-R bound. The far-k/m diagonal is included by the exact (1) with u~Z13, θ0~Z^-10 giving κ~Z3, while |R′|≤Z34 contributes only κ≤Z2; hence near-R does not mean near-k or near-m. All actual mutual gcd masks permitted. Independent hostile audit passed the reciprocal height mechanism and all types, including the alternate exceptional shape. Generic far-R remains open.
