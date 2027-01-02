@@ -316,6 +316,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-547](carmichael/research/2027-01-02/C3-547-composite-singular-shifted-product-anisotropic-dirichlet.md): entire top a-gap composite singular shifted-product sector including nonunit t and selected near-singular cofactor via anisotropic Dirichlet/CRT and complementary resultant, direct Z34 at cap; generic nonsingular open.
 - [C3-548](carmichael/research/2027-01-02/C3-548-weil-heisenberg-relative-flattening-other-factor.md): relative product-group Weil–Heisenberg flattening gives strict local generic slice gain retaining both physical mask digits; absolute sum over frequencies still above target.
 - [C3-549](carmichael/research/2027-01-02/C3-549-single-factor-projection-line-rigidity.md): every fixed rational line in fixed-label,t,u c-local physical projection has divisor-many points, including zero resultant; no line cover established.
+- [C3-550](carmichael/research/2027-01-02/C3-550-single-row-square-factor-projection-and-axes.md): direct single-row square-factor projection, all six factor roles and composite signed axes within Z33; double nonzero requires Z12 weighted saving, neighboring transfer open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
