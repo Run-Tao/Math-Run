@@ -60,3 +60,40 @@ This is a signed deletion with exact actual q=bc,s=b+c and true reciprocal cente
 
 
 Independent internal mathematical audit completed, full PASS within the stated scope. The current weaker direct target is C3-448. No generic coupled signed bound or endpoint proof; external human review pending.
+
+
+## 4. Stronger grouping by exact primitive conductor before absolute values
+
+The preceding per-character estimate can be strengthened by summing each complete family of characters of a given primitive conductor d before taking absolute values. This is legitimate for the projection onto primitive conductor d<=D: all members of such a family are present with their actual coefficients in the exact orthogonality expansion in §1. The row factors not involving χ are the same across this grouping. No bound for an arbitrary subfamily of characters is implied.
+
+For x=qt·overline(R−P) unit modulo L, the exact induced primitive family identity is
+  Σ_{χ mod L : cond(χ)=d} χ(x)
+      = Σ_{e|d} μ(d/e) φ(e) · 1_{x≡1 mod e}.                 (5)
+This follows by decomposing the complete character group modulo d according to its exact primitive conductor and applying ordinary Möbius inversion. The complete group sum is φ(e) exactly when x≡1 mod e and zero otherwise. If t is not a unit modulo L, the left side of the original expansion is zero; keep the unit mask on the right of (5).
+
+Thus after summing a given low primitive conductor family, for fixed true q=bc the t-dependent factor is a divisor-weighted finite sum of
+  Σ_{t≠0, (t,L)=1, qt≡R−P mod e}
+       ψ(t/T) e_R(−n t Pbar_R),                              (6)
+where e|d. Möbius inversion of the t-unit mask by j|L gives either an empty progression or one exact progression in t with step ℓ=lcm(e,j). (In a nonempty case j and e are in fact coprime, since the target t residue modulo e is a unit.) Its starting point can depend arbitrarily on q; the following bound is uniform in that starting point.
+
+Write t=t₀+ℓ u, length U≲1+T/ℓ, R'=R/gcd(ℓ,R). Apart from a phase of unit magnitude, (6)'s subsum is a smooth sum with geometric harmonic n times a unit modulo R'. Splitting at t=0 if needed, its magnitude is at most
+  O(min(U, ||n λ/R'||^(-1))),    (λ,R')=1.
+For n≠0 the exact resonances are exactly the nonzero multiples of R'; a prefix 0<|n|≤N has O(N/R') such multiples, without an added one. The nonresonant residues in one period have inverse-distance sum O(R' log(2R')), and each repeats O(1+N/R') times. Consequently the prefix average of the geometric bound is
+  ≪ [1+R'/N+U/R'] log X
+  ≪ [1+R/N+T/R] log X,
+because ℓ R'≥R and U≲1+T/ℓ. This also covers R'=1, progression length less than one, and the exclusion of t=0. Dyadic weighted summation as in §2 proves that the normalized smooth n≠0 average of each such subsum is
+  ≪X^ε (1+AM/Q),
+uniform in q,e,j and in their progression starting point. The high q raw-mode selector and the actual row phase can still be retained: we take absolute values only after this signed t sum and then bound those other factors by one. The coefficient decay is the same as in §3.
+
+Now weight by φ(e) in (5). There are divisor-many d|L with d<=D, e|d and j|L, and φ(e)<=D. For a fixed actual pair (R,P), counting the O(Q) physical rows and dividing by φ(L) gives at most
+  ≪X^ε [Q/φ(L)] D (1+AM/Q).
+Summing the actual coprime a labels therefore improves (3) to
+  ≪X^ε (Q+AM) D.                                           (7)
+In particular (4) may be replaced by the stronger uniform cutoff
+  D <= X^(2/3)/[Q(Q+AM)],                                   (8)
+up to fixed constants (the principal family d=1 fits even at equality of scales). At the cap X=Z^99, this reaches Z^2, instead of Z^(4/5) in the per-character proof.
+
+This is still a selected conductor-family reduction. It requires the exact complete low-conductor collection in (5), the coprime-label branch, and the previously specified positive t enlargement; it does not permit independent artificial χ weights or cancellation between unrelated conductor families. The generic high primitive conductors remain unestimated. In particular for large prime R,P the fully primitive family modulo RP remains; the small-conductor calculation does not establish a signed bound for it. Independent audit of this strengthening requested.
+
+
+Independent review §4 FULL PASS; grouped conductor cutoff is stronger than the earlier per-character estimate, no generic high-conductor signed mean.
