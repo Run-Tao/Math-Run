@@ -1,4 +1,4 @@
-/-! Lean 4.19.0. This checks the algebraic divisibility implication in C3-445; it does not formalize its construction from actual triples or asymptotic counts. Checked via lean --stdin: exit 0. #print axioms lists propext and Quot.sound (standard Lean axioms), no sorryAx. -/
+/- Lean 4.19.0. This checks the algebraic divisibility implication in C3-445; it does not formalize its construction from actual triples or asymptotic counts. Checked via lean --stdin: exit 0. #print axioms lists propext and Quot.sound (standard Lean axioms), no sorryAx. -/
 import Lean
 
 theorem content_sq_dvd_area_cube (D E a K : Int)
