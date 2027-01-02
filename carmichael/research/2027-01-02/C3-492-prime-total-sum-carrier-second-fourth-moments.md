@@ -65,3 +65,55 @@ Hence for nontrivial χ with χ³ nontrivial the standard Weil multiplicative ch
 A possible arithmetic handle (not a bound): for pairwise coprime k_i, fixing j=N/p forces each h_i into one residue mod k_i by reducing N=pj mod k_i. Write h_i=r_i+k_i x_i, then exact low relation gives a single affine linear relation in x_i with signs ±1, each variable range H/K. Thus for fixed k tuple,j one obtains a three-variable rational character sum of C_0=Σ ε/[k_i(x_i+r_i/k_i)^2] with one affine-linked fourth variable. Uniform complete square-root estimate in those variables would still need proof of degeneracies and all gcds; even that alone is not an estimate of H_p. At the cap, the j range H K³/p~Z^14, three-variable complete modulus root cost p^1.5~Z^25.5, k tuple count K⁴=Z^20, so this crude idealized completion gives Z^59.5 vs desired quadruple scale p H²K²=Z^59; the half-Z gap remains before other obstacles, no count claimed.
 
 Independent internal hostile review passed Sections 1–4, including lcm-weighted persistent quartic recovery, precise centered primitive fourth decomposition, and cubic-character obstruction. This is a complete moment result, not the needed signed transfer or an endpoint estimate.
+
+
+## 5. Actual off-diagonal centered root-count saving by irreducible curves (all denominator gcds)
+
+Assume p>10, H≫K², 2 max k<p, O(HK³)<p² as above. Use indicator or uniformly bounded variation interval weights (not arbitrary oscillatory weights in h). This gives a rigorous improvement to the entire signed off term of §2; still no natural fourth transfer or global count.
+
+For fixed k tuple use ℓ=lcm(k_i), N_ℓ=ℓ Σ ε h_i/k_i, j=N_ℓ/p on the low relation. Since D/ℓ is a unit mod p, replacing D,j_D by ℓ,j does not change z=−C_0D/j_D. We have |j|≪Hℓ/(pK) and |j|<p. First handle nonzero j. Let A=1/(k1 r1²)+1/(k2 r2²), s=r1+r2 mod p, B=1/k3,D_4=1/k4, L_0=−ℓ/j∈F_p*. For fixed k's,j,h1,h2 write x=r3=h3/k3 mod p. Then r4=s−x and the signed root count in §2 is
+ r_p(f(x))−T_p/p,
+ f(x)=L_0[A−B/x²−D_4/(s−x)^2].
+At f=0 define r_p(0)=0, because Q must be unit. Values x=0,s are omitted (actual r3,r4 units).
+
+### Geometric irreducibility and exceptional classification
+
+The curve Q(t)^3=f(x), Q=1+t+t², is geometrically irreducible provided f−27/64 is not a square in the geometric rational function field. Proof: f has a pole of exact order 2 (two distinct poles if s≠0, one if s=0, with B+D_4≠0 since k3+k4<p). In characteristic p>3 it is not a cube. Thus y³=f(x) gives a geometrically irreducible degree-3 Kummer extension. If f−27/64 is not square, because all its poles have even order 2 there is a zero of odd multiplicity over the algebraic closure (possibly at infinity). At this zero f has nonzero finite value 27/64, so the Kummer cover is unramified and has a point y=3/4 above it. The order of y−3/4 at that point equals the order of f−27/64, since y³−(3/4)³=(y−3/4)(y²+(3/4)y+(3/4)²) and the second factor is nonzero (p>3). Consequently 4y−3 is not a square in the Kummer function field. The quadratic t²+t+1=y with this discriminant is then irreducible. Tower degree 6 proves the claimed geometric irreducibility in x,t. Clearing a reduced denominator of f produces no vertical component and total plane degree ≤10.
+
+Classify the possible squares. Put A′=A−27/(64 L_0). For s≠0, f−27/64 is square over the algebraic closure exactly when
+ P(x)=A′ x²(s−x)²−B(s−x)²−D_4 x²
+is a square polynomial (constant scalar L_0 and denominator square harmless). If A′=0, P is quadratic with nonzero discriminant −4 B D_4 s², or nonconstant linear when B+D_4=0; not square. If A′≠0, compare P=(u x²+v x+w)^2. Leading and cubic terms give u²=A′, v=−us. Linear and constant terms then give u w=−B and w²=−B s², hence A′=−B/s². Comparing quadratic coefficient further gives D_4=B; conversely these conditions do give a square. Thus exceptional s≠0 requires k3=k4 (both in (0,p)) and
+ A+B/s²=27/(64 L_0).
+For s=0, f−27/64=L_0[A′−(B+D_4)/x²], with B+D_4≠0, square exactly when A′=0: otherwise the numerator has two distinct nonzero roots.
+
+### Complete root-count trace bounds off exceptional set
+
+For nonexceptional data take the smooth projective normalization of the geometrically irreducible plane curve of total degree ≤10; genus ≤36. Its map x to P¹ has degree 6, so x has a pole and each pole order ≤6<p. The number of affine/normalization discrepancy points, singular branches, points at infinity and excluded denominator/Q=0 values is bounded absolutely by the degree and projection degree. Define the trace r_p(f(x)) as above on F_p, taking arbitrary bounded values at omitted poles only (change affects O(1) terms). Hasse–Weil on the normalization gives sum over x of root count p+O(√p), hence subtracting T_p/p pointwise gives total O(√p), since T_p=p+O(1).
+
+For every nonzero additive twist e_p(λ x), the complete trace sum is O(√p) uniformly. One may apply Perel'muter's primary Theorem 1, *Estimation of a sum along an algebraic curve*, 1969, pp. 373–380, https://www.mathnet.ru/eng/mzm6857 (full Russian PDF linked there), to the smooth projective normalization and additive function λ x, taking a constant multiplicative function 1 with any nonprincipal multiplicative character. The theorem requires either that the additive function is not of Artin–Schreier form or the multiplicative function is not the corresponding character-order power. Here additive nondegeneracy holds even over algebraic closure: nonconstant AS functions have pole orders divisible by p, whereas λ x has a pole of order at most 6. Genus, degree of pole divisor and number of singular/excluded points are bounded. Constant additive frequency is handled separately by Hasse–Weil. Subtracting T_p/p has zero complete nonzero-frequency sum. Therefore the centered root-count trace has all complete Fourier transforms O(√p); discrete interval completion (using normalized Fourier l1 ≪log p) gives
+ Σ_{x in any unit-step or nonzero-step AP interval of length <p} W(x) [r_p(f(x))−T_p/p] ≪ √p log p
+for indicator or bounded variation weights supported therein. This estimate handles the cubic modes directly, without a multiplicative Fourier l1 loss.
+
+### Sum over actual integer denominators and carry j
+
+For fixed k tuple and j≠0, the exact integer low-digit relation is
+ d1 h1+d2 h2−d3 h3−d4 h4=p j, d_i=ℓ/k_i.
+Let e=gcd(d3,d4)=ℓ/lcm(k3,k4)≤K². As in §3, gcd(e,d1,d2)=1, so O(H²/e) choices h1,h2 meet d1 h1+d2 h2≡p j mod e. For each, the solutions h3,h4, if any, are an affine integer progression with h3 step d4/e=k3/gcd(k3,k4) and h4 step −d3/e. Both intervals impose one integer progression parameter interval contained in length O(H/e_step)<p (since original h3 range lies in (0,p)); step is nonzero mod p. Then x=h3/k3 is such an AP in F_p, r4=s−x, and the above completion applies. Product W_H(h3)W_H(h4) has uniformly bounded variation along the interval if each original interval weight does; the fixed weights h1,h2,k are ≤1.
+
+The number of nonzero |j|≪Hℓ/(pK) is O(Hℓ/(pK)), with none if the upper bound is <1. Thus summing the nonexceptional centered terms,
+ ≪_ε Σ_{k tuple} (H²/e)(Hℓ/(pK)) √p log p
+ ≪_ε p^ε H³ K⁵/√p,
+using ℓ/e=lcm(k3,k4)≪K² and O(K⁴) tuples. No pairwise coprime k assumption was used.
+
+For exceptional s≠0, k3=k4 and for each h1 the rational equation
+ 1/(k1 r1²)+1/(k2 r2²)+B/(r1+r2)^2=27/(64 L_0)
+has at most 4 r2 (r1≠0, distinct poles 0 and −r1 with nonzero coefficients; clear denominator degree≤4). So O(H) choices h1,h2 per k,j. There are O(K³) tuples with k3=k4, ℓ≪K³ and hence O(H K²/p) nonzero j, and at most O(H) inner h3. Root count centered is bounded by 7. This contribution is O(H³ K⁵/p). For exceptional s=0, r2=−r1 and A=(1/k1+1/k2)/r1², where coefficient nonzero by k1+k2<p. The exceptional equality A=27/(64 L_0) gives at most 2 r1, hence O(1) choices h1,h2. Use O(K⁴) tuples, O(H K³/p) nonzero j, O(H) h3; contribution O(H² K⁷/p)≪H³K⁵/p because H≫K².
+
+Finally j=0,C_0≠0 (off but no root) has trivial centered factor −T_p/p. Exact rational equality and e congruence give O(H²/e) h1,h2 and at most O(H) h3. By the established Σ_{k tuple}1/e≪_ε p^ε K², the total absolute size of these negative terms is O_ε(p^ε H³ K²). They may simply be dropped for an upper bound. The case j≠0,C_0=0 is already included in the trace count by f=0, r_p(0)=0.
+
+Putting together, the absolute entire off-centered sum is
+ ≪_ε p^ε (H³ K⁵/√p + H³ K²).
+In particular the primitive complete fourth moment is at most
+ ≪_ε p^ε (p³H²K²+p^(3/2)H³K⁵+p²H³K²).
+The last term is ≤natural scale because H<p. At cap the remaining excess ratio of middle to natural term is H K³/p^(3/2)=Z^5.5, versus Z^9 in §4. This is a genuine signed off-average gain including the cubic obstruction and all denominator gcds, not yet the near-diagonal fourth theorem or the weighted H_p transfer. Further work requires extra cancellation across h1,h2 or carry j, not another formal root-count expansion.
+Independent hostile audit passed Section 5 including all denominator gcds, geometric irreducibility and exception counts. This is complete fourth-moment partial cancellation, not the weighted signed transfer.
