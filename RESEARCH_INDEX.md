@@ -363,6 +363,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [Affine adjacent short-k width refinement](carmichael/research/2027-01-02/C3-PR19-adjacent-affine-short-k-transfer.md): symbolic optimization of the surface-width budget, κ=11/20+3δ/5 for δ∈[0,1/10] verified over 12,025 types. Restricted separation rule under inherited determinant estimates, no full far-moment bound.
 
+- [High-contact second pencil and prime-pool limitation](carmichael/research/2027-01-02/C3-high-contact-second-pencil-and-prime-pool.md): conditional fixed-pool/label good-prime counting via two-level arithmetic lattice, with exact repeated-jet and bad-content safeguards. Relaxed high-contact model's quadratic prime-pool requirement uses oversized k,m; not a counterexample to actual C3. Generic coverage unresolved.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
