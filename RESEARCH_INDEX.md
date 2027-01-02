@@ -333,6 +333,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-564](carmichael/research/2027-01-02/C3-564-clamped-single-shifted-inverse-c-completion.md): clamped single shifted-inverse completion exactly returns full equation, limited one-multiplier envelope diagnostic; no density saving.
 - [C3-565](carmichael/research/2027-01-02/C3-565-defect-progression-boundary-Mahler-rigidity.md): direct defect progression fixed low-boundary-height curve and uniform affine-line rigidity, no low-cost curve cover.
 - [C3-566](carmichael/research/2027-01-02/C3-566-direct-square-factor-joint-nu-bin-gram.md): independent actual ν-bin Gram contraction, cap Z41 at smallest square; weaker than C3-562 Z39, no independence or stackable savings.
+- [C3-567](carmichael/research/2027-01-02/C3-567-centered-h-energy-same-low-digit-aggregate.md): actual per-first-label centered h energy for same low b,c residues, off-high Z40 and identical Z37 under Z42 target; generic differing-low open.
+- [C3-568](carmichael/research/2027-01-02/C3-568-single-row-largest-square-joint-positive-spacing-target.md): exact direct largest-square Cauchy reduction to weighted actual joint phase near-pair sum ≤Z49 (average Z32 per squared factor), target not proved.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
