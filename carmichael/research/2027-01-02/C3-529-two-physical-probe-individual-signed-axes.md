@@ -1,5 +1,5 @@
 # Two physical probes for an individual full vertex: exact CRT and signed axes
-Status: independently cross-checked by mathematical AI review in Sections 1–4; no external peer review. This is a positive enlargement of the individual set, not the actual pair count or an unrestricted covariance estimate.
+Status: independently cross-checked by mathematical AI review in Sections 1–5; no external peer review. This is a positive enlargement of the individual set, not the actual pair count or an unrestricted covariance estimate.
 
 ## 1. Exact graph and projection
 Write q=bc, s=b+c, E=s²−q and physical label a=β. Assume positive dyadic β~A, b~B, c~C with B≤C, all three pairwise coprime. The ordinary C3 variables satisfy
@@ -68,4 +68,25 @@ There is an exact further localization if the two original smooth frequency vari
 
 A naive global two-frequency large sieve also faces density: raw tuple count AQ=Z^45, cells about N_b N_c=Z^22, so any uncentered close-pair energy is at least on the order Z^68 by pigeonhole if using the full rectangle. Its square root is Z^34, larger than Z^33. This is a positive-energy limitation, not a lower bound on the signed expression (1). A truly centered/masked structural gain is needed.
 
-The checked single-axis estimates rely on the second probe coefficient; removing that probe does not give the claimed two-probe scale. The generic signed term remains open.
+## 5. New centered sum-probe Fourier matrix (candidate)
+Define θ_sum=(b+c)Fβ/q² mod 1. For any fixed nonnegative smooth periodized majorant V of width 1/N_b=K/B, the physical sum-filter mass at a fixed label β is
+ Dβ=Σ_{b,c units} V(θ_sum),
+with fixed separated smooth b,c cutoffs. The exact formula (3) on n_b=n_c=n gives its Fourier phase as
+ e_{β²}(n bbar+n cbar) e_β(−n bbar²−n cbar²−n bbar cbar)e(Rreal(n,n)).
+The n-cross term e_β(−n bbar cbar) is a Fourier matrix, not an independent absolute completion. We claim
+ Dβ ≪_ε X^ε [BC/N_b + √(β BC)(1+(√B+√C)/β+√(N_b BC)/β²)].       (6)
+This is uniform composite β in the relevant dyads, assuming B≤C, N_b≥1, fixed smooth separated profiles.
+
+Proof. Expand (b,c)=1 by Möbius in d|b,c, (d,β)=1; write b=d x,c=d y, lengths U=B/d,V=C/d. The unit restrictions on x,y mod β remain separate. The residual real phase has exact own b,c terms plus n/(bcβ), and all normalized derivatives are bounded for |n|≤N_b X^η in the hard box (for larger n use Schwartz). Decompose the coupled real factor into a Fourier tensor on the compact normalized x/U,y/V rectangle, with summable ℓ¹ seminorm coefficients (its factors have smooth derivative norms polynomial in their mode). Thus it suffices to work with separated smooth weights with these costs, absorbed by the rapidly decaying tensor coefficients. In lower β phases inverse coefficients acquire dbar or dbar², always units. Let g=(n,β), n≠0. Split x=x0+β i; from the exact inverse lift the high digit phase is e_β(−n dbar i x0bar²), while lower phases depend only on x0. For every unit x0, smooth Poisson gives a high digit sum bounded by O_J(U/β(1+(U/β)||n dbar x0bar²/β||)^−J) if U≥β (if U<β only O(1) possible i). Since the image residues are multiples of g and the fiber of any image is at most g X^ε, using the all-prime root count of a unit square modulo β/g, one obtains an ℓ² bound over x0 of X^ε(U+gU²/β²), and analogously V. When U<β it follows directly from the number of nonempty residues, O(U); no need to complete empty high digits.
+The full Fourier matrix e_β(−n dbar² x0bar y0bar) on all residues has operator norm √(βg): its square Gram consists of g-sized equal-residue blocks times β. Restricting to unit rows and columns preserves the bound. Thus weighted signed sum at fixed n,d is bounded by
+ X^ε √(β U V) [√g+ g(√U+√V)/β +g^{3/2}√(UV)/β²].
+The zero n-mode contributes O(BC/N_b). For nonzero |n|~L smooth Fourier coefficients have mass scale N_b^-1(1+L/N_b)^−J. Sum over g|β with g≲L; #nonzero n divisible by g in the shell ≪L/g. The weighted average of √g, g, g^{3/2} is bounded respectively by X^ε, X^ε, X^ε √L. Summing dyadic L and harmonic d (1/d) proves (6); tail bounds remain polynomial, so no issue. All coprimality masks are exact by Möbius rather than assumed separable.
+
+At benchmark, (6) is X^ε Z^{22.5} per β (geometric mass Z22), versus the elementary absolute completed two-variable estimate Z26. This is a genuinely signed Fourier matrix gain. Use it as a positive weight on the second probe: choose V such that the original product W_B(θ_b)W_C(θ_c) is bounded by Cst V(θ_sum) W_C(θ_c), since θ_sum=θ_b+θ_c and support widths 1/N_b≥1/N_c. This is a new positive enlargement, not an equality. On the second-probe n-axis (n_b=0,n_c=n phase (2)), Cauchy as in §3 with the static weight V(θ_sum) gives diagonal in the expanded b,b' square at most X^ε L Dβ; here 0≤V≪1. On the natural shells L≲N_c, its contribution normalized after the outer c,n Cauchy and coefficient K/C and all β is bounded by
+ X^ε A√(C Dβ) ≪ X^ε Z^{32.75}.
+The zero second-probe mode K/C·Σβ Dβ≪X^ε Z^{23.5} is also harmless. However the weighted nonzero b-b' correlations have not been bounded. The exact remaining positive near-collision estimate sufficient for this variant, at benchmark, is
+ Σ_{b≠b'~B,c~C} V(θ_sum(β,b,c)) V(θ_sum(β,b',c)) 1{||bbar/(βc)−b'bar/(βc)||≲1/N_c}
+ ≪ X^ε Z^{23} per β (or an appropriately averaged version). The unweighted divisor bound gives Z35, and simple intersection with the filter gives no proven factor saving. No assertion that the positive weighted estimate is true or needed globally; signed energy can be smaller than this sufficient bound.
+
+
+The checked single-axis estimates rely on the second probe coefficient; removing that probe does not give the claimed two-probe scale. Weighted off-diagonal inverse collisions, or a signed substitute, remain open.
