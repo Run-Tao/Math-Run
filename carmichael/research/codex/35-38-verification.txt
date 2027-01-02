@@ -1,0 +1,82 @@
+Codex 35-38 | 2027-01-02 | finite checks only
+Python 3.13.9, Lean 4.19.0 (commit 6caaee842e94), Windows x86_64
+Run in carmichael/research/codex/. All standard library only.
+
+$ python -I -B -u check_odd_center_transfer.py
+center identities 2835
+limit 49560377/147097888 width 1357193/15760488 slopes 5547/23447 -218823927/622963343 -630419520/622963343
+target 281/834 gain vs 34 503918633/9901811256078
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+uncovered 0 [] refined 4 types 29155
+worst (Fraction(-133886572567653863, 3362277066703233000000), (9, 5, 5, 0), -1, 4, Fraction(23, 12), (Fraction(257, 1946), Fraction(1, 7), Fraction(1, 7), Fraction(1133, 5838)))
+surface 5547/23447000000 degree 3626634043141171/13667278527756000000
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 14, 'UR1': 15, 'VF0': 5, 'VF1': 0, 'VR0': 13, 'VR1': 14} distinct 37
+uncovered 0 [] refined 4 types 29155
+worst (Fraction(-133886572567653863, 3362277066703233000000), (9, 5, 5, 0), -1, 4, Fraction(23, 12), (Fraction(257, 1946), Fraction(1, 7), Fraction(1, 7), Fraction(1133, 5838)))
+surface 5547/23447000000 degree 3626634043141171/13667278527756000000
+target 49560377/147097888 gain vs 34 2148583043489/35641744314190304
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+uncovered 0 [] refined 4 types 29155
+worst (Fraction(0, 1), (9, 5, 5, 0), -1, 4, Fraction(23, 12), (Fraction(19430741, 147097888), Fraction(1, 7), Fraction(1, 7), Fraction(28546393, 147097888)))
+exceptions to main chart [((4, 2, 2, 0), 1, 4, Fraction(5, 3))]
+refined [((2, 2, 1, 0), 0, 4, Fraction(23, 12)), ((2, 2, 1, 0), 1, 4, Fraction(23, 12)), ((2, 2, 1, 0), 2, 4, Fraction(23, 12)), ((4, 2, 2, 0), 0, 4, Fraction(23, 12)), ((4, 2, 2, 0), 1, 4, Fraction(5, 3)), ((4, 2, 2, 0), 2, 4, Fraction(23, 12)), ((4, 3, 2, 0), 0, 4, Fraction(23, 12)), ((4, 3, 2, 0), 1, 4, Fraction(23, 12)), ((4, 3, 2, 0), 2, 4, Fraction(23, 12)), ((6, 4, 3, 0), 0, 4, Fraction(23, 12)), ((6, 4, 3, 0), 1, 4, Fraction(23, 12)), ((6, 4, 3, 0), 2, 4, Fraction(23, 12))]
+surface 0 degree 878485/3971642976
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 14, 'UR1': 15, 'VF0': 5, 'VF1': 0, 'VR0': 13, 'VR1': 14} distinct 37
+uncovered 0 [] refined 4 types 29155
+worst (Fraction(0, 1), (9, 5, 5, 0), -1, 4, Fraction(23, 12), (Fraction(19430741, 147097888), Fraction(1, 7), Fraction(1, 7), Fraction(28546393, 147097888)))
+surface 0 degree 878485/3971642976
+PASS. Exact exponent transfer only.
+exit 0
+
+$ python -I -B -u check_joint_lattice_transfer.py --whole
+joint reconstruction samples 1223
+281/834 clipped 14 types 29155 curve equalities []
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+281/834 old cuts 18 types 29155 curve equalities []
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 14, 'UR1': 15, 'VF0': 5, 'VF1': 0, 'VR0': 13, 'VR1': 14} distinct 37
+281/834 new cut 37 types 29155 curve equalities []
+49560377/147097888 clipped 14 types 29155 curve equalities [(9, 5, 5, 5)]
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+49560377/147097888 old cuts 18 types 29155 curve equalities [(9, 5, 5, 5)]
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 14, 'UR1': 15, 'VF0': 5, 'VF1': 0, 'VR0': 13, 'VR1': 14} distinct 37
+49560377/147097888 new cut 37 types 29155 curve equalities [(9, 5, 5, 5)]
+94/279 clipped 14 types 29155 curve equalities []
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+94/279 old cuts 18 types 29155 curve equalities []
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 14, 'UR1': 15, 'VF0': 5, 'VF1': 0, 'VR0': 13, 'VR1': 14} distinct 37
+94/279 new cut 37 types 29155 curve equalities []
+18612027353/55242899068 clipped 14 types 29155 curve equalities [(9, 5, 5, 5)]
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+18612027353/55242899068 old cuts 18 types 29155 curve equalities [(9, 5, 5, 5)]
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 14, 'UR1': 15, 'VF0': 5, 'VF1': 0, 'VR0': 13, 'VR1': 14} distinct 37
+18612027353/55242899068 new cut 37 types 29155 curve equalities [(9, 5, 5, 5)]
+PASS. Finite tests only.
+exit 0
+
+$ python -I -B -u check_progression_triples.py
+branch counts 8 5
+h 108/25 vertices 11 types 331721
+curve slack 213/49000 type + index (9, 5, 5, 5, 3)
+min W-R 29/250 tail slack 109/10000
+h 47/25 vertices 1 types 331721
+curve slack 929/13625 type + index (4, 4, 2, 2, 2)
+min W-R 1/2725 tail slack 39369/109000
+cap surface 1362/2725 cap block 2724/2725
+PASS. The separated noncollinear estimate is open.
+exit 0
+
+$ python -I -B -u check_short_k_transfer.py
+types 12025 peak at upper endpoint (Fraction(10287, 21025), (4, 3, 2, 3, Fraction(2921, 50))) tail 13/27
+strict kappa 213/100 root 9501/19150 block 9501/9575
+good pair, triple 325476/9575 334977/9575
+bad per centre, then aggregate vertex/pair/triple (Fraction(24, 1), Fraction(1221, 50), [Fraction(1471, 50), Fraction(789, 25), Fraction(337, 10)])
+PASS. The unrestricted far pairs and triples remain open.
+exit 0
+
+$ lean C3JointProgression.lean
+'C3Joint.divisor' depends on axioms: [propext, Quot.sound]
+'C3Joint.nonzero' depends on axioms: [propext, Quot.sound]
+'C3Joint.capProgression' depends on axioms: [propext, Quot.sound]
+'C3Joint.pin36' does not depend on any axioms
+'C3Joint.capWidth' does not depend on any axioms
+exit 0
