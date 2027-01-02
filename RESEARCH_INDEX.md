@@ -355,6 +355,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-567](carmichael/research/2027-01-02/C3-567-centered-h-energy-same-low-digit-aggregate.md): actual per-first-label centered h energy for same low b,c residues, off-high Z40 and identical Z37 under Z42 target; generic differing-low open.
 - [C3-568](carmichael/research/2027-01-02/C3-568-single-row-largest-square-joint-positive-spacing-target.md): exact direct largest-square Cauchy reduction to weighted actual joint phase near-pair sum ≤Z49 (average Z32 per squared factor), target not proved.
 
+- [Symmetric two-square reciprocity and full-gcd signed pruning](carmichael/research/2027-01-02/C3-pure-signed-reciprocity-full-gcd-pruning.md): exact nilpotent-shift reciprocal, symmetric harmonic gcd deletion at endpoint budget and coupled high digit; 5,855 actual coprime-label finite checks rerun, remaining signed mean open, no global exponent change.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
