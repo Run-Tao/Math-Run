@@ -282,6 +282,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-516](carmichael/research/2027-01-02/C3-516-far-direction-content-compression.md): actual first-row directional divisor compression and large common-R gcd deletion at cap Z^4; generic small-content far mean open.
 
+- [C3-517](carmichael/research/2027-01-02/C3-517-direct-pair-large-P-anchor-exact-weak-integrality.md): exact single-window large pair modulus full-integrality test on genuine coprime weak lifts, zero term Z31, explicit finite residue covariance; signed collision mean open.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
