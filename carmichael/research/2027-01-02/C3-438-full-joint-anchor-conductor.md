@@ -93,3 +93,65 @@ The sufficient missing estimate is the signed sum over the enlarged actual diffe
 
 
 Audit status (January 2, 2027): independent internal mathematical cross-checks completed; no external human peer review. The stated conditional or generic residual bounds remain unproved. This local reduction is not a global endpoint proof.
+
+
+## 6. Direct pair version: the conditional S₂ transfer with one non-anchor excess
+
+This is a separate smaller signed problem which would suffice for the direct endpoint through the full pair cap of Gemini ST-14b (with distinct pairs, as independently audited). Retain two distinct actual labels a_1,a_2, necessary full difference t=t12≠0, |t|≲T, and the exact congruence q t≡a1−a2 mod a1 a2 r with r=gcd(a1,a2). For low pair gcd r<G, let L=lcm(a1,a2)=a1 a2/r, d12=(q t−a1+a2)/(a1a2), δ≡0 mod a1, δ≡d12 mod a2. These form the same actual combined anchor modulo qL, with all identities in §§1–2 and no fictitious independent lifts.
+
+For fixed r put e=gcd(a1 a2 r,a1−a2)/r. The Codex24 valuation argument gives t a multiple of r e, and q in one residue class modulo a1a2/e, allowing all nonunit/equal-valuation cases (including p=2). For fixed r, there are O(A²/r²) choices of a_i (positive multiples of r); for each such pair e is exact, t has O(T/(r e)) choices by nonvanishing, and q O(1+Qe/A²), with divisor-many factorizations (b,c). Therefore the number of relaxed necessary difference tuples satisfies
+
+  D_pair(r) << X^epsilon T(A²+Q)/r³,
+  Σ_diff 1/(qL) << X^epsilon T(A²+Q)/(Q A²).
+
+The second follows from L asymp A²/r, q asymp Q and the convergent sum r^(-2). No actual m anchor is used in these upper bounds. The required sufficient target for distinct full S₂ on the low-gcd pairs is
+
+  S₂,low << X^epsilon (M/Q) T(A²+Q).                            (10)
+
+Indeed all ordered distinct triples with mutual gcds<G have at most X^epsilon K choices of third neighbor per low pair by the genuine full hyperbola argument, K=M/A. Multiplying the right side of (10) by K gives O(X^epsilon [A³ M³/Q² + A M³/Q]) <= O(X^epsilon X/Q²) by A²<=Q and AQM³<=X. Codex26 then transfers to 1/3. No diagonal contribution is imposed on (10).
+
+For the combined smooth anchor (1) of this pair, the low TOTAL raw conductor set e_q e_L<=H_pair has absolute aggregate cost
+
+  << X^epsilon (M+H_pair) T(A²+Q)/(Q A²).
+
+Choose H_pair a sufficiently large fixed multiple of M A²; this cost meets (10). Thus it suffices to estimate the remaining signed high-total pair mean, with every Fourier index satisfying
+
+  e_q e_L>H_pair,       e_q ≫ M r,       e_L ≫ M A²/Q.           (11)
+
+Uniform structural consequences on the actual surviving nonempty Codex26 boxes:
+* M>=B follows from B₂>=1/3, which gives w>=1/6+(y−x)/2>=1/6, and V₀>=x+2y+3w>=1/2+3y, hence y<=1/6. Thus by the harmless fixed constant in H_pair the q-side raw conductor cannot be supported entirely in b. On any box M>=C it must involve both b and c.
+* e_L is strictly larger than G by a power saving. Set f_pair=2x+w−y−z, γ=log_X G. Because G<=G₃, on its U branch γ<=U−1/3, so f_pair−γ>=w/3+1/3−y−z>=w/3. On its V branch γ<=(3/2)(V−1/3), giving f_pair−γ>=x/2+1/2−(3/2)(y+z)>=x/2. Both use y+z<=1/3. Thus e_L>r always. The two label-wise raw excess factors relative to r satisfy e_L=gcd(e_L,r)P1P2, P_i=e_i/gcd(e_i,r), e_i=a_i/gcd(n,a_i), with P1,P2 mutually coprime. At least one P_i is nontrivial; choose the other label as the anchor j. Then a non-anchor label has genuine excess at some prime. The reanchor correction is e(−n d1j/(qL)); on any smooth Fourier truncation |n|≲X^epsilon qL/M its normalized b,c derivatives are X^{O(epsilon)} since |t|≤T. This is the exact same reanchor operation as in the R7 L-only chart with qL replacing L.
+
+At the cap vertex H_pair=Z^44, e_q>scale Z^18 and e_L>scale Z^12. The q side has both raw factors, the local side at least one non-anchor excess. This is a genuinely smaller signed endpoint target than the triple mean; it is not a proved estimate (10) for its high modes.
+
+## 7. Lifted trace transfer and physical fixed-s Fourier conic
+
+For a non-anchor excess prime p, use the independently reviewed R7 lifted hyperbola trace notation: α=v_p(a_i)>γ=max_{l≠i}v_p(a_l), ν=v_p(n)<α−γ, d0=p^(α+γ), E=p^(α−γ−ν), D=p^(2α−ν), q≡q0 mod d0, A_p=p^ν A', and the actual quotient d_ji=d_*+p^γ R₀ z for q=q0+d0 z mod D. Both pair and triple generalized CRT masks give the same local formula. The qL anchor L-primary phase e_{p^α}(A_p[−s qbar²−d_ji qbar]) differs from the R7 L-only phase e_{p^α}(A_p[−s qbar−d_ji]) only by the multiplier q0bar, fixed because d0≥p^α. Therefore its sharp normalized 2D Fourier bound E/D^(3/2) and odd-p flat support transfer verbatim, with support kl≡(A' R₀)^2 q0bar mod E. The additional q-side factor (3) remains coupled and cannot be treated as an arbitrary bounded external factor.
+
+On the selected branch of pairwise coprime local labels and gcd(a_i,s)=1 for every label, we may instead reciprocate the q-primary phase exactly:
+
+  r/(qL) ≡ qbar_(a_j L)/(a_j L) + qbar_(s L)/(s L)
+            −s qbar_L²/L−δ_j qbar_L/L−1/(a_j L q)−1/(s L q)
+               (mod 1).                                      (12)
+
+Here j is the chosen anchor. CRT of (12) gives common shared phase e_s(n overline(qL)_s)=e_s(−n overline(L b²)_s), the anchor-label a_j² local phase, and at each non-anchor p^α the previous lifted phase with the additional multiplier
+
+  e_{p^α}( A_p q0bar [overline(a_j)+overline(s)] ).
+
+This extra base factor depends only on b,c mod p^(α−ν), including its s-unit mask. Since α−ν<=floor((2α−ν)/2), it is constant on the stationary lift classes in the restricted Kloosterman calculation of the 2D spectrum. In particular it cannot worsen the local flat coefficient bound; exact odd-p flat magnitude persists on roots where the s-unit mask is satisfied, and is zero otherwise. The small real corrections in (12) are retained (or controlled by smooth derivatives).
+
+There is another exact useful form for (12) at an individual fixed actual s. Set c=s−b, q=b(s−b), and restrict to regular roots of q≡q0 mod d0 with p∤(s−2b). For each base root b0 mod d0, b=b0+d0 x mod D, the phase lifts linearly in x mod E since
+
+  q−q(b0)=d0(s−2b0)x−d0²x².
+
+The quadratic change after division through p^α in d_ji is killed modulo p^α; other local terms are constant. Thus the normalized 1D Fourier coefficient at k mod D is zero unless
+
+  k≡−A' R₀ q0bar (s−2b0) mod E.                              (13)
+
+Each contributing base root contributes a unit phase divided by d0. For odd p regular roots there are at most two roots mod d0, their derivatives are opposite nonzero classes mod p, so their k progressions mod E are disjoint. Each progression contains d0 frequencies modulo D. Hence the exact local 1D coefficient magnitude is 1/d0 on each occurring class and its L¹ norm is the number of regular base roots, at most 2. Extra actual base factors of modulus dividing d0 are constant during the lift and do not change this claim. The support can be written as the conic
+
+  k²≡ (A' R₀ q0bar)² (s²−4q0) mod E.                          (14)
+
+This is the actual b+c geometry; it is not an assertion of independent k,h. At fixed harmonic k on an odd prime regular branch, s occupies at most two classes mod p, and the imposed derivative uniquely chooses b0 mod p. The residual local coefficient on each s lift class is an explicit additive phase. However for two large non-anchor labels the combined base modulus already exceeds the physical B interval; fixed-s completion alone can tie the positive root count and no generic cross-s signed contraction follows. The common inverse-square s phase and other local factors must remain in the joint average.
+
+Scope: §§6–7 are exact new reductions and transfer identities, not estimates of the outstanding high-total signed pair/triple anchor terms. Independent internal mathematical audits completed; the signed residual remains open.
