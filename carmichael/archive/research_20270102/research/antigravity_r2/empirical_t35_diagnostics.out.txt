@@ -1,0 +1,70 @@
+=== 1. ACTUAL C_3(x) <= 10^14 CSV DIAGNOSTICS ===
+Loaded & identity-verified 3284 tuples from c3_1e14.csv.
+  All tuples (N=3284): E_same_a=92718 (diag=3284, off=89434, max=188)
+  a>1 tuples (N=1180): E_same_a=5770 (off=4590, max=40)
+  All tuples: E_{a,s}=57958 (off=54674, max=86)
+  a>1 tuples: E_{a,s}=3824 (off=2644, max=27)
+  Top (a,Delta) collisions (a>1): [((2, 4), 40, 2), ((2, 16), 35, 4), ((2, 64), 16, 8), ((3, 9), 15, 3), ((3, 1), 13, 1)]
+  Near (4,5,5,7)/35 (L2<=0.03): count=13, E_same_a=13 (off=0)
+  Near (4,5,5,7)/35 (L2<=0.05): count=40, E_same_a=40 (off=0)
+  Near (4,5,5,7)/35 (L2<=0.08): count=191, E_same_a=211 (off=20)
+  Closest 3 tuples to (4,5,5,7)/35:
+    n=6310342449041 dist=0.0129 (a,b,c,m,k,h)=(31,49,82,370,24,374) log_n=[0.117, 0.132, 0.15, 0.201]
+    n=23224518901 dist=0.0147 (a,b,c,m,k,h)=(19,33,37,100,11,109) log_n=[0.123, 0.146, 0.151, 0.193]
+    n=1437317375761 dist=0.0164 (a,b,c,m,k,h)=(30,41,73,252,18,288) log_n=[0.121, 0.133, 0.153, 0.198]
+
+=== 2A. FIXED-a DISCRIMINANT ENERGY E_{same-a} AT T^35-SHAPED BOXES ===
+  T=1.7 (A,B,M,H,K)=(8,14,41,24,5) | W_rel=     4 E_rel=      4 (off=    0, max= 1) E/MC=0.007 E/MCK=0.0014 | W_sq=   0 E_sq=   0 (off= 0, cop_off= 0) W_p= 0
+  T=1.9 (A,B,M,H,K)=(13,25,89,47,7) | W_rel=    18 E_rel=     18 (off=    0, max= 1) E/MC=0.008 E/MCK=0.0012 | W_sq=   2 E_sq=   2 (off= 0, cop_off= 0) W_p= 0
+  T=2.1 (A,B,M,H,K)=(19,41,180,86,9) | W_rel=    57 E_rel=     57 (off=    0, max= 1) E/MC=0.008 E/MCK=0.0009 | W_sq=   3 E_sq=   3 (off= 0, cop_off= 0) W_p= 0
+  T=2.3 (A,B,M,H,K)=(28,64,340,148,12) | W_rel=   176 E_rel=    176 (off=    0, max= 1) E/MC=0.008 E/MCK=0.0007 | W_sq=   9 E_sq=   9 (off= 0, cop_off= 0) W_p= 0
+  T=2.5 (A,B,M,H,K)=(39,98,610,244,16) | W_rel=   397 E_rel=    401 (off=    4, max= 2) E/MC=0.007 E/MCK=0.0004 | W_sq=   8 E_sq=   8 (off= 0, cop_off= 0) W_p= 0
+  T=2.7 (A,B,M,H,K)=(53,143,1046,387,20) | W_rel=   942 E_rel=    952 (off=   10, max= 2) E/MC=0.006 E/MCK=0.0003 | W_sq=  13 E_sq=  13 (off= 0, cop_off= 0) W_p= 0
+  T=3.0 (A,B,M,H,K)=(81,243,2187,729,27) | W_rel=  3046 E_rel=   3066 (off=   20, max= 2) E/MC=0.006 E/MCK=0.0002 | W_sq=  18 E_sq=  18 (off= 0, cop_off= 0) W_p= 1
+  log_T slope [W_rel     ] = 11.174
+  log_T slope [E_rel     ] = 11.154
+  log_T slope [E_rel_off ] = 8.694
+  log_T slope [W_sq      ] = 4.367
+  log_T slope [E_sq      ] = 4.367
+  log_T slope [cauchy_rel] = 10.074
+
+=== 2B. INVERSE-SPACING ENERGY E_{a,s} mod a^2*s AT T^35-SHAPED BOXES ===
+  T=1.7 (A,B,H,K)=(8,14,24,5) | pts=   185 V_off=     0 (ed<=T3:   0, T3<ed<=T6:   0, ed>T6:    0) | V_act_diag=   1 V_act_off=  0 | V_off/T^12=0.000 V_tot/T^15=0.0646
+  T=1.9 (A,B,H,K)=(13,25,47,7) | pts=  1273 V_off=    14 (ed<=T3:   0, T3<ed<=T6:   8, ed>T6:    6) | V_act_diag=   2 V_act_off=  0 | V_off/T^12=0.006 V_tot/T^15=0.0848
+  T=2.1 (A,B,H,K)=(19,41,86,9) | pts=  4863 V_off=    58 (ed<=T3:   4, T3<ed<=T6:   8, ed>T6:   46) | V_act_diag=   7 V_act_off=  0 | V_off/T^12=0.008 V_tot/T^15=0.0722
+  T=2.3 (A,B,H,K)=(28,64,148,12) | pts= 16677 V_off=   170 (ed<=T3:   4, T3<ed<=T6:  28, ed>T6:  138) | V_act_diag=  10 V_act_off=  0 | V_off/T^12=0.008 V_tot/T^15=0.0632
+  T=2.5 (A,B,H,K)=(39,98,244,16) | pts= 53666 V_off=   432 (ed<=T3:   4, T3<ed<=T6:  48, ed>T6:  380) | V_act_diag=  12 V_act_off=  0 | V_off/T^12=0.007 V_tot/T^15=0.0581
+  T=2.7 (A,B,H,K)=(53,143,387,20) | pts=156924 V_off=  1148 (ed<=T3:   6, T3<ed<=T6: 120, ed>T6: 1022) | V_act_diag=  31 V_act_off=  0 | V_off/T^12=0.008 V_tot/T^15=0.0535
+  log_T slope [pts           ] = 13.708
+  log_T slope [V_off         ] = 12.357
+  log_T slope [V_off_large_ed] = 14.196
+  log_T slope [V_tot         ] = 13.695
+
+=== 3. PRIME-h TRACE FUNCTION K_p(k; N, R) DIAGNOSTICS (Dot-C3-46) ===
+  [3A] Full spectrum & completed correlation checks at p=251:
+    generic (1,1)     : K_p(0)= 0.000, max_im=9.8e-16, max|K|=3.153, rms=1.035, mean|K|^2=1.068, max|C(d,c)|/sqrt(p)=2.327
+    generic (2,3)     : K_p(0)= 0.000, max_im=9.0e-16, max|K|=2.708, rms=0.972, mean|K|^2=0.940, max|C(d,c)|/sqrt(p)=2.094
+    generic (1,5)     : K_p(0)= 0.000, max_im=6.7e-16, max|K|=2.856, rms=0.963, mean|K|^2=0.924, max|C(d,c)|/sqrt(p)=2.791
+    generic (7,-3)    : K_p(0)= 0.000, max_im=7.3e-16, max|K|=2.812, rms=0.996, mean|K|^2=0.988, max|C(d,c)|/sqrt(p)=1.952
+    exc R=0 (1,0)     : K_p(0)= 0.000, max_im=9.0e-16, max|K|=2.035, rms=0.998, mean|K|^2=0.992, max|C(d,c)|/sqrt(p)=2.670
+    exc N+R=0 (1,-1)  : K_p(0)=15.843, max_im=9.0e-16, max|K|=3.134, rms=0.998, mean|K|^2=1.992, max|C(d,c)|/sqrt(p)=4.416
+    exc N-8R=0 (8,1)  : K_p(0)= 0.000, max_im=9.5e-16, max|K|=3.020, rms=1.000, mean|K|^2=0.996, max|C(d,c)|/sqrt(p)=2.555
+    zero (0,0)        : K_p(0)=15.843, max_im=0.0e+00, max|K|=15.843, rms=15.780, mean|K|^2=249.016, max|C(d,c)|/sqrt(p)=3945.091
+
+  [3B] Short-sum cancellation sum_{k in [K0, 2*K0)} K_p(k; N, R), K0 = round(sqrt(p)):
+    p=  101 K0= 10 (24 gen (N,R)): rms(|S|/sqrt(K0))=1.148, max=2.572, mean(S/sqrt(K0))=+0.336, rms(K_p)=0.919, lag1=+0.077 | exc[R=0,N+R=0,N-8R=0]=[0.911, 0.081, 0.985]
+    p=  251 K0= 16 (24 gen (N,R)): rms(|S|/sqrt(K0))=0.925, max=2.017, mean(S/sqrt(K0))=+0.060, rms(K_p)=0.986, lag1=+0.022 | exc[R=0,N+R=0,N-8R=0]=[0.708, 0.792, 0.098]
+    p=  503 K0= 22 (24 gen (N,R)): rms(|S|/sqrt(K0))=0.878, max=2.165, mean(S/sqrt(K0))=+0.078, rms(K_p)=0.942, lag1=+0.039 | exc[R=0,N+R=0,N-8R=0]=[1.757, 0.446, 0.207]
+    p= 1009 K0= 32 (24 gen (N,R)): rms(|S|/sqrt(K0))=0.933, max=1.876, mean(S/sqrt(K0))=+0.117, rms(K_p)=1.050, lag1=-0.045 | exc[R=0,N+R=0,N-8R=0]=[0.597, 0.427, 1.545]
+    p= 2003 K0= 45 (24 gen (N,R)): rms(|S|/sqrt(K0))=0.910, max=1.935, mean(S/sqrt(K0))=+0.082, rms(K_p)=1.025, lag1=-0.004 | exc[R=0,N+R=0,N-8R=0]=[0.43, 1.304, 1.525]
+    p= 4001 K0= 63 (24 gen (N,R)): rms(|S|/sqrt(K0))=1.107, max=1.954, mean(S/sqrt(K0))=-0.173, rms(K_p)=1.013, lag1=-0.002 | exc[R=0,N+R=0,N-8R=0]=[1.071, 1.038, 2.092]
+    p= 8009 K0= 89 (24 gen (N,R)): rms(|S|/sqrt(K0))=0.627, max=1.304, mean(S/sqrt(K0))=+0.057, rms(K_p)=0.994, lag1=+0.035 | exc[R=0,N+R=0,N-8R=0]=[0.907, 0.446, 0.702]
+
+  [3C] Cross-prime signed cancellation for fixed small (N, R) over primes p in [100, 4000]:
+    (N,R)=(1,1) over 40 primes: mean(S/sqrt(K0))=-0.068, std=1.025, t-stat=-0.42, max|S|/sqrt(K0)=2.384
+    (N,R)=(1,2) over 40 primes: mean(S/sqrt(K0))=-0.083, std=0.897, t-stat=-0.59, max|S|/sqrt(K0)=2.991
+    (N,R)=(2,3) over 40 primes: mean(S/sqrt(K0))=+0.154, std=0.874, t-stat=+1.11, max|S|/sqrt(K0)=2.680
+    (N,R)=(3,7) over 40 primes: mean(S/sqrt(K0))=+0.236, std=0.948, t-stat=+1.57, max|S|/sqrt(K0)=2.404
+
+  [3D] Moments of real-valued K_2003(k; 2, 3) over k=1..2002:
+    E[K]=+0.02237, E[K^2]=0.98102, E[K^4]=2.93421, max|K|=3.6420

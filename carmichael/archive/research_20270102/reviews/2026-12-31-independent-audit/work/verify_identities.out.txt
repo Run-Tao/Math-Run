@@ -1,0 +1,41 @@
+PASS V2.1 eq:full expansion
+PASS V2.1 hq=(am+1)s+a
+PASS V2.1 h(q+as)=ts+a
+PASS V2.1 s|hb^2+a
+PASS V2.1 hQ≡s+a mod a^2
+PASS V2.1 divisor identity 1
+PASS V2.1 divisor identity 2
+PASS V2.1 eq:rel reduction mod bc
+PASS V2.1 syzygy a1 t23 - a2 t13 + a3 t12
+PASS V2.1 cell coeff n = vw
+PASS V2.1 cell coeff i = uw-1
+PASS V2.1 cell coeff j = uv-1
+PASS V2.1 cell const = uvw-v-w
+PASS V2.1 R constant along line
+PASS V2.1 s | R - D^3(hb^2+a) (hence s|R at solutions)
+PASS V2.1 F(s) expansion
+PASS V2.1 R' identity
+PASS V3.0/V2.1 G=h^2(c-b)^2
+PASS V2.1 9/26 weights
+PASS V2.1 8/23 weights row2
+PASS V2.1 8/23 weights row3
+PASS V2.1 global 79/3/45/42 weights
+PASS V2.1 8-23z slack identity
+PASS V2.1 16alpha formula
+PASS V2.1 16beta formula
+PASS V2.1 16mu formula
+PASS V3.0 R definition
+PASS V3.0 id1: 18R=24V-45B1-7L1-12(g-b)
+PASS V3.0 id2: 18R=24V-31B1-21V-5(g-b)
+PASS V3.0 id3: 16F=24V-33B1-21L2-6(E-F)
+PASS V3.0 72Bnew identity
+PASS V3.0 Brank = log A^3 Z^{1/3}
+PASS V3.0 Bnew = 3alpha+5(F-3alpha)/8
+PASS V3.0 L2 = log A^3 Z^{2/3}
+PASS V3.0 zeta* = gamma-(B2-z0+eta)-3(F-z0)-3eta/2
+PASS V3.0 (a+b)s-b^2 = q+as
+PASS V3.0 T = a^2 k s / a^2
+PASS V3.0 D0 constant along line
+PASS V3.0 P2(s) expansion
+
+TOTAL 39 checks, 0 failures

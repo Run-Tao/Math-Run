@@ -1,0 +1,54 @@
+Carmichael 3-prime tuples up to 1000000: 23
+synthetic full-equation tuples: 300
+
+A: (Q,a^2 s)=1: 323 checks, 0 failures
+A: (h,t)=1: 323 checks, 0 failures
+A: G=h^2(c-b)^2: 323 checks, 0 failures
+A: abc | numerator (k integer): 323 checks, 0 failures
+A: eq:rel m≡-abar-sbar mod q: 323 checks, 0 failures
+A: h>0: 323 checks, 0 failures
+A: hQ=ts+a: 323 checks, 0 failures
+A: hQ≡s+a mod a^2: 323 checks, 0 failures
+A: hq=(am+1)s+a: 323 checks, 0 failures
+A: k>=1: 323 checks, 0 failures
+A: pairwise coprime a,b,c: 323 checks, 0 failures
+A: s|hb^2+a: 323 checks, 0 failures
+A: s≡-a/t mod h: 323 checks, 0 failures
+B: L1=L2=L3: 2977 checks, 0 failures
+B: exactly one q-class mod L: 236 checks, 0 failures
+B: g,i,j,k pairwise coprime: 2977 checks, 0 failures
+B: g|d: 2977 checks, 0 failures
+B: q t_ij ≡ a_i-a_j mod a_i a_j: 708 checks, 0 failures
+B: syzygy: 236 checks, 0 failures
+B: t_ij integers: 236 checks, 0 failures
+B: t_ij nonzero: 708 checks, 0 failures
+C: D0 constant along line: 10370 checks, 0 failures
+C: E^2 | aD^3: 1 checks, 0 failures
+C: F(s)=D^2 Q: 1 checks, 0 failures
+C: F(s)>0: 1 checks, 0 failures
+C: F(s)|D^2(ts+a): 1 checks, 0 failures
+C: F(s)|R': 1 checks, 0 failures
+C: P2 nonzero and divides resultant: 1 checks, 0 failures
+C: P2|w^2(ts+a): 1 checks, 0 failures
+C: R constant along line: 10370 checks, 0 failures
+C: R'≠0: 1 checks, 0 failures
+C: R=0 => E≠0: 1 checks, 0 failures
+C: e^2 | a w^3: 1 checks, 0 failures
+C: e≠0: 1 checks, 0 failures
+C: s|D0: 10370 checks, 0 failures
+C: s|R at solution: 10370 checks, 0 failures
+D: S constant coprime to a': 120 checks, 0 failures
+D: S linear coefficients divisible by a': 120 checks, 0 failures
+D: S(z) integer coefficients: 120 checks, 0 failures
+D: T(0)=k s: 120 checks, 0 failures
+D: T(z) integer coefficients: 120 checks, 0 failures
+D: Y S = T at anchor (Y=gk): 120 checks, 0 failures
+D: cubic coefficients divisible by a: 120 checks, 0 failures
+E: Kloosterman-type <= 2 sqrt(ell): 1364 checks, 0 failures
+E: column l1 norm <= 4: 48 checks, 0 failures
+E: quadratic s-sum = -1 or ell-1: 572 checks, 0 failures
+E: sum_a |sum_s chi| <= 26L (abs constant): 48 checks, 0 failures
+E: w=0 sum = -1 for d0≠0: 90 checks, 0 failures
+E: |total sum| <= 4L: 48 checks, 0 failures
+F: s <= s_* (a,s) sqmax^3 (squared): 323 checks, 0 failures
+TOTAL 60078 checks, 0 failures

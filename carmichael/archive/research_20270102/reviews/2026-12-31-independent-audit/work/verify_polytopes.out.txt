@@ -1,0 +1,59 @@
+===== V2.1 (z=58/169) =====
+PASS B1 vertex count  got=5 want=5
+PASS B2 vertex count  got=5 want=5
+PASS B1 min alpha  got=17/169 want=17/169
+PASS B2 min alpha  got=131/1183 want=131/1183
+PASS B1 max(beta-mu)  got=-5/169 want=-5/169
+PASS B2 max(beta-mu)  got=-5/169 want=-5/169
+PASS B1 max(F-E-3alpha)  got=-747/2704 want=-747/2704
+PASS B2 max(F-E-3alpha)  got=-677/2366 want=-677/2366
+PASS B2 raw intersection empty  got=0 want=0
+PASS B2 opt intersection empty  got=0 want=0
+PASS Pr vertex set matches table  got={(Fraction(491, 4732), Fraction(1, 7), Fraction(1, 7), Fraction(963, 4732)), (Fraction(134, 1183), Fraction(1, 7), Fraction(1, 7), Fraction(237, 1183)), (Fraction(17, 169), Fraction(22, 169), Fraction(22, 169), Fraction(36, 169)), (Fraction(158, 1521), Fraction(71, 507), Fraction(223, 1521), Fraction(103, 507)), (Fraction(406, 3887), Fraction(551, 3887), Fraction(551, 3887), Fraction(783, 3887))} want={(Fraction(491, 4732), Fraction(1, 7), Fraction(1, 7), Fraction(963, 4732)), (Fraction(134, 1183), Fraction(1, 7), Fraction(1, 7), Fraction(237, 1183)), (Fraction(17, 169), Fraction(22, 169), Fraction(22, 169), Fraction(36, 169)), (Fraction(158, 1521), Fraction(71, 507), Fraction(223, 1521), Fraction(103, 507)), (Fraction(406, 3887), Fraction(551, 3887), Fraction(551, 3887), Fraction(783, 3887))}
+PASS Po vertex set matches table  got={(Fraction(491, 4732), Fraction(1, 7), Fraction(1, 7), Fraction(963, 4732)), (Fraction(389, 3718), Fraction(272, 1859), Fraction(272, 1859), Fraction(747, 3718)), (Fraction(134, 1183), Fraction(1, 7), Fraction(1, 7), Fraction(237, 1183)), (Fraction(18, 169), Fraction(25, 169), Fraction(27, 169), Fraction(33, 169)), (Fraction(158, 1521), Fraction(71, 507), Fraction(223, 1521), Fraction(103, 507)), (Fraction(406, 3887), Fraction(551, 3887), Fraction(551, 3887), Fraction(783, 3887))} want={(Fraction(491, 4732), Fraction(1, 7), Fraction(1, 7), Fraction(963, 4732)), (Fraction(389, 3718), Fraction(272, 1859), Fraction(272, 1859), Fraction(747, 3718)), (Fraction(134, 1183), Fraction(1, 7), Fraction(1, 7), Fraction(237, 1183)), (Fraction(18, 169), Fraction(25, 169), Fraction(27, 169), Fraction(33, 169)), (Fraction(158, 1521), Fraction(71, 507), Fraction(223, 1521), Fraction(103, 507)), (Fraction(406, 3887), Fraction(551, 3887), Fraction(551, 3887), Fraction(783, 3887))}
+PASS Pr (width,minor,CRT,H/A2,strip)  got=(Fraction(5, 169), Fraction(8, 507), Fraction(8, 169), Fraction(-3, 169), Fraction(1201, 4563)) want=(Fraction(5, 169), Fraction(8, 507), Fraction(8, 169), Fraction(-3, 169), Fraction(1201, 4563))
+PASS Po (width,minor,CRT,H/A2,strip)  got=(Fraction(5, 169), Fraction(107, 4563), Fraction(29, 507), Fraction(-62, 1521), Fraction(47, 169)) want=(Fraction(5, 169), Fraction(107, 4563), Fraction(29, 507), Fraction(-62, 1521), Fraction(47, 169))
+PASS Pr max 3alpha  got=402/1183 want=402/1183
+PASS Po max 3alpha  got=402/1183 want=402/1183
+PASS Pr max(alpha+2F/3)  got=1214/3549 want=1214/3549
+PASS Po max(alpha+2F/3)  got=58/169 want=58/169
+PASS Po L2 argmax unique critical point  got=[(Fraction(18, 169), Fraction(25, 169), Fraction(27, 169), Fraction(33, 169))] want=[(Fraction(18, 169), Fraction(25, 169), Fraction(27, 169), Fraction(33, 169))]
+PASS Pr 3alpha < z strictly  got=True want=True
+PASS Po 3alpha < z strictly  got=True want=True
+PASS Pr CRT margin > 1/400  got=True want=True
+PASS Po CRT margin > 1/400  got=True want=True
+--- V2.1 Section 4 ranges (z in [9/26, 8/23]) ---
+PASS alpha range  got=(Fraction(11, 104), Fraction(3, 26)) want=(Fraction(11, 104), Fraction(3, 26))
+PASS beta range  got=(Fraction(15, 104), Fraction(2, 13)) want=(Fraction(15, 104), Fraction(2, 13))
+PASS gamma range  got=(Fraction(15, 104), Fraction(5, 32)) want=(Fraction(15, 104), Fraction(5, 32))
+PASS mu range  got=(Fraction(5, 26), Fraction(21, 104)) want=(Fraction(5, 26), Fraction(21, 104))
+INFO u1 exact range [1/26, 7/156]
+PASS u1 within claimed [3/104, 3/52]  got=True want=True
+INFO u2 exact range [1/26, 5/104]
+PASS u2 within claimed [3/104, 3/52]  got=True want=True
+INFO u3 exact range [1/26, 3/52]
+PASS u3 within claimed [3/104, 3/52]  got=True want=True
+
+===== V3.0 (z0=12/35) =====
+PASS (3.1) min alpha  got=1/10 want=1/10
+PASS (3.1) max(beta-mu)  got=-1/35 want=-1/35
+PASS (3.1) max(F-E-3alpha)  got=-11/40 want=-11/40
+PASS (3.2) U,E>=F  got=(5, Fraction(1, 35), Fraction(1, 70), Fraction(113, 2800), Fraction(-1, 70), Fraction(748, 2835)) want=(5, Fraction(1, 35), Fraction(1, 70), Fraction(113, 2800), Fraction(-1, 70), Fraction(748, 2835))
+PASS (3.2) U,F>=E  got=(6, Fraction(1, 35), Fraction(13, 567), Fraction(1297, 25200), Fraction(-38, 945), Fraction(442, 1575)) want=(6, Fraction(1, 35), Fraction(13, 567), Fraction(1297, 25200), Fraction(-38, 945), Fraction(442, 1575))
+PASS (3.2) V,E>=F  got=(1, Fraction(1, 35), Fraction(1, 35), Fraction(233, 2800), Fraction(-2, 35), Fraction(9, 35)) want=(1, Fraction(1, 35), Fraction(1, 35), Fraction(233, 2800), Fraction(-2, 35), Fraction(9, 35))
+PASS (3.2) V,F>=E  got=(1, Fraction(1, 35), Fraction(1, 35), Fraction(233, 2800), Fraction(-2, 35), Fraction(9, 35)) want=(1, Fraction(1, 35), Fraction(1, 35), Fraction(233, 2800), Fraction(-2, 35), Fraction(9, 35))
+PASS P vertex set  got={(Fraction(4, 35), Fraction(1, 7), Fraction(1, 7), Fraction(1, 5)), (Fraction(8, 75), Fraction(26, 175), Fraction(17, 105), Fraction(34, 175)), (Fraction(108, 1015), Fraction(30, 203), Fraction(162, 1015), Fraction(198, 1015)), (Fraction(42, 395), Fraction(82, 553), Fraction(63, 395), Fraction(108, 553)), (Fraction(26, 245), Fraction(36, 245), Fraction(39, 245), Fraction(48, 245))} want={(Fraction(4, 35), Fraction(1, 7), Fraction(1, 7), Fraction(1, 5)), (Fraction(8, 75), Fraction(26, 175), Fraction(17, 105), Fraction(34, 175)), (Fraction(108, 1015), Fraction(30, 203), Fraction(162, 1015), Fraction(198, 1015)), (Fraction(42, 395), Fraction(82, 553), Fraction(63, 395), Fraction(108, 553)), (Fraction(26, 245), Fraction(36, 245), Fraction(39, 245), Fraction(48, 245))}
+PASS Bnew at (Fraction(26, 245), Fraction(36, 245), Fraction(39, 245), Fraction(48, 245))  got=669/1960 want=669/1960
+PASS Bnew at (Fraction(42, 395), Fraction(82, 553), Fraction(63, 395), Fraction(108, 553))  got=7551/22120 want=7551/22120
+PASS Bnew at (Fraction(108, 1015), Fraction(30, 203), Fraction(162, 1015), Fraction(198, 1015))  got=99/290 want=99/290
+PASS Bnew at (Fraction(8, 75), Fraction(26, 175), Fraction(17, 105), Fraction(34, 175))  got=1439/4200 want=1439/4200
+PASS Bnew at (Fraction(4, 35), Fraction(1, 7), Fraction(1, 7), Fraction(1, 5))  got=12/35 want=12/35
+PASS P F-3alpha range  got=(Fraction(0, 1), Fraction(9, 245)) want=(Fraction(0, 1), Fraction(9, 245))
+PASS P max Brank  got=12/35 want=12/35
+PASS P max Bgcd = max L2 - 1/500  got=10777/31500 want=10777/31500
+PASS P max Bnew <= z0  got=True want=True
+PASS det margin p=3 D=200  got=3983493446/6125 want=3983493446/6125
+PASS det margin p=2 D=10  got=409/196 want=409/196
+PASS CRT margin 54zeta-440lambda  got=19557/9800 want=19557/9800
+
+TOTAL failures: 0
