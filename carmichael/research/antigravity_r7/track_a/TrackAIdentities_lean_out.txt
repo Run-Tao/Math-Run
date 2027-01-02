@@ -1,0 +1,6 @@
+﻿'TrackAIdentities.reciprocity_lcm_identity' depends on axioms: [propext, Quot.sound]
+'TrackAIdentities.c3_420_cube_diff' depends on axioms: [propext, Quot.sound]
+'TrackAIdentities.simon_cubic_factoring' depends on axioms: [propext, Quot.sound]
+'TrackAIdentities.c3_420_crt_mod_s' depends on axioms: [propext, Quot.sound]
+'TrackAIdentities.kl3_p_adic_inverse_lift' depends on axioms: [propext, Quot.sound]
+'TrackAIdentities.even_shift_square_mod_2e' depends on axioms: [propext, Quot.sound]
