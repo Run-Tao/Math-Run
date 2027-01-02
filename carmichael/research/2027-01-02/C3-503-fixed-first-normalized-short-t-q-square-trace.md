@@ -140,3 +140,102 @@ A caution against claiming new independent n oscillation: for r=1 introduce inte
  \nu F_a+n a F_\beta = m\bar\beta\, F_a+q n(\beta-a)\overline{\beta^2}\pmod{q^2}.
 \]
 Thus the n phase reduces to the physical modulus q, and m scale is N1·A ~Z40 on cap. But n runs in one progression mod β at fixed m, and each n-step β changes its phase by \(e_q((\beta-a)\bar\beta)=e_q(a(\bar a-\bar\beta))\). On the actual common inverse-gap sample \(|\bar a-\bar\beta|_q\lesssim M\), the step count N/β~Z1 yields only O(1) normalized phase variation (since AM/q=Z^-1). Hence completing this n-line cannot supply independent power cancellation; it returns a physical inverse-gap window. A genuine cross-m/a/β/q signed estimate remains needed. No claimed proof.
+
+
+## 7. A different exact local completion before q² reciprocity
+
+The normalized short-t congruence (2) has \((q+r\beta s)\equiv(b+r\beta)(c+r\beta)\pmod{\beta^2}\). Thus its n-mode, before using the q² phase, is exactly
+\[
+ e_{\beta^2}\!\left(n(\alpha-B_1\beta)\,
+                 \overline{b+r\beta}_{\beta^2}
+                 \overline{c+r\beta}_{\beta^2}\right),
+\]
+where \(C_0=\alpha-B_1\beta\) is a unit modulo β (because gcd(α,β)=1). Here the first vertex \(a,m_1\) is fixed; \(C_0\) may depend on it, but is constant when considering a complete b,c sum at fixed a,m1,β,n. The shifted b,c units are precisely the original β-unit conditions.
+
+**Uniform local bilinear trace.** For any integers n,l,m and modulus β,
+\[
+ \left|\sum_{x,y\bmod\beta^2}^{*}
+       e_{\beta^2}(n C_0\,\bar x\bar y+l x+m y)\right|
+ \ll_\epsilon X^\epsilon \beta^2\gcd(n,\beta^2).         \tag{7}
+\]
+Proof: CRT, then p^e||β, modulus p^(2e), use proper unit CRT scaling of coefficients. If n is unit, write x=x0+p^e u,y=y0+p^e v, with x0,y0 units modulo p^e. Linear lift lifts sum vanish unless
+\[
+ l x_0^2 y_0=m x_0 y_0^2=n C_0\pmod{p^e}.
+\]
+Both l,m units, so \(l x_0=m y_0\); substituting into first gives \(l^2 m^{-1}x_0^3=n C_0\). Unit cube roots number bounded by 3 at every prime including p=3 (kernel of cube map on p-adic finite unit group, p=2 permutation). Thus ≤3 stationary roots and total ≤3p^(2e). Remove n's p-content \(p^\nu\), \(\nu=\min(v_p(n),2e)\): using high lifts in x,y the sum vanishes unless p^ν divides l and m; if both divisible factor them, reduce modulus exponent k=2e−ν and multiply by p^(2ν). If k=0 trivial p^(4e) fits claimed bound. For even k use same argument. For odd k=2j+1≥3 the stationary equations mod p^j give boundedly many residue classes; lifting one extra digit leaves a two-variable quadratic Gauss sum. Its Hessian determinant is \(3(n_0 C_0)^2/(x^4 y^4)\) modulo p, with n0 unit after removal. For p≠2,3 this is nonzero, so the 2D Gauss sum has modulus p. At p=2 or 3 its trivial p² bound is a fixed-factor loss. Thus resulting scale O(p^k). At k=1 and l,m units, the complete exponential is a rank-three hyper-Kloosterman sum at parameter n0 C0 l m (nonzero), bounded by 3p by the standard Deligne hyper-Kloosterman estimate; if either l or m zero, directly sum the other inverse variable to get O(p) (p=2 also trivial). Restoring content gives local \(O(p^{2e+\nu})\). CRT proves (7), all composite β and n valuations.
+
+For fixed a,m1,β,n with smooth physical dyadic b,c intervals and no extra arithmetic q/s or first-vertex-dependent masks, two-dimensional ordinary Fourier completion has only bounded log cost, and (7) bounds signed sum by \(X^\epsilon\beta^2\gcd(n,\beta^2)\). At cap for n unit β² this saves factor \(Q/\beta^2=Z^6\) over raw BC. If imposing only coprimality (b,c)=1, M\"obius expand and keep d|b,c with (d,β)=1 (otherwise no β units), then completing b=d x,c=d y works by invertible linear change mod β². Truncate at L and majorize discarded terms absolutely by \(\sum_{d>L}(B/d)(C/d)\ll Q/L\) (positive multiples, no added endpoints). The bound becomes \(X^\epsilon(L\beta^2\gcd(n,\beta^2)+Q/L)\); for units choose L~√Q/β to get \(X^\epsilon\beta\sqrt Q\), cap Z29, still only for the specified otherwise unmasked b,c sums.
+
+The **actual genuine first support is not such a smooth product mask**, even fixed m1,a; it imposes full q/s/h consistency. No direct global high signed average of (5) follows from (7), despite this useful exact bilinear local geometry. The true first expansion in §6 or another legitimate sparse arithmetic coupling is needed. In particular do not multiply (7) by the actual first count as though it applied to a selected subset.
+
+There is a simple safe low first-digit projection on the actual signed (5) without needing (7): restrict reduced d=β/gcd(n,β)≤D. For nonzero n on each divisor d|β the coefficients are sampled at n multiples β/d, and their absolute mass is \(\ll_\epsilon X^\epsilon d/\beta\) (rapid decay gives the same for β/d larger than N_r when zero n excluded); summing d by divisors and β~A/r gives \(X^\epsilon D\) per genuine first/r. Thus \(D\le R_0=X^{2/3}/(B M Q)\) meets the direct target, with R0≥1 from the surviving B2 cap \(M^2 A/B\ge X^{1/3}\) and A Q M³≲X. Modes n multiples β have only period β residual phase and no first m1 dependence; they are among this deletion. Zero handled separately in §2. In q² reciprocity, by contrast, leading Φ_r unit mod q ensures raw n conductor \(\gcd(n,q²)\) no larger than |n|≲N_r, so at cap both physical factors b²,c² are required (full raw modulus q²/gcd(n,q²)≫max(b²,c²)). No assertion that phase numerator is unit at arbitrary remaining local factors.
+
+Request hostile audit of (7) and selected completion/mask scope. No signed global claim.
+
+
+## 8. Actual combined numerator and total phase conductor projections after genuine first expansion
+
+These are new positive bounds on absolute coefficient mass of specified signed branches in the exact smooth enlargement of §6, not a high-conductor estimate. They retain all finite digits of the mixed phase and actual coprime moduli. The algebra is all-r.
+
+Let \(F_a=(s^2-q)\bar s_{q^2}\bar a-q\bar a^2_q\) mod q². In the exact first expansion put
+\[
+ \mathfrak m=\nu\beta+n a^2,\qquad v=\beta-\alpha,\quad
+ N_1=AQ/M,\ N_r=Q/(rM).
+\]
+Then exact integer correspondence \(\nu=(\mathfrak m-n a^2)/\beta\) demands \(\mathfrak m\equiv n a^2\bmod\beta\). The first shifted normalization in §6 depends on \(\mathfrak m/\beta\), and exact modular algebra for ALL r gives
+\[
+ \nu F_a+n\Phi_r(\beta)
+ \equiv \mathfrak m\,\bar\beta_{q^2}F_a
+                      +q n v\,\overline{\beta^2}_q\pmod{q^2}.         \tag{8}
+\]
+Indeed use \(G=(s^2-q)\bar s_{q^2}\), then leading inverse coefficient
+ \(\nu/a+n a/\beta=\mathfrak m/(a\beta)\)
+in modular notation, while the lower coefficient
+ \(\nu/a^2+n\alpha/\beta^2=\mathfrak m/(a^2\beta)-n v/\beta^2\).
+No division by r mod β is introduced; a,β units mod q. The mixed amplitude and the actual real correction in §6 stay exact, with normalizing multiplier \(M/(a q)\cdot (T/r)/\beta^2\asymp (N_1 N_r)^{-1}\). For every genuine first smooth window and second τ window, rapid decay allows \(|\mathfrak m|\ll N_1\beta X^\eta,\ |n|\ll N_r X^\eta\), with arbitrary small fixed η and arbitrary fixed tail accuracy (all labels polynomial). The n=0 contribution of the original second τ window has already been estimated positively in §2, using genuine first mass; we treat n≠0 here. Any further bounded static masks only reduce the absolute coefficient mass below.
+
+### Short combined numerator
+
+Fix any a,q,s,r,β. If \(|\mathfrak m|\le M_0\), exact congruence in modulus β gives at most \(O(1+M_0/\beta)\) values per fixed n. There are \(O(N_r X^\eta)\) n in a nonempty occupied window (if N_r<1 use positive nonzero counts/trivial rapid extension as in §2). Normalized mass is at most \(X^\eta N_1^{-1}(1+M_0/\beta)\). Sum over actual physical q,s rows (O(Q)), labels a multiples of r and β~A/r (at most O((A/r)^2)), then over r~R:
+\[
+ {\cal S}_{|\mathfrak m|\le M_0}\ll_\epsilon
+      X^\epsilon(AM/R+M M_0).
+\]
+Indeed the per fixed r contributions are \(AM/r^2+M M_0/r\). Sum dyadic R with subpower loss. This fits direct target for
+\[
+ M_0\lesssim X^{2/3}/(M Q).
+\]
+At cap M0=Z16 (natural \(\mathfrak m\) width N1β=Z40/r). This projection is on the actual combined integer numerator after expanding genuine first and short second τ windows, not dropping arbitrary high n terms in the original t family.
+
+### Exact low effective TOTAL phase conductor, including possible cross-cancellations
+
+Define
+ \(J_{\rm tot}=\mathfrak m\,\bar\beta F_a+q n v\overline{\beta^2}\pmod{q^2}\),
+ \(D_{\rm tot}=\gcd(J_{\rm tot},q^2)\).
+Since \(F_a\equiv s\bar a\bmod q\) is a unit (s,a units), the coefficient of \(\mathfrak m\) is a unit mod q². Hence for fixed n, a,β,q,s and any \(D\mid q^2\), condition \(D\mid J_{\rm tot}\) is exactly ONE affine residue class for \(\mathfrak m\bmod D\), irrespective of whether the two terms in (8) cancel at intermediate digits. Since gcd(D,β)=1, combine with \(\mathfrak m\equiv n a^2\bmod\beta\): number of central \(\mathfrak m\) is
+\[
+                   \ll 1+N_1 X^\eta/D . 
+\]
+Thus counting by divisor labels \(D\) (divisor-many at each actual q) and summing absolute normalized coefficients yields, on r~R,
+\[
+ {\cal S}_{D_{\rm tot}\ge L}\ll_\epsilon
+      X^\epsilon(AM/R+Q A^2/(R L)).
+\]
+Here the first term is from the additive 1 and the second from 1/D; no assumption about local phase numerators beyond the unit slope in \(\mathfrak m\). Taking \(L\gtrsim Q^2 A^2/(R X^{2/3})\) fits the target, as AM≤X^{1/3}≤X^{2/3}/Q. At cap \(L=Z^{24}/R\); hence any entire physical b² or c² dividing J_tot is deleted, including when this is due to actual cancellation, not just divisibility of \(\mathfrak m\). This is an actual effective TOTAL conductor pruning.
+
+### Joint product with n/v content
+
+The same proof includes \(g=\gcd(n,q)\), \(h=\gcd(v,q)\). Work with divisor witnesses g,h|q: for fixed q,a,r, nonzero v=β−α in scale O(A/r) divisible by h has O(A/(r h)) possibilities (no added 1 for nonzero multiples); n≠0 divisible by g has O(N_r X^\eta/g) central possibilities, again no added 1. D|J_tot as above then m count O(1+N1 Xη/D). For each fixed r, sum a multiples r, all physical q,s rows and β under h mask, normalizing by N1 N_r. Mass for given q-divisor witnesses is of scale
+\[
+ X^{O(\eta)}\frac{Q A^2}{r^2 h g}\left(\frac1{N_1}+\frac1D\right).
+\]
+Formally perform divisor sum per q (polynomial height), not interpreting q,s as independent. If \(D g h\ge L\), the second term sums to \(X^\epsilon Q A^2/(r^2 L)\), first to \(X^\epsilon AM/r^2\). Hence r~R total still
+\[
+ \boxed{{\cal S}_{D_{\rm tot}\gcd(nv,q)\ge L}
+       \ll_\epsilon X^\epsilon(AM/R+Q A^2/(R L)).}        \tag{9}
+\]
+Indeed prime by prime \(\gcd(nv,q)\le \gcd(n,q)\gcd(v,q)=gh\), so actual sector is contained in the just-counted product sector. At cap identical threshold Z24/R. If desired the same proof applies with d=gcd(m,q²) rather than D_tot (affine class replaced by zero class); in particular removes m divisible a whole physical b²/c². It does not identify the combined and component conductors. All modes counted are specified branches of the exact mixed Fourier expansion with genuine first smooth window; do not apply as positive deletion of arbitrary relaxed q-only near-gap model. Actual C3-487/C3-500 far t/a/m/k masks can be kept when represented in the chosen smooth dyads; if an extra dropped κ-dependent restriction is needed for a sharper model, the resulting estimate is only an upper-bound enlargement.
+
+In remaining signed modes, the total reduced modulus \(q^2/D_{\rm tot}\) and the genuine n-phase reduced modulus \(q/\gcd(nv,q)\) have product \(> q^3/L\). At cap this is >Z72 R up to constants/subpower. This is a robust high-conductor constraint in the actual shifted mixed chart, not a bound on cancellation. A new weighted signed cross-row estimate is still needed.
+
+Independent internal Review passed Sections 7–8, including local bilinear trace, exact combined numerator, affine total phase conductor, and divisibility mass. Physical scope remains the genuine smooth expansion; no endpoint claimed.
