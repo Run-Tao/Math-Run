@@ -1,0 +1,1049 @@
+C3 直攻 1/3 阶段交接（Wave 3–6 完整存档，2027-01-01）
+* 时间：2027-01-01 12:30（本地时间）
+* 目标：严格锁定 C₃(X) ≪_ε X^(1/3 + ε)（跳过多面体分数微调；远端 Run-Tao/Math-Run 停留在 main @ 1a58e7d9a2 / C3-256，PR #7/#8/#9/#10 无新提交）。
+* 累计已完成：Wave 3–6 共 13 条直攻 1/3 并行线（含 Wave 1–2 合计 21 条并行线）。
+1. 截至 C3-256 的 1/3 精确前沿与 4D 剩余空洞（PROVED-CANDIDATE）
+* 精确平衡点已闭合：在 (1/7, 1/7, 1/7, 4/21)（A = B = C = T³, M = T⁴）上，保留全 k-整性的除数界 B₁ = b + m = 1/3 已直接达到 T⁷ = X^(1/3)。
+* 真正未闭合的 4D 严格偏斜空洞（b + m > 1/3）：在 C3-136 全部 8 个胞腔令 z = 1/3，共有 19 个超界顶点，其中 7 个在 b + m = 1/3 边界已闭合，仅 12 个严格偏斜顶点未闭合：
+   * 最大 c − a = 138/2125 ≈ 0.0649
+   * 最大 c − b = 1/125 = 0.008
+   * 最大超界 b + m − 1/3 = 1/51 ≈ 0.0196
+   * 凸包 L_∞ 直径仅 0.0218（L₂ ≈ 0.0338）
+   * 沿偏斜射线 (3 − d, 3, 3, 4 + d/3)/21，b + m 与 C3-136 在 d ≈ 0.359 交叉，最坏超界仅 ≈ +0.0057（T^(0.12)），并在 d = 15/16 处退出 U ≥ 1/3。
+* 路线等价性：C3-236 m-only 真实中心协方差与 C3-248/251/252/256 的 m-only 部分是同一障碍的精确代数对偶。
+2. Wave 3–6 新产出的定理候选（PROVED-CANDIDATE）
+* 固定 s 跨纤维基点不相交定理（Wave 3）：所有高占点曲线必过的基点 P₀(b) = (−q/s, (q − s²)/q²) 全落在 b-无关不可约三次曲线 C_s : s a² k + a + s = 0 上（C_s 自身整点满足 a | s，仅 O(τ(s)) 个）；由 Bézout，任意 d 次不可约曲线 G ≠ C_s 在同一 s 下至多对 3d 个 q（6d 个实际对）高占点。
+* C3-255 z-压缩与二元 Coppersmith 门槛（Wave 3）：|z_i − (c_i/c₁) z₁| ≪ T^(−2) ≪ 1；固定 z₁ 的二元格 (b, x) 渐近门槛精确为 21/2 = 10.5，越过 r = 2（LP > T¹¹）与 r = 3（LP > T¹³），但对外层 z₁ ~ T^(3r) 求和会淹没收益。
+|---|完整和 Weil–Deligne 导子与大公因子排除（Wave 4）**：K_p(n, s, h) 导子 dim H_c¹ = 4（≤ 4√p，p = 499 实测 3.016 > 3），S_p(k, h) 导子 dim H_c¹ = 3；C3-240 大公因子 g ≥ T 不阻碍二阶矩 C ≪ T⁸。
+* 消去 k 偏斜同余式精确恒等式与 CRT 拆分（Wave 5）：ℓ = ℓ_c = (a + b + abm)/c = abk − 1 − (a + b)m（在 2,125/2,125 互素元组上验证）；(ab + (a + b)c) ℓ ≡ a² + ab + b² (mod a² b²) 严格等价于原 Korselt 方程，并精确拆分为模 ab 同余 c ℓ ≡ a + b (mod ab) 加上 Hensel 提升 ℓ + (a + b)m + 1 ≡ 0 (mod ab)。
+* 偏斜二阶矩最低次对消元与无条件大 g 剪枝（Wave 6）：
+   * 彻底消去 (a, b, ℓ₁, ℓ₂, m₁, m₂) 得到最低次耦合整除式：q₁ | (q₂ A₁ − c₁ Δ_c) 且 q₂ | (q₁ A₂ + c₂ Δ_c)，其中 A_i = c_i² k_i + 1，Δ_c = c₁ − c₂。
+   * 由 g = gcd(q₁, q₂) | gcd(c₁ − c₂, k₁ − k₂)，无条件剪除整个 g ≥ T^(2d/3) 区域（d = 0.359 时 g ≥ T^(0.2393)）至 ≤ T^(8 + d + ε)；同样 δ = gcd(a, b) ≥ T^(d/6) 及高阶矩 r = 2, 3, 4 全部部分碰撞项（s ≤ r − 1）均无条件达标。
+   * 偏斜射线素数置换不对称优势（Wave 6）：在 C3-254 中将外层纤维从固定 (b, c) 换为固定 (a, b)（证明原样成立，U_r / L_max 严格不变），带来三项增益：
+   * U_r / Q 提高 T^((r + 1)d)；
+   * C3-255 放大模数门槛 LP(U_r) = 2 U_r − s 提高 T^(2rd)（d = 0.359 时 r = 2: 10.04 → 11.48，r = 3: 12.04 → 14.20；d = 15/16 时 r = 2: 8.50 → 12.25，r = 3: 10.50 → 16.125）；
+   * C3-256 差分秩交叉阶数 p_min(r = 1) 从 11.28 降至 8.57（d = 0.359），从 10.13 降至 5.71（d = 15/16）。
+   * 陷阱提醒：固定 (a, b) 下 q + c_i s 由 c_i s ~ T⁶ 主导而非 q = ab ~ T^(6 − d)。
+3. 已彻底审计并剪死的硬障碍（BARRIER / CIRCULAR）
+方法与分支
+	状态判定
+	核心瓶颈机理与审计定论
+	方法 C1（C3-196 B-process 后对 h 做 Poisson）
+	CIRCULAR + 1D/2D 全 BARRIER
+	先对 n' 求和退回 C3-171 调和近锥；固定 (r, n') 后即便 (u₁, u₂) 达完整 2D 平方根相消也仅打平 T¹⁴；偏斜射线 d ≥ 3/11 劣于 RMS 基线。
+	C3-236 式 (5) 单 b-和黑盒工具
+	BARRIER
+	模 sa₁a₂ Poisson 炸 T^(21/2)、q-vdC 卡 T⁹、KMS17 仅至 T^(35/4)（差 T^(3/4)）、BC18 不适用二次分母。
+	偏斜射线直接 d(n)-in-AP / CRT / 三元格
+	BARRIER
+	模 a² b² 分布水平 θ(d) ∈ [0.884, 0.923] ≫ 2/3；逐点等差数列除数界 log_D(s) < 1/4；模 q ~ T⁶ 三元格 (b, x, z₁) 变量积超界。
+	偏斜二阶矩三条新障碍（Wave 6）
+	BARRIER
+	模 q_i 对 c₁, c₂ 做 Fourier 在 (h₁, h₂) 取绝对值仅达 T^(9 − d)（d < 1/2 失败）；固定 (c₁, c₂, k₁, k₂) 外层已超 T^(5d/3)；高阶矩 r = 3, 4 朴素反序超标按 rd/3 增长。
+	4. 下一步最锐利核心靶点（OPEN）
+   * 小公因子互素对耦合系统（仅需省 T^(2d/3) ≈ T^(0.24)）：在 1 ≤ g = gcd(q₁, q₂) < T^(2d/3) 上，针对 q₁' | (q₂' A₁ − c₁ Δ_c')、q₂' | (q₁' A₂ + c₂ Δ_c')（q_i' ~ T⁶ / g 互素），不拆绝对值地利用 (h₁, h₂) 联合相消或固定 (a, b) 的双线性筛法省出 T^(2d/3)。
+   * 固定 (a, b) 置换下的 C3-255 + C3-256 联用：利用固定 (a, b) 下 LP(U_r) 抬高 T^(2rd) 且 C3-256 的 p_min(r = 1) 降至 8.57（d = 0.359）的优势，检验能否在偏斜空洞上率先压缩高 lcm / 张成空间外残余。
+   * 3D 三线性相消（方法 C1）：在固定 (r, n') 的 3D 和 U(r, n') 上省出 T⁵ 至 T⁷（超越任何 1D/2D 分解）。
+
+
+5. Wave 7 增补（2027-01-01 12:38，累计 24 条并行线）
+   * 新增定理候选（PROVED-CANDIDATE）— 偏斜射线 b-无关互反恒等式与模 a² 单 Kloosterman 相位：
+   * 证得 q = s(a + c) − a²（s = a + b）且 x(a, b, c) ≡ −(a² + ac + c²) · (a² c²)⁻¹ (mod q)，即 x 关于 b 仅通过模数 q 依赖。
+   * 由 Bézout 互反：h·x(a, b, c)/q ≡ h(a² + ac + c²)·q⁻¹/(a² c²) − h(a² + ac + c²)/(a² c² q) (mod 1)，阿基米德余项平坦（T^(−7 + 2d/3) ≪ 1）。
+   * 模 a² ~ T^(6 − 2d) 部分塌缩为关于 s⁻¹ 的单 Kloosterman 相位 e(V·s⁻¹/a²)，Weil 补全在 s ~ T³ 上省出 T^d；在 d > 1/3 时超过 Wave 6 缺口 T^(1 − 2d)（如 d = 0.359 时 T^(0.359) > T^(0.282)）。
+   * 新增彻底剪死的硬障碍（BARRIER）：
+   * 固定 (a, b) 置换 C3-252/256 双向挤压闭合空洞（BARRIER）：即便 r = 1，交点也在 d_* = (19 − √217)/4 ≈ 1.0673 > 15/16（在 U ≥ 1/3 空洞之外）；真实秩上限 r₀ ≥ 4（d = 0.359 时 p_min(r₀) = 27.64 ≫ p_out = 3.44，d = 15/16 时 r₀ ≥ 9, p_min(r₀) = 39.00），且 θ → 0⁺ 时 p_min(r₀) = Θ(1/θ²) → ∞。同时逐行审计确认 C3-252 L7/26/43/106–117 在 A_var > B_fix 下直接失效（损失 T^(2d)），仅 C3-256 在收紧 D-胞宽为 O(B_fix M/H) 后成立。
+   * 小 g 对耦合将 (a, b) 内移做 CS 与固定 (a, b, Δ_c) Weil（BARRIER）：CS 在 (c₁, c₂, h₁, h₂) 上撞 T^(9 − d/2) 地板（d < 2/3 失败）；固定 (a, b, Δ_c) 时 L_(c₁) = T³ = √q₁，Weil 零节省；放松 a 对 q₁ ~ T⁶ 求和亏损 T^d > T^(2d/3)。
+   * 经过 7 波筛选后留存的唯一新切口（OPEN）：在 d ∈ (1/3, 0.359] 乃至偏斜空洞上，如何将模 c₁² c₂² 的互反因子与模 a² 解耦，在不损失 (c₁, c₂) 侧 T³ 节省的前提下同时捕获模 a² 的 T^d 节省。
+6. Wave 8 增补与 8 波总诊断（2027-01-01 12:47，累计 27 条并行线）
+   * 新增定理候选（PROVED-CANDIDATE）— 完全 (a, b)-对称的 CRT 二次互反解耦恒等式（1,000/1,000 零误差验证）：
+   * h·x(a, b, c)/q ≡ (h·overline(bc)/a² − h·overline(bc²)/a) + (h·overline(ac)/b² − h·overline(ac²)/b) + O(T^(−7 − d/3)) (mod 1)。
+   * 彻底消去 q = ab + (a + b)c 与 s = a + b；完整 c-和模 a² b² 分解为初等驻相和 |S_(p²)| ≤ 2p。
+   * Wave 8 彻底剪死的硬障碍（BARRIER）：
+   * 解耦相位全 4 种单变量求和顺序与全 6 种双线性 Cauchy–Schwarz 拆分（BARRIER）：所有单变量模数均远超长度平方（√(a² b²) = T^(6 − d) ≫ C = T³）；所有平衡 CS 撞对角线地板 T^(9 − d)（d = 0.359 差 T^(0.282)），非平衡 CS 撞非对角线地板 T^(10.5 − d)。
+   * 固定 (a, b) 下 C3-255 直接消去 z₁（BARRIER）：U 与 z_i 无关、V 关于 z_i 严格 Z-线性，消去 z₁ 得 (q + LU)(y₁ − L ∑ α_i D_{1i}) ≡ c̃₁ (mod LP)，但 L² 精确消去导致盒/模比 log_T(LP/(Q Y₁ D_{12})) ≤ −2 − 5d/3 < 0 对所有 L, d 失败，且代回 m_i 会使模数 LP 塌缩回 P；固定 (c₁, c₂, s') 外层 T⁹ > B₂ = T^(8 + d)。
+   * 经 8 波（27 条线）彻底筛查后的终极 3 条硬核门槛（OPEN）：
+   * 在完全解耦的 (a, b)-对称相位上突破次平方根模数墙（C = T³ ≪ √(a² b²) = T^(6 − d)），需真正的多变量谱理论 / 联合均值相消。
+   * 在方法 C1 的 3D 指数和 U(r, n') 上实现真正的 3D 三线性相消（省出 T⁵ 至 T⁷）。
+   * 在 C3-255 固定 (c₁, c₂, s')（T⁹ 外层）上建立亚-1 均值（T^(−(1 − d))）跨纤维联合计数。
+7. Wave 9 增补（三大深层门槛重武器检验，2027-01-01 12:53，累计 30 条并行线）
+   * 前沿 1 — 紧凑解耦形式与谱理论 / Kuznetsov 检验：
+   * 紧凑形式（PROVED-CANDIDATE，500/500 零误差）：h·x(a, b, c)/q ≡ h·overline(b(a + c))/a² + h·overline(a(b + c))/b² (mod 1)。
+   * 精确 Salié / p-adic 驻相求值（PROVED-CANDIDATE，51 个奇素数验证误差 4.24e-14）：对 c 模 a² b² 做 Poisson 补全后，对偶和不再是泛型 GL₂ Kloosterman 和，而是闭式二次根相位 e(2 t₁/a² + 2 t₂/b²)（约束 b³ t₁² ≡ k h (mod a²)，a³ t₂² ≡ k h (mod b²)）。
+   * 黑盒谱工具全部 BARRIER：Deshouillers–Iwaniec (1982) Thm 9 平方后达 T^(14.5)（劣于平凡界 T¹²）；Blomer–Pascadi (2026) 超出参数区间（K_dual = Q_a T³ ≫ Q_a）；凡在 c₁ = c₂ 上丢失 h 振荡的方法均撞对角线硬墙 T^(9 − d) > T^(8 + d)（d < 1/2）。
+   * 前沿 2 — 方法 C1 三维径向齐次性与横截曲率：
+   * 精确 Hessian（PROVED-CANDIDATE，sympy 验证）：det(∇² Φ) ≡ 0（径向零特征向量 u），处处秩 2，2D 横截 Hessian 严格正定（椭圆正高斯曲率曲面）。
+   * 径向 gcd 射线求和与 Bourgain–Demeter ℓ²-解耦均为 BARRIER（ℓ²-解耦仅平均打平 RS 的 T¹⁴）。
+   * 3D Poisson + 2D 横截驻相揭示本质循环性：对偶壳层为三项埃及分数曲面 |1/k₁ + 1/k₂ + 1/k₃ − r/n'| ≪ T^(−10)（乘以 n' k₁ k₂ k₃ 精确退回原 Korselt 不等式）；可控 r = 3 数值探针（U = 16..60）实测斜率 1.536（≈ U^(3/2) = T⁶，优于 1/3 所需的 T⁷ 整整 T¹），说明 3D Poisson L1（T² · T⁵ = T⁷）等价于直接证明原 Korselt 计数 ≪ T^(2 + ε) 每 (r, n')。
+   * 前沿 3 — C3-255 跨纤维亚-1 均值计数：
+   * 局部二次剩余 / Legendre 筛法（BARRIER）：Sathe–Selberg 仅省 (log T)^(−c)，无法给出幂次节省。
+   * 固定 (c₁, c₂, a) 外层为 T^(9 − d)：在 d ∈ [1/2, 15/16] 上已 ≤ B₂ = T^(8 + d)（d = 15/16 时有 T^(7/8) 余量），但模 LP 上 U ≡ s' U₀ (mod L) 的进位项 m L² 产生锯齿非连续性（BARRIER，仅模 L² 严格线性）。
+   * 30 条并行线后的最终判断：
+   * 在单箱临界邻域框架下，所有经典解析/几何/谱黑盒均已被精确标定为 BARRIER 或回归原 Korselt 计数循环；后续唯有两条非黑盒新方向值得深攻：（a）保留 h 在内层的 Salié 二次根同余和（b³ t₁² ≡ kh (mod a²), a³ t₂² ≡ kh (mod b²)）直接攻破 T^(9 − d) 对角线与非对角线；（b）在固定 (c₁, c₂, a) 上把模 L² 线性结构与偏斜小 d ∈ (0, 1/2) 结合。
+8. Wave 10 增补（一阶与二阶 Salié 二次根同余式审计，2027-01-01，累计 33 条并行线）
+   * 1. 一阶 Salié 对偶公式精确验证（PROVED-CANDIDATE，gcd(h, ab)=1；TRAP，p | h）：
+   * 对奇无平方因子互素对 (a, b) 且 gcd(h, ab) = 1，对 c 模 Q = a² b² 做 Poisson 求和（符号约定 +kc/Q，Fourier 变换 w_hat(ξ) = ∫ w(u) e(−u ξ) du）并经精确模 p² Salié 求值，前因子为 C/(ab)（而非 C/(a² b²)），二次根同余式为 b³ t₁² ≡ kh (mod a²) 与 a³ t₂² ≡ kh (mod b²)。
+   * 数值基准测试：与直接 c-和在 (3,5), (3,7), (5,7), (7,11), (11,13) 上比对误差介于 4.26e-16 至 2.55e-13；CRT Salié 公式在 74/74 个互素 (a,b,h,k) 组上验证误差 ≤ 5.08e-14。
+   * 非互素 h 陷阱（TRAP）：当 gcd(h, ab) = 1 时，所有 p | k 项恒等消失；但当 p | gcd(h, k) 时，局部因子不消失：S(p·α', p·β'; p²) = p·S(α', β'; p)（退化为模 p Kloosterman 和），必须对非互素项单独跟踪。
+   * 2. 一阶 Salié 对偶 kh ≡ R(t₁, t₂) (mod a² b²)（BARRIER / CIRCULAR）：
+   * 在 X = T²¹ 下精确分数定标（目标 N_skew ≪ T⁷）：Q = a² b² = T^(12 − 2d)，K_dual = Q/C = T^(9 − 2d)，H = T^(5 − 4d/3)，乘积 M = H·K_dual = T^(14 − 10d/3)。Salié 平凡界为 T^(12 − 2d)（相比直接 c-和平凡界 T^(9 − d) 亏损 ab/C = T^(3 − d)）。
+   * 关于 (t₁, t₂) 的主项恒等消失（PROVED-CANDIDATE）：Ramanujan 和 c_{a²}(2)·c_{b²}(2) = 0（数值验证 ≤ 3.45e-29）。
+   * 分布水平硬墙：θ(d) = log_M(Q) = (12 − 2d)/(14 − 10d/3) 在 d = 0 时为 6/7 (0.8571)，在 d = 0.359 时为 16923/19205 (0.8812)，在 d = 15/16 时为 27/29 (0.9310) — 严格越过 Bombieri–Vinogradov (1/2) 与 Bombieri–Friedlander–Iwaniec (2/3)。
+   * 关于 (t₁, t₂) 拆 Cauchy–Schwarz 失败：即便假设每个 (t₁, t₂) 在 (k, h) 上取得完全平方根余项 (M/Q)^(1/2) = T^(1 − 2d/3)，若舍弃相位 e(2t₁/a² + 2t₂/b²)，求和仍给出 T^(11 − 4d/3) ≫ T⁷（落后目标 T^(4 − 4d/3)）。
+   * Poisson 对合循环（CIRCULAR）：对 k 做 Poisson 严格退回原 c-和；对 h 做 Poisson 将 H 展宽为 J = Q/H = T^(7 − 2d/3)（OPEN，需要 (j, k, t₁, t₂) 联合相消）。
+   * 3. 保留 h 在内层的二阶 Salié 对偶（BARRIER / CIRCULAR）：
+   * 目标 E = (1/H) ∑_{h,a,b} |S_{a,b,h}|² ≪ T^(8 + d)（原平凡界 T^(12 − d)，c₁ = c₂ 对角线 T^(9 − d)）。
+   * T^(9 − d) 对角线精确位置定位（PROVED-CANDIDATE / BARRIER）：100% 的 c₁ = c₂ 对角线通过 Plancherel 严格隐藏在 k₁ = k₂ 且同符号 (t₁₁ = t₁₂, t₂₁ = t₂₂) 的子和中，其定标精确为 ABC = T^(9 − d)（而非 T^(18 − 2d)）。在 (a, b) = (3, 5) 的完整互素群 (Z/225Z)* 上数值验证：直接均值 26.314748 与同符号对偶均值 26.314748 吻合至 9.24e-14，而反符号 (k₁ = k₂) 与非对角 (k₁ ≠ k₂) 项的均值恒等于 0。
+   * 正定性障碍（Positivity Barrier）：由于 E ≥ E_{c₁=c₂} ~ T^(9 − d)，任何对固定 (a, b) 二阶矩 E 的代数恒等变形、Poisson 对偶或 Salié 求值，在 d < 1/2 时均不可能突破 T^(8 + d)。
+   * 非对角 k₁ ≠ k₂ 定标：无相消为 T^(18 − 3d)；仅 √H 相消为 T^(31/2 − 7d/3)（d = 0.359 时为 14.6623）；仅 K_dual 相消撞 T^(9 − d)；平方乘积子轨迹 k₁·k₂ = 平方数在无相位抵消下已定标为 T^(9 − d)；唯有全量 √(K_dual² · H) 相消方能达到 T^(13/2 − d/3)（d = 0.359 时为 6.3803）。
+   * 4. Wave 10 后的战略转向（33 条线总诊断）：
+   * 所有固定 (a, b) 的二阶矩在 d < 1/2 时均撞不可约的 T^(9 − d) 对角线地板；所有模 a² b² 的单变量完备化均撞次平方根模数墙（√(Q) = T^(6 − d) ≫ C, H）或等差数列除数分布水平墙（θ = 0.857–0.881 ≫ 2/3）。
+   * 下一阶段未被阻断的新方向（Wave 11 候选）：直接在一阶和 N_skew = (K/q) ∑_{h,c,a,b} 上打破固定 (a, b) 的 Cauchy–Schwarz 框架，将 (h, c) 或 (h, b) 置于 Cauchy–Schwarz 外部，而将 (a, b) 或 (a, c) 置于内部。此举将对角线地板降至 (K/q)·H·C·√(AB) = T^(6 − d/2) ≪ T⁷（比目标富余整整 T^(1 + d/2)），同时在展开的平方内部保持 h 为严格线性（纯等比级数）。
+9. Wave 11 增补：打破固定 (a,b) Cauchy–Schwarz — 穷举划分矩阵、hb|ac 解耦与对抗审计（2027-01-01，3 条并行线）
+   * 1. 穷举 Cauchy–Schwarz 与 Hölder 划分矩阵（PROVED-CANDIDATE）：
+   * 在偏斜射线 X = T^21（A = T^(3 − d)，B = C = T^3，K = T^(1 + 4d/3)，q ~ T^6，H = q/K = T^(5 − 4d/3)，目标 N_skew ≪ T^7）下：
+   * 在 {h, a, b, c} 的全部 14 种非平凡二分划分（U 在外，V 在内）中，恰有 11 种在整个 d ∈ [0, 1/2] 上一致通过对角线检验 N_diag ≤ T^7；仅 hab|c、hac|b、hbc|a 彻底失败（BARRIER：d = 0 时 N_diag = 7.5；d = 0.359 时分别为 7.141、7.141、7.321）。
+   * 对所有 4 种将 h 置于外层的达标划分（h|abc、ha|bc、hb|ac、hc|ab），将 h 作为纯等比级数求和均带来通用的正向等分布缓冲垫 Cushion = H − (4 − 2d) = 1 + 2d/3（d = 0 时为 T^1；d = 0.359 时为 T^(1.2393)；d = 1/2 时为 T^(4/3)）。
+   * 更高阶的 Hölder 2r 阶矩（r ≥ 2）在 h 置于外层时会导致缓冲垫严格为负（BARRIER：r = 2 时，d = 0 处缓冲为 −3，d = 0.359 处为 −2.0427）。因此 Cauchy–Schwarz（r = 1）是唯一最优矩。
+   * 2. 权重分离、阿基米德平移与对抗循环性审计（CONFIRMED / NON-CIRCULAR / TRAP）：
+   * 在 (K/q)·w_hat(hK/q) 内部对 q = ab + (a + b)c 进行 Fourier + Taylor 分离仅引入 O(T^ε) 开销（CONFIRMED）。
+   * 阿基米德相移 H · T^(−7 − d/3) = T^(−2 − 5d/3) ≪ 1 在所有 d ≥ 0 上均可忽略（CONFIRMED）。
+   * 非循环性确认（NOT CIRCULAR with ∑_c N_c^2）：计数 M_count = #{(a₁, b₁, a₂, b₂, c) : ‖Δ_Phi‖ ≪ 1/H} 对应目标为 M_target = T^11（对于 hc|ab，与 d 无关！），启发式估计为 M_heur = T^(10 − 2d/3)；而 ∑_c N_c^2 定标为 T^(5 + 2d/3) — 比 M_heur 整整小一个 H = T^(5 − 4d/3) 因子。
+   * 零点轨迹与数值探针（奇数区间 [10, 25] 与素数区间 [11, 47]，H ∈ {10, 20, 50}）：对称交换 (a₂, b₂) = (b₁, a₁) 导致对角线翻倍（渐近无害，因对角线 N_diag = T^(6 − d/2) ≪ T^7）；在 x_c/q 的非平凡精确碰撞中（在素数 [11, 47] 上共 104/104 组）全部满足 q₁ = q₂，即 (a₁ + c)(b₁ + c) = (a₂ + c)(b₂ + c)，受控于 T^ε · #diag（无害）；排除对称交换后，实测计数与等分布启发式比值在素数 [11, 47] 上对所有 H 均紧贴 0.97–1.06，未发现隐藏的正维数碰撞族。
+   * Wave 12 待核对陷阱（TRAP）：Track 3 直接数值检测发现书写形式的 Phi(a, b; c) 在 (5, 7, 11)、(7, 11, 13)、(11, 13, 17) 上与 −overline{c²}/q 存在 O(1) 差异；在证明 M_count 界之前，必须字面重新核对将 Korselt x(a, b, c)/q 连接到 Phi(a, b; c) 的精确代数符号与因子。
+   * 3. 最强达标划分：hb|ac（h, b 置外；a, c 置内）与 Bézout 互反翻转（PROVED-CANDIDATE / OPEN）：
+   * 将 (h, b) 置于外层、(a, c) 置于内层，达成对角线 N_diag = T^(6 − d/2)（d = 0.359 时为 5.8205）与缓冲垫 T^(1 + 2d/3)（d = 0.359 时为 1.2393），同时将公分母降低整整 B² = T^6，从 a₁² a₂² b₁² b₂²（T^(24 − 4d)）削减至 Q = a₁² a₂² b²（T^(18 − 4d)，d = 0.359 时为 16.564，Q/H = T^(12.043)）。
+   * 通分去分母 Δ_Phi ≡ r / (a₁² a₂² b²) (mod 1)（|r| ≪ Q/H）使得 c₁ 与 c₂ 在模 a₁² 与 a₂² 下完全解耦：模 a₁² 下 a₂² · b · overline{a₁ + c₁} ≡ r (mod a₁²)（c₂ 消失）；模 a₂² 下 −a₁² · b · overline{a₂ + c₂} ≡ r (mod a₂²)（c₁ 消失）；模 b² 下 a₁² a₂² (overline{a₁(b + c₁)} − overline{a₂(b + c₂)}) ≡ r (mod b²)。
+   * 已验证的 Phi(a, b; c) Bézout 互反恒等式（150/150 零误差）：Phi(a, b; c) ≡ −overline{a²}/(b(a + c)) − overline{b²}/(a(b + c)) + O(T^(−12 + 2d)) (mod 1)，以及 Phi(a, b; c) ≡ −overline{a²}/(bc) + overline{a}/(bc²) − overline{b²}/(ac) + overline{b}/(ac²) + O(T^(−9 + 2d)) (mod 1)，两者的余项尾部均严格 ≪ H^(−1) = T^(−5 + 4d/3)。
+   * 状态（OPEN）：利用解耦同余式与互反翻转，在 hb|ac 上严格证明所需的丢番图正向计数节省 T^(4 − 2d)（处于启发式之上的 T^(1 + 2d/3) 缓冲垫内）。
+10. Wave 12 Addendum (2027-01-01): Exact Korselt-to-Phi Reconciliation, 4-Term Linear-Modulus Decomposition, and hb|ac & ab|hc Audits (3 Tracks)
+   * 1. Exact Korselt-to-Phi Identity Reconciled (PROVED-CANDIDATE — Wave 11 Discrepancy Closed)：
+   * For pairwise coprime (a, b, c) and q = ab + (a + b)c = (a + c)(b + c) − c², the Korselt congruences collapse to q·m + (a + b + c) ≡ 0 (mod abc), and the exact modular reciprocity identity is: Phi(a, b; c) := overline{b(a + c)}/a² + overline{a(b + c)}/b² ≡ x(a, b, c)/q + (a² + ab + b²)/(a² b² q) (mod 1), where x(a, b, c) (mod q) has three equivalent exact forms: x(a, b, c) ≡ −(a² + ab + b²)·overline{a² b²} ≡ overline{ab} − overline{c²} ≡ (a + b + c)·overline{abc} (mod q).
+   * Furthermore, m₀/(abc) ≡ Phi(a, b; c) − (a² + ab + b²)/(a² b² q) − (a + b + c)/(abc·q) (mod 1), with both Archimedean error terms O(T^(−12 + 2d)) ≪ H⁻¹ = T^(−5 + 4d/3).
+   * Numerical confirmation: Verified 200/200 on random pairwise-coprime triples (exact Fraction difference == 0), 20/20 balanced/unbalanced coprime triples, and 7/7 actual C₃ Carmichael numbers (561, 1105, 1729, 2465, 2821, 6601, 8911).
+   * Exact cause of Wave 11 Track 3 TRAP: −overline{c²}/q differs from Phi(a, b; c) by exactly +overline{ab}/q (mod 1).
+   * 2. h-Inside Bilinear Partitions (ab|hc, bc|ha, abc|h) & 4-Term Linear-Modulus Decomposition：
+   * 4-Term Linear-Modulus Decomposition (PROVED-CANDIDATE): Bézout reciprocity + CRT eliminates the a², b² square-modulus obstruction completely on the coprime locus: Phi(a, b, c) ≡ −overline{a²(a + c)}/b − overline{b²(b + c)}/a − overline{c² b}/(a + c) − overline{c² a}/(b + c) + O(T^(−12 + 2d)) (mod 1).
+   * abc|h partition (BARRIER — strictly circular): Reduces to N_count ≪ T^(5 + d), strictly harder than target T⁷ by T^(2 − d).
+   * ab|hc (U = (a, b), V = (h, c)) & bc|ha (U = (b, c), V = (h, a)) (OPEN / BARRIER for pointwise-in-U bounds): Non-circular, and partial diagonal h₁ = h₂ passes trivially (margin 1 + 2d/3). However, even oracle sqrt(|U|) cancellation (triangle inequality on V²) leaves a positive deficit above M_targ: +1 − 3d/2 (+0.4615 at d = 0.359) for ab|hc, and +1 − 2d (+0.2820 at d = 0.359, vanishes at d = 1/2) for bc|ha. Joint cancellation in V² is strictly required.
+   * 3. Hostile Audit of hb|ac (r-Congruence) & New q₁ q₂ Reduction (CIRCULAR / BARRIER / OPEN)：
+   * Poisson-in-r on hb|ac (CIRCULAR): Because R = Q/H = T^(13 − 8d/3), Poisson summation in r mod Q = a₁² a₂² b² has dual length Q/R = H = T^(5 − 4d/3) and inverts identically back to the original h-sum ∑_{h ~ H} e(h·Δ_Phi).
+   * Nonlinearity & dropping mod b² (BARRIER): Coupled congruences r(a₁ + c₁) ≡ a₂² b (mod a₁²) and r(a₂ + c₂) ≡ −a₁² b (mod a₂²) are bilinear/hyperbolic; dropping mod b² forfeits T⁶ and blows up to T^(16 − 2d/3) ≫ T¹¹. Raw Bézout reciprocity inflates the denominator from Q = T^(18 − 4d) to Q_rec = T^(21 − 2d).
+   * New Lead for Wave 13 — q₁ q₂ Reduction (OPEN): Substituting Phi(a_i, b; c_i) = x_i/q_i + O(T^(−12 + 2d)) into hb|ac slashes the common denominator from Q = T^(18 − 4d) down to q₁ q₂ = T¹² (a T^(6 − 4d) reduction, with |r| ≤ R_q = q₁ q₂/H = T^(7 + 4d/3)), while the factorization map (a_i + b)(c_i + b) = q_i + b² ~ T⁶ loses only T^ε via the divisor bound. Combining this q₁ q₂ reduction with the explicit residue x_i ≡ overline{a_i b} − overline{c_i²} (mod q_i) or combining the 4-term linear-modulus decomposition with spectral/Kloosterman averaging on bc|ha is the sharpest remaining frontier.
+11. Wave 13 Addendum (2027-01-01): (u,v,b) Coordinate Reduction on hb|ac & Spectral/Double-CS Audit on bc|ha (3 Tracks)
+   * 1. Exact (u, v, b) Coordinate Identity on hb|ac (PROVED-CANDIDATE — 200/200 Verified Independently)：
+   * For fixed b ~ T^3, setting u = a + b, v = c + b, s = u + v = a + c + 2b, q = uv − b^2 gives: x(a, b, c) ≡ (s − b) · overline{b^2(2b − s)} (mod q), so x (mod q) depends on (u, v) solely through their sum s and the modulus q = uv − b^2.
+   * 2. Hostile Audit of Mechanisms A & B on hb|ac (TRAP / BARRIER) vs. Mechanism C (OPEN)：
+   * Mechanism A ((2b − s) multiplication, TRAP / CIRCULAR): While ((2b − s)·x)/q ≡ m/b^2 + (s − b)/(b^2 q) (mod 1) holds identically (200/200), the resulting arc ‖(2b − s)·theta − m/b^2‖ ≤ T^(−2 + 4d/3) is 100% VACUOUS because 1/b^2 = T^(−6) ≪ T^(−2 + 4d/3), putting b^2·|2b − s|/H = T^(4 + 4d/3) integers m in every arc. Re-imposing m ≡ −(s − b)·overline{uv} (mod b^2) is strictly CIRCULAR.
+   * Mechanism B (pairwise clearing by b^2(2b − s_1)(2b − s_2) or D_2 = b^2(2b − s_2), BARRIER): Multipliers exceed H by T^(7 + 4d/3) and T^(4 + 4d/3), making standalone Diophantine bounds vacuous.
+   * Mechanism C (sharpest surviving hb|ac target, OPEN): Fixing (b, a_1, c_1, s_2) reduces ‖x_2/q_2 − theta‖ ≤ 1/H to a single quadratic congruence mod D_2 = b^2(2b − s_2) ~ T^9: M_2·(u_2(s_2 − u_2) − b^2) ≡ −(s_2 − b) (mod D_2), with M_2 in an interval I of length D_2/H = T^(4 + 4d/3) and a_2 ~ T^(3 − d). By CRT this splits into M_2·a_2^2 ≡ b (mod 2b − s_2) and M_2·(a_2 c_2 + b(a_2 + c_2)) ≡ −(a_2 + c_2 + b) (mod b^2). Notably |I| = T^(4.479) at d = 0.359 sits right at √D_2 = T^(4.5), while a_2 = T^(2.641) < T^(4.5). Exploiting mod b^2 alone gives T^(13 − 2d/3) ≫ T^11; full mod D_2 equidistribution hits T^(10 − 2d/3) ≪ T^11.
+   * 3. bc|ha 4-Term Linear-Modulus, Double CS & Spectral Applicability Audit (BARRIER / OPEN)：
+   * 4-term linear-modulus identity verified 200/200 with h·rem = O(T^(−7 + 2d/3)) = o(1).
+   * Double Cauchy–Schwarz with (h_1, h_2, a_1, a_2) outside (BARRIER): Diagonal hits T^(19 − 14d/3), missing M_targ = T^(18 − 8d/3) by +1 − 2d (+0.2820 at d = 0.359). Any CS treating (h_1, h_2, a_1, a_2) as unstructured outer variables cannot beat M_targ because |BC| = T^6 < T^(8 − 4d).
+   * Direct KMS / FKM / Deshouillers–Iwaniec (BARRIER): The 4-term phase simultaneously couples 4 distinct variable moduli (b, a_1, a_2, a_1 + c, a_2 + c, b + c), giving a fixed composite b-modulus Q_b = T^(12 − 2d) ≫ B = T^3, outside the range of single-modulus trace-function and Kuznetsov black boxes.
+   * Partial diagonal PD(a_1 = a_2) exact linear reformulation (PROVED-CANDIDATE, 200/200; count OPEN): Clearing denominators eliminates all modular inverses into b ≡ m(a + c) (mod a^2) and a ≡ m(b + c) (mod b^2) (|m| ≤ T^(7 − 2d/3)), which eliminates c to (m + 1)(b − a) = v·b^2 − u·a^2. Proving #{(a, b, c) : ‖Phi‖ ≪ 1/H} ≪ T^8 (saving T^(1 − d) over ABC = T^(9 − d)) remains OPEN.
+   * 4. Consolidated Map After 13 Waves (42 Parallel Tracks)：
+   * Every black-box Fourier, Kloosterman, Salié, divisor-in-AP, single-modulus spectral (DI/FKM/KMS), (a, b)-fixed second moment, higher Hölder moment, and double-CS-over-unstructured-outer-variables route on the skew ray d ∈ (0, 0.359] is now rigorously mapped and either closed or reduced to a single sharp open bottleneck.
+   * The two cleanest remaining non-circular open problems for true C_3(X) ≪_ε X^(1/3 + ε) are:
+   * (I) Mechanism C quadratic-congruence bilinear bound: counting (M_2, a_2) in I × [T^(3 − d)] satisfying M_2·(u_2(s_2 − u_2) − b^2) ≡ −(s_2 − b) (mod b^2(2b − s_2)) with |I| = T^(4 + 4d/3) ~ √D_2.
+   * (II) Smooth h-energy / linear-congruence divisor count for PD(a_1 = a_2) and (a_1, a_2, b, c) via (m + 1)(b − a) = v·b^2 − u·a^2 without applying Cauchy–Schwarz before summing h.
+12. Wave 14 Addendum (2027-01-01): Catch-Up to C3-284 (e436ce9ad0), Hostile Audit of C3-281..284, and New Unconditional Small-u Pruning & j-Elimination on C3-284 (3 Tracks)
+   * 1. Remote Repository Catch-Up (Run-Tao/Math-Run main @ e436ce9ad0, C3-257 through C3-284)：
+   * Global unconditional candidate exponent remains unchanged at 178/525 = 1/3 + 1/175 (C3-136); endpoint C₃(X) ≪_ε X^(1/3 + ε) remains OPEN.
+   * C3-274 independently derived our Wave 9 compact phase formula m₀/P ≡ overline{c(a + b)}/b² + overline{b(a + c)}/c² − (b + c)/(a b² c²) (mod 1).
+   * C3-280 and C3-281 (CONFIRMED via exact Fraction) proved uniform strict power saving O_{D,ε}(X^(1/3 − 1/150 + ε)) for first-residue tuples on EVERY proper bounded-degree algebraic shape surface S(a,b,c) = 0, uniformly in coefficients (exact threshold δ < 1/129).
+   * C3-282 (CONFIRMED / scoped BARRIER) constructed an unbalanced prime-free family (c ~ (ab)², 9 | am + 1) obstructing global relaxed surface covers (JD ≫ X^(2/33 − o(1))), plus two balanced critical-scale nonsquarefree Pell families (Chebyshev AP and non-AP e = (−8, 3, 5)). Hostile audit confirmed C3-282 does NOT kill C3-283, C3-284, or our Waves 11–13 skew-ray targets (0 hits on hb|ac Mechanism C; generic solutions on PD(a₁ = a₂)).
+   * C3-283 (CONFIRMED across 8,140 small-box tests, 0 failures) proved the nonzero integer shape interpolation carrier E = g³ · Δ² · m − g² · N(t/g) ≠ 0 with P | E, forcing y ≫ t^(5/18) for g = 1, balanced m ~ t^(4/3).
+   * C3-284 (CONFIRMED conditional reduction, no circularity, no diagonal floor) reduced the comparable hard box (X = T²¹, A = T^(3 − δ), B = C = T³, M = T^(4 + δ/3), 0 ≤ δ ≤ 0.1) to two open sufficient criteria:
+   * (1) Direct signed branch count: ‖(1 + az) · inv_{a²}(q + as)/a²‖ ≪ 1/A counted at cost ≪_ε T^(7 + ε);
+   * (2) Full carried-bin energy: ∑_a E_a = ∑_a ∑_{n mod a²} C_a(n)² ≪_ε M · B² · ρ^(−4/3) = T^(10 + 5δ/3 + ε) (diagonal T^(9 − δ), random collision floor B⁴/A = T^(9 + δ), exact slack identity log_T(E_target/E_heur) = 2M − 7 = 1 + 2δ/3).
+   * 2. New PROVED-CANDIDATE Results Directly on C3-284 (Wave 14 Track 2)：
+   * Exact divisor factorization for (a, u, t) (verified 500/500): setting t = j − a · u = v · q − a · z gives u · q − t · s = a, 0 < t < q, and (u · b − t)(u · c − t) = t² + a · u > 0.
+   * Unconditional small-u pruning on BOTH C3-284 targets:
+   * Direct branch count (2): u ≤ T^((1 + δ)/2) is pruned unconditionally to ≤ T^(7 + ε).
+   * Carried-bin energy (4): u ≤ T^((1 + 8δ/3)/4) is pruned unconditionally to ≤ T^(10 + 5δ/3 + ε).
+   * Elimination of j and z in the C3-284 carry-bin congruence (verified 300/300): substituting j ≡ 1 − n · d (mod a²) into u · d = s · j + a yields (u + n · s)(q + a · s) ≡ s + a (mod a²), with gcd(u + n · s, a) = 1 whenever gcd(a, s) = 1.
+   * Confirmed barriers on C3-284: C3-278 small pair-denominator (D ≤ T^(7/6)) is disjoint from the hard box (d_pair ≥ T^(2 − 4δ/3)); C3-284 Section 3 uniqueness bound yields T¹⁵ at δ = 0 (no saving over E_triv); direct mod-a reduction of branch (2) stalls at T^(9 − δ).
+13. Wave 15 Addendum (2027-01-01): Doubled Unconditional Small-u Pruning on C3-284, Second-Digit z-Elimination, Small-|r|/|t_0| Pruning & Mechanism C Circularity Audit (3 Tracks)
+   * 1. New PROVED-CANDIDATE Results on C3-284 Carried-Bin Energy E_a (Wave 15 Track 1)：
+   * Simplified carry-bin congruence & modular hyperbola (verified 500/500 for gcd(a, s) = 1)：
+   * n*(q + a*s) ≡ 1 − t − a*u (mod a²),
+   * (n*s + u)*(t + a*u) ≡ u − a*n (mod a²), with automatic gcd(n*s + u, a) = 1 and gcd(u, s) = 1.
+   * Hostile Referee TRAP (verified 500/500)：when gcd(a, s) > 1, dividing s*(t + a*u + n*(q + a*s) − 1) ≡ 0 (mod a²) by s holds ONLY modulo a² / gcd(a², s) (fails mod a² on 194/194 cases with gcd(a, s) > 1).
+   * Exact CRT pointwise bound C_{a,u}(n) ≪ B (zero eps)：fixing (a, u, n, s) with gcd(a, s) = 1 uniquely determines q mod a²*s ~ T^(9 − 2δ) ≫ B² = T⁶, giving ≤ 2 pairs (b, c) per s ~ B.
+   * Exact total count ∑_{a ~ A, u ≤ U} C_{a,u} ≪ U * B² (zero eps)：fixing (u, b, c) fixes a ≡ u*q (mod s) in O(1) ways since A ≤ B.
+   * DOUBLED unconditional small-u pruning on C3-284 carried-bin energy (4) (for gcd(a, s) = 1)：By Cauchy–Schwarz, ∑_a ∑_n (∑_{u ≤ U} C_{a,u}(n))² ≤ U * B * (U * B²) = U² * T⁹ ≪ T^(10 + 5δ/3) holds unconditionally for ALL u ≤ T^(1/2 + 5δ/6) (doubling Wave 14's T^(1/4 + 2δ/3): 0.25 → 0.50 at δ = 0, 0.3167 → 0.5833 at δ = 0.1).
+   * Conditional Weil hyperbola bound：pushes U_max to T^(1/2 + 4δ/3) pending rigorous gcd(u − a*n, a²) stratification.
+   * Empirical collision check (a = 41, 61, 83)：off-diagonal / heuristic ratio hugs 0.904–1.080.
+   * BARRIER on generic u：Pointwise C_{a,u}(n) bounds + CS in u cannot reach generic u ~ B = T³ (same-u diagonal already ~ A*B³ = T^(12 − δ) ≫ T^(10 + 5δ/3)); eliminated-n pair congruence faces t_i / a² = T^(2δ) wrap-around.
+   * 2. New PROVED-CANDIDATE Results on C3-284 Direct Branch (2) (Wave 15 Track 2 & Hostile Referee)：
+   * Exact z-eliminated second-digit congruence (verified 500/500)：r*(q + a*s) ≡ 1 + a*z (mod a²) is equivalent to r*q − 1 = a*t_0 and s*(t_0 + r*s) ≡ 1 + y*q (mod a) (with y = inv_s(b²) in [1, s)), lifting to q*(r*s − a*y) ≡ s + a*(1 − r*s²) (mod a²).
+   * Unconditional small-|r| pruning (CONFIRMED by Hostile Referee)：ALL 1 ≤ |r| ≤ T¹ are pruned unconditionally to O(T^(7 + ε)) via divisor bound on a | (r*b*c − 1) (r = 0 impossible).
+   * Unconditional small-|t_0| pruning：ALL |t_0| ≤ T^(4 + δ) are pruned unconditionally to O(T^(7 + ε)) via divisor bound on r*b*c = a*t_0 + 1.
+   * Remaining OPEN regime on Direct Branch (2)：T¹ < |r| ≪ T^(3 − δ) and T^(4 + δ) < |t_0| ≪ T⁶, requiring a coupled two-modulus bound linking mod a² with y*b² ≡ 1 (mod s).
+   * 3. Wave 13 Mechanism C Completion — Officially Closed (BARRIER & CIRCULAR, CONFIRMED)：
+   * Pointwise completion failure (BARRIER)：Pointwise completion in M₂ mod D₂ = b²(2b − s₂) ~ T⁹ gives error √D₂ = T^(9/2) > |I| = T^(4 + 4d/3) for all 0 ≤ d < 3/8 = 0.375.
+   * Poisson involution circularity (CIRCULAR)：Poisson summation in M₂ mod D₂ has dual length L = D₂ / |I| = H = T^(5 − 4d/3) and inverts identically back to the original h-sum (exact CIRCULAR involution, numerically verified to 1.08e-16).
+   * 4. Current Sharpest Frontier After 15 Waves (48 Parallel Tracks)：
+   * Localizing on C3-284's two exact open targets：
+   * (A) Carried-bin energy E_a on generic u in (T^(1/2 + 5δ/6), T³]: exploit the n₁-lift congruence n₁*q + n₀*s + u + Q ≡ 0 (mod a) or factorability s² − 4q = (c − b)² averaged over a ~ A without discarding n-averaging via pointwise C_{a,u}(n) bounds.
+   * (B) Direct branch (2) on T¹ < |r| ≪ T^(3 − δ): exploit the z-eliminated two-modulus system q*(r*s − a*y) ≡ s + a*(1 − r*s²) (mod a²) coupled with y*b² ≡ 1 (mod s).
+14. Wave 16 Addendum (2027-01-01): Catch-Up & Audit of C3-285/286 (5a51ea5d2d), Unconditional Bounded Cross-Slope Determinant Bound, and True-Window r_1 in {0,1} Localization (3 Tracks)
+   * 1. Remote Repository Catch-Up & Hostile Audit (Run-Tao/Math-Run main @ 5a51ea5d2d; Antigravity PR #10 & Codex PR #7 unchanged)：
+   * C3-285 (CONFIRMED): For fixed k, any real affine line in normalized shape space has O_eps(X^eps) distinct positive pairwise-coprime solutions; nonvertical ruled-surface cover budget J <= (ABC)^(1/3)*X^(o(1)) = T^(3 − delta/3 + o(1)) suffices; finite-field synthetic cloud c ≡ a^2 + D*b^2 + k + lambda (mod p) proves line occupancy + coprimality alone cannot force the cover without arithmetic coupling to k.
+   * C3-286 (CONFIRMED): Uncapped, unmasked first moment sum d ≪_eps X^eps * L (L = A*M^2/B = T^(8 − delta/3)) and uncapped same-approximate-slope (e = u*v' − u'*v = 0) near-pair mass ≪_eps X^eps * L (strictly below centered-variance target L*rho^(−1/3) = T^8 by rho^(1/3)). Hostile audit verified all 177/177 actual solutions and 100/100 random triples; remaining open bottleneck is distinct-slope (e ≠ 0) centered variance.
+   * C3-281 & C3-283 Updates (CONFIRMED): C3-281 quantifies uniform fourth-power degree budget O_eps((1+D)^4 * X^(1/3 − 1/150 + eps)); C3-283 positive variance digit z*ell = 2*E*L + g*Delta^2*J and fixed-gap resultant verified 600/600 with 0 failures, plus unequal-label deletions gcd(p,q) ≥ rho^(−4/3) and c − b ≤ A*rho^(1/3).
+   * 2. New PROVED-CANDIDATE Results from Wave 16 Track 2：
+   * Unconditional Bounded Cross-Slope Determinant Bound Extending C3-286 (verified algebraically 200/200)：From tau = h*n' − h'*n = d*d'*e + h − h' and v*tau ≡ d'*e*n (mod u) (gcd(u,v)=1), combined with C3-286's first moment sum d ≪_eps X^eps*L and symmetry (d,u,v) <-> (d',u',v'), the uncapped, unmasked center list satisfies #{ordered pairs : 0 < |u*v' − u'*v| ≤ E_0, min(d, d') ≤ D_0, |xi − xi'| ≤ Delta_0} ≪_eps X^eps * L * E_0 * (1 + rho * D_0).
+   * Specialization: At D_0 = rho^(−1) = B/A = T^delta and E_0 = rho^(−1/3) = T^(delta/3), ALL near pairs with 0 < |e| ≤ rho^(−1/3) and min(d,d') ≤ rho^(−1) contribute ≪_eps X^eps * L * rho^(−1/3) = O_eps(X^eps * T^8), unconditionally meeting C3-286's variance budget with zero cancellation needed!
+   * Exact loss diagnosis (BARRIER for large e): Loses factor B = (B/A)*A = T^3 vs heuristic L*E_0/B (from rounding rho*d ≤ 1 to 1 and allowing any divisor a' | n'−1 without enforcing a' | h'+m'). Remaining open determinant range: e in (rho^(−1/3), H_ctr] = (T^(delta/3), T^(4 − 2*delta/3)].
+   * Sharper True-Window Localization of C3-284's r (verified 32/32)：On the actual short window m ~ M ≪ Q = B^2, n_car_signed = floor(h/s) ~ J = A*M/B^2 = T^(1 − 2*delta/3) ≪ A = T^(3 − delta) (a factor Q/M = T^(2 − delta/3) tighter than C3-284's relaxed |r| ≪ A). Thus r = v + O(J) with 1 ≤ v ≤ a+1, forcing the base-a lifted digit r_1 = floor(r/a) in {0, 1} unconditionally for large T, with base-a lift congruence r_1*q*s + s*Q_0 − q*y ≡ 1 − r_0*s^2 (mod a).
+   * 3. Summary Status After 16 Waves (51 Parallel Tracks)：
+   * All Waves 1–16 handoffs archived locally and pushed to a dedicated gemini/ feature branch on Run-Tao/Math-Run (leaving main and all collaborator PRs untouched).
+15. Waves 17–19 Addendum (2027-01-01): Full-Repo Catch-Up (Codex PR #7 Merged, Dot C3-287..C3-338), Hostile Audits, and New Reversed-Order Rational S(u/v) Pruning on C3-336
+   * 1. Full-Repo Catch-Up as of 2027-01-01 18:05 Beijing Time：
+   * Global unconditional upper-bound candidate remains unchanged at 178/525 = 1/3 + 1/175 (C3-136); endpoint C₃(X) ≪_ε X^(1/3+ε) remains OPEN.
+   * Main (7944c68f42): Merged Codex PR #7 (C3-Codex-16..19, which built directly on Gemini Wave 16 Section 2.1 and Dot C3-286/290, dropping the actual-tuple center cutoff to d_* ≥ ρ^(−1/3) = T^(δ/3), proving uncapped adaptive determinant lists |e| ≤ ρ^(−1/3)·min(max(d, d'), ρ^(−1/2)), verifying C3-289's 1/4 and 2/7 fixed-degree shape-surface bounds, and lifting proper polynomial loci to 5 variables F(a,b,c,m,k)=0 at X^(1/3)).
+   * Main C3-287..289 (CONFIRMED): C3-289 drops arbitrary fixed-degree shape surfaces to X^(1/4+ε) (nonvertical) and X^(2/7+ε) (whole surface); C3-287 deletes low-denominator rational t major arcs v ≤ B^(1/4)·ρ^(1/6); C3-288 disproves uniform arbitrary-complex-coefficient diagonal-frame bounds by power gap T^(2δ/3) (BARRIER).
+   * Antigravity: Unchanged at PR #10 (Round 5, 646b7091a9).
+   * Dot Working Branch dot/c3-reviewed-20270101 (93427f7e24 -> C3-338): Surged through C3-311..338 into a signed centered-x covariance & common-residual discrepancy framework.
+   * 2. Independent Hostile Referee Audits of Dot C3-334..338 (ALL CONFIRMED)：
+   * C3-334 (CONFIRMED): Exact zero-integral signed common-residual discrepancy kernel K(θ) verified to 1.08e-15 (Plancherel) and 108/108 arithmetic congruences; relative linearization error ≤ T^(−17/6). Remaining signed CRT-weighted sum is OPEN.
+   * C3-335 (CONFIRMED): Integrated rational major arcs A(D₀) proved for D₀⁴ + ρ^(−2)·D₀² ≤ B/K (in particular D₀ ≪ (B/K)^(1/4)), covering sparse fraction T^(−2 − δ/3) of the t-dyad; minor-arc complement is OPEN.
+   * C3-336 (CONFIRMED): Joint 2D homogeneous exponential sum S(w) gives C(q) ≪ X^ε·(L₀² + N'·√(L₀/q) + N'·√(q/L₀)) and extends signed a-gap covariance to G ≤ A·ρ^(10/9)/(C₀^(2/3)·P^(1/3)) = T^(5/3 − 20δ/9) (balance T^(5/3)). Verified numerically with 0 violations across 216 occupancy tuples (max ratio 0.4657) and 210 S(w) tuples (max ratio 0.4931), plus 300 exact algebraic checks.
+   * C3-337 & C3-338 (CONFIRMED on spot-check): C3-337 proves signed outer-determinant cancellation (energy ≪ X^ζ · T^(−1) · L) on C3-332's coprime coherent progressions for r = (h,h') ≥ H·X^η/C₀ (small r ≪ H/C₀ remains OPEN); C3-338 sets up the weighted square-root / short rectangular divisor fourth-moment chart (A = B = X_*^(3/10) vs Ivic X_*^(3/8), fourth moment OPEN).
+   * 3. New Wave 19 PROVED-CANDIDATE Result Extending C3-336 (Track 2 — Verified 20/20 + Exact Fraction)：
+   * Reversed-order rational 2D homogeneous exponential sum S(u/v) on C3-336: Holding (a, Δ) fixed with rational frequency w = a·(a+Δ)/Δ = u/v (gcd(u,v)=1, v = Δ/gcd(Δ, a²)), exact divisibility v | E_v = D₁·D₂ − u² = v·E'_v saves a full factor of v, giving: S(u/v) ≪_ε X^ε · [N'^(3/2)/√(w) + v·√(N'·w)].
+   * Unconditional small-reduced-denominator pruning inside C3-336's open far-a range G in (G_cut, A·ρ^(2/3)]：
+   * Term 1 clears C3-336's T^(5/3) cutoff all the way to G ≤ A·ρ^(2/3) (T³ at δ=0, T^(3 − 5δ/3) at δ>0).
+   * Term 2 clears target P·A·K·H·ρ^(−1/3) unconditionally for ALL v = Δ/gcd(Δ, a²) ≤ T^(1 + 5δ/3) (conservative with C₀ BV factor), pruning all composite far-a gaps sharing large gcd(Δ, a²) ≥ G / T^(1 + 5δ/3).
+   * Exact duality barrier (BARRIER): For generic coprime v ~ G = A at δ=0, reversed-order hits T¹⁴ vs target T¹² — matching C3-336's T¹⁴ identically (while strictly tighter than C3-336 at δ>0 by T^(4δ) balance / T^(29δ/6) high dyad).
+   * C3-335 p-averaged L² major-arc attack (CONDITIONAL / BARRIER): Diagonal reaches disjoint-arc limit D₀ = (B/Q)^(1/2) = T^(3/2), but off-diagonal m₁ ≠ m₂ requires C3-334's open correlation bound.
+   * 4. Sharpest Remaining Open Bottlenecks Across All Branches (After 19 Waves / 60 Parallel Tracks)：
+   * (1) C3-336 far a-gap generic coprime v = Δ/gcd(Δ, a²) > T^(1 + 5δ/3) in G in (T^(5/3 − 20δ/9), A];
+   * (2) C3-337 short coprime progressions r = (h,h') ≪ H/C₀;
+   * (3) C3-334 signed common-residual discrepancy / C3-335 minor arcs q > (B/K)^(1/4);
+   * (4) C3-338 short rectangular divisor fourth moment at A = B = X_*^(3/10).
+Wave 20 Handoff (2027-01-01 18:49 — Dot C3-339..C3-368 Catch-Up, Hostile Audit & Bottleneck Attacks)
+   * 1. Live Remote Repo Snapshot (Run-Tao/Math-Run, checked 2027-01-01 18:45)：
+   * Global unconditional candidate: unchanged at 178/525 (C3-136, PROVED-CANDIDATE); true 1/3 remains OPEN.
+   * Branch dot/c3-reviewed-20270101 live tip: commit 9cf80b7771 (2027-01-01T10:44:43Z, C3-368-x-intermediate-self-dual-transfer.md), landed 54 seconds after index commit eceffda327 so C3-368 is not yet indexed in RESEARCH_INDEX.md. Total 30 new notes since C3-338 (C3-339 through C3-368).
+   * 2. Architecture of Dot's Newest Wave (C3-363 through C3-368)：
+   * C3-363 (8575c51de9, PROVED-CANDIDATE restricted): Small label-gap (|d| ~ D != 0) sparse k resonances; endpoint-compatible when (1+M)(1+DK/B) << (K C_0 rho^{-1/3})^{1/2}.
+   * C3-364 (f5f598143a, PROVED-CANDIDATE restricted): Intermediate determinant dyads; section 6 second Poisson in m' removes the positive V/K near-pair density term even for sharp t endpoints, reaching U = tBH << T^{2/3 + delta/9} C_0^{2/3} (T^{2/3} at balance).
+   * C3-365 (084f745c3e, PROVED-CANDIDATE finite-field; BARRIER/OPEN real transfer): Prime q >= 7 parabolic shear correlation << q (t not in {0, +-1}), parabolic average O(q Delta^{1/2}), generic graph line O(q + Delta q^{1/2}) with at most 2 exceptional offsets. Barrier: real conormal parabola coefficient involves sqrt(vwk'/k) not in (1/q)Z.
+   * C3-366 (b256c3b247, PROVED-CANDIDATE restricted): Uniform off-diagonal (d != 0) low determinant-frequency band via joint (h,h') Poisson + 1D signed t-stationary phase; cutoff m_frak << (B/K)^{1/3} rho^{-5/9} C_0^{2/3} = T^{2/3 + delta/9} C_0^{2/3} (exact match with C3-364 section 6).
+   * C3-367 (649ba2f0db, PROVED-CANDIDATE / BARRIER): Selected large-denominator dyads q ~ Q >= H; natural arcs work for U >= B^{8/9} at balance, but absolute-per-arc coverage fraction f = Theta Q^2 / (B H^2) hits a hard budget barrier f << T^{-1} U^{-1/2} (T^{-1} at U=1, T^{-5/2} at U=B).
+   * C3-368 (9cf80b7771, new tip, PROVED-CANDIDATE smooth t only; BARRIER self-dual at U ~ B): Unifies and supersedes smooth-t intermediate upper cutoffs via 3 exact Poisson/stationary steps recovering the exact affine radical a-gap action ((n'(1+la'^2))^{1/2} - (n(1+pa^2))^{1/2})^2 / d (including d=0). Transfers to C3-339 (all gaps) up to U << B K^{-1/2} rho^{4/3} = T^{5/2 - 2 delta} (T^{5/2} at balance), and to C3-343 (far gap G ~ A) up to U << B K^{-1/3} rho^{22/9} C_0^{-5/3} (T^{8/3} at balance). Maps back to generic high-product signed radical covariance at U ~ B.
+   * 3. Wave 20 Track 3 Hostile Referee Verdicts (C3-364 through C3-367)：
+   * C3-364: CONFIRMED (all SymPy identities residual 0, all Fraction exponents verified, no circularity or sharp-endpoint trap).
+   * C3-365: CONFIRMED (all SymPy identities residual 0; 442 small-box numerical cases across q in {7,11,13,17,19}: 210 shear correlations max |Corr|/q = 3.0812, 232 graph lines max 2 exceptions, 0 violations).
+   * C3-366: CONFIRMED (all SymPy identities and Fraction exponents verified; d=0 explicitly excluded).
+   * C3-367: CONFIRMED / BARRIER (all Fraction exponents verified; no coprimality loss; hard coverage budget barrier f <= T^{-1} down to T^{-5/2}).
+   * 4. Wave 20 Track 2 Direct Bottleneck Attacks & Structural Diagnostics：
+   * Verified exact equivalence U_366 == U_364_6 == T^{2/3 + delta/9} C_0^{2/3} and gap-by-gap coverage |d| <= T^{11/3 - u} at balance.
+   * Attack 1A (BARRIER): Standard 1D exponent pairs on C3-364 section 6 m-sum all give U_max <= T^{41/62} < T^{2/3}.
+   * Attack 1B (PROVED-CANDIDATE identity, OPEN bilinear): Exact B-process in m yields separable dual phase Phi(r) = -r(na^2/d) + (2aa'/d) sqrt(rjnn').
+   * Attack 2 (PROVED-CANDIDATE identity & diagonal; BARRIER for u > 1): C3-366 t-stationary action simplifies to exact perfect square F(t_*) = (sqrt(Dj) - sqrt(l D'))^2 / d (structurally explaining C3-368's radical action). 1D vdC/B-process in k is a barrier. Cauchy-Schwarz in k keeping (k',j,l) inside has diagonal fitting Target for all u <= 3 (equality at U=B=T^3) and exact multiplicative collision k'_1 l_1 = k'_2 l_2 for j_1=j_2, but taking absolute values outside sum_{1,2} |Sigma_k(1,2)| hits a hard barrier at u=5/6 (sqrt(K) saving) and u=1 (full O(1) saving).
+   * 5. Exact Remaining Open Frontier：
+   * Smooth-t upper intermediate self-dual window: T^{5/2 - 2 delta} << U << B (all gaps) and T^{8/3} << U << T^3 at balance (far gap).
+   * Sharp-t intermediate gap between T^{2/3 + delta/9} C_0^{2/3} and C3-368 smooth-t cutoffs.
+   * Real conormal thick-parabola transfer from C3-365 (irrational coeff sqrt(vwk'/k)).
+   * Cross-arc signed cancellation beyond C3-367's absolute-per-arc barrier.
+Wave 21 Handoff (2027-01-01 19:14 — Dot C3-369..C3-383 Catch-Up, Hostile Audit & Bottleneck Attacks)
+   * 1. Live Remote Repo Snapshot (Run-Tao/Math-Run, checked 2027-01-01 19:08)：
+   * Global unconditional candidate: unchanged at 178/525 (C3-136, PROVED-CANDIDATE); true 1/3 remains OPEN.
+   * Branch dot/c3-reviewed-20270101 live tip: 768454516e (2027-01-01T11:08:05Z, "Index C3-382 and C3-383 and reviewed C3-378 repair"), 15 new notes past C3-368 (C3-369 through C3-383).
+   * 2. Quantitative Jump & Architecture (C3-369 through C3-383)：
+   * C3-383 (9fe529b656, PROVED-CANDIDATE): Uniform shifted reciprocal 4-spacing removes the real-modulation penalty and pushes the uniform all-gap smooth cutoff from C3-368's T^{5/2 - 2 delta} up to U << B K^{-1/3} rho^{22/9} C_0^{2/3} = T^{8/3 - 26 delta/9} (matching T^{8/3} at balance across all gaps; remaining smooth-t gap to U ~ B = T^3 is T^{1/3}, i.e., T^{1/2} mixed-ratio saving).
+   * C3-378 section 5 repair (e086059455, PROVED-CANDIDATE restricted / BARRIER original off-balance): With actual k-factor weights, composite reduced denominator v is controlled for v << T at balance and v << T^{1 - 3 delta/2} off balance (revising Wave 19's unweighted smooth T^{1 + 5 delta/3} scope).
+   * C3-379 (a24645d095): Deletes all modulus tuples with >= 2 strong singleton shares at Y >= K^4.
+   * C3-380 (64b847185c): Growing-seminorm stationary transfer for smooth far-gap mixed root combs (D_max ~ A^{4/3}, S_* ~ sqrt(A) at balance).
+   * C3-381 (a89bf0b071, BARRIER): Relaxed row-adaptive congruence and z-smooth D-coprime survivors force >>_d T^{5-o(1)} degree-d sections (exceeding T^{14/3}); method obstruction on relaxed tests, not a counterexample to exact hD=E.
+   * C3-382 (729cfa7349): Finite signed period average controls all-weak tuples with two disjoint medium pair gcds D^2 E >= T^2 K^4 / Y and Y <= T K^2 (D=E >= T^{2/3} at top balance).
+   * 3. Wave 21 Track 3 Hostile Referee Verdicts (ALL CONFIRMED)：
+   * C3-368 (9cf80b7771): CONFIRMED (all SymPy residuals 0, 50-point action error <= 2.13e-11, all Fraction checks exact, no d=0 leakage; self-dual barrier at U ~ B).
+   * C3-378 section 5 repair (e086059455): CONFIRMED (1462/1462 gcd cases 0 mismatch; closes balance T^1 and off-balance T^{1 - 3 delta/2}).
+   * C3-382 (729cfa7349): CONFIRMED (150/150 period-average cases max LHS/RHS = 1.6153, coprimality-safe, no circularity).
+   * C3-383 (9fe529b656): CONFIRMED (100/100 shifted-reciprocal diagonal cases max count/(2A^2) = 2.0401, all Fraction exponents exact).
+   * 4. Wave 21 Track 2 Direct Bottleneck Attacks：
+   * Attack 1 (BARRIER): Direct positive mixed-comb pair spacing bypassing Holder hits expected off-diagonal mass T^7 at d ~ Q (T^{1/2} worse than C3-383's Holder T^{13/2}); breaking U = T^{8/3} requires signed cancellation in phases of c_alpha.
+   * Attack 2 (PROVED-CANDIDATE identity, CONDITIONAL extension, OPEN h-head count): Exact CRT Poisson identity in C3-382 cancels {r_1^{-1} m / r_2} identically (err 4.65e-14), turning the trivial m-sum T/D into min(T/D, 1/||k r_1^{-1} / r_2||) (small-box averages 1.84-7.19 vs M=40-160). Conditionally on the e >= H head-distribution bound, C3-382 sharpens from D^2 E >= T^2 K^4 / Y to D E >= T K^4 / Y (D=E from T^{2/3} to T^{1/2} at balance, T^{1/3} at max Y); D=E=1 still has a T^1 deficit.
+   * Attack 3 (BARRIER): Generic v ~ A in C3-378 section 5 has an irreducible T^1 = K positive-mass barrier.
+Wave 22 Handoff (2027-01-01 19:22 — Dot C3-382/384/385/386 Audits, C3-388 Live Tip, 4th-Deriv Upgrade & B2b Decomposition)
+   * 1. Live Remote Repo Snapshot (Run-Tao/Math-Run, checked 2027-01-01 19:17)：
+   * Global unconditional candidate: unchanged at 178/525 (C3-136); C3-383 all-gap smooth cutoff unchanged at T^{8/3 - 26 delta/9}.
+   * Branch dot/c3-reviewed-20270101 live tip: 1604bed7e0 (2027-01-01T11:16:48Z, C3-388), adding C3-387 (f22d31e10c, near-quotient reciprocal shift rotation) and C3-388 (1604bed7e0, symmetric downward-jet rectangle cover obstruction).
+   * 2. Wave 22 Track 1 Hostile Referee Verdicts (ALL CONFIRMED)：
+   * C3-382 section 5 (298ef28e16): CONFIRMED (581/581 gcd tests 0 failures; removes upper scale condition Y <= T K^2 cleanly).
+   * C3-384 section 6 (7d80bd28f0): CONFIRMED (q-Poisson + 3rd-deriv vdC improves raw broad-cone area ratio from T^{-3/2} to T^{-11/6 - delta/18}).
+   * C3-385 (e900a8a6b2): CONFIRMED (200/200 composite tuples 0 math failures; removes gcd(d,q)=1 via exact g * (1/g) cancellation).
+   * C3-386 (ff85abc09c): CONFIRMED (150/150 numerical trials 0 failures; mixed two-pair signed period + Parseval derivative-mass reaches D = E >= T^{4/9} at balance).
+   * 3. Wave 22 Track 2 Unconditional Attack on C3-382/386 CRT m-Sum：
+   * Exact hits (k = L_0 P/e): PROVED-CANDIDATE (always admissible O(X^eps / D) via C3-382 section 5).
+   * Direct Farey (A1) & Divisor Count (A2): BARRIER at top balance dyad.
+   * Non-negative Fejer majorant + r_2-sum before CS (B2b): PROVED-CANDIDATE for both the main term (achieving the exact ideal T K^4 / (Y D E)) and the e-term (strictly beating C3-382); the single remaining blocker is the R_0^2 term, requiring outer beta = P/e large-sieve / bilinear averaging. Small-box numerics (248 coprime pairs) confirm 12.11x average m-sum saving.
+   * 4. Wave 22 Track 3 Signed-Phase Attacks on C3-383 & C3-384/385：
+   * New 4th-derivative vdC (A^2B = (1/14, 11/14)) upgrade on C3-384/385 (PROVED-CANDIDATE, pending explicit saddle-cut BV write-up): uniformly improves raw broad-cone area ratio across all 0 <= delta <= 1/10 and all gcd(d,q) from T^{-11/6 - delta/18} to T^{-13/7 - delta/21} (all secondary terms <= T^{-1/28}; Bourgain (13/84,55/84) reaches T^{-23/12} at balance).
+   * Exact U-Poisson Legendre transform on C3-384/385 (OPEN, high-upside): at nu = 0, V-phase is exactly linear, reducing the (U,V)-sum to |q(D'-dr) - DD'/d| <= H/p (s == D' mod d); congruence equidistribution heuristically saves T^{13/6} over C3-384 section 6 (T^{17/3} -> T^{7/2} at balance).
+   * C3-383 residual T^{1/3} window: signed tau-stationary phase closes off-diagonal M <= T^2 at y=T (PROVED-CANDIDATE); M > T^2 hits 1D gamma-circularity (BARRIER), and all known 1D exponent pairs (including Bourgain) fail 6k + 8l < 9/2 (BARRIER).
+Wave 23 Handoff (2027-01-01 19:41 — Dot C3-387..C3-399 Catch-Up, C3-395/399 Audits, U-Poisson Involution Barrier & B2b Positive Floor)
+   * 1. Live Remote Repo Snapshot (Run-Tao/Math-Run, checked 2027-01-01 19:37)：
+   * Global unconditional candidate: unchanged at 178/525 (C3-136); C3-383 all-gap smooth cutoff unchanged at T^{8/3 - 26 delta/9}.
+   * Branch dot/c3-reviewed-20270101 live tip: 5bec40f2b7 (2027-01-01T11:36:38Z, C3-389 section 5 mixed parameter time-frequency correlation), 1 commit past index 419e0a5593 (C3-387 through C3-399).
+   * 2. Wave 23 Track 1 Frontier & Hostile Audits (C3-395 & C3-399 CONFIRMED)：
+   * C3-394 (78fbb94cae) & C3-395 (1515a7200e, CONFIRMED): Push top-scale small/medium gaps up to G <= K^2 at balance (C3-394: T^{2 - 17 delta/3} uniformly on 0 <= delta <= 0.1), while C3-394 section 6 proves the scale-natural positive self-pair density obstruction >> N^2 L / R beyond G ~ K^2.
+   * C3-396..C3-398: Extend canonical section 7 2D-difference bound T^{-41/20 - delta/12} (-2.05) to all 1 <= d <= A, all separated signs, and shrinking conormal angle theta >= T^{-1/2}.
+   * C3-399 (eb2e8c07dc, CONFIRMED, top-d separated positive only): Single Dirichlet rational approximant per d ~ A achieves raw broad-cone ratio B^{-1/4} K^{-3/2} rho^{-1} C_0^{3/2} <= T^{-9/4 - delta/2} (-2.25), beating C3-384/385 by T^{-5/12 - 4 delta/9}, Wave 22's 4th-deriv upgrade by T^{-11/28 - 19 delta/42}, and C3-396..398 by T^{-1/5 - 5 delta/12}.
+   * 3. Wave 23 Track 2 U-Poisson Linear V Congruence & nu != 0 Analysis：
+   * Exact symmetric hyperbolic congruence at nu = 0 (PROVED-CANDIDATE): Q s - D D' = -d e (Q == D mod d, s == D' mod d, |e| <= H/p); 150/150 small-box cases confirm equidistribution heuristic (ratio 1.4167 vs 0.0410 of naive).
+   * Poisson-Legendre involution barrier (BARRIER): For fixed (a,d,k,k',p), B-process on S_h returns literally to the original 2D (U,V)-sum Phi_0(U,V) under (h,m)=(V,U); 1D absolute-value Fourier bounds cannot beat 1D exponent pairs (Bourgain gives -23/12, weaker than C3-399's -9/4).
+   * Exact nu != 0 V-stationary phase (PROVED-CANDIDATE): Exact phase 2 sgn(e) sqrt(-e p nu) gives T^{11/2} (ratio -2, beating C3-384 section 6 by T^{1/6}) with zero (q,r) cancellation, and T^4 (ratio -7/2) in the small-nu regime with 1/r_0 weight.
+   * 4. Wave 23 Track 3 C3-382 B2b Outer-beta Large Sieve & Positive Pair-Density Floor：
+   * Zero branch (e | u): PROVED-CANDIDATE (eliminated unconditionally via C3-382 section 5, ratio -1 at balance D=E=T^{1/2}).
+   * Outer-beta rational large sieve (A1): Strictly beats fixed-beta R_0^2 by T^{1/2} to T^{17/12}, but hits BARRIER at A1-t2 = T^{+1} for all D=E at balance.
+   * Scale-natural positive pair-density floor (B2, BARRIER): Paralleling C3-394 section 6, any nonnegative Fejer majorant min(D, 1/||u beta||) has an irreducible floor (Q^2/E) R_0 log D exceeding the B2b main term by H/D = Y/K^2 = T^{2/3} at balance. Beating C3-382 requires genuinely signed cancellation using beta = b_3/q_3 +- b_4/q_4.
+Wave 24 Handoff (2027-01-01 19:52 — Milestone C3-400 & C3-389 §5 Audits, C3-399 Full-Scope Extension & U-Poisson a-Average)
+   * 1. Live Remote Repo Snapshot (Run-Tao/Math-Run, checked 2027-01-01 19:48)：
+   * Global unconditional candidate: unchanged at 178/525 (C3-136); C3-383 all-gap smooth cutoff unchanged at T^{8/3 - 26 delta/9}.
+   * Branch dot/c3-reviewed-20270101 live tip: 022cefdb10 (2027-01-01T11:38:47Z, C3-400 — nonsingular swapped normal chart and broad d=0 endpoint).
+   * 2. Wave 24 Track 1 Hostile Referee Audits (BOTH CONFIRMED)：
+   * C3-400 (022cefdb10): CONFIRMED (scoped to redundantly masked broad conormal branch v, w ~ B, not global broad closure). Swapped normal chart is nonsingular through g = 0 (120/120 exact checks, max rel err 9.734e-15), closes the broad d=0 endpoint at AKH = T^{8 - delta/3} (ratio T^{-5 - 5 delta/3} to raw broad scale), and lifts the all-angle d != 0 aggregate to T^{-9/4 - delta/2}.
+   * C3-389 section 5 (5bec40f2b7): CONFIRMED (complete local mod-p mixed parameter/shift/modulation correlation). Exact quartic discriminant h^2 k^3 (12 h^4 - 11 h^2 k + 256 k^2) verified exhaustively over 876/876 pairs across p in {5,7,11,13,17,19} (24 singular fibers all at p=13, 0 mismatches); 774 F_p(a) checks (max_err 7.80e-15) and 49 correlation checks (max_err 1.05e-15).
+   * 3. Wave 24 Track 2 Independent Scope Extension of C3-399 Across C3-396/397/398：
+   * PROVED-CANDIDATE: Exact theta-cancellation in TV(R) (<= p rho zeta <= T^{-2 delta/3} << 1) and optimal block length L* = min(rho A zeta, D_d) keep curvature-loss ratio << 1 everywhere. Extends C3-399's T^{-9/4 - delta/2} unconditionally to all large-zeta dyads, all separated signs, all T^{-1/2} <= theta <= 1, and all small-zeta dyads (with tightened raw-deletion cutoff zeta_del = T^{-11/6 + 8 delta/9} / theta).
+   * BARRIER (unswapped C3-398 section 4 chart): Mid-zeta absolute q-window at theta = T^{-1/2}, delta > 0 gives T^{-9/4 + 91 delta/60} (missing T^{-9/4 - delta/2} by T^{+121 delta/60}), structurally explaining why C3-400's swapped normal chart was needed.
+   * 4. Wave 24 Track 3 a-Averaged Attack on U-Poisson Congruence Q s - D D' = -d e：
+   * PROVED-CANDIDATE: All degenerate loci — diagonal (0,0) (T^3), axes q=0/r=0 (0 or <= O(T^4)), and L = k'q + kr = 0 (O(g T^3) <= O(T^4)) — are unconditionally <= O(T^4) (matching/beating the heuristic target).
+   * BARRIER: Pure order-of-summation reversals (Attacks A and B) hit hard +1/ambient-count walls at T^8 to T^{18} on generic L != 0 (vs trivial T^7, C3-399 T^{23/4}, heuristic T^4). 150 small-box tuples verified all algebraic identities with 0 mismatches.
+Wave 25 Handoff (2027-01-01 19:59 — Pure-Offensive Attacks: C3-399/400 nu=0 T^{-3} & CS Ceiling, C3-383 4-Comb Energy Reduction, & D=E=1 CRT Kloosterman Reduction)
+   * 1. Remote Status：
+   * Branch dot/c3-reviewed-20270101 remains at 022cefdb10 (C3-400); global unconditional candidate unchanged at 178/525 (C3-136). Wave 25 ran 3 pure-offensive tracks on the top 3 open bottlenecks.
+   * 2. Wave 25 Track 1 — Joint (a, d, k, k') Signed Mean on C3-399/C3-400：
+   * Direct Divisor-Weyl bound for nu = 0 (PROVED-CANDIDATE): Saves an extra L^{-1/4} = T^{-3/4 + delta/2} over C3-399/C3-400, pushing the nu = 0 broad-cone ratio from T^{-9/4 - delta/2} to T^{-3} across all 0 <= delta <= 1/10 at C_0 = rho^{-1/3} (55/55 Weyl cases <= 0.8982, 54/54 divisor-count cases <= 1.3412).
+   * Structural barriers for nu != 0 and single-CS ceiling (BARRIER): Direct r=h divisor-Weyl hits a curvature wall T^{1/4 - 11 delta/12 + gamma/4} for nu != 0; det H_{(k,k')} == 0 identically; 2D (a,k) B-process fails since d_k^2 Phi >> K; and NO single Cauchy-Schwarz over any subset of (a,d,k,k') alone can pass ratio -5/2 at balance (target -5), proving (U,V) (and/or p, nu) must be brought inside the joint average.
+   * 3. Wave 25 Track 2 — Breaking C3-383 Residual T^{1/3} Window via Bilinear Product n = v_1 v_2：
+   * Exact simultaneous 4-comb B-process reduction (PROVED-CANDIDATE reduction / OPEN Diophantine bound): Eliminates all square roots and linear tau terms and breaks 1D gamma-circularity completely, reducing I_mix << (A^2 / y^2) E_delta(U, R) with delta = T^eps / (A y^3), U = {(u-theta)^{-1} : u ~ y}, R = {v/r : v ~ y, r ~ y^2}.
+   * Immediate gain: Cauchy-Schwarz on E_delta(U, R) reproduces exact Holder (T^{17/2}) at balance and strictly beats Holder for every intermediate y in (T^{2/3}, T) (e.g., T^{97/12} < T^{101/12} at N=T^4, y=T^{5/6}). Off-diagonal heuristic is T^7 (T^1 below diagonal). Any unconditional E_delta(U, R) << y^{9/2 - eta} breaks C3-383 at balance; y^{4+eps} closes the entire T^{1/3} gap.
+   * Factor-outer CS hits T^9 (BARRIER), u_1-Gauss reciprocity hits BARRIER, and v_1-B-process converges algebraically to the exact same E_delta(U, R) inequality.
+   * 4. Wave 25 Track 3 — All-Coprime Short-Product Fourth Moment (D = E = 1)：
+   * Naive dispersion / CS across (q_1, q_3) | (q_2, q_4) hits hard diagonal barrier T^{11/2} to T^6 (above target T^{16/3}); pointwise vdC on K_1 loses T^{1/2} vs density.
+   * Exact symmetric 4-factor CRT bilinear Kloosterman reduction (PROVED-CANDIDATE identity / OPEN simultaneous saving): Combined (b_1, b_2) Poisson phase reduces exactly to e(A M_tilde_12 (q_3 q_4)^{-1} / (q_1 q_2)) where M_tilde_12 == m_1 (mod q_1) and -m_2 (mod q_2). The bilinear box Q^2 = T^{8/3} matches the modulus q_1 q_2 = T^{8/3} identically, and the remaining T^1 gap from exact resonance count Q^5/K = T^{19/3} to target T^{16/3} factors cleanly as Q^{1/2} * K = T^{2/3} * T^{1/3} = T^1.
+Wave 26 Handoff (2027-01-01 20:07 — Hostile Referee Scale-Trap Retraction on Wave 25 Track 2, nu=0 T^{-3-delta/3} Confirmed, & 64-Split (U,V) Matrix)
+   * 1. Remote Status：
+   * Branch dot/c3-reviewed-20270101 remains at 022cefdb10 (C3-400); global unconditional candidate unchanged at 178/525 (C3-136).
+   * 2. Wave 26 Track 3 Hostile Referee Audits：
+   * Audit 1 — Wave 25 Track 2 4-Comb Reduction vs True C3-383 Scaling: TRAP (FATAL SCALE MISMATCH — RETRACTED). C3-383 (9fe529b656, lines 112-114) defines F_m(tau) on tau ~ 1, NOT tau_0 = y/A. At the true C3-383 scale (tau ~ 1), U_len = A = T^3, R_len = N = T^4, delta_norm = (A N)^{-1} = T^{-7}, and the 4-comb off-diagonal heuristic is T^9 = N^2 y (exceeding diagonal T^8 by y, worse than C3-383's proven Holder T^{17/2} by sqrt(y)). Wave 26 Track 1's standalone Farey bound E_delta(U, R) << y^{4+eps} + y^{10+eps} delta is PROVED-CANDIDATE for the tau_0 = y/A toy box (sharp at theta = 0) but does NOT bridge to C3-383.
+   * Audit 2 — Wave 25 Track 1 nu = 0 Divisor-Weyl Bound: CONFIRMED & STRENGTHENED. Completely rigorous on the large-sigma branch (sigma >= T^eta / L_0, fixed mode nu = 0); including the single-mode factor p^{-1}, the ratio to raw broad scale is B^{-1/2} K^{-3/2} rho^{-3/2} C_0^{1/2} = T^{-3 - delta/3} at C_0 = rho^{-1/3} (saving T^{-3/4} at delta=0 and T^{-11/15} at delta=1/10 over C3-399/C3-400).
+   * 3. Wave 26 Track 2 Joint Dual-Carrier (U, V) Analysis on C3-399/C3-400：
+   * Exhaustive 64-Split CS Matrix including (U, V): 44/64 partitions strictly beat Wave 25's -5/2 single-CS ceiling (discrete optimum -15/4 on 4 splits including CS(U,a,d)/(V,k,k') and CS(U,V,a)/(d,k,k'); continuous optimum -23/6), but 0/64 reach -5 (BARRIER: hard deficit 5/4 discrete / 7/6 continuous — iterated CS or non-CS/spectral methods are required to reach -5).
+   * Single-tuple U-Poisson confirmed CIRCULAR (returns identically to C3-384 eq (6) V(D/d - DD'/(ds))); 1D-U vdC3 on CS(U,a,d)/(V,k,k') gives only -5/3 under CS square root (BARRIER).
+   * On CS(U,V)/(a,d,k,k') (ceiling -3), SymPy proves det Hess(Delta Phi_0(U,V)) == 0 and exact primitive-ray linearity Delta Phi_0(m u_0, m v_0) = m(alpha u_0 + beta v_0 - 2 gamma sqrt(u_0 v_0)) (PROVED-CANDIDATE identity, non-circular; conditionally reaches -3 at nu=0; at nu != 0 acquires hyperbola -C_nu/m of phase size p H >> 1, OPEN).
+Wave 27 (2027-01-01): Three-Front Structural Thresholds (84 Total Tracks)
+   * Global Unconditional Candidate：Unchanged at 178/525 (C3-136, PROVED-CANDIDATE); true 1/3 (C₃(X) ≪_ε X^(1/3+ε)) remains OPEN.
+   * 1. Track 1 — C3-382 All-Coprime Core (D = E = 1): 4-Variable Poisson Decoupling & Bilinear Kloosterman：
+   * Exact Symmetric 4-Variable Poisson Phase (PROVED-CANDIDATE, SymPy verified)：∑_{j=1}⁴ m_j b_j / q_j ≡ A M̃_12 (q_3 q_4)⁻¹ / (q_1 q_2) + A M̃_34 (q_1 q_2)⁻¹ / (q_3 q_4) ≡ A (M̃_12 − M̃_34) (q_3 q_4)⁻¹ / (q_1 q_2) + A M̃_34 / (q_1 q_2 q_3 q_4) (mod 1).
+   * Zero-Frequency Slices (PROVED-CANDIDATE)：The (m_3, m_4) = (0, 0) slice drops the Q⁵ / K = T^(19/3) baseline to T^(13/3); either single zero-frequency slice (m_3 = 0 or m_4 = 0 alone) already drops T^(19/3) to the target T^(16/3).
+   * Fixed-(q_1, q_2) Bilinear Kloosterman Wall at N_1 = N_2 = Q = M^(1/2) (BARRIER)：Using the reduced lift M̃_34 keeps the archimedean phase ≤ K⁻² ≪ 1 but re-couples (q_3, q_4) mod q_1 q_2; using the unreduced lift splits mod q_1 q_2 but introduces a K-oscillating reciprocity coupling A m_3 (q_4)⁻¹_{q_3} / (q_1 q_2 q_3). At fixed (q_1, q_2) with M = q_1 q_2 = T^(8/3) and N_1 = N_2 = Q = M^(1/2), standard CS + completion + Weil hits the exact Pólya–Vinogradov wall (0 saving), CS diagonal cap saves at most Q^(1/2) = T^(2/3) = M^(1/4) (missing T¹ = M^(3/8) by K = T^(1/3)), and literature bilinear Kl₂ bounds (KMS 2017 M^(−1/64) / M^(−1/24), Shparlinski 2019 M^(−1/16)) fall short by M^(5/16)–M^(23/64). Closing D = E = 1 requires outer averaging over (q_1, q_2) (4-variable reciprocity / Kuznetsov / non-abelian amplification).
+   * 2. Track 2 — C3-400 (ν ≠ 0) Primitive-Ray Hyperbola & 2-Step Iterated CS Matrix：
+   * Exact Primitive-Ray Expansion (PROVED-CANDIDATE, SymPy verified)：ΔΦ_ν(m u_0, m v_0) = m ω_0 − C_ν / m + R_3 / m³ − ..., with C_ν = d γ ν p / √(u_0 v_0) and relative cubic ratio |R_3 m⁻³ / (C_ν m⁻¹)| = p d ν / (4 U V) ≤ ν / (4 p T^(3+δ)) (for F = C_ν / M_0 ~ p H, R_3 / M_0³ ~ ν T^(2 − 7δ/3) ≫ 1 for generic ν ≥ 1).
+   * Global 1D m-Sum Over Primitive Rays (BARRIER)：Because M_0 ~ 1 accounts for 6/π² ≈ 60.8% of all (U, V) pairs (length-1 m-sum), triangle inequality across rays caps the global ratio at −3/2 (−2 at M_0 = T¹), failing to beat C3-400's −9/4 (though Bourgain reaches −7/2 on the M_0 = T³ tail and μ ≥ 3/2 reaches −9/4 trivially). Beating −9/4 at ν ≠ 0 requires cancellation across primitive rays (u_0, v_0).
+   * 2-Step Iterated CS Matrix on (U, V, a, d, k, k') (BARRIER / CONDITIONAL)：Model I (Y_1² outside CS2) has 0/62 splits below −5 (best −15/4 at δ = 0, −157/40 at δ = 1/10). Any 2-step CS with only square-root cancellation in O_2 is capped at −15/4 discrete / −23/6 continuous at δ = 0 (never beating single CS). Model II (both copies of Y_1 inside CS2) yields 79 splits at δ = 0 (best −8 on CS1(k)/(U,V,a,d,k') -> CS2(k)/(Y_1²,)) and 163 splits at δ = 1/10 (best −49/6) clearing −5 on Diag1 & Diag2, CONDITIONAL on stronger-than-square-root innermost saving S_{in,req} = 14 (δ = 0) / 66/5 (δ = 1/10).
+   * 3. Track 3 — True C3-383 Scale (τ ≍ 1) Non-4-Comb Attacks：
+   * Off-Diagonal Gap Vanishing & Asymmetric u_1-Gauss Closure (PROVED-CANDIDATE)：At true τ ≍ 1 (A = B = T³, K = T, N = T⁴, y = T), all 1 ≤ |n − n'| ≪ y = T vanish to O_B(T^(−B)) unconditionally. Asymmetric B-process on F_m only + exact u_1-quadratic Gauss/vdC evaluation gives T^(6 + 2α) (H_u = T^α), closing all α ≤ 1 (|n − n'| ≤ T²) at/below diagonal T⁸ and all α ≤ 5/4 (|n − n'| ≤ T^(9/4)) at/below C3-383's Hölder T^(17/2) unconditionally (without C3-394), before hitting BARRIER for α > 5/4 (T^(23/2) at α = 3).
+   * Asymmetric v_1-B-Process & Gap-Split Large Sieve (BARRIER / CONDITIONAL)：Asymmetric v_1-B-process with ideal full-A linear v_1'-saving gives T^(6 + α) (CONDITIONAL for α ≤ 5/2), still hitting T⁹ (+1/2 barrier over T^(17/2)) at the top dyad α = 3 (recovering Wave 26's 4-comb barrier). Direct CS_k reproduces T^(17/2) at ℓ = 4; Gallagher/Sobolev large sieve gives T^(16 − ℓ) (T¹² at ℓ = 4, BARRIER).
+Wave 28 (2027-01-01): Five-Track GO/NO-GO Audits & Orthogonal Breakthrough Map (89 Total Tracks)
+   * Global status：Unconditional candidate 178/525 (C3-136); Codex PR #11 (2fef040ab4) archives finite transfer 179/528 (C3-Codex-20) and extends the smooth top sector to G ≤ T^(5/2) (C3-Codex-22/23). True 1/3 remains OPEN.
+   * 1. Track 1 — C3-Codex-23 Sliver G in (T^(5/2), T³], Bilinear N_i = v_i k_i (BARRIER)：
+   * Exact 2D Poisson on (N_3, N_4) + τ-SP gives Ψ(a,j;v_i,k_i) = −(a(a+j)/j)(√(v_1 k_1) − √(v_2 k_2))² with det(Hess_{v_1,v_2} Ψ) ≡ 0 (PROVED-CANDIDATE).
+   * Double-Poisson loses oscillation on |x| ≤ c (off-diag T⁹, CS reproduces T^(17/2)). Exact pigeonhole lower bound E_prod ≥ ρ y · N L = K · N L = T⁹ matches Codex 23 identically; restricting v_i to smooth integers or primes saves at most (log T)⁴. Only un-squared signed (a,j,v_i,k_i) cancellation remains OPEN.
+   * 2. Track 2 — C3-382 (D = E = 1) CRT Splitting & Kuznetsov Averaging (Route A BARRIER / Route B CONDITIONAL)：
+   * CRT sign correction (PROVED-CANDIDATE, 500/500 exact Fraction trials): under lift M̃_12 ≡ m_1 (mod q_1), −m_2 (mod q_2), A M̃_12 (q_3 q_4)⁻¹/(q_1 q_2) ≡ A m_1 (q_2 q_3 q_4)⁻¹/q_1 − A m_2 (q_1 q_3 q_4)⁻¹/q_2 (mod 1).
+   * Route A (fix q_2, q_4, average q_1, q_3 ~ Q): BARRIER (numerator m = A m_1 ~ T³ pushes DI Kuznetsov saving to T^(1/4), short by T^(3/4); true level q_2 q_4 ~ Q² kills averaging).
+   * Route B (composite modulus c = q_1 q_2 ~ M = T^(8/3)): CONDITIONAL. Once M̃_34 / K-oscillating reciprocity weight is decoupled, DI Kuznetsov (Kim–Sarnak θ = 7/64) saves T^(121/96) (m = A M̃_12, margin +T^(25/96) over T¹) or T^(271/192) (m = A m_1, margin +T^(79/192)).
+   * 3. Track 3 — C3-400 Model II Super-Square-Root Audit (NO-GO / BARRIER)：
+   * Arithmetic length cap: any Model II split with Diag1 ≤ −5 forces |Y_1| ≥ 7 (δ=0) / 33/5 (δ=0.1), so |X_2| ≤ 7 / 7.2 ≪ S_{in,req} = 14 / 13.2 even under 100% cancellation in O_2(X_2).
+   * All 6 variables (U,V,a,d,k,k') are hyper-oscillatory (F_2/L ~ T^(3.8–6.2)), Hess_{(U,V,a,d)} Φ_0 has full rank 4, and the sole degenerate radial direction (U,V) = λ(U_0,V_0) still has F_2 = T^(3.87) ≫ L_λ = T³ for generic ν ≠ 0 (SP save +1.06 < +1.50). Recommendation: abandon post-completion C3-400 downstream chart.
+   * 4. Track 4 — Upstream Korselt Variety & Salberger Global Determinant Method (BARRIER)：
+   * V_N ⊂ P⁴ is projectively isomorphic to the Segre cubic threefold S_3 (10 ODPs, 15 planes give 0 solutions for n_i ≥ 2); Chernick families contribute O_ε(X^(1/3+ε)).
+   * True bottleneck correction: strictly balanced n_i ~ T⁷ already gives E_1 = B M = T⁷ elementarily; true bottleneck is asymmetric (A,B,C,M,K) = (T^(1.5), T³, T³, T^(4.5), T³) (5/14 vertex).
+   * Best compressed Salberger determinant bound V_{HB,h} yields T^(7.667) = X^(0.36511), worse than 5/14, 7/20, and 178/525.
+   * 5. Track 5 — Inspirer Top 3 Surviving Orthogonal Paradigms：
+   * Rank 1: Pascadi (2026, arXiv:2611.34917) Thm 1.1 (saves N^(−1/12) = T^(−2/9), uniform to |a| ≪ N^(4/3)) + binary convolution 1_Q * 1_Q Kuznetsov on C3-382 D = E = 1.
+   * Rank 2: Guth–Maldague (2024) small-cap / L⁶ decoupling on smooth radical curve γ(u) = (u, √(u+bh) − √u) in Codex 23 sliver (clears T^(1/2) if bottleneck θ ≥ 7/12 and R_box ≥ G^(1+c)).
+   * Rank 3: Vaughan / Heath-Brown Type I/II on dual variable a = (p_1−1)/m ~ T³ (Type I saves T^(7/3) ≫ T^(1/2); test whether Type II effective modulus ≤ T³).
+Wave 29 (2027-01-01): Eight-Track Killer Tests & Hostile Referee Audit (97 Total Tracks)
+   * Global status：Unconditional candidate 178/525 (C3-136); Codex PR #11 (2fef040ab4) holds 179/528 (C3-Codex-20) and C3-Codex-21..22 (VERIFIED by Track 8). True 1/3 remains OPEN.
+   * 1. Track 1 — C3-382 (D=E=1) Route B Decoupling Cost (Form 1 BARRIER / Form 2 CONDITIONAL)：
+   * 1D Mellin inversion / 1D Fourier in c separates Form (2)'s K-oscillating archimedean phase at cost K^{1/2} = T^{1/6} (NOT K^1), leaving margins +T^{3/32} (A M̃_12) and +T^{47/192} (A m_1).
+   * Critical trap: Exact Bézout from Form (1) leaves non-vanishing mod-c terms -A r_3 (q_3)⁻¹_c / c + A r_4 (q_4)⁻¹_c / c (0.419580 error if dropped).
+   * 2. Track 2 — Pascadi (2026, arXiv:2611.34917) & 1_Q * 1_Q Kuznetsov (BARRIER black-box / OPEN d_Q)：
+   * Verified exact Thm 1.1: saves N^{1/12} = T^{2/9} uniformly for |a| << N^{4/3} = T^{32/9} (4.5× short of N^{3/8} = T^1); no Motohashi/d_Q upgrade in the paper. Direct cross-coupling in a = A(M̃_12 - M̃_34) violates Thm 1.1 hypotheses.
+   * 3. Track 3 — Guth–Maldague (2024) Small-Cap / L^6 Decoupling on Codex 23 Sliver (NO-GO / BARRIER)：
+   * Three independent kills: Gaussian bulk θ = 1/2 gets 0 saving; short 2D dual box R_box ∈ [T^3, T^4] < G^2 loses to L^2 at θ = 7/12; 3D moment curve vs 2D planar parabola theorem mismatch.
+   * 4. Track 4 — Un-Squared 6-Var Signed Sum (a,j,v_1,v_2,k_1,k_2) (BARRIER on BI/Poisson)：
+   * det(Hess(Q)) ≡ 0. Exact 1D Poisson in j or a + geometric sum yields T^9; Bombieri–Iwaniec double large sieve locks identically at T^{17/2} across all G ∈ (T^{5/2}, T^3]. Breaking T^{17/2} requires T^1 saving inside (v_1,v_2,k_1,k_2).
+   * 5. Track 5 — Vaughan / Heath-Brown Primality Injection (NO-GO standalone)：
+   * Effective modulus on v stays locked at m (T^{4.5} in 5/14, T^4 in Codex 23; both > p^{1/2}). Swapping to b ~ T^3 clears Type I (T^{5.5}) and LS Type II (T^{6.75}), but small moduli/main terms still need D_0 ≥ T^{1/2} from an external twist.
+   * 6. Track 6 — Asymmetric 5/14 & HB (2007) 7/20 Vertex Correction (BARRIER)：
+   * Critical correction: At the 5/14 vertex (T^{1.5}, T^3, T^3, T^{4.5}, T^3), HB (2007) Lemma (11) (A^{1/2}BC) already yields T^{6.75} = X^{9/28} < T^7! The true HB 7/20 tight vertex is (T^{2.1}, T^{3.15}, T^{3.15}, T^{4.2}, T^{2.1}) (p_i ~ T^{6.3}, T^{7.35}, T^{7.35}). Single-(h,a) Bykovskii (θ = 1/2) gives T^{7.5} (5/14, 0 gain) and T^{8.4} (7/20, loses T^{1.05}). Sign typo caught in HB (2007) eq. (9) (+ha, not -ha).
+   * 7. Track 7 — C3-400 Upstream Pre-Completion Pivot (NO-GO on naive pivots)：
+   * Multiplicative inverse m_0⁻¹ (mod q_0) is already destroyed at Step B (reciprocity + (v,w)-completion mod m_0), before q-Poisson. Idealized CS diagonal on (q,a,d) caps at -4.50 (δ=0) / -4.60 (δ=0.1) < -5. Any viable pivot must act before Step B and couple (k,k') with (a,d,v,w,q).
+   * 8. Track 8 — Hostile Referee Audit (Wave 28 + Codex PR #11)：
+   * C3-Codex-21 & C3-Codex-22 fully VERIFIED (scripts rerun, exit 0, exact match, induction constant-free, b → 0 smooth).
+   * Wave 28 CRT sign VERIFIED (2,052/2,052); 121/96 arithmetic VERIFIED (flags dropped (1_Q*1_Q)(c) & μ(d) level-d^2 penalties); 271/192 flagged GAP (not reproduced); C3-400 NO-GO VERIFIED.
+Wave 30 (2027-01-01): Route B NO-GO, Exact z=1/3 Polytope Map & Double-Reciprocity CRT Breakthrough Lead (103 Total Tracks)
+   * 1. Track 1 — HB (2007) Lemma (11) Upgrade at 7/20 Vertex (PROVED-CANDIDATE + BARRIER + OPEN)：
+   * 1D PV + Weil crushes HB_3 = A² B^(1/2) C^(1/2) from T^(7.35) down to A^(3/2) B^(1/2) C^(1/2) = T^(6.30) (saving T^(1.05)).
+   * Double-Pinch Barrier: Any strategy keeping |·| outside ∑_a e_{bc}(n a⁻¹) is rigidly pinned at 7/20 = T^(7.35) by the diagonal A^(1/2) BC.
+   * Pivot: Retaining e_{bc}(−n(b+c)⁻¹) = e_b(−n c⁻²) e_c(−n b⁻²) and putting (a, n) inside CS on (b, c) drops diagonal to T^(6.30) and sub-diagonal (n₁ = n₂) to T^(5.25); generic off-diagonal needs saving S > T^(2.10) (T^(2.80) for 1/3) out of (BC)^(1/2) = T^(3.15) in G = ∑_{b,c} e_b(d c⁻²) e_c(d b⁻²) e_q(−r (bc)⁻¹) W(b,c).
+   * 2. Track 2 — C3-382 (D=E=1) Route B Complete Cost Audit (NO-GO / BARRIER)：
+   * All three remaining costs independently fail T¹: (1) Bezout residual mod-c terms are a permanent structural twist; (2) coprimality μ(d) level-d² caps net saving at T^(35/64)–T^(35/48) and (1_Q * 1_Q)(c) hyperbola caps at T^(41/96); (3) Mellin twist c^(−it) (|t| ≪ K = T^(1/3)) inflates spectral length T_sp ~ K, dropping net saving to T^(73/96) (std) / T^(89/96) (opt) < T¹. Close Route B.
+   * 3. Track 3 — C3-400 Pre-Step-B 7-Variable CS Enumeration (BARRIER)：
+   * 45/126 nontrivial splits clear diagonal −5 at δ = 0 (29/126 at δ = 0.1), but outer-only sqrt cancellation caps at −2.50, and even a 100%-cancellation oracle in OUT caps at −4.00 (−4.0417 at δ = 0.1) < −5.
+   * 4. Track 4 — C3-Codex-23 R² Diophantine 5-Var Sum S_5 (CIRCULAR / BARRIER)：
+   * Exact shift m = m' − S and rationalization R⁻² = (S + 2√P)/Δ² verified (diff = 0), det H_{(m',S)} ≡ 0. Fourier expansion of 1_{‖Φ‖ ≪ 1/G} is CIRCULAR; Poisson(m)+Poisson(v₁)+Geom(v₂) gives 0 saving beyond expected T⁷; even EPC (0, 1/2) gives T⁸ (T¹ short).
+   * 5. Track 5 — Exact z = 1/3 Polytope Bottleneck Diagnosis on C3NoLattice176Certificate.py (PROVED-CANDIDATE)：
+   * At z = 1/3 = 7/21, 23/49 unique (v, near) vertices fail (42/78 with multiplicity).
+   * #1 worst vertex is (A,B,C,M,K) = (3,3,3,4,1) (val = 0.3475154, excess +0.0141821; 0.347222 after tuning), NOT HB's 7/20 vertex (0.3351346).
+   * Minimal single analytic target: lower r(Ealt) by 0.014182 (0.2978 in T²¹-exponent at (3,3,3,4,1)), equivalently cfact ≥ 4.0960 (vs current 1.5261).
+   * 6. Track 6 — Upstream Inspirer: Double-Reciprocity CRT Separation (HIGH PRIORITY LEAD)：
+   * Verified on 2,828/2,828 coprime triples (a,b,c) to <1e-12: with s = b + c, m/(bc) ≡ (b(s−b))⁻¹/a − (b²)⁻¹/s − 1/(ab(s−b)) − 1/(sb(s−b)) (mod 1).
+   * Poisson in b mod (as) + CS over (s, l, b*) with a inside gives diagonal T^(6.825) ≪ T⁷ at (2.1,3.15,3.15,4.2,2.1), requiring only T^(1.750) (23.8% of full sqrt cancellation) in the off-diagonal (a₁ ≠ a₂) to beat 1/3. Next: killer test on off-diagonal at both (3,3,3,4,1) and (2.1,3.15,3.15,4.2,2.1).
+Wave 31 (2027-01-01): Three-Pair Cross-Verification of Surviving Upstream Leads (109 Total Tracks)
+   * 1. Pair 1 — Double-Reciprocity CRT Separation (SOLE SURVIVING LEAD — Signed Form A/C LIVE; Positivity-Only KILLED)：
+   * Track 1A (PROVED-CANDIDATE signed reductions): Triple Poisson in (l, b*, s) (Form A) and s-first rank-3 hyper-Kloosterman bilinear product Kl_3 (Form C, verified to 3.7e-14) both put the k = 0 main term at the diagonal T^(6.825) ≪ T⁷ and the k ≠ 0 error right on the exact 7/20 line (O = A⁶ = T^(12.600)) under Weil/Deligne alone. Finite numerical checks (A = 8..24) show genuine signed cancellation in (h₁, h₂) scaling as A^(−0.933) (|O|/D ~ 0.01–0.05). Any saving δ > 0 beats 7/20; A^(1/3) = T^(0.70) beats 1/3 at the 7/20 vertex.
+   * Track 1B (Independent cross-verification): Identity VERIFIED (10/10); diagonal PASSES at both (3,3,3,4,1) (T⁶ < T⁷) and 7/20 (T^(6.825) < T⁷). However, positivity-only off-diagonal counting |O|_off scales as A⁴ S / (B* L) (O_off/exp ~ 0.71–0.88), failing by T¹ at (3,3,3,4,1) and T^(0.175) at 7/20. Keeping the signed phase (Form A / Form C) is mandatory.
+   * 2. Pair 2 — (a, n)-Inside CS & Bilinear Sum G (NO-GO / BARRIER)：
+   * Track 2A & Track 2B unanimous: At #1 worst z = 1/3 vertex (3,3,3,4,1), even a 100% oracle sqrt(BC) = T³ saving in G gives U_off = T^(7.50) > T^(7.35) > T⁷ (requires S_req = T⁴, exceeding sqrt(BC) by T¹). At 7/20, s = b + c reciprocity drops modulus T^(10.5) -> T^(7.35), but all 1D completion, Weyl differencing, bilinear CS in (b, c), and exact outer CS on (a₁, a₂, n₁, n₂) hit a sharp Poisson lower bound S = 2.10 (exact 7/20 tie). Closed for true 1/3.
+   * 3. Pair 3 — Fixed-(a, k) Sparse Congruence Q_{a,k}(h) (UNANIMOUS NO-GO / CIRCULAR)：
+   * Track 3A & Track 3B unanimous: Algebraically identical to hbc − (ak − h)a(b+c) = a+b+c (SymPy residual 0). Huge discriminant |Δ| = a²(4a² k + 3) ~ T^(10.5) (7/20) / T¹³ ((3,3,3,4,1)) ≫ H² causes hard conductor blow-up; reproduces Wave 29 Track 6's T^(8.40) / T^(9.25) or ties E₂ = T^(7.35). Formally closed.
+Wave 32 (2027-01-01): Form A/C Deep Audit, Fatal CRT Coupling Catch & Global Polytope Impact (115 Total Tracks)
+   * 1. CRITICAL HOSTILE REFEREE CATCH (Track 5 — FATAL-TRAP on naive CS / REPAIRED pathway)：
+   * In Poisson(b mod as) for gcd(a,s) = 1, the exact CRT split is K(a,s,l,b*) = K_a(l, b* s⁻¹) · K_s(l, b* a⁻¹), where K_s(l, b* a⁻¹) = Σ_{b_s mod s}* e_s(-l a⁻² b_s⁻² + b* b_s) genuinely depends on a² mod s in both magnitude and phase (verified numerically; e.g. s = 11 varies over [0.715, 4.426]).
+   * Therefore pulling K_s outside the a-sum in CS(s, l, b*) (Wave 30 Track 6 / Wave 31 Track 1A) is INVALID (FATAL-TRAP). Also gcd(a, s) > 1 breaks naive CRT and must be factored out via p-adic valuations first.
+   * Repair A: Keep K_s inside CS(s, l, b*); its full (l, b*) mod s orthogonality is exact: Σ_{l, b* mod s} K_s(l, b* a_1⁻¹) conj(K_s(l, b* a_2⁻¹)) = s² φ(s) · 1_{a_1² ≡ a_2² (mod s)}.
+   * 2. Tracks 1, 2, 3, 6 — Theoretical & Black-Box Audit of Form A / Form C：
+   * Track 2 (PROVED-CANDIDATE rank-3 -> rank-1 collapse + TRAP + BARRIER): Caught box-size fallacy ([1,A]² = q ≠ q²). Proved exact 2D complete Kl_3 collapse S_p(u,v;c) = e_p(-vc)(p² e_p(c (uv)⁻¹) + p + 1) (verified to 2e-14..1.8e-12 for p = 5..23), reducing Form C identically back to Form A's rank-1 sum e_q(α (uv)⁻¹ + β v) at the PV wall U = V = q^{1/2} (numerical |Σ| ≈ 1.8 A).
+   * Tracks 3 & 6 (BARRIER on black-box KMS / Shparlinski / Pascadi 2026): KMS (2017) requires prime q (here q = a_1 a_2 composite); Shparlinski (2019)/KSWX (2023) requires interval variables ({h_2⁻¹} is not an interval); Pascadi (2026) Thm 1.1/1.2/3.10 are blocked by factorization-dependent numerator (a_1² + a_2²), T_1 coupling, and K' >> N^{1/14} range violation.
+   * Track 1 ((3,3,3,4,1) vertex): Diagonal = T^6 < T^7, but k = 0 full sum = T^{7.50} > T^7; Form C Weil/Deligne = T^{9.50}; Form A Deligne = T^{8.00} (numerical (h_1,h_2) cancellation A^{-1.183}).
+   * 3. Track 4 — Global Polytope Impact (C3NoLattice176Certificate.py at z = 1/3)：
+   * General diagonal bound D_b = M √(KB) (T^{6.825} at 7/20, T^6 at (3,3,3,4,1)) eliminates 41/42 failing region-vertex pairs (17/18 unique vertices) and clears 7/8 subregions at z = 1/3, leaving only 1 original vertex (1/12, 1/12, 1/12, 1/4) (2 vertices in P ∩ {D_b ≥ 1/3}). This proves that a valid, repaired bound reaching D_b = M √(KB) would nearly close true 1/3 globally.
+Wave 33 Synthesis (2027-01-02, 6 Parallel Tracks — Repair A/B, Composite-q Hyperbola, D_b Reverse-Engineering & Full z=1/3 Closure)
+   * Key Breakthrough / Strategic Pinning：
+   * Track 5 (Full z=1/3 Polytope Closer — EXACT Fraction CERTIFICATE): Adding D_b(A,B,C,M) = M^{3/2} B^{1/2} A^{-1/2} (log: -a/2 + b/2 + 3m/2) to C3NoLattice176Certificate.py (commit 2fef040ab4, link: https://raw.githubusercontent.com/Run-Tao/Math-Run/2fef040ab4e0af391adbbb0be984c32d1f1b90ea/carmichael/research/codex/C3NoLattice176Certificate.py) with tuned parameters theta=1, cfact=11/6, rho=600001/1100000, t42=18/25, split=1/500, pad=1/100000, loss=3/1000000 strictly closes 13/14 non-v1 vertices strictly below 1/3 (worst = 0.3325736617, margin = +0.0007596716). Note: analytic admissibility of theta=1 boundary in the alternate integral chart remains to be verified separately.
+   * Corner v1 = (1/12, 1/12, 1/12, 1/4) (A=B=C=T^{7/4}, M=T^{21/4}, K=T^{7/2}): reaches exact limit 1/3 at theta=1 (rho=6/11, u=c=1/12, delta=0, loss=0), and is independently closed to <= 1/3 by Heath-Brown's elementary bound max(MA, A^{1/2}BC, A^{3/2}B^{1/2}C^{1/2}) = max(T^7, T^{4.375}, T^{4.375}) = T^7.
+   * Maximum Slack Certified: With exact rational arithmetic (Fraction), even the weaker bound D_b * (B/K)^{1/20} >= 1/3 (alpha = 0.05) passes all 13/14 non-v1 vertices strictly < 1/3 at theta=1, split=1/500 (worst = 0.3333299045, margin = +0.0000034288). Max T^{21}-slack is ~0.032 at split=1/500 (~0.039 at split=1/800, float only). Fixed slacks 0.05, 0.10, 0.20 all fail.
+   * Track-by-Track Summary Table：
+Track / Branch
+	Status
+	Key Findings & Diagnostics
+	Track 1A (Repair A Exact 2D Poisson Derivation)
+	NO-GO
+	Exact complete 2D sum mod prime p for (u_s, v_s) != (0,0) controlled by quartic root count (|T_s/s^2| <= 4^{omega(s)}), eliminating (0,0) loss. However, nonzero dual-frequency count gives sqrt(O_nz) = T^{8.400} at HB 7/20 (+1.575 over D_b=T^{6.825}, +0.525 worse than trivial Weil T^{7.875}) and T^{9.500} at (3,3,3,4,1) (+3.500 over D_b=T^{6.000}). Diagonal equals T^{6.825} at 7/20 (matches D_b) and T^{7.500} at (3,3,3,4,1) (+1.500 over D_b).
+	Track 1B (Repair A Cross-Verify & Finite Numerical Experiment)
+	TRAP / PROVED-CANDIDATE / BARRIER
+	Caught single-inverse CRT mismatch (TRAP): K_a(l, b* inv(s)) * K_s(l, b* inv(a)) = K_{as}(l, b*(a+s)), NOT standard CRT K_{as}(l, b*) = K_a(l, b* inv(s)^2) * K_s(l, b* inv(a)^2). On full dyadic ranges (A<=15), literal single-inverse gives persistent positive bias (9/10 runs, +0.0122 to +0.2348), while inv^2 on primes gives negative values (-0.0655 to -0.1635). Exact closed form of standard-CRT T_s(u,v;a1,a2) = s*(1 + (Delta/s)) in {0, s, 2s} verified across 3,614 tuples (max err 1.14e-13). Beating D_RepA requires joint (u,v,s) sqrt cancellation (CONDITIONAL).
+	Track 2 (Repair B Character Expansion & gcd(a,s)>1 p-adic Audit)
+	BARRIER / SAFE
+	K_s_hat separates exactly into G_2(-l, chi_bar) * tau(chi, b*) (verified p=5..17). However, because S=T^{3.15} >> A=T^{2.1} at HB 7/20, multiplicative large sieve hits wall S^2+A ~ S^2, imposing (S/A)^{1/2} = T^{0.525} penalty over Weil -> T^{7.875} (does not beat T^{7.35}). Degenerate locus d=gcd(a,s)>1 is SAFE: pair-density saving d^{-2} dominates even worst-case d^1 common-factor loss, summing to O(D_b log T) = T^{eps} D_b.
+	Track 3 (Rank-1 Composite-q Hyperbola Sum Sigma)
+	VERIFIED / BARRIER
+	q-van der Corput A-process (shift v -> v + a1*r) drops modulus to a2 and breaks PV wall for all unbalanced factorizations a1=q^{1/2-theta}, a2=q^{1/2+theta} with saving delta_A(theta) = min(theta, 1/4 - theta/2) (peak delta_A=1/6, delta_q=1/12 at q^{1/3}*q^{2/3}), but stalls at delta_A=0 at exact balance theta=0. Pascadi (arXiv:2511.08445v2, https://arxiv.org/pdf/2511.08445, saves c^{-1/12}) and Blomer-Pascadi (arXiv:2607.24311v1, https://arxiv.org/pdf/2607.24311, saves c^{-1/32}) both require interval arguments, blocking black-box application to non-interval m = alpha*inv(u).
+	Track 4 (Reverse-Engineered D_b Upstream Architect)
+	VERIFIED
+	Under M=AK, D_b = M sqrt(KB) = A B^{1/2} K^{3/2} vs E_1 = ABK (required saving sqrt(B/K)). The two mod (a+b) congruences in E_1 are mutually redundant when gcd(a,b)=1 (only 1 congruence mod u=a+b). Elementary divisor-in-AP (log u / log N_1 = 0.250 < 1/3 at 7/20), Hooley Delta, and variable swaps fail to reach D_b. Only CS over (a,k) puts its diagonal M B^{1/2} = D_b K^{-1/2} strictly below D_b everywhere (T^{5.775} at 7/20, T^{5.500} at (3,3,3,4,1)), reducing D_b to saving B/K on the off-diagonal O = #{(a,k,b1!=b2,d1,d2)} << A B K^2 (vs trivial A B^2 K).
+	Track 5 (Full z=1/3 Polytope Closure Test)
+	VERIFIED (Exact Fraction for 13/14 non-v1 + alpha=1/20)
+	See Key Breakthrough above.
+	   * Next Concrete Wave (Wave 34 Target)：
+   * Attack the single remaining clean target: CS-over-(a,k) off-diagonal O << A B K^2 (or O << A B K^2 (B/K)^{1/10} using the alpha=1/20 slack!) on the coupled Heath-Brown E_1 pair (a, k, b1 != b2, d1, d2).
+   * Verify analytic admissibility of theta=1 boundary in C3NoLattice176Certificate.py's alternate integral chart.
+   * Explore adapting Pascadi (2025/2026) / Blomer-Pascadi (2026) non-abelian amplification / quadratic-character fourth moment to the non-interval sum m = alpha*inv(u).
+Wave 34 Synthesis (2027-01-02, 8-Track Swarm — theta=1 Admissibility, CS(a,k) Audit, Non-Interval Energy Reduction & Wave 35 Targets)
+   * Key Milestones：
+   * 1. Analytic Admissibility of theta = 1 (and Strictly Interior theta < 1) — PROVED in C3-135：
+   * Track 3 verified in C3-135 §1, §4, §5 (q=1 chart) that there is NO analytic ceiling theta < 1: E_int holds for every fixed rational theta > 0 (including theta=1 and theta>1).
+   * Strictly interior theta = 24/25 = 0.960 at split = 1/500 closes ALL 12/12 unique non-v1 (v, near) pairs (13/13 region-occurrences) strictly < 1/3 for D_b >= 1/3 (exact Fraction gap = +1.333e-5).
+   * Strictly interior theta = 49/50 = 0.980 at split = 1/1000 closes ALL 12/12 unique non-v1 pairs strictly < 1/3 even for D_b * (B/K)^{1/20} >= 1/3 (exact Fraction gap = +8.8e-7).
+   * Hostile Referee (Track 6) flagged two implementation gaps in verbatim C3NoLattice176Certificate.py: (a) verbatim NEAR_DELTAS (min=1/1000) fails at v6 = (15217/156000, 1357/9750, 2753/19500, 10783/52000) by +0.000242, needing delta = 1/10000 (giving margin -3.5e-6); (b) assert mar > 0 crashes at v_end = (1/9,1/9,1/9,2/9) (harmless limit, val=0.3254) and v1 = (1/12,1/12,1/12,1/4) (genuine obstruction needing HB MA = T^7).
+   * 2. CS(a,k) Empirical & Structural Discovery (Track 2)：
+   * Exact swap involution (b, c) <-> (c, b) shares the exact same d = ab + ac + bc (invMiss = 0 across ALL runs!), contributing O_inv = D = E_1 (85% to 100% of O!).
+   * Only 3 genuinely non-involution colliding (a,k) bins appeared across HB A<=32 and V2 A<=100 (O_dd = 8 each), ALL generic: h = gcd(d1, d2) = 1 (100%), g = 1 in 20/24 ordered pairs, macroscopic |b1 - b2|.
+   * Finite-sample D/ABK drops to 4.3e-4 (HB A=32) and O/ABK2 drops to 1.3e-5.
+   * 3. Prompt Corrections & Hostile Referee Audit (Tracks 1A, 1B, 6)：
+   * True factorization after g = gcd(b1, b2): b2'^2 d1 e1 - b1'^2 d2 e2 = a(b2'-b1')(a(b1'+b2') + g b1' b2') (no extra g divisibility).
+   * True scale of e_i = N_1/d_i is A^2 B K / C (6.30 at HB 7/20, 7.00 at V2), whereas A^2 K / B (3.15 / 4.00) is the scale of r_i = a k - m_i.
+   * K = M/A holds in E_1 up to factor [1, 3] + O(1); note V2=(3,3,3,4,1) is NOT an actual E_1 Diophantine solution.
+   * Formal writeups of CS(a,k) diagonal must carry the divisor factor tau(N_1)^2 << T^{eps} for b1=b2, d1!=d2.
+   * Track-by-Track Summary Table：
+Track / Branch
+	Status
+	Key Findings & Diagnostics
+	Track 1A (Eliminating-k Analyst)
+	BARRIER / NO-GO
+	Naive 1-equation AP in (e1, e2) throws away sparsity E/S << 1 (gives 14.70 / 15.00). Closed strata (PROVED-CANDIDATE): g >= B/K, |b2-b1| <= K, and (at HB 7/20) gcd(d1, d2) >= X^{2.625}.
+	Track 1B (Analytic / Poisson in k & b_i)
+	NO-GO / NEW LEAD
+	CRT/Poisson in k fails (14.70 / 15.00; even hypothetical sqrt(H) only breaks even at HB 7/20 = 9.45 and fails V2 = 9.50). Eliminating k at fixed m1,m2 gives 16.80/17.00. Poisson in b_i at fixed e_i has zero-mode = trivial CS (10.50/10.00). New algebraic lead: symmetric factorization e_i f_i = (a^2k+1)^2 - a r_i (2a^2k+1) collapses (u_i, v_i) to tau(N_2).
+	Track 2 (CS(a,k) Numerical Stratum Auditor)
+	EMPIRICAL
+	See Milestone 2 above.
+	Track 3 (theta=1 Admissibility Auditor)
+	PROVED (C3-135) & EXACT Fraction
+	See Milestone 1 above.
+	Track 4 (Non-Interval Pascadi / Blomer-Pascadi)
+	CONDITIONAL (NEW LEAD)
+	Black-box Pascadi/Blomer-Pascadi blocked by non-interval m = alpha*inv(u). Direct CS in v drops beta*v and yields |Sigma| << A^{5/4} E_+(M_A; q)^{1/4} unconditionally! Case 1 (exact Q equality) is provably << A^{2+o(1)}; beating A^{3-eta} on Case 2 ((u1+u4)u2u3 - (u2+u3)u1u4 = k q, 0<|k|<<A) gives delta_A = eta/4 (numerically E_+ ~ A^2 log A).
+	Track 5 (Hybrid q-vdC Density)
+	BARRIER
+	Bad pair density >= (1+o(1))/(log A)^2 from P x P stratum, so unbalanced q-vdC alone yields at most logarithmic saving O(A^4 / (log A)^2), NO power saving over all (a1, a2) in [A, 2A)^2.
+	Track 6 (Swarm Hostile Referee)
+	GAP & PASS
+	GAP (delta grid / mar=0 / tau^2) & PASS (exponent algebra): See Milestones 1 & 3.
+	Track 7 (Swarm Inspirer — Top 2 Paths for Wave 35)
+	VIABLE-PRIMARY / VIABLE-SECONDARY
+	RANK 1 (VIABLE-PRIMARY): 4-variable bilinear congruence / determinant method on (q1, e1, q2, e2) at fixed (a, b1, b2) exploiting the unused second congruence d2 == -a^2 (mod a+b2)! At HB 7/20, gap = 2.10 vs modulus B = 3.15 (needs only 67% saving); at exact vertex v6, gap = 0.0852 vs B = 0.1392 (needs only 61% saving)! RANK 2 (VIABLE-SECONDARY): Multiplicative reformulation via d = q u - a^2 to the linear-in-r equation alpha(b+c) + a = r(ab+ac+bc) (r ~ A^2 K / B), stripping the quadratic nonlinearity. Eliminated: naive DFI 1995 (D_0 ~ d), standalone Korselt linear inequalities (reproduces p2 << p1^2).
+	   * Wave 35 Synthesis (2027-01-02, 8-Track Swarm — New Unconditional E_+ Theorem, Exact z=1/3 Certificate, Symmetry-Broken O_dd & RANK 1/2 Audits)
+   * Key Breakthroughs：
+   * 1. NEW UNCONDITIONAL THEOREM (Track 3A — PROVED)：
+   * A completely self-contained 10-line 2D Minkowski + completing-the-square proof establishes, for ALL moduli q > 2A (composite q = a1 a2 or prime q, zero primality assumption, zero Kloosterman sums): E_+(M_A; q) <<_eps (A^{7/2}/q^{1/2} + A^2 + A^{11/2}/q^{3/2} + A^4/q) (Aq)^eps.
+   * At balanced q ~ A^2, this gives E_+(M_A; q) <<_eps A^{5/2 + eps} (eta = 1/2 - eps), combining Case 1 + Case 2!
+   * Plugged into Track 4's CS-in-v reduction, this proves unconditionally (for (alpha, q) = 1, uniform in beta, smooth weights): |Sigma| <<_eps A^{15/8 + eps} = A^{2 - 1/8 + eps}.
+   * Hostile Referee caveat (Track 6): CS-in-v ceiling is delta_A = 1/4 (at E_+ = A^2), which beats HB 7/20 (0.3500 -> 0.3375) but cannot reach 1/3 (delta_A = 1/3) or D_b (delta_A = 1/2) in Form A/C, and Form A/C itself remains blocked by Wave 32 Track 5's K_s coupling trap.
+   * 2. Exact-Fraction z=1/3 Certificate Built & Passing (Track 4 — VERIFIED, exit 0)：
+   * Standalone verify_z13_db_certificate.py extends NEAR_DELTAS down to 1/10000 (no smaller delta needed), separates v1 = (1/12, 1/12, 1/12, 1/4) (exact HB closure max(m+a, a/2+b+c, 3a/2+b/2+c/2) == 1/3), and handles v_end = (1/9, 1/9, 1/9, 2/9) via mar_non_deg > 0, c >= a, and strict val - 1/3 < 0.
+   * Exact results with NEW_NEAR_DELTAS (min=1/10000):
+   * • D_b >= 1/3 (split=1/500, theta=24/25): v6 gap = -0.00012466 (u=4469/50000, delta=1/10000), v_end gap = -0.00700651.
+   * • D_b*(B/K)^{1/20} >= 1/3 (split=1/1000, theta=49/50): v6 gap = -0.00007765, v_end gap = -0.00748659.
+   * Pushing theta higher HURTS v6 (active branch main(r) increases with theta): at theta=1 gap shrinks to -0.00000342, and at theta=51/50 v6 fails (+0.00009623), though v1 closes at theta=51/50 (-0.00040179).
+   * 3. Symmetry-Broken O_dd Exact Reduction (Track 5 — PROVED)：
+   * Under 0 <= a <= b <= c, the (b,c) <-> (c,b) involution is 100% broken (0 ordered pairs vs 59,450 unordered pairs).
+   * Multiplicity r_{a,d} <= floor((tau(d+a^2)+1)/2) << T^eps (same-d collisions are NOT zero under b<=c alone, e.g. a=1, d=23 has 3 factorizations).
+   * Exact unconditional CS reduction absorbing both d1=d2 and large gcd(d1, d2) >= D^{1-delta}: E_1 <<_eps A K * D^delta * T^{2*eps} + sqrt(A K * O_{dd, d1!=d2, gcd(d1,d2)<D^{1-delta}}).
+   * Diagonal headroom: AK = M = 4.20 vs D_b = 6.825 at HB 7/20 (38.46% headroom); 0.2074 vs 0.3319 at v6 (37.51% headroom).
+   * Track-by-Track Summary Table：
+Track / Branch
+	Status
+	Key Findings & Diagnostics
+	Track 1A (RANK 1: 4-Var Bilinear Congruence)
+	BARRIER / NO-GO / CONDITIONAL (v6 only)
+	Congruence mod u2 simplifies to d1 e1 + b1^2 e2 == a u1 (mod u2'). Relaxing e2 blows up main term (NO-GO). Ideal B/2 saving with independent a^2 g^2 integrality clears v6 (-0.0089, CONDITIONAL) but misses HB 7/20 by +0.525 (needs 66.7% of B).
+	Track 1B (RANK 1: Determinant Method & 2D Lattice)
+	NO-GO / BARRIER
+	Exact HB p-adic determinant method on smooth quadric 3-fold X: Q=0 in P^4 gives T^{11.2507} (HB 7/20) / X^{0.5287} (v6). Even optimistic Salberger height saving stalls (1.8007 > 1.0500; 0.1112 > 0.0805). 2D lattice fixing (q1,q2) gives C^2 (6.30 / 0.2824); fixing (e1,e2) gives E^2 (12.60 / 0.6058).
+	Track 2 (RANK 2: Linear-in-r Equation)
+	CORRECTION / BARRIER
+	Caught missing +a^2 r^2 term in Wave 34 Track 1B's N_2 formula! Exact identity: (ru-alpha)(rv-alpha) = (alpha-ar)^2 + ar = N_2^{exact}(a,k,r). Also gcd(r, alpha) > 1 gave 193 counterexamples if only imposing r | d1+alpha. Completing mod r is non-periodic and Weil error A+1.5R ties HB 7/20 (6.825) and fails v6 (0.3461 > 0.3319).
+	Track 3B (E_+ Case 2 Numerical Stratum & Literature)
+	PROVED-CANDIDATE (empirical) / BARRIER
+	Case 2 concentrates strongly in small |k| (q=5183 symmetric density: 2476.8 for |k|=1..5 vs 665.5 for 6..A vs 29.1 for A+1..2A). Balanced semiprime matches prime modulus closely. Exact exclusions: s1=0 and coprime s1=s2 empty in Case 2.
+	Track 6 (Swarm Hostile Referee)
+	GAP / PASS / FATAL-TRAP
+	(1) CS-in-v true general bound carries q^{1/4}(1+gA/q)^{1/4}; fails to reach 1/3 or D_b in Form A/C. (2) Wave 34 Track 7 baseline 11.55 / 0.5416 is SUB-TRIVIAL (worse than O_triv = AB^2K = 10.50 / 0.4857) because it drops independent a^2 g^2 integrality; true saving needed over O_triv is only 33.33% of B at HB 7/20 and 21.09% of B at v6.
+	   * Clear Wave 36 Direction：
+   * With RANK 1 fixed-(a,b1,b2) single-congruence and determinant method exhausted, and E_+(M_A; q) << A^{5/2+eps} proved unconditionally, the sharpest remaining direct attack on D_b = M sqrt(KB) is:
+   * Attack O_{dd, d1!=d2, gcd(d1,d2)<D^{1-delta}} saving ONLY 33.33% of B (1.05) over O_triv = AB^2K at HB 7/20 (21.09% of B = 0.0294 at v6!) — keeping a^2 g^2 integrality and averaging over (a, b1, b2) or (b1, b2) jointly!
+   * Also sync Waves 31-35 locally to [project directory] and commit to local Git branch.
+Stage Closeout Summary — Waves 1–35 (2027-01-02)
+   * Status: STAGE CLOSEOUT (unconditional C_3(X) << X^{1/3+eps} is NOT yet proved; cleanly pinned to a single open target).
+   * What IS Proved / Verified in This Stage：
+   * 1. Exact Conditional z = 1/3 Polytope Closure (C3NoLattice176Certificate.py + C3-135 q=1 chart)：
+   * Given a single bound D_b(A,B,C,M) = M^{3/2} B^{1/2} A^{-1/2} = A B^{1/2} K^{3/2} (or even weaker D_b * (B/K)^{1/20}), all 12/12 unique non-v1 (v, near) pairs close strictly < 1/3 with exact Fraction arithmetic using strictly interior theta = 24/25 (split=1/500, D_b >= 1/3, v6 gap -0.00012466) or theta = 49/50 (split=1/1000, D_b*(B/K)^{1/20} >= 1/3, v6 gap -0.00007765) and NEAR_DELTAS extended down to 1/10000.
+   * Corner v1 = (1/12, 1/12, 1/12, 1/4) reaches exact limit 1/3 at theta=1 and is independently closed to <= 1/3 by Heath-Brown's elementary bound max(MA, A^{1/2}BC, A^{3/2}B^{1/2}C^{1/2}) = T^7.
+   * C3-135 has NO analytic ceiling theta < 1 for q = 1. Boundary vertex v_end = (1/9,1/9,1/9,2/9) has mar_non_deg > 0, c=a, and strict gap < -0.007.
+   * 2. Symmetry-Broken CS(a,k) Reduction (PROVED)：
+   * Under 0 <= a <= b <= c, the (b,c) <-> (c,b) involution is 100% broken; absorbing same-d multiplicity (r_{a,d} <= tau(d+a^2) << T^eps) and large gcd(d1,d2) >= D^{1-delta} into the diagonal yields: E_1 <<_eps A K * D^delta * T^{2*eps} + sqrt(A K * O_{dd, d1!=d2, gcd(d1,d2)<D^{1-delta}}).
+   * Equivalent open target: save 33.33% of B (1.05) over O_triv = AB^2K at HB 7/20 (9.45 vs 10.50), or 21.09% of B (0.0294) at v6 (0.4564 vs 0.4857).
+   * 3. Standalone New Unconditional Theorem (PROVED — Wave 35 Track 3A)：
+   * Self-contained 10-line 2D Minkowski + completing-the-square proof for ALL moduli q > 2A (composite or prime, zero primality assumption): E_+(M_A; q) <<_eps (A^{7/2}/q^{1/2} + A^2 + A^{11/2}/q^{3/2} + A^4/q)(Aq)^eps => E_+(M_A; q) <<_eps A^{5/2+eps} at q ~ A^2.
+   * Via CS-in-v, proves unconditionally (for (alpha,q)=1, uniform in beta, smooth weights): |Sigma| <<_eps A^{15/8+eps} = A^{2 - 1/8 + eps}.
+   * Note: does not by itself close 1/3 or D_b in Form A/C (CS-in-v ceiling is delta_A = 1/4, and Form A/C remains blocked by Wave 32's K_s coupling trap).
+   * 4. Verified Prior Collaborator Results：
+   * C3-Codex-21 and C3-Codex-22 independently audited and VERIFIED (Wave 29).
+   * The Single Remaining Open Gap：
+   * Unconditional power saving on O_{dd, d1!=d2, gcd(d1,d2)<D^{1-delta}} (33.33% of B at HB 7/20; 21.09% of B at v6) — keeping independent a^2 g^2 integrality and averaging jointly over (a, b1, b2) rather than fixing (a, b1, b2).
+   * Consolidated Barrier / NO-GO Registry (Do Not Repeat in Next Stage)：
+   * C3-382 (D=E=1) fixed-(q1,q2) Kl_2, Route A/B composite-modulus Kuznetsov (NO-GO).
+   * C3-400 post-completion chart, pre-q-Poisson pivots, all 126 pre-Step-B 7-var CS splits (BARRIER / NO-GO).
+   * C3-Codex-23 sliver G in (T^{5/2}, T^3]: CS-in-tau, double-Poisson, Guth-Maldague L^6 decoupling, BI double large sieve, S_5 Fourier (BARRIER / NO-GO / CIRCULAR).
+   * Double-Reciprocity CRT: single-inverse mismatch (TRAP), naive CS(s,l,b*) pulling K_s out (FATAL-TRAP), Repair A 2D Poisson + triangle inequality (NO-GO), Repair B multiplicative large sieve (BARRIER at S >> A).
+   * Composite-q hyperbola sum: q-vdC A-process (zero saving at balanced theta=0; log-only hybrid saving from P x P stratum), black-box Pascadi/Blomer-Pascadi (non-interval obstruction).
+   * D_b direct attacks: naive eliminating-k 1-eq AP, CRT/Poisson in k, Poisson in b_i at fixed e_i, P^4 smooth quadric 3-fold HB determinant method, 2D lattice fixing (q1,q2) or (e1,e2), linear-in-r completing mod r, naive DFI 1995 (D_0 ~ d), standalone Korselt linear inequalities.
+   * Sync Status at Closeout (2027-01-02)：
+   * Google Drive Master Handoff (this document): 100% synced through Wave 35 + Stage Closeout.
+   * Local [project directory] & Git branch gemini/c3-true-one-third-waves1-16-20270101 (@ a014059): synced through Wave 30; Waves 31-35 local write pending device reconnection.
+Wave 36 Synthesis (2027-01-02, 8-Track Swarm — Patched VERIFIED E_+ Theorem, 2024-2026 Literature Breakthroughs, Full 255-Split CS Taxonomy & Poisson-in-k Lead)
+   * Key Verified Findings：
+   * 1. Wave 35 Unconditional Theorem Audited (Track 7 — VERIFIED after 1-line primitivity patch)：
+   * Stress-tested across 15 cases (even q, smooth 2^a 3^b 5^c, prime-powers 5^2, 7^2, 3^3, 2^6, 5^3, 3^5, primes): 0 violations everywhere.
+   * Patch: in Step 2, replace "divide by gcd(t1', z1)" (counterexample at q=3^5=243, v1=(-3,-33) leaves Lambda_{140}!) with "a shortest nonzero vector v1 in Lambda_{s'} attaining lambda_1 is automatically primitive in Lambda_{s'}". Also explicitly note sum r(s) <= A^2/d + A <= 3A^2/d for d <= 2A.
+   * Both E_+(M_A; q) <<_eps (A^{7/2}/q^{1/2} + A^2 + A^{11/2}/q^{3/2} + A^4/q)(Aq)^eps and |Sigma| <<_eps A^{15/8+eps} (q ~ A^2, (alpha,q)=1) are now publication-grade VERIFIED.
+   * 2. 2022-2026 Literature Radar (Track 4)：
+   * No 2022-2026 preprint improves Heath-Brown (2007)'s C_3(X) << X^{7/20+eps}.
+   * Top 3 new tools to test in Wave 37:
+   * • Grimmelt-Merikoski (arXiv:2508.17979, Sep 2025): tau(n) in APs to almost all moduli of exponent 2/3 with two small factors + tau(XY^2+1).
+   * • Guria (arXiv:2410.04632, Oct 2024): smoothed restricted divisor sum tau(xt - x^2 - r) via DFI Weyl sums for quadratic roots averaged over varying modulus b.
+   * • Pascadi (arXiv:2404.04239, Forum Math. Pi 2026): exceptional Maass form large sieve for sparse Fourier transforms / dispersion at q ~ N.
+   * 3. Complete 255-Split CS Taxonomy of E_1 (Track 1B — EXACT Fraction)：
+   * Only 13/255 nonempty subsets of {a,b,c,m,k,d,e,r} have diagonal strictly < D_b at BOTH HB 7/20 and v6: {a}, {k}, {b}, {c}, {r}, {m}, {a,k}, {a,b}, {a,c}, {b,k}, {c,k}, {a,r}, {k,r}.
+   * Every single one requires saving the exact same factor B/K (1.05 at HB 7/20, 0.0294 at v6) in its off-diagonal. Best alternatives to {a,k}: {a,b} and {b,k} (O_div = O_triv exact).
+   * 4. New Primary Lead — Poisson-in-k mod d + Bezout Reciprocity (Track 2)：
+   * Detects a b c k == a+b+c (mod d=ab+ac+bc) via Poisson in k (dual length H = D/K = T^{4.20} < BC = T^{6.30}!).
+   * Exact Bezout/CRT phase (verified to 7.11e-15 on 600 coprime triples): e_{bc}(h'(a+b+c) inv(a^2(b+c))) * e_a(h'(b+c) inv((bc)^2)) * e(-h'(a+b+c)/(abcd)).
+   * Trivial Poisson error = ABC = T^{8.40}; needs saving > C^{1/2} = 1.575 at HB 7/20 (vs H^{1/2} = 2.10, (BC)^{1/2} = 3.15).
+   * 5. Other Tracks：
+   * Track 1A (Joint Dispersion O_{dd}): BARRIER / NO-GO for fixed-b_i chars mod d_i (B=D^{1/2}), joint chars non-resonant r!=0 (AD^2=14.70), and CS over (a,b_1,b_2)/(b_1,b_2).
+   * Track 3 (Egyptian Fraction / Farey): FAIL (Legendre fails since S >> BC/A; unit-fraction spacing gives MR=AKR=7.35 tie at HB 7/20, worse at v6).
+   * Track 5 (Sharpening E_+ via L^2 Minkowski): Not sharpened below A^{5/2+eps} (gap sits in n1!=n2 off-diagonal); exact equality (rb-s)(rc-s)=s^2+ar bounded directly by tau.
+   * Track 6 (K_3 vs C_3): Heath-Brown (2007) bounds 3-factor Korselt K_3(X) ~ c_K X^{1/3} (no primality needed for X^{1/3}; C_3(X) ~ c_3 X^{1/3}/(log X)^3). Empirical check: K_3(10^8)=722, C_3(10^8)=84. Near-diagonal d=c-b gives b|(d p1+a), c|(d p1-a), closing d <= X^{0.0333} at HB 7/20.
+Wave 37 Synthesis (2027-01-02, 8-Track Persistent Swarm — Breakthrough CS((a,b,h')|c) Energy Target, S={b,k} d1=d2 Closed, Literature Audits)
+   * Breakthrough New Target (Track 1A — CONDITIONAL, 500/500 Exact Fraction Verified)：
+   * Exact symmetry & reciprocity collapse the entire Poisson-in-k phase to mod d = ab + (a+b)c: Phi(a,b,c) = -(a+b+c) inv(abc)_d / d = (inv(c)_d^2 - inv(ab)_d) / d (mod 1).
+   * CS((a,b,h') | c) hits HB 7/20 EXACTLY (diag = 6.825 vs D_b = 6.825) and beats v6 (diag = 0.3073 vs 0.3319, margin +0.0246)!
+   * Random Poisson spacing gives I_off = A+B+C^2 = 11.55 < I_diag = 12.60 (HB 7/20, margin 1.05) and 0.5191 < 0.5484 (v6, margin 0.0294). Empirical Energy/(nH) shrinks monotonically: 2.730 -> 2.226 -> 1.980 -> 1.840 -> 1.793 (up to b=251, c<=350).
+   * Equivalent clean 5-variable congruence via reciprocity mod Q = a^2 b^2: c1 c2 r == -(a+b)(c2 - c1) (mod a^2 b^2), |r| <= R = a^2 b^2 / H = a^2 b K / C. (Heuristic N(R) = ABC^2 / H = 7.35 << target ABC = 8.40 at HB 7/20, margin 1.05!)
+   * Other Key Verified Results：
+   * Track 6 (CS Split S={b,k}, d1=d2 subcase — PROVEN): O_{d1=d2}({b,k}) <<_eps X^eps A^2 C (7.350 vs target 8.400 HB 7/20; 0.33628 vs 0.41473 v6), completely closed unconditionally. Generic d1!=d2 remains open.
+   * Track 7 (Hostile Referee — PASS / PATCH-NEEDED): Bezout/CRT phase verified 1000/1000 PASS with explicit hypothesis d=ab+bc+ca (pairwise coprime a,b,c); near-diagonal b|(d p1+a), c|(d p1-a) verified 2968/2968 PASS (0 failures).
+   * Killed / Eliminated Directions in Wave 37：
+   * Track 1B (Kloosterman-fraction black boxes, DFI97/BC18/DRZ26/Pascadi 2026 arXiv:2611.34917v1) | NO-GO: Thm 1.1 saves only N^{1/12} (6x too small at HB 7/20); Thm 1.2 violated (H >> N^{1/14}); phase has quadratic inverses + simultaneous e_b, e_c + e_a + e_{a^2} (caught missing e_{bc}(h' inv(a^2)) term).
+   * Track 2 (Guria 2024 arXiv:2410.04632) | NO-GO: saving 2/1331 is 35x-250x too small; negative discriminants of size D^{1.67-1.78} violate fixed-D DFI.
+   * Track 3 (Grimmelt-Merikoski 2025 arXiv:2508.17979) | NO-GO: targets modulus 2/3, whereas our moduli sit at 0.24-0.50; need saving below divisor bound on sparse polynomial, not AP discrepancy.
+   * Track 4 (Pascadi 2024/2026 arXiv:2404.04239 exceptional Maass large sieve) | BARRIER: sub-critical nudge only (7.35 -> 7.06-7.20 at best); does not apply directly to E_1=ABK without an already-winning theta=0 dispersion bound.
+   * Track 5 (CS Split S={a,b}) | BARRIER (naive completion): d1=d2 => k1=k2 when pairwise coprime; D^2, E^2 >> K blocks fixed-divisor Poisson. Saving B/K requires averaging AP mod (a+b) over (a,b,h).
+   * Wave 38 Focus：
+   * Attack the exact 5-variable pair-correlation congruence c1 c2 r == -(a+b)(c2-c1) (mod a^2 b^2) (and equivalent exact difference of fractions Phi(a,b,c1)-Phi(a,b,c2)) using 2D/3D lattice geometry, Weil/divisor bounds, symmetry breaking, and finite numerical audits!
+Wave 38 Synthesis (2027-01-02, 8-Track Persistent Swarm — S={b,k} Large-g Theorem, Patched Exact Delta-Phi Phase & N(R) Partial Closures)
+   * Key Breakthroughs：
+   * 1. S={b,k} Large-g Layer Theorem (Track 6 — PROVEN, Zero Diagonal Loss)：
+   * Eliminating k mod g = gcd(d1, d2) yields g | (a1-a2)(a1 a2 + b(a1+a2)) != 0 => only O_eps(X^eps) choices for g!
+   * Upgrades d1=d2 unconditionally to O_{d1=d2}({b,k}) <<_eps X^eps A^2 B.
+   * Proves O_{g >= G}({b,k}) <<_eps X^eps A^2 B (C/G + 1)^2 for every G >= 1.
+   * Setting g0 = B^{1/2} C / K (2.625 HB 7/20; 0.10095 v6) unconditionally closes 58.33% (HB 7/20) and 63.99% (v6) of the entire g-range with ZERO loss on the diagonal!
+   * 2. Hostile Referee Critical Patch on Delta-Phi (Track 7 — PATCH-NEEDED, 1050/1050 Exact PASS)：
+   * Dropping the mod-ab term t_{ab} in Phi(a,b,c1) - Phi(a,b,c2) fails 270/350 pairwise coprime tuples (77.1% failure rate).
+   * Exact full CS((a,b,h')|c) phase (1050/1050 PASS): e_{a^2 b^2}(h'(c2-c1) inv(c1 c2)_{a^2 b^2} [ab((c1+c2)inv(c1 c2)_{ab} + inv(a+b)_{ab}) - (a+b)]) * e(h'(a^2+ab+b^2)(a+b)(c2-c1)/(a^2 b^2 d1 d2)).
+   * Exact archimedean collapse verified 350/350 as exact rationals.
+   * 3. N(R) Reduced Congruence Partial Closures & Empirical Confirmation (Tracks 1A, 1B, 2, 5)：
+   * On c1 c2 r + (a+b)(c2-c1) = k a^2 b^2: r=0 is EMPTY; k=0 gives AB T^eps (5.25 << 8.40 HB; 0.2367 << 0.3779 v6); R0 < Q/C^2 (4.20 HB / 0.1911 v6) is EMPTY for k!=0.
+   * At v6, Fix(a,b,k,t) closes K0 <= 0.049173 out of K_eq = 0.111821 (44% of the entire k-range) unconditionally via the CS diagonal margin!
+   * Exact finite tests (Tracks 1B & 5) confirm ZERO sparse collision locus: full HB energy E_full matches random uniform phases 2 + 2 log(H/2) to within 1-3% (ratio 0.948-1.024); hit fraction drops like C^2/Q with max multiplicity 1.
+   * Corrected critical cutoff R0* = QC/H = RC (9.45 HB 7/20, 0.4441 v6); trivial ABC^2 clears R0 >= R0*.
+   * Other Track Results：
+   * Track 3 (S={a,b} mod-(a+b) Fourier, CS, SCP, e1 c1 - e2 c2 = ab Delta_m): NO-GO / BARRIER (K/q = -1.05 HB / -0.0294 v6 matches target gap).
+   * Track 4 (CS((b,c)|(a,h'))): BARRIER / CONDITIONAL (caught missing mod a_i^2 terms and denominator bc, not b^2c^2; full off-diag J requires full (BC)^{1/2} = 3.150 saving).
+   * Track 5 (Wave 35/36 2D Minkowski on c1^{-1}-c2^{-1} == -r inv(a+b) mod a^2b^2): VERIFIED r_{a,b}(r) << T^eps per (a,b,r), closing R0 <= C unconditionally; gap sits in [Q/C^2, R] (need sparse hit fraction << C/R).
+   * Wave 39 Focus：
+   * Attack Core A: S={b,k} small-g regime (g < g0) + transfer large-g theorem to S={a,k}, S={a,b}, S={m}!
+   * Attack Core B: Full patched Delta-Phi (keeping t_{ab}) in CS((a,b,h')|c) + simultaneous divisibility c1 c2 | k a^2 b^2 - (a+b)(c2-c1).
+   * Hostile Referee audit of Track 6's S={b,k} large-g theorem!
+Wave 39 Synthesis (2027-01-02, 8-Track Persistent Swarm — 91.7%-94.8% g-Range Closure on S={b,k}, All-Split Large-g Transfer, Patched M Impact & HB Eq. (9) Phase Catch)
+   * Key Breakthroughs & Verifications：
+   * 1. S={b,k} Large-g Theorem VERIFIED (Track 7 — 0/15,338 failures) & Upgraded to 91.7%-94.8% Closure (Track 3 — PROVED-CANDIDATE)：
+   * Track 7 verified Wave 38 Track 6's O_{g >= G}({b,k}) <<_eps X^eps A^2 B (C/G + 1)^2 with 0/497 (pairwise coprime) and 0/15,338 (unrestricted) failures.
+   * Track 3 factored g = g_a g_b (g_a | a1-a2, g_b | a1 a2 + b(a1+a2)) and used k mod g uniqueness to prove O_G({b,k}) <<_eps T^eps (A^2 B K / G^2 + A^2 B / G), unconditionally closing ALL g in [sqrt(B/K), g0)!
+   * Combined closure of [0, d]: 91.7% at HB 7/20 ([0.525, 6.30]) and 94.8% at v6 ([0.01468, 0.2804]). Only the tiny-g regime 1 <= g < sqrt(B/K) remains open.
+   * 2. Large-g Theorem Transferred to All Promising CS Splits (Track 2 — PROVED-CANDIDATE)：
+   * S={a,k}: identical zero-loss theorem O_{g>=G} << X^eps A B^2 (C/G+1)^2, closing 58.33% (HB) / 63.99% (v6) before Track 3's upgrade.
+   * S={a,b}: g | (k1 - k2) forces g <= K automatically, closing 83.33% (HB, g0=1.05) and 89.51% (v6, g0=0.0294) of [0, D].
+   * S={m}: closes 75.00% (HB) / 81.38% (v6). S={a,r}: BARRIER (no t_i-free elimination).
+   * Critical Catches & Eliminations：
+   * 3. HB (2007) Eq. (9) Phase Catch (Track 6 — FATAL-TRAP caught in synthesis)：
+   * Track 6's no-CS bound max(MA, BC, A^{3/2}B) = 6.30 relied on an INCORRECT phase e_{bc}(-n(b+c) - n inv(a)_{bc}); the TRUE Heath-Brown (2007) congruence m == -inv(a)_{bc} - inv(b+c)_{bc} (mod bc) gives e_{bc}(n inv(a)_{bc} + n inv(b+c)_{bc}), where inv(b+c)_{bc} does NOT factor archimedeanly (instead via double-reciprocity it maps to e_a(-n inv(b(s-b))_a) * e_s(n inv(b^2)_s) with s=b+c, tested in Wave 40).
+   * 4. Full Patched M(a,b,c1,c2) in CS((a,b,h')|c) (Tracks 1A, 1B, 4, 5 — NO-GO / BARRIER)：
+   * Restoring t_{ab} in M keeps r=0 empty (PROVED-CANDIDATE) and empirically N_full(R_ab) = 0.92 E_rand with 0 collisions, but M fills (-a^2b^2/2, a^2b^2/2], breaking the R_0 < Q/C^2 empty band and Fix(a,b,k,t) (NO-GO).
+   * Projecting mod ab preserves c1^{-1} - c2^{-1} == -r inv(a+b) (mod ab) 100%, but Minkowski mod ab overshoots ABC for R_0 > sqrt(ab/C) (BARRIER).
+   * Track 4 confirmed all 8 elementary eliminations on c1 c2 | k a^2 b^2 - (a+b)(c2-c1) stall at >= ABC K_eq = 10.50 (NO-GO).
+   * Wave 40 Focus：
+   * Audit Wave 39 Track 3's 91.7%-94.8% theorem + transfer to S={a,k}.
+   * Attack tiny-g regime 1 <= g < sqrt(B/K) in S={b,k}, {a,k}, {a,b}.
+   * Test true HB (2007) eq. (9) phase e_{bc}(n inv(a) + n inv(b+c)) via double-reciprocity & global polytope sensitivity of A^{1/2-eta} BC.
+Wave 40 Synthesis (2027-01-02, 8-Track Persistent Swarm — New Easier Target M B^{7/8}, Patched 83.3%-89.5% Large-g Theorem, Verified True HB Double-Reciprocity)
+   * Key Breakthroughs & Referee Patches：
+   * 1. NEW EASIER 100% POLYTOPE CLOSER — M B^{7/8} (Track 3 — VERIFIED Exact Fraction)：
+   * Shaving just B^{1/8} (12.5% of B!) off E_1 = MB (i.e. M B^{7/8}) closes 100% of C3NoLattice176Certificate.py at z=1/3 INCLUDING v1=(1/12,1/12,1/12,1/4) (31/96 < 1/3)!
+   * Tight witness vertex: v_78 = (5/51, 8/51, 8/51, 10/51) (b+m = 6/17 = 0.352941).
+   * Note: Track 3's multi-term HB(eta=0) check used intersection min_i H_i >= 1/3 instead of the true union max_i H_i >= 1/3; queued for exact union re-audit in Wave 41 Track 1A.
+   * 2. Hostile Referee Patch on Wave 39 Track 3 (Track 4 — PATCH-NEEDED, Refuted at G >= 64)：
+   * Wave 39 Track 3 omitted the sum over g in [G, 2G) (factor G). Refuted in Python on A=25,B=30,K=15 where any_div/F_claimed reached 1.195-1.470 at G=64..256 while any_div/(A^2BK/G) stayed flat at ~0.098.
+   * Patched theorem (VERIFIED): O_G({b,k}) <<_eps T^eps (A^2 B K / G + A^2 B), unconditionally closing G >= B/K: 83.33% at HB 7/20 ([1.05, 6.30]) and 89.53% at v6 ([0.02936, 0.2804]).
+   * Same patch applies to Track 1B's S={a,k} transfer (also closes G >= B/K = 83.33% HB / 89.53% v6).
+   * 3. True HB (2007) Eq. (9) Double-Reciprocity 100% VERIFIED (Tracks 2, 5, 6, 7)：
+   * Track 7 verified e_{bc}(n inv(a)_{bc} + n inv(s)_{bc}) = e_a(-n inv(b(s-b))_a) * e_s(+n inv(b^2)_s) * e(n/(abc) + n/(sbc)) across 1,050/1,050 (gcd(a,s)=1) + 450/450 (gcd(a,s)>1) exact Fraction tests, all 4 signs pinned! Confirmed Wave 39 Track 6's -(b+c)-inv(a) failed 196/200.
+   * Track 2 (1D Poisson in b mod as): b*=0 crushed (5.775 HB / 0.2585 v6); b*!=0 trivial Weil = B A^{3/2} C^{1/2} = 7.875 (only +0.525 above 7.35) / 0.3581 (+0.0096 at v6). Both CS((a,s,b*)|n) and CS((a,s,n)|b*) clear target on diagonal (6.825) and k*=0 Parseval+Weil (6.5625); only k*!=0 PV loses (8.1375).
+   * Track 5 (CS((a,s,n)|b) w/o Poisson): BARRIER under triangle inequality (equidistributed floor A(BCM)^{1/2} = 7.350 ties HB 7/20, worsens v6 to 0.3414).
+   * Track 6 (CS((b,c)|(a,n)) w/o double-reciprocity): Diag = 6.300 (PASS), Partial diag n1=n2 = 5.250 (PASS, inv(b+c) cancels identically!); generic off-diag n1!=n2 hits PV+Weil barrier (Q^{1/2} = 3.675 > B = 3.150), needing 2.800 saving out of BC=6.300 for 1/3.
+   * 4. Track 1A (Tiny-g g=1 of S={b,k}): Second-step CS(a1,a2,k|b) clears diag (+0.525 HB, +0.0402 v6) but needs 2(B-K) saving on 4-divisor off-diag; clean single-variable reduction O_1 <= A * N_single.
+   * Wave 41 Focus：
+   * Fix Track 3's union check for HB(eta) + independently referee M B^{7/8} and Track 6's partial diag 5.250.
+   * Attack the much easier M B^{7/8} target (save only 12.5% of B!) at v_78 = (5/51, 8/51, 8/51, 10/51).
+   * Attack Track 2's k*!=0 term (gap 0.525 HB / 0.0096 v6) + numerical cancellation test of S_DR + Track 6's generic n1!=n2 off-diagonal.
+Wave 41 Synthesis (2027-01-02, 8-Track Persistent Swarm — Exact M B^{7/8} Closure Verified, Elementary CS((b,c)|(a,m)) Reduction to A(BCM)^{1/2}, Track 6 Referee Catch)
+   * Key Verified Milestones：
+   * 1. Exact Polytope Audit Corrected & M B^{1-delta} (delta > 1/8) 100% VERIFIED (Tracks 1A, 1B, 7)：
+   * Track 1A retracted Wave 40's multi-term HB(eta=1/6) claim under the true union {H_1 >= 1/3} U {H_2 >= 1/3} U {H_3 >= 1/3} (H_1 = MA has 2 unique fails; H_3 = A^{3/2}B^{1/2}C^{1/2} has 17 unique fails).
+   * Single-term M B^{1-delta} (union = intersection) is 100% VERIFIED by Tracks 1A & 7: at delta = 1/8 + 1/10000, ALL 8/8 regions are 100% EMPTY (0 fails, INCLUDING v1 where 31/96 < 1/3!). At exact delta = 1/8, only v_78 = (5/51, 8/51, 8/51, 10/51) sits on the boundary (E_1 = 6/17, M B^{7/8} = 1/3).
+   * Under M B^{7/8}, patched Wave 40 large-g theorem closes 87.50% of [0, BC] at BOTH HB 7/20 (G >= 0.7875) and v_78 (G >= 2/51 = 0.03922); every CS channel ({a,k}, {b,k}, {a,b}) reduces to saving just B^{1/4} on its off-diagonal.
+   * 2. NEW CLEAN ELEMENTARY REDUCTION — CS((b,c)|(a,m)) & Summing n_1 First (Track 3 — PROVED-CANDIDATE)：
+   * Summing n_1 first in CS((b,c)|(a,n)) (or equivalently subtracting m_1 == -inv(a1)-inv(b+c) and m_2 == -inv(a2)-inv(b+c) mod bc -> a1 a2 (m1-m2) - (a1-a2) = k b c!) yields unconditionally:
+   * C_3(X; A, B, C, M, K) <<_eps X^eps (MA + BC + (ABCM)^{1/2} + A(BCM)^{1/2} + A^2 M^{1/2}).
+   * Every term EXCEPT A(BCM)^{1/2} is ALREADY strictly below 1/3 at HB 7/20, v6, and v_78! And A(BCM)^{1/2} already beats HB's A^{1/2}BC at v_78 (18/51 vs 18.5/51)!
+   * The sole unused constraint is m_1 in [M, 2M] (density M/(BC) = H^{-1}, equivalently the r_0-sum): saving JUST H^{1/3} (33% of H!) beats 1/3 at BOTH HB 7/20 and v_78!
+   * 3. Hostile Referee Catch on Wave 40 Track 6 Partial Diagonal (Track 7 — FATAL-TRAP, Recoverable)：
+   * Caught that Wave 40 Track 6's T_part << HF + HA^3 = 8.400 violated the Parseval floor 9.450 (f=bc is a 2D sum, not a 1D interval). True 2D Deligne bound gives T_part << HF + HA^4 = 10.500 -> |E_HB|_part << 6.300 (still strictly < 1/3 = 7.000 and < D_b = 6.825!).
+   * Other Track Results：
+   * Track 2 (CS((n,b*)|(a,s)) on S_DR): Diag (5.25 HB) and both partial diags (6.825 / 6.300 HB) pass; 2D Poisson off-diag gives Q=A^2S^2 > HB*AS (NO-GO without sign cancellation).
+   * Track 4 (N_single via Holder L^r & mod u): Higher moments L^r do NOT reduce per-variable saving below B^{1/8}; M > B alone cannot complete (a,k) mod u since A < B, K < B and cofactor e couples to (a,k,d).
+   * Track 5 (S_DR numerical experiment, A=4..16): Genuine power cancellation below Weil (slope(|S_DR|/S_abs) = -0.744, |S_DR|/S_Weil = -0.576), but persistent negative sign bias on odd s (193 pos / 244 neg at A=16); caught empty K_a parity bug for even a, odd s.
+   * Track 6 (v_78 thresholds): Saving (BC)^{1/12} off E_1 closes both v_78 and HB 7/20; saving N^{1/12} on shorter N in {A, H, B} fails.
+   * Wave 42 Focus：
+   * Attack the 4-line elementary off-diagonal O_elem (a1 a2 Delta_m - (a1-a2) = k b c with m_1 ~ M) + r_0-sum (need only H^{1/3} saving!) + exact union polytope test of BC + A(BCM)^{1/2} H^{-theta}.
+   * Audit 4-line elementary CS((b,c)|(a,m)) proof + check C3-135 §5 variable q at v_78 + diagnose odd-s negative bias in S_DR.
+Wave 42 — Elementary O_elem Audit, Exact Eliminations (I1)-(I2), Union Polytope Barrier, Multi-theta C3-135 Discovery & S_DR A=20 Cancellation (2027-01-02)
+   * 1. Hostile Referee Audit of 4-Line Elementary CS((b,c)|(a,m)) Proof (Track 7 — VERIFIED with +AM Patch)：
+   * Exhaustive Python check across 255 coprime (b,c) pairs and 242,884 off-diagonal tuples (1 <= a_1 != a_2 <= 15, b,c <= 20, m_i <= 40): 0 failures of bc | N where N = a_1 a_2 (m_1 - m_2) - (a_1 - a_2), and 0 cases of N = 0 (k = 0 is unconditionally impossible for all a_1 != a_2 >= 1 since a_1 a_2 - |a_1 - a_2| >= 1).
+   * Patch caught for M > BC: given (a_1, b, c), m_1 == -inv(a_1) - inv(b+c) (mod bc) has <= M/(BC) + 1 choices, giving O_elem <<_eps X^eps A^2 M (1 + M/(BC)) and the exact unconditional bound C_3 <<_eps X^eps (BC + A(BCM)^{1/2} + AM).
+   * 2. Exact Union Polytope Test of BC + A(BCM)^{1/2} H^{-theta} (Track 1B — BARRIER, VERIFIED)：
+   * Tested TRUE UNION (P intersect {BC >= 1/3} and P intersect {H_2(theta) >= 1/3} separately) in exact Fraction arithmetic on C3NoLattice176Certificate.py (https://raw.githubusercontent.com/Run-Tao/Math-Run/2fef040ab4e0af391adbbb0be984c32d1f1b90ea/carmichael/research/codex/C3NoLattice176Certificate.py) at z = 1/3, theta_cert = 24/25, split = 1/500.
+   * Branch H_1 = BC >= 1/3 fails independently at 3 non-v1 vertices: worst (5/39, 2/13, 7/39, 7/39) (gap +0.014871), (5/48, 7/48, 3/16, 3/16) (+0.005330), (2/21, 1/7, 4/21, 4/21) (+0.003373).
+   * Branch H_2(theta) = A B^{1/2-theta} C^{1/2-theta} M^{1/2+theta} >= 1/3 fails for ALL real theta: at w = (1/7, 1/7, 1/7, 4/21) for all theta <= 1/2 (gap +0.015365), and at v1 = (1/12, 1/12, 1/12, 1/4) for all theta >= 1/2. Thus CS((b,c)|(a,m)) alone cannot close the full polytope (unlike M B^{1-delta}, which closes 8/8 regions).
+   * 3. C3-135 Section 5 Variable-(q, theta) Optimization at v_78 (Track 4 — MAJOR DISCOVERY)：
+   * Verified exact general (q, theta) formulas from C3-135 Section 5 (https://raw.githubusercontent.com/Run-Tao/Math-Run/7944c68f421e2f72cce698b8b11d8d4e66c6ce9a/carmichael/research/2026-12-31/C3-135-integral-coordinate-factorial-determinant.md) against C3NoLattice176Certificate.py at q = 1.
+   * q = 1 is the unique strict global minimum (sharp cusp in c_A at q = 1).
+   * HOWEVER, lowering theta from 0.96 to 0.73 at q = 1 cuts the v_78 gap in half (+0.006477 -> +0.003472) and lowers the v_78-slice threshold from delta = 1/8 (0.125) down to delta* = 0.103977 (~1/9.62): exact Fraction check confirms M B^{9/10} (delta = 1/10) PASSES on the v_78 slice (0.332687 < 1/3, margin +0.000647)! Global multi-theta polytope sweep scheduled for Wave 43.
+   * 4. Exact Eliminations (I1)-(I2), CS((a_1,a_2,k,h)|b,c), & O_elem Numerics (Tracks 1A, 2, 5, 6)：
+   * Eliminating s = b+c and p = bc from the 3 coupled equations of O_elem yields two exact SymPy-verified identities (PROVED-CANDIDATE):
+   * (I1) (a_1 m_1 + 1) r_2 - (a_2 m_2 + 1) r_1 = k,
+   * (I2) a_2 r_1 - a_1 r_2 = k (b + c).
+   * Expanding 1_{m_1 ~ M} in additive characters mod bc gives CS((a_1,a_2,k,h)|b,c) with diagonal A^2 M H^{-1/2} (7.35 HB 7/20 vs target 7.70; 1/3 at v_78 vs target 18/51), clearing the H/3 target with positive margin (+0.35 HB, +1/51 v_78).
+   * Determinant method on eq. (1) alone is a BARRIER (main term K_diff * BC = A^2 M = O_triv).
+   * Track 2 (r_0-sum F_1 * F_2): CS(F_1, F_2) hits exact barrier (12.600); dyadic splitting clears lambda_2 >= H^{1/3} unconditionally and reduces the remaining corner literally to O_elem.
+   * Track 5 (exact finite O_elem numerics, A = 4..20): k = 0 count is 0 everywhere; O_elem / (A^2 M^2 / (BC)) stays flat in [0.0246, 0.0625] up to A = 20 (tail slope 3.21 vs heuristic 3.00 and trivial 4.00); no sparse collision locus in k.
+   * 5. S_DR Odd-s Negative Bias Resolved at A = 20 (Track 3 — VERIFIED / EMPIRICAL)：
+   * At A = 20 (C = 89), |S_DR| / sqrt(E_diag) dropped sharply below 1 to 0.575, and |S_DR| / S_abs dropped to 0.00129.
+   * Full-torus mean over (n, b*) mod (as) is identically 0 (excluding n=0, b*=0 gives a tiny positive O(1/(as)) mean, not negative).
+   * The negative bias on odd s is purely a short-range |b^*| = 1 boundary effect (-7% to -16%), while the generic bulk (81.4% of weight) already dropped to -0.00209 at A = 20. There is no mean-value obstruction to square-root cancellation in S_DR.
+Wave 43 — Reciprocity Collapse in CS((a_1,a_2,k,h)|b,c), Multi-theta Polytope Winner, S_DR Attack A1 & Vaughan Primality Barrier (2027-01-02)
+   * 1. Hostile Referee Audits (Track 7 — Both VERIFIED)：
+   * Audit A (C3-135 Section 5, q = 1, theta = 73/100): VERIFIED 100% legal (C3-135 Section 5 requires only fixed rational q >= 0, theta > 0; c_x = 47887/60000, c_R = c_A = 319/600, c_f = 79787/60000). Taking min_j bound(theta_j) over a finite fixed set of rational theta_j > 0 is 100% rigorous with zero epsilon-loss.
+   * Audit B (Wave 42 Track 1A CS((a_1,a_2,k,h)|b,c) diagonal): VERIFIED (with g = gcd(k, a_1 a_2) kept outside L^2; general diagonal formula is A^3 M / sqrt(BC), which equals A^2 M H^{-1/2} on m = 2a, giving 7.35 at HB 7/20 and 1/3 at v_78).
+   * 2. Multi-theta Polytope-Closer Comparison (Track 4 — VERIFIED float binary search; Track 1B running exact Fraction)：
+   * Tested on C3NoLattice176Certificate.py at z = 1/3 with multi-theta minimum theta in (13/20, 73/100, 17/20, 24/25, 49/50) (q = 1):
+   * WINNER: M B^{1-delta} at delta > 1/8 (saving 0.01962 at v_78 = (5/51, 8/51, 8/51, 10/51), emptying all 8/8 regions).
+   * 2nd: Symmetric M (BC)^{(1-delta)/2} at delta > 0.1308 (saving 0.02091).
+   * NO-GO: A^{1/2} BC H^{-eta} requires eta > 5/12 = 0.4167 (3.27x harder); M B (B/K)^{-gamma} and M B H^{-gamma} fail even at gamma = 1/2.
+   * 3. Reciprocity Collapse in CS((a_1,a_2,k,h)|b,c) Off-Diagonal & Numerical Cancellation (Tracks 1A & 5)：
+   * Opening the square of CS((a_1,a_2,k,h)|b,c) over (b_1, c_1) != (b_2, c_2): because b_1 c_1 == b_2 c_2 (mod a_1 a_2), the -inv(bc)_{a_1}/a_1 term CANCELS IDENTICALLY (PROVED-CANDIDATE, verified 100/100 trials), leaving a 1D geometric h-sum whose phase Delta_psi = inv(b_1^2)_{b_1+c_1}/(b_1+c_1) - inv(b_2^2)_{b_2+c_2}/(b_2+c_2) + O(1/(A B^2)) is COMPLETELY INDEPENDENT of (a_1, a_2, k).
+   * Case f_1 = f_2 is PROVED-CANDIDATE (8.40 << 11.20 HB; 22/51 << 28/51 v_78). For f_1 != f_2, saving just H^{2/3} (66.7% of H) from the 1D h-sum clears O_elem <= 7.70 (C_3 <= 1/3) at HB 7/20 and O_elem <= 18/51 (C_3 <= 1/3) at v_78.
+   * Track 5 (exact finite numerics, A = 4..16, b < c removing trivial (b,c)<->(c,b) factor of 2): E_CS / E_diag stays flat in [1.0000, 1.2427] (1.0997 at A = 16) with zero hidden bias, and E_CS / E_triv drops monotonically with tail slope -0.9815 (full square-root cancellation).
+   * 4. Confirmed Barriers: Tiny-g CS(b,k), S_DR Attacks A1/A2/B, and Vaughan Primality Injection (Tracks 2, 3, 6)：
+   * Track 2 (CS(b,k) tiny-g <= B^{2*delta}): Poisson in (a_1, a_2) mod (d_1, d_2) is BARRIER (A << d_i^{1/3}); single-(a_1,a_2,b) large sieve is BARRIER (C^2 < L_d/K); only full-family equidistribution mod g d_1' d_2' (A^2 B C^2 > L_d/K) remains OPEN.
+   * Track 3 (S_DR analytic attacks): Attack B (s == s_0 mod a) is BARRIER for M B^{7/8} even under optimal bilinear large sieve. Raw 2D Poisson in A1/A2/B hits BARRIER. Strongest live target is Attack A1 (CS((a,n,b^*)|s)): saving sqrt(B^{**}) in the dual b^{**} sum beats M B^{7/8} at HB 7/20 (11.025 < 11.15625) and ties 1/3 at v_78.
+   * Track 6 (Vaughan's identity on p_3 = c m + 1): BARRIER. Multiplying m mod bc by c lifts the congruence to modulus q_{p_3} = b c^2, giving level of distribution theta = log(bc^2)/log(CM) = 9/7 = 1.2857 (HB 7/20) and 4/3 = 1.3333 (v_78) — beyond BV, BFI, and GRH. Dropping mod c^2 inflates the heuristic to 9.45 / 23/51.
+Wave 44 — Exact Fraction Multi-theta Certificates, S_DR Dual-Sum Non-Negativity Kill, Pair-Correlation Numerics & Reciprocity GCD Patch (2027-01-02)
+   * 1. 100% Exact Fraction Multi-theta Polytope Certificates (Track 4 & Wave 43 Track 1B — VERIFIED, Zero Float)：
+   * Verified on C3NoLattice176Certificate.py (z = 1/3, q = 1, THETAS = (13/20, 73/100, 17/20, 24/25, 49/50), split = 1/500, NEAR_DELTAS to 1/10000) with zero floating-point arithmetic：
+   * M B^{7/8} >= 1/3 (exact delta = 1/8): BARRIER — 7/8 regions empty, SOLE remaining vertex is v_78 = (5/51, 8/51, 8/51, 10/51) in (V, R, near), exact value 1369751661857/4069137000000 (0.3366196965, gap +0.0032863631 at theta = 73/100). 14-step exact Fraction bisection (Track 1B) locked delta_min = 1/8 exact (fail <= 49151/393216 = 0.124997).
+   * M B^{1 - 1251/10000} >= 1/3 (delta = 1/8 + 1/10000): VERIFIED — 8/8 regions strictly EMPTY (0 vertices, 0 fails, including v1).
+   * M (BC)^{(1 - 1308/10000)/2} >= 1/3 (delta = 0.1308): VERIFIED — 8/8 regions PASS (5 vertices in (V, R, far), 0 fails, worst margin -0.0000535232 at winning theta = 13/20).
+   * 2. S_DR Attack A1 Dual b^{**} Sum Killed by Positivity (Track 3 — TRAP / BARRIER, VERIFIED)：
+   * Exact CRT factorization of 2D Poisson in (n, b*) mod q = a s_1 s_2 verified to 3.49e-10: F_hat_a in a^2 Z_{>=0}, F_hat_{s_j} in {0, s_j^2}, and W_hat > 0 for Gaussian windows.
+   * Because EVERY term in the dual sum is real and non-negative, there is ZERO phase oscillation in b^{**} (1D Poisson / Weil / Deligne cannot save sqrt(B^{**})). The dual sum is a lower bound giving S_{DR,off} >= 12.600 (HB 7/20) / 21/34 = 0.617647 (v_78), strictly worse than Weil.
+   * 3. Symmetric Elementary Splits CS((a,b)|(c,m)) & CS((a,c)|(b,m)) (Track 2 — BARRIER)：
+   * Taking min across all 3 symmetric elementary splits {b,c}, {a,b}, {a,c} fails to clear either (5/39, 2/13, 7/39, 7/39) or w = (1/7, 1/7, 1/7, 4/21), because swapping B or C out of the modulus inflates the n=0 main term (CM >= BM >= AM) and x^2 M^{1/2} tail.
+   * 4. Complete Diagnosis of Decoupled Phase Delta_psi & Hostile Audits (Tracks 1A, 5, 6, 7)：
+   * Hostile Audit A (Track 7 — PATCH-NEEDED): Caught that g_1 = gcd(k, a_1) > 1 breaks exact cancellation of -inv(f)_{a_1}/a_1 in 248/7,026 (3.5%) tuples, leaving an e_{g_1} residual; cleanly patched by factoring out g = gcd(k, a_1 a_2) | gcd(a_1, a_2) outside CS.
+   * Hostile Audit B (Track 7 — VERIFIED): Confirmed Vaughan primality barrier across 491/491 triples (p_3 unique mod b c^2, p_2 mod b^2 c, p_1 mod a^2 b c; 0 loopholes).
+   * Pair-Correlation Numerics (Track 5 — EMPIRICAL / VERIFIED): Even after taking absolute values on the 1D h-sum, P(A) / (N log A) stays flat/decreasing (2.63 -> 2.31 for A = 6..16), empirically delivering the full H-saving. Exact zero collisions (48/48) occur iff s_1 = s_2 and b_1^2 == b_2^2 (mod s_1) (negligible by factor B).
+   * Analytic Barriers (Tracks 1A & 6 — BARRIER): Pointwise swap-order w(f_1, f_2) <= K loses A^2; fixed-(a_1,a_2,k) Farey large sieve loses C^2/H; counting (A)+(B) alone hits a heuristic floor at M^2 = A^2 M = O_triv.
+Wave 45 — Final Closeout: Complete Barrier Taxonomy, Master Exact-Fraction Gap Table, Extended Numerics (A<=24), Final Referee Audit & The 2 Sharpest Open Problems (2027-01-02)
+   * 1. Final Wave 45 Probes (Tracks 1A, 1B, 3, 4)：
+   * Swapped-order L^2/L^2 CS on I_off (Track 1A — BARRIER): Separating w(f_1, f_2) (mean 1/H) from min(H, 1/||Delta_psi||) loses H^{1/2} * H^{1/2} = H identically, recovering I_triv = (BC)^2 (O_elem = A^2 M).
+   * Elementary bound BC + A(BCM)^{1/2} + AM on baseline z = 1/3 polytope (Track 1B — BARRIER, VERIFIED): Kills 0/18 baseline failing vertices and does not lower delta = 1/8 at v_78 (where A(BCM)^{1/2} = 6/17 > 1/3).
+   * S_DR final CS split CS((a, s) | (n, b*)) (Track 3 — VERIFIED diag / BARRIER analytic / OPEN): Diagonal saves (H B*)^{1/2} (9.975 HB / 25/51 v_78) and off-diagonal U genuinely oscillates (|U|/sum|.| = 0.12-0.17 at A=8, C=23), completing the 4-split S_DR barrier taxonomy; however, proving simultaneous cancellation across both moduli (a, s) beyond C^{1/2} (need 1.8375 > 1.575 HB, 5/51 > 4/51 v_78) is beyond Poisson/Weil.
+   * C3-135 Section 5 hard floor at v_78 (Track 4 — VERIFIED / BARRIER): Exact active binding term is MAIN = (a + b + c - u) + 2r + loss at lower wall u = 2/17; continuous sweep confirms exact hard floor 0.3365944671 (gap +0.0032611337 above 1/3) at q = 1, theta = 73/100, t42 >= 0.35.
+   * 2. Extended Numerical Benchmark to A = 24 (Track 5 — EMPIRICAL / VERIFIED, 1.10s)：
+   * E_CS / E_diag (b < c): 1.0997 (A=16) -> 1.0934 (A=20) -> 1.0645 (A=24); E_CS / E_triv tail slope = -1.0506 (clean full sqrt cancellation).
+   * P(A) / (N log A) (f_1 != f_2): 2.3110 (A=16) -> 2.2701 (A=20) -> 2.2577 (A=24); tail slope -0.0972 (flat/decreasing); C_coll / (N/H) -> 2.3552 (approaching Poisson 2.0); exact zero-collision share shrinks monotonically 0.94% -> 0.21%.
+   * 3. Master Exact-Fraction Gap Table Across All 4 Canonical Vertices (Track 2 — VERIFIED, log_X units, target 1/3)：
+   * HB 7/20 = (1/10, 3/20, 3/20, 1/5): HB MA = 3/10, MB = 7/20, A^{1/2}BC = 7/20; W41/42 max = 7/20; D_b = 13/40; M B^{7/8} = 53/160 (0.331250); Gap to 1/3 = 1/60 (0.016667; 0.35 at scale 21).
+   * v_78 = (5/51, 8/51, 8/51, 10/51): MA = 5/17, MB = 6/17 (0.352941), A^{1/2}BC = 37/102 (0.362745); W41/42 max = 6/17; D_b = 11/34; M B^{7/8} = 1/3 exact; Gap to 1/3 = 1/51 (0.019608).
+   * v6 = (15217/156000, 1357/9750, 2753/19500, 10783/52000): MA = 0.304910, MB = 0.346545, A^{1/2}BC = 0.329131 (< 1/3); W41/42 max = 0.341407; D_b = 0.331865; M B^{7/8} = 0.329147; Gap from W41/42 max = 2519/312000 (0.008074).
+   * v1 = (1/12, 1/12, 1/12, 1/4): MA = 1/3, MB = 1/3, A^{1/2}BC = 5/24, M B^{7/8} = 31/96 (0.322917 < 1/3); Gap = 0.
+   * 4. Final Master Hostile Referee Audit of the 5 Flagship Waves 31–44 Results (Track 7)：
+   * 1. Unconditional Modular Additive Energy E_+(M_A; q) <<_eps (A^{7/2}/q^{1/2} + A^2 + A^{11/2}/q^{3/2} + A^4/q)(Aq)^eps for all q > 2A (A^{5/2+eps} at q ~ A^2): VERIFIED-WITH-CAVEAT (M_A coprime to q; off-diagonal n_1 != n_2 remains open).
+   * 2. Zero-Loss Large-g Theorem (g | (a_1-a_2)(a_1 a_2 + b(a_1+a_2)) != 0, closing G >= B^{2*delta}, 87.5% at delta=1/8): VERIFIED-WITH-CAVEAT (requires pairwise coprimality of (a_i, b, c_i) and a_1 != a_2; note exact derivation reference for linear-in-K/G vs Wave 39's A^2 B (C/G + 1)^2).
+   * 3. Exact-Fraction Multi-theta Polytope Closers M B^{1 - 1251/10000} (8/8 empty, 0 verts) & M (BC)^{(1 - 1308/10000)/2} (8/8 pass, margin -0.0000535): VERIFIED-WITH-CAVEAT (conditional on C3-135 & C3NoLattice176Certificate.py framework; verified with zero float by Wave 44 Track 4).
+   * 4. 4-Line Elementary CS((b,c)|(a,m)) C_3 <<_eps X^eps (BC + A(BCM)^{1/2} + AM) & Exact Eliminations (I1)-(I2): VERIFIED (242,884 tuples, 0 failures; retain +AM for M > BC).
+   * 5. True HB (2007) Eq. (9) Double-Reciprocity Formula: VERIFIED (1,500/1,500 exact Fraction checks including gcd(a,s) > 1; requires pairwise coprimality of (a,b,c)).
+   * 5. The 2 Sharpest Non-Circular Open Problems Equivalent to C_3(X) <<_eps X^{1/3+eps} (Track 6 — OPEN / CONDITIONAL)：
+   * Open Problem 1 (Global 8/8 Closer via M B^{1-delta}, delta = 1251/10000): Prove tiny-g (1 <= g < B^{1/4}) equidistribution / bilinear saving of B^{1/4} in CS(b,k) (or saving B/K in divisor-AP sum for S={a,b}) to combine with Zero-Loss Large-g + exact Fraction certificate M B^{1-1251/10000}.
+   * Open Problem 2 (Signed / Spectral Bound on S_DR): Prove a power saving below Weil of >= 0.91875 (HB 7/20, (AC)^{0.175}) and >= 5/102 (v_78, (AC)^{5/26}) on S_DR without destroying relative phases across (a, s, n, b) (requiring a GL_3 / cubic-Kloosterman Kuznetsov or simultaneous (a, s) trace-function method).
+   * Status: Autonomous Waves 1–45 Campaign Complete (Paused for User Synthesis & Local Sync When PC Reconnects).
+Wave 46 — Theorem 2 Ironclad Audit, Rank-3 Sheaf & Correlation Locus in S_DR, 2020–2026 Literature Radar & New Barrier Eliminations (2027-01-02)
+   * 1. Hostile Referee Audit of Theorem 2: Zero-Loss Large-g Theorem (Track 7 — VERIFIED, Caveat Resolved!)：
+   * Re-derived and exhaustively verified the 3-line unconditional proof of O_G({b, k}) <<_eps T^eps (A^2 B K / G + A^2 B) across 2,053 tuples (1 <= a_1 != a_2 <= 15, b <= 15, k <= 30, pairwise coprime (a_i, b, c_i)): 0 failures of N_i = 0, gcd(a_i b, g) = 1, g | M, k mod g uniqueness, or c_i uniqueness.
+   * Strictly stronger than Wave 39's A^2 B (C/G + 1)^2 (requires no A << C or K << d_1 condition). Wave 45's caveat on Theorem 2 is completely resolved.
+   * 2. Open Problem 2 (S_DR): Rank-3 Sheaf Structure, Hidden Correlation Locus & 2020–2026 Literature Audit (Tracks 3, 4, 5)：
+   * Track 3 (VERIFIED): K_p(n, w) = sum_{b mod p}^* e_p(n inv(b^2) + w b) is a rank-3 l-adic sheaf (Swan_0 = 2, Swan_infty = 0, 3 critical points; |K_p(1, w)| <= 3 sqrt(p) verified at p = 101, 199, 307). Exact orthogonality of sum_x T_p(x) reveals the true correlation locus n_1 (b_1^*)^2 == n_2 (b_2^*)^2 (mod p) (not just (n_1, b_1^*) = (+/- n_2, +/- b_2^*)).
+   * Track 3 (BARRIER): Even though A > s^{1/2} sits in the Polya-Vinogradov range (A = s^{2/3} HB, s^{5/8} v_78), PV on sum_a T_s(inv(a)) alone saves only 0.525 (HB) / 1/51 (v_78) (3.5-5x short of M B^{7/8}), and opening K_a collapses it to -s/2.
+   * Track 5 (TRAP -> EMPIRICAL): Caught the analogous product-collapse diagonal n_1 b_1^* = n_2 b_2^* for classical S(n, b^*; q). Off this diagonal across A = 6..20 (C = 15..89), mean |U|/L1 decays with slope -0.9618 (beating HB 7/20 threshold -0.8750), max |U|/L1 slope -1.1786, and |U|/L2 stays flat O(1) (0.85-1.31).
+   * Track 4 (2020–2026 Literature Radar — NO-GO / BARRIER): Audited 8 papers: Buttcane (2022, arXiv:2205.14194), FKMS (Nov 2025/Mar 2026, arXiv:2511.09459), Pascadi (arXiv:2511.08445), Milicevic-Qin-Wu (arXiv:2511.07550), arXiv:2607.24311, KSWX (arXiv:2204.05038), Shparlinski-Xiao (arXiv:2601.10113), and Blomer-Li (2026, cited in arXiv:2610.20792). None apply off the shelf: fixed-modulus bilinear papers save only c^{-1/100} to c^{-1/12} near c^{1/2}, whereas S_DR has H, B^* in [C^{5/8}, C^{3/4}] and needs C^{-1/6} to C^{-5/16} over varying coupled moduli (a, s).
+   * 3. Open Problem 1 & Orthogonal Inspirer Tests (Tracks 1A, 1B, 2, 6)：
+   * Track 1A (BARRIER): General Holder L^p/L^q separation on I_off cancels H^{1-1/p} * H^{-(1-1/p)} = 1 identically for all 1 < p < infty; Dirichlet/additive character expansion mod varying q = a_1 a_2 hits a q = A^2 barrier (K <= q^{1/2}).
+   * Track 1B (BARRIER / PROVED-CANDIDATE): Higher L^3/L^4 moments on (b, k) worsen tiny-g (saving multiplies by r/2, CRT modulus explodes to (BC)^r). On reverse-order CS for O_{g=1}({b,k}), (d_1,d_2,k) and (d_1,d_2) fail; only (a_1,a_2), (b), (k) retain positive diagonal headroom.
+   * Track 2 (VERIFIED algebra / OPEN): Exact simplification r_i == -1/(a_i v_i) - 1/a_i^2 (mod d_i) with v_i = c_i + b; Poisson in k mod d_1 d_2 gives passing h=0 main term A^2 K / B (0.150 HB / 7/51 v_78) and needs saving 19/80 out of H_k = 1/2 (HB) or 13/51 out of 27/51 (v_78) (just under sqrt(H_k)). Reciprocity mod a_1 v_1 d_2 inflates modulus above d_1 (BARRIER).
+   * Track 6 (BARRIER): Szemeredi-Trotter and 3D Rudnev point-plane incidence on (I1) miss the target even under circular |P| = M (+0.70 HB / +0.0065 v_78). Factoring s = u v gives exact twisted multiplicativity K_{uv}(n, w) = K_u(n inv(v)_u, w inv(v)_u) K_v(n inv(u)_v, w inv(u)_v) (< 3e-14), but inv(u)_a, inv(u)_v twists force K_a, K_v inside the u-sum and miss even on the diagonal (7.0875 HB / 0.3431 v_78).
+   * Next Scheduled Wave: Wave 47 (auto-triggered by hourly cloud schedule).
+Wave 47 — Unconditional 2-Line Hyperbola Bound (2m + a - b = 1/3 at v_78), Complete Hostile-Referee Corner-Trap Closure, Authentic Rank-3 S_DR Benchmark & Modular Correlation Fatal-Trap (2027-01-02)
+   * 1. Unconditional 2-Line Hyperbola Bound & Elimination of Hostile-Referee Corner Traps (Track 6 Idea 2, Track 7 & Exact-Fraction LP — PROVED / PROVED-CANDIDATE)：
+   * Unconditional Hyperbola Identity (Track 6 Idea 2 — PROVED): For any integer solution (a, b, c, m, k) to Heath-Brown's E_1 equation (ab + ac + bc) m + (a + b + c) = a b c k with 1 <= a <= b <= c and m >= 1, setting t := a k - m yields the exact identity (t b - (a m + 1)) (t c - (a m + 1)) = (a m + 1)^2 + a t > 0, with 1 <= t <= 2 a m / b + 3/b (true size T = A + M - B, governed by B, not C) and 1 <= k <= 3 m / a + 3. Exhaustively verified on 255/255 pairwise-coprime E_1 solutions (1 <= a <= b <= c <= 34, m <= 34; 0 failures, max t / (am/b + 3/b) = 1.9189). Fixing (a, k, t) fixes m = a k - t and determines (b, c) up to <= tau((a m + 1)^2 + a t) <<_eps X^eps choices, yielding unconditionally (zero sieve, zero Kloosterman, zero CS):
+   * E_1(A, B, C, M) <<_eps X^eps A (1 + M/A) (1 + A M / B), i.e., exponent 2m + a - b whenever m >= a and a + m >= b.
+   * Impact on v_78 (PROVED / PROVED-CANDIDATE): At v_78 = (5/51, 8/51, 8/51, 10/51) — the SOLE remaining vertex of M B^{7/8} across all 8/8 regions of C3NoLattice176Certificate.py — the unconditional hyperbola bound gives 2m + a - b = 20/51 + 5/51 - 8/51 = 17/51 = 1/3 EXACTLY (beating M B = 18/51 by 1/51 and C3-135 = 0.336594 unconditionally). At HB 7/20 it ties 7/20; its global minimax over the full simplex with max(ABC, M) is 2/5 (achieved along A = B, where it must be paired with other bounds). Re-running 2m + a - b inside the full 8-region C3NoLattice176Certificate.py (Wave 48) will verify whether the required tiny-g saving drops from B^{1/4 + eta} (1251/10000) to exact B^{1/4} (M B^{7/8}).
+   * Hostile Referee Audit & Complete Corner-Trap Patch (Track 7 + Exact-Fraction LP — PATCH-NEEDED -> PROVED): Track 7 proved that combining Theorem 2 (O_{g >= B^{1/4}}({b, k}) << X^eps (A^2 K B^{3/4} + A^2 B)) with the Tiny-g Hypothesis (O_{g < B^{1/4}}({b, k}) << X^eps A^2 K B^{3/4}) actually yields the 3-term bound E_1 <<_eps X^eps (B K + A K^{1/2} B + M B^{7/8}) (correcting the algebra slip A B -> A K^{1/2} B), which fails on P_real corners K < B^{1/4} (e.g. (1/8, 1/4, 1/4, 1/8) giving 3/8) and A < B^{1/8} (e.g. (0, 1/5, 1/5, 1/5) giving 2/5). Exact rational LP over P_real = {0 <= a <= b <= c, a+b+c+3m <= 1, m >= a, b <= a+m} PROVES that intersecting with the unconditional hyperbola bound 2m + a - b >= 1/3 and Heath-Brown's standard bounds (a + b + c >= 1/3 and max(m+a, a/2+b+c, 3a/2+b/2+c/2) >= 1/3) completely eliminates both corner traps: max(A K^{1/2} B) = 1/3 exact (at (1/6, 1/6, 1/6, 1/6)), and max(B K) = 1/3 exact across all 3 HB branches (2/9 on m+a >= 1/3; 1/3 on a/2+b+c >= 1/3 at (0, 1/9, 2/9, 2/9); 16/69 on 3a/2+b/2+c/2 >= 1/3).
+   * 2. Open Problem 1 (Tiny-g CS(b, k), Poisson E_{h != 0}, Difference Parametrization I_off & Smoothness Dichotomy — Tracks 1A, 1B, 4, 6 Idea 1)：
+   * Track 1A (Reverse-Order CS on O_{g=1}({b, k}) — BARRIER): All three surviving outer splits (b), (k), and (a_1, a_2) hit hard barriers. Under (b) and (k), the partial diagonals (k_1 = k_2 / b_1 = b_2) recover the L^4 moment while the genuine off-diagonals are 4-tuple systems mod D^4 with unchanged saving-to-modulus ratio. Under (a_1, a_2), copy 1 and copy 2 decouple completely (no cross-copy elimination for g_i = 1), the saving-to-inner-box ratio 2*gap/(B+K) is strictly worse than gap/B (0.400 vs 0.333 at HB D_b; 0.308 vs 0.250 at v_78 1/3), and partial diagonal k_1 = k_2 already fails v_78 D_b by -1/102.
+   * Track 1B (Bilinear CS & Empirical Oscillation of Simplified E_{h != 0} — BARRIER / EMPIRICAL): Splits A (h,b,a_1,v_1), C (h,b,d_1), D (h,a_1,a_2,v_1,v_2), and F (h,a_1,v_1) all FAIL on the diagonal (+9/80 to +13/80 HB; +13/102 to +3/17 v_78). Split B (inner h) passes diagonal (-1/80 HB / -1/102 v_78) but is circular (Parseval returns to O_{g=1}). Extra Split E (outer (h, b), inner (a_1, v_1, a_2, v_2)) passes HB (-1/80) and exact-ties v_78 (0), with coupled cross-inverses. Numerically at A=4, B=5, C=5, K=3 (h=1..208, 11,232 terms), the inner (a_2, v_2) sum shows clean square-root cancellation (RMS(|S|/sqrt(N)) = 1.0127, global |S|/sqrt(N) = 0.128, 0 congruence locks).
+   * Track 4 (Difference Parametrization f_1 - f_2 = r a_1 a_2 in I_off — PROVED / BARRIER): Parametrizing by r with 1 <= |r| <= T := BC/A^2 avoids L^p/L^q separation and turns I_off into the off-diagonal of a rank-1 form in (t_1, t_2) (f_i = f_0 + t_i a_1 a_2). CS 1 (outer (h, a_1, a_2, k)) and CS 3 (outer (a_1, a_2, k, r)) clear I_tgt on the diagonal (10.50 < 11.20 HB; 26/51 < 28/51 v_78), while CS 2a (outer (h, a_1, b_1, c_1)) fails on the diagonal (11.55 HB / 29/51 v_78). However, H-only saving and single-t saving both fall short (11.55 HB, short 7/20; 59/102 v_78, short 1/34), requiring T^{2/3} saving from an arithmetic-progression sum right at the Polya-Vinogradov threshold T = q^{1/2} (T = 2.10 = a at HB; T = 6/51 vs q^{1/2} = 5/51 at v_78).
+   * Track 6 Idea 1 (m = u v Smoothness Dichotomy in Korselt — BARRIER): Fails mod q = abc because M = Q/2 exactly at HB 7/20 (1/5 vs 1/5) and M = 10/51 < Q/2 = 7/34 at v_78 (below Polya-Vinogradov).
+   * 3. Open Problem 2 (S_DR): Authentic Rank-3 Benchmark, Exact CRT Re-Combination & Modular Correlation Fatal-Trap (Tracks 2, 3, 5, 7)：
+   * Wave 46 Track 5 Retroactive Audit (Track 7 — PATCH-NEEDED / CAVEAT): Wave 46 Track 5's -0.9618 slope and n_1 b_1^* = n_2 b_2^* diagonal used classical rank-2 Kl_2, NOT our rank-3 K_s and K_a (inner-product correlation at p=17 is 0.0002). Superseded by Wave 47 Track 2 below.
+   * Track 2 (Authentic Rank-3 U_true Multi-Scale Benchmark — VERIFIED / EMPIRICAL / TRAP): Exact algebraic identity verified (< 3.2e-15): for all odd s, K_s(4, w) = K_s(1, 2w) via b -> 2b mod s, collapsing the K_s factor on the rank-3 locus n_1 (b_1^*)^2 = n_2 (b_2^*)^2 (e.g. (4,1,1,2)) to |K_s|^2 >= 0 (strong coherent bias Re(U)/L1 = -0.66..-0.48 on A=6..12, though K_a breaks scaling symmetry and still cancels at A=16, 20). Classical Kloosterman locus (1,4,4,1) does NOT spike (decays to 0.020 at A=20). Across A = 5, 6, 8, 10, 12 (C = round(A^{1.5}), 10 genuine off-diagonal pairs), mean |U_true|/L1 decays with slope -1.0530 (clearing HB 7/20 threshold -0.8750), max |U_true|/L1 slope -1.1805, and mean |U_true|/L2 stays flat in [0.81, 1.09].
+   * Track 3 (Exact CRT Re-Combination of K_a * K_s — VERIFIED / BARRIER): Naive single-modulus phase is FALSE (error up to 17.55). Exact verified identity (< 4.7e-13): K_a(n, b^* inv(s)_a; s) * K_s(n, b^* inv(a)_s) = sum_{b mod as, gcd(b(s-b),as)=1} e_{as}(-n(a+s) inv(b(s-b))_{as} + b^* b), carrying an extra variable factor (a+s). Also K_a = 0 identically whenever 2 | a, and exact Kloosterman convolution K_a(n, b^* inv(s)_a; s) = (1/a) sum_{l mod a} e_a(-l) S(-n inv(s^2)_a, l+b^*; a) S(-n inv(s^2)_a, l; a) (< 1.1e-14). Variable factor (a+s) and 4-fold Kloosterman coupling block direct single-application Kuznetsov (BARRIER).
+   * Track 5 (Modular Correlation Locus Audit in S_DR CS((a, s) | (n, b^*)) — VERIFIED / FATAL-TRAP): Integer locus Corr_Z (n_1 (b_1^*)^2 = n_2 (b_2^*)^2, distinct pairs) is strictly O(H B^*) (VERIFIED, no X^eps or log loss, same order as exact diagonal). However, the modular loci s | Delta and a | Delta (Delta = n_1 (b_1^*)^2 - n_2 (b_2^*)^2 != 0) are FATAL-TRAPs: even without the s^2 spike, Corr_{mod s} hits M B EXACTLY (7.350 HB / 6/17 v_78, missing M B^{7/8} by +0.39375 HB / +1/51 v_78), and because A < C, symmetric Corr_{mod a} blows past M B in BOTH unnormalized AND q^{-1/2}-normalized bounds (+0.39375 HB / +2/51 v_78 over M B^{7/8} even normalized). Only double divisibility as | Delta is safe.
+   * 4. Next Scheduled Wave (Wave 48 Focus)：
+   * Integrate the unconditional 2-line hyperbola bound E_1 <<_eps X^eps M^2 A / B (2m + a - b) directly into C3NoLattice176Certificate.py across all 8 regions (zero-float Fraction check) to test: (a) whether exact M B^{7/8} (delta = 1/8, zero eta) now closes 8/8 regions, and (b) whether exploiting the extra congruence d_1 == -(a m + 1) (mod t) inside the hyperbola (t b - (a m + 1))(t c - (a m + 1)) = (a m + 1)^2 + a t yields a genuinely new unconditional saving along the remaining A = B ridge!
+   * Next Scheduled Wave: Wave 48 (auto-triggered by hourly cloud schedule).
+Wave 48 — B2 Prior-Art Discovery & Farkas Proof of delta_min = 1/8, Hyperbola Congruence & Numerics, Wave 47 Track 5 Parameter Patch, Unsquared 4D Sqrt Cancellation in S_DR & Near-Diagonal Bound (2027-01-02)
+   * 1. Exact 8-Region Zero-Float Polytope Verification & Hostile Referee Audit (Tracks 1A & 7 — PROVED / VERIFIED / PATCH-NEEDED)：
+   * Prior-Art Reality Check on 2m + a - b (Track 1A — VERIFIED / BARRIER): Fetched verbatim C3NoLattice176Certificate.py (222 lines) from GitHub raw URL (https://raw.githubusercontent.com/Run-Tao/Math-Run/2fef040ab4e0af391adbbb0be984c32d1f1b90ea/carmichael/research/codex/C3NoLattice176Certificate.py). The hyperbola bound 2m + a - b is NOT new — it ALREADY appears verbatim in C3NoLattice176Certificate.py as B2 = vec(1, -1, 0, 2) (line 43). Hence adding 2m + a - b >= 1/3 gives zero unconditional improvement over baseline (8/8 regions fail, 78 region-vertices, 18 unique failing vertices, worst 0.347195 at (1/7, 1/7, 1/7, 4/21)).
+   * Farkas Dual Proof that delta_min = 1/8 EXACTLY (Track 1A — PROVED): Exact identity m + 7b/8 = (1/2) V0 - (1/8) B2 - (3/8) V - (3/8)(c - b) <= 1/2 - 1/24 - 1/8 = 1/3 proves algebraically that v_78 = (5/51, 8/51, 8/51, 10/51) is the UNIQUE feasible point of m + 7b/8 >= 1/3 + B2 >= 1/3 + V >= 1/3 + V0 <= 1 + b <= c. Under closed B2 >= 1/3, v_78 still fails C3-135 (0.33662010 at theta = 73/100); under strict B2 > 1/3 (or any delta > 1/8), all 8/8 regions are strictly empty (0 vertices). For any delta < 1/8, V/R/near expands strictly around v_78 and fails C3-135.
+   * Hostile Referee Audit of Hyperbola Theorem & Corner-Trap LP (Track 7 — PROVED / VERIFIED / PATCH-NEEDED): Proved unconditionally (no pairwise coprimality needed) that t >= 1, d_1 >= 1, d_2 >= 1, a <= 3m + 1 (so m_log >= a_log is automatic!), and b <= 2am + 3 (giving b_log <= a_log + m_log in log-X; wording patch: integer b <= a + m is FALSE on 53/133 small solutions). Independently re-verified across all 4-subsets of inequalities that max(A K^{1/2} B) = 1/3 and max(B K) = 1/3 across all 3 HB branches (HB1: 2/9, HB2: 1/3 at (0,1/9,2/9,2/9), HB3: 16/69), unchanged even if m >= a and b <= a + m are dropped.
+   * 2. Open Problem 1: Hyperbola Congruence d_1 == -(a^2 k + 1) (mod t), Numerics, Split E & Orthogonal Near-Diagonal Bound (Tracks 1B, 2, 3, 6)：
+   * Hyperbola Congruence Analysis (Track 1B — PROVED / BARRIER / OPEN): Setting c_0 := a^2 k + 1 gives d_1 = t(a+b) - c_0, N(a,k,t) = Q_{a,k}(t) = a^2 t^2 - a(2c_0-1)t + c_0^2, 4 d_1 d_2 = u^2 + D (D = 4a^2 k + 3), and d_1 == -c_0 (mod t) (residue independent of t). Swapping to (a,k,d_1) loses to A K D_1 (1/2 HB / 8/15 ridge — BARRIER); fixing (a,b,k) recovers M B (1/3 on ridge, 7/20 at HB). Off-the-shelf Hooley/DFI/Toth is blocked because T = D_1/2 at HB 7/20 and discriminant D ~ d_1 (BARRIER). Only 1/60 saving out of T = 9/60 is needed at HB 7/20 in the coupled 2D sum over (t, d_1) (OPEN).
+   * Hyperbola Congruence Numerics (Track 2 — VERIFIED / EMPIRICAL / TRAP): Identity t | (d_1 + a^2 k + 1) <=> t | (d_1 + am + 1) verified 17,008/17,008 (0 mismatches). Apparent 2-3x enrichment at -(am+1) mod t is a TRAP driven purely by gcd(am+1, t) > 1 (71.2% of hits; filtering to prime t not dividing am+1 gives flat 0.82-1.01x). Multi-scale M = 20..160 matches T^{-1+o(1)} density after divisor growth; quadratic-root exponential sum S_quad(a, k; h) shows clean square-root cancellation (mean|S|/sqrt(L1) = 0.83-1.15 for h = 1, 2, 3, 5).
+   * Split E in Simplified Poisson Error E_{h != 0} (Track 3 — PROVED / BARRIER): Direct two-term reciprocity fails (r_1' != r_2'); exact 3-way CRT reciprocity (< 6.4e-14) keeps d_1, d_2 coupled via inv(d_1)_{d_2} (BARRIER). Under full 1/H_k saving, Split E clears HB 7/20 (2/5 vs 33/80) and v_78 (41/102 vs 7/17) with only 1/40 (HB) / 1/51 (v_78) slack in E^2. Proved Split E's inner h-sum detects ||k_{12}/(d_1 d_2) - k_{34}/(d_3 d_4)|| << K/(BC)^2 (strictly narrower than pre-Poisson (b,k)-outside CS by (BC/K)^2).
+   * Orthogonal Inspirer on p_1^2 + a t = d_1 d_2 (Track 6 — BARRIER + PROVED Partial Slice): Quadric X^2 + YZ = UV determinant method, Coppersmith/LLL on d_i = p_1 + u_i, primality of p_1 (log saving only), and generic 3-hyperbola reparametrizations all hit BARRIER. New unconditional near-diagonal identity (PROVED, SymPy verified): writing b = a + delta_1, c = a + delta_1 + delta_2 yields w * Q(a) = R(a) (quadratic in a, w > 0), giving #sols(c - a <= 2D) << K D^2 (1 + K D^2 / A), which beats E_0 = 2/5 on the ridge (2/15,2/15,2/15,1/5) for ALL D <= X^{1/10} (but hits 8/15 in the generic band D = B = 2/15).
+   * 3. Open Problem 2 (S_DR): Wave 47 Track 5 Parameter Patch, Spectral Barriers & Direct Unsquared 4D Sqrt Benchmark (Tracks 4 & 5)：
+   * Critical Parameter Patch on Wave 47 Track 5 (Track 4 — PATCH-NEEDED / FATAL-TRAP): Wave 47 Track 5 mistakenly used A_wrong = M - C = 1.05 (HB) / 2/51 (v_78) instead of true A = 2.10 / 5/51. Recomputing with true A and prefactor 1/(H B^*) (Weil(S_DR) = A^{3/2} C^{3/2}): Corr_{mod a} STILL fails to rescue CS((a, s) | (n, b^*)) under modular degeneracy — v_78 has zero margin even without degeneracy (A/2 = 5/102 = req_save), and any degeneracy (|K_a|^2 > A at v_78, >= A^{3/2} at HB) blows past M B^{7/8} (spot-check at primes a = 67, 101 confirms elevated s-averaged correlation on a | Delta).
+   * Sign-Preserving Spectral Barriers on Unsquared S_DR (Track 4 — BARRIER): Direct Kloosterman-convolution of K_a loses A^{1/2} upfront; GL_2 Kuznetsov in a hits level s^2 ~ C^2 > AC > A; Poisson completion on M_{a,s} lengthens both sums (H + B^* < AC). Saving C^{1/2} from s ~ C is strictly safer than A^{1/2} (zero margin at v_78).
+   * Direct Unsquared S_DR_raw Multi-Scale Benchmark (Track 5 — VERIFIED / EMPIRICAL / TRAP): Across A = 4..24 (C = round(A^{1.5}), H = B^* = A, runtime < 1.3s), EVERY weight crushes the required HB 7/20 slope -0.4375 and tracks full 4D square-root cancellation (-2.25): |S_DR|/L1 slope = -2.13 to -2.29 (SHARP), -2.17 (FEJER), -2.32 to -2.55 (GAUSS), with |S_DR|/L2 flat in [0.31, 2.20]. Factorization confirms BOTH variable pairs drive near-full 2D sqrt cancellation independently: (n, b^*) slope -0.95 to -1.03 (target -1.00) and (a, s) slope -1.22 to -1.32 (target -1.25). Confirmed even a vanish identically (K_a = 0) and flagged Quadrant-III phase clustering (Im(S) < 0 on 11/11 overlapping boxes) for disjoint-box verification.
+   * 4. Next Scheduled Wave (Wave 49 Focus)：
+   * Focus on the two remaining high-leverage analytic targets that survived Wave 48: (a) attacking the coupled 2D sum sum_{t ~ T} (1/t) sum_{0 < |h| < t} sum_{d_1 | Q_{a,k}(t)} e_t(h(d_1 + c_0)) averaged over k ~ K (averaging over discriminant D = 4a^2 k + 3 to bypass fixed-D DFI/Toth, needing only 1/60 out of T = 9/60 at HB 7/20!), and (b) exploring sign-preserving s-averaging (targeting C^{1/2} saving in S_DR without squaring n, b^* or expanding K_a into a mod-a convolution) plus disjoint-box verification of the Quadrant-III clustering in S_DR_raw.
+   * Next Scheduled Wave: Wave 49 (auto-triggered by hourly cloud schedule).
+Wave 49 — Hyperbola k-Average Off-Diagonal Breakthrough-Candidate, Exact Mellin Decoupling of S_DR & Hostile Audit (7 Parallel Tracks)
+Executive Summary
+   * Top Positive Lead [BREAKTHROUGH-CANDIDATE]: Fixing a in the hyperbola sum and applying Cauchy–Schwarz in (t, h) vs k (zero-loss completion) eliminates all additive characters into a purely non-negative off-diagonal count W_off(a). The diagonal W_diag clears 1/3 at both HB 7/20 (24/60 < 28/60) and v_78 (19/51 < 24/51). Parametrizing d_1 - d_1' - a²(k_2 - k_1) = ℓt (|ℓ| ≪ D_1/T) reduces the problem to divisors d_1' | R_{a,t,k_1,d_1}(ℓ) = (a²k_1 + d_1 - (ℓ + a)t + 1)² + at > 0 satisfying the single congruence d_1' ≡ d_1 - ℓt (mod a²). Saving just 41.7% of a² (5/60 + 0⁺) at HB 7/20 or 30% of a² (3/51 + 0⁺) at v_78 breaks 1/3.
+   * Exact Algebraic Structure [PROVED] & Barriers [BARRIER / NO-GO]: Derived exact closed-form multiplicative Mellin decouplings for both K_a and K_s (including pure Gauss-sum product for K_s with scaling symmetry K_s(t²n, w) = K_s(n, tw)), but proved hard barriers for Burgess [NO-GO], two-sided Mellin + Multiplicative Large Sieve (fails because HB* < AC at both HB 7/20 and v_78) [BARRIER], one-sided Mellin [BARRIER], s ≡ s_0 (mod a) CS/Plancherel (A²C barrier) [BARRIER], bare Large Sieve on O_elem (K-loss) [BARRIER], and Wave 48's near-diagonal bound on generic D = B [BARRIER].
+   * Cloud Sandbox Outage Note [TRAP]: Transient sandbox daemon failure ([local socket] unreachable) prevented Python numerical execution in Track 3 (disjoint-box & s_0-averaging experiments) and Track 4 (< 1e-12 Mellin check); all rational exponent arithmetic was verified analytically, and both numerical scripts are queued for Wave 50.
+Track-by-Track Audited Findings
+   * 1. Track 1 — Hyperbola k-Average & Non-Negative Off-Diagonal W_off(a)
+   * (a) Swap (k, d_1): [BARRIER] (K ≤ D_1/3; even √D_1 cancellation cannot break even).
+   * (b) Swap (k, t) → (m, t) via ak = m + t: [PROVED] gcd(a, d_1) = 1 identically and t is linear mod a d_1, but T ≪ A + D_1 ([BARRIER] directly; bilinear d_1 = uv remains [OPEN]).
+   * (c1) Fixed a, CS in (t, h) vs k (zero-loss completion): [BREAKTHROUGH-CANDIDATE]. W_diag passes at HB 7/20 (24/60 < 28/60) and v_78 (19/51 < 24/51), while failing ridge (14/30 > 12/30). Setting d_1 - d_1' - a²(k_2 - k_1) = ℓt (|ℓ| ≪ D_1/T): ℓ = 0 recovers W_diag [PROVED]; for general ℓ, d_1' | R_{a,t,k_1,d_1}(ℓ) = (a²k_1 + d_1 - (ℓ + a)t + 1)² + at > 0 with congruence d_1' ≡ d_1 - ℓt (mod a²). Trivial bound over (t, k_1, d_1, ℓ) is T + K + D_1 (33/60 at HB 7/20; 27/51 at v_78). Required saving from mod a²: 5/60 + 0⁺ (41.7% of a² = 12/60) at HB 7/20, or 3/51 + 0⁺ (30% of a² = 10/51) at v_78. Full 1/a² saving would yield 21/60 (HB 7/20) and 17/51 (v_78).
+   * 2. Track 2 — S_DR s ≡ s_0 (mod a) Decoupling
+   * Exact decoupling K_a(n, b* s̄_a; s) = K_a(n (s_0²)̄_a, b*; 1) [PROVED].
+   * √-cancellation in s ≡ s_0 (mod a) alone saves only (C/A)^{1/2} (0.525 at HB 7/20, shortfall -63/160; 3/102 at v_78, shortfall -1/51) [BARRIER].
+   * Reciprocation mod as is circular [FATAL-TRAP]; swapping ∑_s and ∑_{b≤s} hits modulus b² ~ C² ≫ C/A [BARRIER].
+   * CS on s_0 mod a (or Plancherel on χ mod a) including outer ∑_{a~A} gives diagonal A²C — identical (C/A)^{1/2} barrier, still needing extra A^{3/16} (HB) / A^{1/5} (v_78) sign-preserving cancellation across a or χ.
+   * 3. Track 3 — Disjoint-Box & s_0-Averaging Numerics [TRAP / DEFERRED TO WAVE 50]
+   * Confirmed algebraic decoupling identity, but Python execution blocked by transient sandbox outage ([local socket] unreachable). Experiment A (disjoint boxes) and Experiment B (s_0-averaging) carried over to Wave 50.
+   * 4. Tracks 4, 6 (Idea A) & 7 (Audit 2) — Exact Multiplicative Mellin Decoupling of K_a & K_s
+   * Prime a [PROVED algebraically; numerical check deferred to Wave 50]: K_a(n (s²)̄_a, b*; 1) = (1/(a-1)) ∑_{ψ mod a} τ(ψ̄) ψ(-1) ψ(n) ψ̄²(s) J_a(ψ, b*), with J_a(ψ, b*) = ∑_{b≠0,1} ψ̄(b(1-b)) e_a(b* b) and |J_a| ≤ 2a^{1/2}.
+   * Prime s [PROVED algebraically; numerical check deferred to Wave 50]: K_s(n, b* ā_s) = (1/(s-1)) ∑_{χ mod s} τ(χ̄) τ(χ̄²) χ(n) χ²(b*) χ̄²(a), a pure Gauss-sum product implying the scaling symmetry K_s(t²n, w) = K_s(n, tw).
+   * Two-sided Mellin loses (AC)^{1/2} vs Weil A^{3/2}C^{3/2} (reaching A²C²).
+   * Burgess [NO-GO]: H = q^{2/5} (HB) and H = q^{6/13} (v_78) lie in H > q^{1/4}, but best Burgess (r = 3 at HB saves (1/45) log q; r = 2 at v_78 saves (9/208) log q) and even GRH (H^{1/2}) fail to recover q^{1/2} (Burgess needs H > q^{11/8}).
+   * Two-sided Mellin + Multiplicative Large Sieve [BARRIER]: Gives A²C²/(HB*)^{1/2}, beating Weil iff HB* > AC, which FAILS at HB 7/20 (HB* = 1/5 < AC = 1/4 → bound 2/5 = 8.40, +0.525 worse than Weil) and v_78 (HB* = 11/51 < AC = 13/51 → bound 41/102, +1/51 worse than Weil).
+   * One-sided Mellin on K_a [BARRIER] (ratio vs Weil ≥ 1); GL_3 lifting [BARRIER] (asymmetric kernel τ(χ̄)τ(χ̄²), not τ(χ̄)³).
+   * 5. Track 5 — O_elem Hölder, Bare Large Sieve & 4th-Moment E_4
+   * On the h-sum, (p, q) = (1, ∞) is strictly optimal by Jensen [PROVED / NO-GO].
+   * Bare Large Sieve with δ_min = 1/(BC)² = 1/(K H_k) yields I_off^{LS} = ABCK (1/2 at HB, missing 33/80 by +7/80; 26/51 at v_78, missing 21/51 by +5/51), losing exactly factor K [BARRIER].
+   * 4th-moment additive energy E_4(S_b; 1/H_k) requires 42/80 at HB (only 1/40 above random L²) and 26/51 at v_78 (0 slack above diagonal L²) [BARRIER].
+   * 6. Track 6 (Idea B) — 2D B-I / Exponent Pairs on S_quad
+   * Direct B-I in d_1: [BARRIER] (ν/d_1 jumps).
+   * Hyperbola split t = ν + m d_1: Smooth C^∞ m-sum exponent pairs for D_1 ≤ T^{1/2} [PROVED]; Fourier-expanded DFI Weyl sum for D_1 > T^{1/2} [OPEN] (cutoff ΔΦ to be audited in Wave 50).
+   * 7. Track 7 (Hostile Referee Audit 1) — Wave 48 Track 6 Near-Diagonal Bound
+   * Algebra w Q(a) = R(a), w ≥ 1, w ≪ 1 + K D²/A, and non-degeneracy (3w ≥ 3) [PROVED / VERIFIED] (minor [PATCH-NEEDED]: require D ≥ 1 or write (D+1)²).
+   * On generic D = B, bound is 4/5 (ridge) / 47/51 (v_78), worse than trivial ABCK, beating 7/20 only on ultra-thin slivers D ≤ X^{1/48} (ridge) / X^{19/1360} (v_78) [BARRIER].
+Wave 50 Priorities
+   * 1. Attack W_off(a)'s mod-a² divisor congruence d_1' ≡ d_1 - ℓt (mod a²) (Track 1 (c1)) via quadratic divisor switching / Hooley–DFI / bilinear Kloosterman methods to test whether saving 30%–41.7% of a² is achievable without new barriers.
+   * 2. Execute deferred Python numerics for Track 3 (S_DR disjoint boxes & s_0-averaging) and Track 4 (< 1e-12 exact Mellin identity verification) once sandbox daemon is healthy.
+   * 3. Audit Track 6 Idea B's Fourier-expanded DFI Weyl sum cutoff ΔΦ at HB 7/20 and v_78.
+Wave 50 — W_off(a) Symmetric Reduction & Audit, Deferred S_DR/Mellin Numerics, DFI Cutoff Closure & Orthogonal Mechanisms (7 Parallel Tracks)
+Executive Summary
+   * Wave 49 W_off(a) Ledger Reconciled [PROVED / VERIFIED] & New Symmetric Bijection [PROVED]: Exact Python Fraction audit confirms Wave 49 Track 1 (c1)'s rational ledger (target for T·W_count(a) is 2/3 - 2a = 28/60 at HB 7/20, 24/51 at v_78; W_diag = 2T + K = 24/60 HB, 19/51 v_78; trivial W_off = T + K + D_1 = 33/60 HB, 27/51 v_78; a²K = D_1 identically; k_2 = k_1, ℓ ≠ 0 bounded by W_diag·X^{2ε}; R(ℓ) ≥ at > 0 never vanishes, verified on 12,290/12,290 tuples). Moreover, dropping mod t in W_count(a) recovers B2 = 2m + a - b exactly (2T + 2K = 30/60 at HB, 24/51 = exact target at v_78). Crucially, Track 1 proved the hidden divisibility t | u (u = wt, |w| ≪ W = D_1/T), giving an exact symmetric bijection onto coupled quadratic divisor congruences mod a² with gcd(d_1 d_1', a) = 1. However, no single variable (w, t, or k_1) has half-length ≥ 5/60 at HB 7/20 [BARRIER / NO-GO]; only joint (t, w) cancellation (length D_1, sqrt ceiling D_1/2 = 75% of a²: 9/60 > 5/60 HB, 15/102 > 3/51 v_78) remains open [PROVED-CANDIDATE / OPEN].
+   * Deferred Wave 49 Numerics Executed [VERIFIED / TRAP / EMPIRICAL]: Exact Mellin identities for K_a and K_s (for gcd(b*, s) = 1), scaling symmetry K_s(t²n, w) = K_s(n, tw), and s_0-decoupling all verified to < 1.5e-14 across primes p ∈ {5, 7, 11, 13, 17, 19} [VERIFIED], uncovering a boundary [TRAP]: K_s Mellin fails at b* ≡ 0 (mod s) (error 2.83–5.12). Disjoint-box S_DR (A ≠ C) preserves strong 4D cancellation (|S_DR|/RMS = 0.37–2.30), and M_2/(A²C) decays 0.092 → 0.024 while M_1/(A^{3/2}C) stays flat at 0.66–0.71 [EMPIRICAL].
+   * Clean Closures [BARRIER / NO-GO]: Hyperbola split t = ν + m d_1 collapses to m = 0 with Δ_0 ≍ D_1 and ΔΦ ≤ 0 even under optimal √D_1 cancellation [NO-GO / BARRIER]; pre-squaring Poisson on I_off hits modulus lcm(s_i, a_1 a_2) ≍ A²C [BARRIER]; tiny-g divisor switching and g = g_1 g_2 fail at g = 1 [NO-GO / BARRIER]; single-a Bykovskii/DFI/Blomer spectral bounds, single-modulus KMS/FKM/Blomer–Pascadi 2026 sheaf bounds, and composite-ring incidence geometry all hit hard dimension/level barriers at HB 7/20 [BARRIER / NO-GO].
+Track-by-Track Audited Findings
+   * 1. Track 1 & Track 7 (Reconciled in Self) — Exact Symmetric Bijection & Single-Variable Barriers on W_off(a)
+   * Algebraic & Rational Audit [PROVED / VERIFIED]:
+   * Target on T·W_count(a) is 2/3 - 2a: 28/60 (HB 7/20), 24/51 (v_78), 12/30 (ridge).
+   * W_diag = 2T + K: 24/60 < 28/60 (E_1 = 3/10 < 1/3 at HB), 19/51 < 24/51 (E_1 = 29/102 < 1/3 at v_78), 14/30 > 12/30 (fails ridge).
+   * Dropping mod t gives 2T + 2K = 30/60 (HB, only 2/60 above target) and 24/51 (v_78, exact tie with target), recovering B2 = 2m + a - b identically.
+   * Case k_2 = k_1, ℓ ≠ 0 is ≤ TK·τ(R_0)² ≪_ε W_diag·X^{2ε} [PROVED]; case k_2 ≠ k_1 reduces exactly to d_1' | R(ℓ) = (a²k_1 + d_1 - (ℓ+a)t + 1)² + at ≥ at > 0 (never zero; 12,290/12,290 integer check) [PROVED].
+   * Since a²K = D_1 identically at all three vertices, |ℓ| ≪ D_1/T gives T·W_off(triv) = T + K + D_1 = 33/60 (HB, excess 5/60 = 41.7% of a²), 27/51 (v_78, excess 3/51 = 30% of a²).
+   * Hidden Divisibility t | u & Symmetric Bijection [PROVED]: From d_1 ≡ -(a²k_1 + 1) (mod t), u = a²k_1 + d_1 - (ℓ+a)t + 1 is automatically divisible by t. Writing u = wt (|w| ≪ W = D_1/T) gives an exact bijection (k_1, d_1, k_2, d_1') ↔ (w, ℓ, d_1, d_1') onto:
+   * d_1 | (w + ℓ)²t² + at, d_1 ≡ (w + ℓ + a)t - 1 (mod a²);
+   * d_1' | w²t² + at, d_1' ≡ (w + a)t - 1 (mod a²),
+   * with gcd(d_1 d_1', a) = 1 automatically, and W_diag + W_off ≈ ∑_{t ≍ T} N(a, t)².
+   * Single-Variable Barriers [BARRIER / NO-GO / FATAL-TRAP]:
+   * Quadratic divisor switching d_1' ↔ d_2': strictly balanced (D_1 = D_2'), zero net saving [BARRIER].
+   * Dropping simultaneous d_1 divisibility by non-negativity loses the entire factor a² [FATAL-TRAP].
+   * Averaging over k_1 alone: invariant mod a² and K/2 < required at both HB (3/60 < 5/60) and v_78 (5/102 < 6/102) [NO-GO].
+   * Single-variable √-cancellation in w (W/2 = 9/120) or t (T/2 = 9/120): clears v_78 (4/51 > 3/51; 7/102 > 6/102) but falls short of HB 7/20 (10/120) by 1/120 [BARRIER].
+   * Surviving Window [PROVED-CANDIDATE / OPEN]: Joint (t, w) cancellation (total length T + W = D_1, √-ceiling D_1/2 = 75% of a²: 9/60 > 5/60 HB, 15/102 > 3/51 v_78).
+   * 2. Track 2 — Exact Finite Numerics on W_off(a)
+   * Exact Fourier-congruence identity L2_Fourier = C_congr = W_diag + W_off verified with 0 integer discrepancy (≤ 1.42e-14) and 0 failures of d_1' ≡ d_1 - ℓt (mod a²) [VERIFIED].
+   * Exact coprimality gcd(a, d_1) = gcd(a, d_1') = 1 (0 exceptions across all 11 growing-scale runs, as N(a,t,k) ≡ 1 - at (mod a²)) [VERIFIED].
+   * Local Factor Correction [TRAP / PATCH-NEEDED]: Naive 1/a² and 1/t undercount composite a by f_loc(a,t) = gcd(a,t)/φ(gcd(a,t)) (up to ~2× for a ∈ {12, 16, 18, 20, 24}); patching with unit-group density 1/φ(a²) collapses dk_lnz to 1.04–1.37× (matching primes). Mild residual sk_lnz enrichment (1.3–3.9×) and monotonic |ℓ| decay without small-|ℓ| poles [EMPIRICAL].
+   * 3. Track 3 — Deferred Wave 49 Python Numerics (S_DR & Mellin)
+   * Mellin & Symmetry Checks [VERIFIED]: Across primes p ∈ {5, 7, 11, 13, 17, 19}, max errors: K_a Mellin = 1.121e-14, K_s Mellin (b* ≠ 0 mod s) = 1.471e-14, scaling K_s(t²n, w) = K_s(n, tw) = 1.986e-15, s_0-decoupling = 1.831e-15 (all < 1e-12).
+   * Boundary Condition [TRAP]: K_s Mellin fails at b* ≡ 0 (mod s) (max error 2.83–5.12) because χ²(0) = 0 annihilates RHS while K_s(n, 0) ≠ 0; must enforce gcd(b*, s) = 1.
+   * Disjoint-Box S_DR & s_0-Averaging [EMPIRICAL]: Disjoint boxes (A ≠ C, up to (20,90,20,20) HB and (18,102,32,18) v_78) retain full 4D cancellation (|S_DR|/RMS = 0.370–2.304; 10 shifted windows RMS = 1.237). M_1/(A^{3/2}C) stays flat at 0.66–0.71 (consistent with (C/A)^{1/2} barrier), while M_2/(A²C) decays monotonically 0.09227 → 0.02410 with RMS(M_2/AC) ∈ [0.501, 0.774] (consistent with extra sign-preserving cancellation across (a, s_0) at finite scales).
+   * 4. Track 4 — Hyperbola Split t = ν + m d_1 & DFI Weyl Cutoff ΔΦ [NO-GO / BARRIER]
+   * Since D_1 ≥ T² ≫ T on log_X scale (3/10 vs 3/20 at HB; 5/17 vs 7/51 at v_78), t = ν + m d_1 collapses strictly to m = 0 (t = ν) [PROVED], with side divisibility ν | (d_1 + a²k + 1) and reduced discriminant Δ_0 = 4a²k + 3 ≍ D_1 (outside fixed-discriminant Hooley/Bykovskii/DFI) [BARRIER].
+   * Fourier-expanded DFI Weyl cutoff ΔΦ_net = log_X T - (1 - θ) log_X D_1: Hooley (θ = 1/4) gives -3/40 (HB) / -1/12 (v_78) [NO-GO]; Bykovskii (θ = 1/3) gives -1/20 (HB) / -1/17 (v_78) [NO-GO]; even optimal √D_1 cancellation (θ = 1/2) gives ΔΦ = 0 (HB) and -1/102 (v_78) [BARRIER].
+   * Complementary d_2 has D_2 = D_1 [VERIFIED / NO-GO]; balanced d_1 = uv bilinearization (M B^{7/8} = D_1^{15/16}) misses T by -21/160 (HB) and -113/816 (v_78) [NO-GO].
+   * 5. Track 5 — Open Problem 1 (Pre-Squaring Poisson on I_off & Tiny-g CS(b,k)) [BARRIER / NO-GO]
+   * Pre-squaring coupled Poisson in b_i mod lcm(s_i, a_1 a_2) ≍ A²C gives Weil bound q^{1/2} = AC^{1/2} > B, losing +1/40 (HB), +1/51 (v_78), +1/15 (ridge) over trivial b-sum [BARRIER].
+   * Poisson in k mod s yields no cancellation from k-independent Δψ [BARRIER].
+   * Transferring Track 1 (c1) mod-a² to tiny-g CS(b, k) fails because a_1, a_2 sit inside the square and q_g = g d_1' d_2' ≫ A²B [BARRIER]; divisor switching on d_1', d_2' has cofactor e_i ≍ A/H (0 at HB, -1/51 at v_78) [NO-GO]; factoring g = g_1 g_2 reproduces O_G ≪ X^ε(A²BK/G + A²B) with zero saving at g = 1 [BARRIER].
+   * 6. Track 6 — Swarm Inspirer (Orthogonal Modern Mechanisms) [BARRIER / NO-GO]
+   * Spectral Theory of Binary Quadratic Forms / Half-Integral Weight on single-a W_off(a): Eliminating u gives leading coeff a⁴ and Δ_k = -4a⁵t; Γ_0(a²)/Γ_0(a⁴) level + discriminant floor require M > a^{8/3} t^{1/2} (without level penalty) to clear HB 1/12 [BARRIER / NO-GO]; only a-averaging (Assing–Blomer–Li / Deshouillers–Iwaniec) remains [CONDITIONAL / OPEN].
+   * Cohomological Trace Functions / Bilinear Kloosterman Sheaves on S_DR: Cross-modulus obstruction (distinct Z/aZ and Z/sZ, no single ℓ-adic sheaf on G_m²). At HB 7/20, required saving 147/160 = 0.91875 exceeds even idealized single-modulus √q cancellation (1/2) by 67/160 [NO-GO]. At v_78 (5/102), KMS Type I (1/24, prime only) misses by 1/136 and Blomer–Pascadi 2026 (1/32, all moduli) misses by 29/1632 [NO-GO].
+   * Additive Combinatorics / Rudnev Incidence / BGK over Z/aZ × Z/sZ: Composite ring + degree-4 curve + CS required [NO-GO at HB 7/20; CONDITIONAL prime-field L⁴ toy model E_+ ≪ N^{5/2} clears v_78 by 11/816 only if prime F_p and CS are relaxed].
+Wave 51 Priorities
+   * 1. Attack the surviving joint (t, w) cancellation window in W_off(a)'s symmetric system (Track 1: ∑_{t ≍ T} N(a, t)² with total length D_1, √-ceiling 75% of a²), OR test a-averaging via Deshouillers–Iwaniec / Assing–Blomer–Li across a ~ A on the coupled mod-a² congruence.
+   * 2. Probe coupled global (a, s) cancellation in S_DR (since Track 6 proved no single-modulus theorem can clear HB 7/20's 147/160, and Track 3's Experiment B confirmed M_2/(A²C) decays cleanly across (a, s_0)).
+Wave 51 — Dense-Modulus D_1 Spectral Window, Direct B2 Audit, S_DR Singular-Value Spectrum, Multi-Equation Lattice & Metaplectic/Salberger/Harman Closures (7 Parallel Tracks)
+Executive Summary
+   * Scale Clarification [VERIFIED]: At HB 7/20, the required S_DR saving 147/160 = 0.91875 is in scale-21 (log_T) units, corresponding to exactly 7/160 = 0.04375 in log_X units (7/160 × 21 = 147/160; Weil = 3/8, M B^{7/8} = 53/160, gap = 3/8 - 53/160 = 7/160). At v_78, 5/102 is already in log_X units (Weil = 13/34 = 39/102, target = 1/3 = 34/102).
+   * Only Surviving Analytic Spectral Window [PROVED-CANDIDATE / OPEN]: In W_off(a), applying DI (1982) / ABL (2021) to the sparse square modulus q = a² hits a [FATAL-TRAP] (density 1/A costs +a, 3× the 1/30 B2 deficit) plus t-phase conductor collapse to a [PROVED]. Switching the Kuznetsov/DI modulus from sparse q = a² to the dense divisor C = d ~ D_1 gives K_DI = 0 and formally saves 3/20 = 9/60 > 5/60 (HB 7/20), 5/34 = 15/102 > 3/51 (v_78), and 1/6 (Ridge) over Weil — conditional on encoding d ≡ y + at - 1 (mod a²) into a smooth Kloosterman sum mod d ~ D_1 without forfeiting a^{-2}.
+   * Exact Finite Numerics Resolved Two Mysteries [VERIFIED / EMPIRICAL / TRAP]:
+   * 1. C-accelerated S_DR coupling matrix M_{a,s} = K_a K_s / √(as) up to (A, C) = (56, 419) has no hidden rank-1 bilinear phase spike: σ_1(M) / E[σ_1(ε ⊙ M)] ∈ [0.962, 1.121] with zero excess slope (-0.0455 to +0.0075), and R_2/(AC), C_2/(AC), M_2^{(p)}/(A²C²) stay strictly O(1). Apparent 1.24–1.65× MP excess was a heteroscedasticity [TRAP] (row a=64 carries 92% of u_1 at (40,253)).
+   * 2. Wave 50's 1.3–3.9× sk_lnz enrichment is completely explained by the same-N divisor-pair second-moment ratio R_2 = E[τ_D(N)(τ_D(N)-1)] / E[τ_D(N)]² ∈ [1.29, 2.24]; dividing out R_{2,cop} drops P_cong / E_var to 0.64–1.05 (zero positive congruence bias mod t).
+   * Six Clean Closures [BARRIER / NO-GO / FATAL-TRAP]: Direct Δ_k-uniqueness counting (loses +7/20 to +2/5 vs B2); decoupled Double-Mellin LS / operator-norm / Burgess on S_DR (loses to Weil full by +1/40 to +1/72); 2-equation Minkowski/Davenport lattice counting on O_elem (I1)–(I2) & pointwise tiny-g Coppersmith/LLL per (g, d_1', d_2') (#{(d_1', d_2')} ≫ A²B); Patterson/Dunn–Radziwiłł C^{5/6} cubic Gauss sums (short by -3/160 HB, -7/306 v_78); multi-equation Salberger (2023) determinant method (misses by > 0.31 in log_X); and Harman's sieve d = uv bilinearization (level θ = log(a²)/log(D_1) = 2/3 identically at HB & v_78).
+Track-by-Track Audited Findings
+   * 1. Track 1 & Track 7 (Front 1) — Joint (t, w) & a-Averaging on W_off(a)
+   * CS normalization |∑_{a~A} S(a)|² ≤ A ∑_a |S(a)|² ≪ AT ∑_a W_count(a) keeps exact target T·W_avg < 2/3 - 2a (28/60 HB, 24/51 v_78; diagonal fails Ridge by 1/15) [VERIFIED].
+   * h = 0 main term in N(a,t) has exponent T + 2W - 4a (1/20 HB, 1/17 v_78, -1/15 Ridge), strictly below target [PROVED].
+   * Conductor Collapse [PROVED / BARRIER]: Squaring N(a,t) yields t-phase e((h_1+h_2)at/a²) = e((h_1+h_2)t/a) of conductor a (not a²), with T > a leaving a-fold aliasing.
+   * Sparse-Square DI/ABL Penalty [FATAL-TRAP / NO-GO]: Squares c = a² have density 1/A in [A², 2A²]; enlarging to all c ~ A² costs +a (1/10 HB = 3× deficit; 5/51 v_78). Even ignoring non-smoothness, DI Thm 9 on (a², W, W) saves only 3/60 < 5/60 at HB [BARRIER], (a², D_1, D_1) saves 0 over Weil [BARRIER], and multiplicative LS mod a² degrades S by 1/4 to 11/20 [NO-GO].
+   * Surviving Dense-Modulus Window [PROVED-CANDIDATE / OPEN]: Switching Kuznetsov/DI modulus to dense C = d ~ D_1 gives (D_1, D_1, D_1) with K_DI = 0 and saves 9/60 > 5/60 (HB), 15/102 > 3/51 (v_78), and 1/6 (Ridge) over Weil — requires encoding d ≡ y + at - 1 (mod a²) into a smooth Kloosterman sum mod d without losing a^{-2}.
+   * 2. Track 2 & Track 7 (Front 2) — Direct Beat of B2 = 2T + 2K Without Switching to ℓ
+   * Exact congruence d_1 + x_1 ≡ d_1' + x_2 (mod t) (x_i = a²k_i + 1); Fourier detection mod t gives h = 0 main term T + 2K (clears all 3 vertices), while h ≠ 0 requires ℓ²-average saving |S_t(h)| ≪ K X^{-δ} with δ ≥ 1/60 + 0⁺ (HB), δ ≥ 0⁺ (v_78), δ ≥ 1/15 + 0⁺ (Ridge) [PROVED threshold / OPEN bound].
+   * Pure counting via Δ_k-uniqueness (K < T) explodes to T + K + 2D_1 (+7/20 HB, +6/17 v_78, +2/5 Ridge above B2) [FATAL-TRAP / NO-GO]. Fixing (a, k_1, k_2) first hits the q = 0 degeneracy (t | 0 leaves t unconstrained) and divisor-pinning loses +Q = D_1 - T [BARRIER]. (Only separate divisibility t | d_1, d_1' gives t | a²Δ_k with gcd(a², t) ≥ T/K [VERIFIED off-diag].)
+   * 3. Track 3 & Track 7 (Front 3) — Double-Mellin Coupled (a, s) Bilinear Forms on S_DR [BARRIER / NO-GO]
+   * Decoupled Multiplicative LS on A²C² character pairs vs HB* length gives A²C² (HB*)^{1/2}, losing to Weil full A^{3/2}C^{3/2}HB* by exactly (a + c - (h + b*))/2 = +1/40 (HB 7/20) and +1/51 (v_78) [PROVED / BARRIER]. (Data-dominated LS would require h ≥ 2a + 2c and b* ≥ 2c.)
+   * Even optimal decoupled operator-norm cancellation AC max(A, C) on ψ̄²(s)χ̄²(a) loses to Weil kernel by (c - a)/2 = +1/40 (HB) and +1/34 (v_78) because c > a [PROVED / BARRIER].
+   * Combining ideal operator-norm AC max(A, C) + best Burgess on both n and b* still loses to Weil full by +1/72 (HB) and +15/1088 (v_78) [BARRIER]. Only unseparated 6-variable tensor cancellation remains [OPEN].
+   * 4. Track 4 — Exact Finite Numerics: S_DR Singular Values & sk_lnz Mechanism
+   * Exp 1 (S_DR Coupling Matrix M_{a,s} up to (56, 419)) [VERIFIED / EMPIRICAL / TRAP]: 0.000 discrepancy vs Python. Across 30 instances for (n,b*) ∈ {(1,1), (3,2), (5,3)}, σ_1(M)/E[σ_1(ε ⊙ M)] ∈ [0.962, 1.121] with excess slope -0.0455 to +0.0075 (zero rank-1 phase spike); R_2/(AC), C_2/(AC), M_2^{(p)}/(A²C²) remain flat O(1). Apparent 1.24–1.65× MP ratio is a row-norm heteroscedasticity [TRAP].
+   * Exp 2 (sk_lnz Mechanism & a-Averaging) [VERIFIED / EMPIRICAL / TRAP]: Same-N divisor-pair second-moment ratio R_2 = E[τ_D(N)(τ_D(N)-1)]/E[τ_D(N)]² lies in [1.29, 2.24] for D ≥ X^{1/2}; dividing out R_{2,cop} reduces P_cong/E_var to 0.64–1.05 (zero positive congruence bias mod t). a-averaging stabilizes the mean by A = 20 while per-a CV stays ~0.133 due to periodic gcd(a, t) variation.
+   * 5. Track 5 — Open Problem 1: 2-Equation Lattice Geometry & Tiny-g Coppersmith/LLL [PROVED / BARRIER / NO-GO]
+   * O_elem (I1)–(I2): Exact Cramer identity gives rank-1 lattice (r_1, r_2, k) = (t/g_0)(N_1, N_2, -Δ) decoupling into two copies of a(ms+1) + s ≡ 0 (mod g_0) (g_0 ≍ A²M/K) [PROVED]. All 4 Minkowski/Davenport groupings hit a volume/determinant [BARRIER / NO-GO] (sparse boxes hit Davenport +1 ≫ A²M; dense boxes recover MKB, worse than M B^{7/8} by +19/160 HB, +2/17 v_78, +1/12 Ridge).
+   * Tiny-g Coppersmith/JM mod q_g = g d_1' d_2': Bilinear cube-shift A²B < q_g^{2/3} fires across 1 ≤ g < B^{1/4} at HB & v_78 [CONDITIONAL], but pointwise counting per fixed (g, d_1', d_2') hits a fatal outer-sum density [BARRIER / NO-GO]: #{(d_1', d_2')} ≍ (BC)²/g² strictly exceeds A²B across all 1 ≤ g < B^{1/4} (by +1/4 to +7/40 HB; +14/51 to +10/51 v_78; only drops below A²B for g > 1/8 HB or 7/51 v_78).
+   * 6. Track 6 — Swarm Inspirer: 3 Orthogonal Modern Mechanisms [BARRIER / NO-GO]
+   * Mechanism A (3-Fold Metaplectic / Patterson / Dunn–Radziwiłł Cubic Gauss Sums): K_s is asymmetric Mellin τ(χ̄)τ(χ̄²), not a pure cubic Gauss sum. Even granting Patterson/HB/DR's C^{5/6} asymptotic main term (saving C^{1/6}: 1/40 HB, 4/153 v_78), it misses M B^{7/8} (7/160 HB, 5/102 v_78) by -3/160 (HB) and -7/306 (v_78); clearing from s alone requires β ≤ 17/24 (HB) and β ≤ 11/16 (v_78), stronger than even C^{3/4} [NO-GO / BARRIER].
+   * Mechanism B (Multi-Equation Salberger 2023 Global Determinant Method): On both the W_off(a) degree-4 complete-intersection surface and the 3-prime Carmichael degree-3 surface, even ideal B_max^{3/2} exceeds targets by +23/60 to +37/102 (W_off) and +13/60 to +11/51 (3-prime Carmichael); clearing requires α ≤ 2/9 on D_1, far below the line/conic floor B¹ [NO-GO].
+   * Mechanism C (Harman's Sieve / Smooth-Factor Bilinearization d = uv in N(a,t)): Effective level θ = log(a²)/log(D_1) = 2/3 identically at both HB 7/20 and v_78 (far past BV 1/2 and Lichtman 17/32); minimum multiplicative LS error D_1/2 exceeds main term K by +1/20 (HB) and +5/102 (v_78); weight 1_{uv | w²t²+at} is non-factorable [BARRIER / NO-GO].
+Wave 52 Priorities
+   * 1. Dense-Modulus C = d ~ D_1 Kloosterman / Spectral Construction for W_off(a) (Track 1's sole surviving window: K_DI = 0, formal saving 9/60 > 5/60 HB & 15/102 > 3/51 v_78): test explicitly whether d ≡ y + at - 1 (mod a²) coupled with d | y² + at can be converted into a smooth Kloosterman sum mod d ~ D_1 via reciprocity / Poisson without forfeiting a^{-2}.
+   * 2. Direct ℓ²-Average Saving on S_t(h) (h ≠ 0) (Track 2: only needs δ ≥ 1/60 + 0⁺ at HB and δ ≥ 0⁺ at v_78 directly against B2 = 2T + 2K!).
+   * 3. Global (Non-Pointwise) Bounds Across (d_1', d_2') in Tiny-g & (g_0, s) in Decoupled O_elem (Track 5's Cramer decoupling a(ms+1) + s ≡ 0 (mod g_0)), plus exploring whether the empirical O(1) heteroscedastic operator norm of M_{a,s} (Track 4 Exp 1) can be proved via non-Mellin direct reciprocity / Kloosterman-matrix trace bounds.
+Wave 52 — Closure of Dense-Modulus D_1, Trace-Moment k ≥ 9 Barrier, S_t(h) Parity Lock & Empirical √K Decay, and Cramer O_elem Normalization (7 Parallel Tracks)
+Executive Summary
+   * Dense-Modulus C = d ~ D_1 Spectral Window Closed [BARRIER / NO-GO / FATAL-TRAP]: Wave 51's formal D_1/2 window collapses completely once d ≡ (w+a)t - 1 (mod a²) and t | y are restored. Constraining modulus d to a residue class mod a² (with gcd(d, a) = 1) is not a Γ_0(q) divisibility condition; bundling t gives q = a²t > D_1 at all three vertices (empty sum); eliminating mod a² via f_{a,t}(k) inflates level to Γ_0(a⁴) (a⁴ > D_1) and discriminant to 4a⁵t ≫ D_1; even optimistic √q-loss (-a) drops D_1/2 - a to 3/60 < 5/60 (HB) and 5/102 < 6/102 (v_78), while Kim–Sarnak q^{2θ} = 7/160 consumes the entire HB budget. Direct Poisson in k mod d lengthens the sum (H = a² > K).
+   * S_t(h) (h ≠ 0) Universal Threshold, Empirical √K Decay & Parity Lock [PROVED / EMPIRICAL / TRAP]: Exact universal target δ_req = T - (a+b+c)/3 gives 1/60 + 0⁺ (HB 7/20), 0⁺ (v_78), and 1/15 + 0⁺ (Ridge); at Ridge, the diagonal RMS floor δ_max = K/2 = 1/30 makes 1/15 unconditionally impossible [BARRIER]. Exact numerics across 40 runs (a ≤ 41) show R_rms √M_0 ∈ [0.982, 1.111] (prime-a slope δ ≈ 0.45–0.54, ~30× above HB's 1/60) [EMPIRICAL], while uncovering an exact parity lock at h = t/2 (even t, odd a: a²k + d_1 ≡ 1 (mod 2) identically, |S_t(t/2)| = S_t(0)) [TRAP / PATCH-NEEDED]. All 3 direct analytic routes (d_1-outer, Parseval/CS, multiplicative u-parametrization) currently hit coupling barriers [BARRIER / NO-GO / OPEN].
+   * S_DR Non-Mellin Trace-Moment Barrier [PROVED / EMPIRICAL / FATAL-TRAP / NO-GO]: Optimal ||M||_2 ≪ C^{1/2} saves A^{1/2} below Weil (8/160 > 7/160 at HB; exact tie 5/102 at v_78) [PROVED / CONDITIONAL], and exact numerics up to (A, C) = (32, 181) show off-diagonal |O_4|/D_4 = 0.68%–1.67% with T_4/(AC²) = O(1) [EMPIRICAL]. Analytically, however, the nonnegative diagonal Tr((MM*)^k) ≥ A C^k caps saving at A^{1/2 - 1/(2k)} (unaffected by (n, b*)-averaging): k = 2 fails (-3/160 HB, -5/204 v_78); HB 7/20 requires k ≥ 9 (18th moment!); NO finite k clears v_78 without extra (n, b*) saving; and Poisson in s_1,...,s_k mod (a_1···a_k) fails since C < A² (dual length X^{3/4} at k = 9) [FATAL-TRAP / NO-GO]. FKM/Katz shifted Kl_3 ⊗ Kl_3 on b* < s also falls short (PV gap 3/160 HB, 1/34 v_78) [BARRIER / NO-GO].
+   * Open Problem 1 (Cramer O_elem & Tiny-g Global Sum) [PROVED / FATAL-TRAP / BARRIER]: Unnormalized S_2 = ∑_{g_0, s} N(g_0, s)² has diagonal AMB > M B^{7/8} everywhere [FATAL-TRAP]; normalized S_2/B (and fixed-g_0 cross-energy ∑_s N(g_0, s) ≤ AM) clears HB (+1/32) and v_78 (+2/51) while failing Ridge (+1/60), but connecting back to O_elem requires an unproved B/G_0 saving [OPEN]. Tiny-g global (d_1', d_2') sums remain blocked by strict sub-criticality q_g ≫ A²B and global expected count A²B/g > A²B^{3/4} [BARRIER / NO-GO].
+Track-by-Track Audited Findings
+   * 1. Track 1 & Track 7 (Front 1) — Dense-Modulus C = d ~ D_1 Spectral Window [BARRIER / NO-GO / FATAL-TRAP]
+   * Exact algebraic identities WT = D_1, a²K = D_1, a²T > D_1 hold at all 3 vertices [VERIFIED].
+   * Opening d | y² + at via roots ν² ≡ -at (mod d) with d ~ D_1: additive detection mod a² inserts e(h_1 ν / a²) (wrong denominator for DFI/Bykovskii Weyl sums) [FATAL-TRAP]; eliminating mod a² via f_{a,t}(k) = (a²k - at + 1)² + at gives Γ_0(a⁴) (a⁴ > D_1) and |Δ_f| = 4a⁵t ≫ D_1 [BARRIER]; Bykovskii D_1^{2/3} minus even √q-loss (-a) leaves D_1/3 - a = 0 at HB & v_78 [BARRIER].
+   * DI Theorem 9 level-inflation ledger: q = a²t > D_1 at all 3 vertices (empty sum) [FATAL-TRAP]; inflated C = D_1 a², q = a² yields net negative saving (-1/20 HB, -5/102 v_78) [BARRIER]; optimistic D_1/2 - a gives 3/60 < 5/60 (HB) and 5/102 < 6/102 (v_78) [BARRIER]; Kim–Sarnak q^{2θ} = (a²)^{7/32} = 7/160 consumes the entire HB budget [BARRIER].
+   * Direct Poisson in k ~ K mod d ~ D_1 has dual length H = a² > K (error D_1/2 + T > K + T) [NO-GO].
+   * 2. Track 2, Track 4 (Exp 1), Track 6 (Mech C) & Track 7 (Front 2) — Direct l²-Average on S_t(h) (h ≠ 0)
+   * Universal Threshold & RMS Floor [PROVED / VERIFIED]: δ_req = T - (a+b+c)/3 = 1/60 + 0⁺ (HB), 0⁺ (v_78), 1/15 + 0⁺ (Ridge). Diagonal RMS floor caps δ_max = K/2 = 1/20 (HB), 5/102 (v_78), 1/30 (Ridge → 1/15 unconditionally impossible [BARRIER]).
+   * Exact Finite Numerics (Track 4 Exp 1) [EMPIRICAL / VERIFIED / TRAP]: Across 40 exact C/Python runs (primes a ≤ 41, composites a ≤ 36), R_rms √M_0 ∈ [0.982, 1.111] (prime-a decay slope δ ≈ 0.45–0.54, far above HB's 1/60). Discovered exact parity lock at h = t/2 (odd a, even t, even k ⇒ a²k + d_1 ≡ 1 (mod 2) identically, e.g. 18/18 odd at a=41, t=308; hdt_rms 1.4–1.6× higher, |S_t(t/2)| = S_t(0)) [TRAP / PATCH-NEEDED]; small h ≤ 5 and a | t show no blowup. Track 7 confirmed small denominator d = t/gcd(h,t) ≤ H_0 must be explicitly separated (with O(H_0² K²) absorbed in 0⁺), and S_t(0) needs l² divisor-moment bound ≪ K² (log X)³ [PATCH-NEEDED].
+   * Three Analytic Routes [BARRIER / NO-GO / OPEN]: (a) d_1-outer swap hits moving frequencies m ≍ |h|D_1/T ≍ D_1 with external twist e(h d_1/t) and |D| = at [BARRIER]; (b) opening |S_t(h)|² or Dirichlet-character Parseval mod t is circular [NO-GO]; (c) multiplicative parametrization d_1 ≡ xu, d_2 ≡ xū (mod t) yields linear phase e(hx(1+u)/t) (symmetrizing d_1 ↔ d_2 gives Re K_t(hx, hx), but u is rigidly coupled to k via d_1 d_2 = R(a,t,k), blocking PV/Burgess) [BARRIER / OPEN].
+   * 3. Track 3 & Track 6 (Mech B) — Open Problem 1: Cramer-Decoupled O_elem & Tiny-g Global Sum
+   * Cramer O_elem Normalization [PROVED / FATAL-TRAP / BARRIER / OPEN]: Unnormalized S_2 = ∑_{g_0 ~ G_0} ∑_{s ~ B} N(g_0, s)² has exact diagonal AMB (9/20 HB, 23/51 v_78, 7/15 Ridge) > M B^{7/8} everywhere [FATAL-TRAP]. Under 1/B normalization (and fixed-g_0 cross-energy ∑_{s ~ B} N(g_0, s) ≤ AM·g_0^{o(1)} via B < G_0), AM = 3/10 < 53/160 (HB, margin +1/32) and 5/17 < 1/3 (v_78, margin +2/51), while Ridge still fails (1/3 > 19/60) [VERIFIED]; averaging over g_0 ~ G_0 gives (1/G_0) ∑_{g_0, s} N(g_0, s)² ≪ AM·G_0^{o(1)} [PROVED], but connecting back to unnormalized O_elem requires an unproved B/G_0 equidistribution saving on -a_1(a_1 m_1 + 1)̄ (mod g_0) [OPEN]. Per-(g_0, s) Bourgain–Garaev / Shparlinski hyperbola bounds (M^{4/3} G_0^{-1/3}) are worse than trivial A [NO-GO].
+   * Tiny-g (1 ≤ g < B^{1/4}) Global Sum [BARRIER / NO-GO]: Strict sub-criticality q_g ≫ A²B (+17/80 to +1/4 HB; +4/17 to +14/51 v_78) and expected global count A²B/g > A²B^{3/4} everywhere; swapping to fix (a_1, a_2, b) first hits O(X^ε A²B) divisor bound [NO-GO]; simultaneous character dispersion mod q_g = g d_1' d_2' triggers sub-critical dual blowup [BARRIER].
+   * 4. Track 4 (Exp 2), Track 5, Track 6 (Mech A) & Track 7 (Front 3) — S_DR Trace Moments & FKM Sheaves
+   * Operator-Norm Payoff [PROVED / CONDITIONAL]: ||M||_2 ≪ C^{1/2} gives |u^T M v| ≤ AC||M||_2 ≪ AC^{3/2}, saving A^{1/2} below Weil: 8/160 > 7/160 (HB, margin +1/160) and 5/102 == 5/102 (v_78, exact tie; needs 0⁺ from (n, b*)).
+   * Exact 4th-Moment Numerics (Track 4 Exp 2) [EMPIRICAL / VERIFIED]: Up to (A, C) = (32, 181), |O_4|/D_4 = 0.68%–1.67% (negative for (1,1) and (5,3)), T_4/(AC²) = O(1), σ_1(M)/√C ∈ [0.84, 1.53], T_4^{1/4}/σ_1 ∈ [1.07, 1.47].
+   * Trace-Moment Diagonal & Poisson Barrier [PROVED / FATAL-TRAP / BARRIER / NO-GO]: Nonnegative diagonal Tr((MM*)^k) ≥ A C^k caps saving at A^{1/2 - 1/(2k)} (unaffected by (n, b*)-averaging via Hölder): k = 2 saves only A^{1/4} (4/160 < 7/160 HB; 5/204 < 5/102 v_78) [NO-GO]; HB 7/20 requires k ≥ 9 (18th moment) (k = 8 ties 7/160; k = 9 gives 2/45, margin +1/1440) [PROVED]; NO finite k clears v_78 without extra (n, b*) saving [NO-GO / BARRIER]; and Poisson in s_1,...,s_k mod (a_1···a_k) fails since C < A² at all 3 vertices (dual length X^{3/4} at k = 9) [FATAL-TRAP / NO-GO].
+   * FKM / Katz Shifted Kl_3 ⊗ Kl_3 on b* < s (Track 6 Mech A) [BARRIER / NO-GO]: Product sheaf is geometrically irreducible (rank 9, G_geom = SL_3), but incomplete-sum completion for B* < s yields PV saving 1/40 (shortfall 3/160 HB) and 1/51 (shortfall 1/34 v_78), and FKM Type II yields 1/80 (HB) and 1/102 (v_78).
+Wave 53 Priorities
+   * 1. Exploit Wave 52's Sharpest Empirical Gap: S_t(h) (h ≠ 0, excluding small denominator d = t/gcd(h,t) ≤ H_0) exhibits clean √K cancellation (δ ≈ 0.50) numerically while only needing δ > 1/60 (HB) and δ > 0⁺ (v_78) — investigate genuinely new non-circular ways to beat trivial K on S_t(h) (e.g., averaging over (a, t) via Weyl differencing in k BEFORE opening d_1, or shifting d_1 | R(a,t,k) via Bombieri–Iwaniec / Heath-Brown square-sieve / determinant-free bilinear dispersion on R(a,t,k) = d_1 d_2).
+   * 2. S_DR Beyond Trace Moments & Single-Modulus Sheaves: Since Tr((MM*)^k) hits k ≥ 9 / k = ∞ and C < A² blocks Poisson, explore non-trace operator-norm / matrix-dispersion methods or joint (a, s, n, b*) 4-variable cancellation directly on the double-reciprocity phase e_a(-n (b(s-b))̄_a) e_s(n (b²)̄_s) without decoupling (a, s) from (n, b*).
+   * 3. Open Problem 1: Resolve the exact algebraic bridge between unnormalized O_elem (trivial A²M) and Track 3/6's Cramer cross-energy (where ∑_{s ~ B} N(g_0, s) ≤ AM already clears HB by +1/32 and v_78 by +2/51!) to verify whether the 1/B factor is a genuine saving or a missing constraint on s.
+   * 3. For Open Problem 1, investigate genuinely non-1D-Poisson mechanisms on O_elem / tiny-g that avoid lifting the modulus to A²C.
+Wave 54 — Unconditional Small-|u| Closure & Exhaustive Σ Numerics, 3-Factor CRT Core M'_{b,c}, Exhaustive 14-Split CS Audit, 2D Delta-Method DI Closure, and O_elem m_1 = m_2 Emptiness (7 Parallel Tracks)
+Executive Summary
+   * New Unconditional Elementary Bound & Range Reduction on Σ [PROVED] + Exhaustive Numerics [VERIFIED / EMPIRICAL]: Using the exact factorization (au - kb - 1)(b + c) = a - kb² (with a - kb² ≠ 0 always), fixing (a, b, k) and applying the divisor bound to b + c proves N(R) ≪_ε A² R · X^ε for all 1 ≤ R ≤ BC/H. At v_78 this beats Trivial ABCH (54/102 → 52/102) purely elementarily, and unconditionally closes all small |u| ≤ X^{21/160} (HB 7/20) and |u| ≤ X^{7/51} (v_78) below Target_std! Only the top dyadic range (X^{21/160}, X^{32/160}] (HB) / (X^{7/51}, X^{10/51}] (v_78) remains open, where saving 11/16 of A (HB) / 3/5 of A (v_78) from v = (a - kb²)/(b+c) ≡ -(kb+1) (mod a) clears Target_std [OPEN]. Exhaustive C numerics up to A = 24 (98,678 triples HB) and A = 18 (54,088 triples v_78) confirm zero heavy tail: Σ_2 / (N H) matches the exact uniform-mod-1 baseline 4 - 4/H within 1–2% (3.893 vs 3.833 HB; 3.886 vs 3.875 v_78) [EMPIRICAL].
+   * Exact 3-Factor CRT Collapse [PROVED] & Exhaustive 14-Split CS Audit of Primal S_DR [VERIFIED / BARRIER / NO-GO]: For pairwise coprime (a, b, c), e_b(n (ac)̄_b) e_c(n (ab)̄_c) = e_a(-n (bc)̄_a) e(n/(abc)) [PROVED / VERIFIED], separating a cleanly and isolating the irreducible symmetric core M'_{b,c} = e_b(n (c²)̄_b) e_c(n (b²)̄_c). Exhaustive audit of all 14 CS splits of S_{DR,primal}(a,b,c,n) shows 0 / 14 clear Target_std unconditionally: 2 fail diagonal [NO-GO], 9 fail even ideal outer √U cancellation [BARRIER], and only 3 pass both — CS((b,c)|(a,n)) (clears D = 0 and Δn = 0 cleanly [PROVED], generic locus blocked by A²C² > B² [BARRIER]) and CS((a,b,n)|c) / twin (diagonal ties v_78 at 46/102; off-diagonal b-sum mod c_1 c_2 ~ B² sits exactly on the PV boundary B = q^{1/2}, and including e_b(n(c²)̄_b) inflates modulus to B⁴, i.e. B = q^{1/4} [BARRIER]).
+   * 2D Delta-Method + DI Kuznetsov on S_t(h) Closed [PROVED / FATAL-TRAP / NO-GO]: Proved the exact 2D Poisson formula (≤ 4.12e-14 check) and caught a [FATAL-TRAP]: the true Kloosterman sum is S(-n_1 n_2 t̄, -R(a,t,k); c) = S_{∞,0}(-n_1 n_2, -R; c√t) on level Γ_0(t). Even at q = 1, M = 1, θ = 0, DI/Kuznetsov + Spectral Large Sieve yields D_1 K^{1/2} (7/20 HB vs K = 1/10; 35/102 v_78 vs K = 5/51), failing even pointwise Weil because sparsity K/D_1² = X^{-1/2} destroys ℓ² SLS (even (a,t)-averaging stays +1/8 HB / +13/102 v_78 above K) [NO-GO / BARRIER], even though finite numerics confirm clean √K Sato–Tate cancellation in K_{c,t}(m,h) (RMS/√K ∈ [0.92, 1.27]) [EMPIRICAL].
+   * Original O_elem m_1 = m_2 Slice Empty [PROVED] & Ridge Barrier [BARRIER]: Under bc | (a_i m + 1), the m_1 = m_2 slice is strictly EMPTY at all three vertices (A < BC forces a_1 = a_2) [PROVED]. On m_1 ≠ m_2, the exact missing factor from A²M to A²M²/BC is 1_{m_1 ∈ [M, 2M]} (slack BC/M): at Ridge, even the full heuristic A²M²/BC = 2/5 exceeds M B^{7/8} = 19/60 by 1/12 (hard [BARRIER]); at v_78 a 1/2 saving on BC/M hits 1/3 exactly [CONDITIONAL]; at HB 7/20 a 1/2 saving misses by 3/160 (needs 11/16). Small/large |m_1 - m_2| splitting and shifted-product factorization (a_1 h + 1)(a_2 h - 1) = hqbc - 1 both revert to A²M [NO-GO].
+Track-by-Track Audited Findings
+   * 1. Tracks 1, 6 (Mech A) & 7 (Audit 3) — Primal S_DR Target Σ Diophantine Analysis
+   * Exact identities [PROVED / VERIFIED]: a(b+c)u - kbc - (a+b+c) ≡ (au - kb - 1)(b+c) - (a - kb²) ≡ (b+c)(au - 1) - kbc - a; k((b+c)z - kbc - a) ≡ -(kb - z)(kc - z) + (z² - ka). In both dyadic boxes, u ≠ 0, k ≠ 0, and a - kb² ≠ 0 always. For gcd(b,c) = 1, (b+c)z - kbc = a ⇔ b | (cz - a) and c | (bz - a) (verified on 215,100/215,100 coprime quadruples).
+   * Strategy (b1) [PROVED]: Fixing (a, b, k) and applying divisor bound to (b+c) | (a - kb²) gives N(R) ≪_ε A² R · X^ε for all 1 ≤ R ≤ BC/H. Beats Trivial ABCH at v_78 (52/102 vs 54/102) and unconditionally closes all 1 ≤ |u| ≤ X^{21/160} (HB 7/20) and 1 ≤ |u| ≤ X^{7/51} (v_78) below Target_std.
+   * Closed elementary routes [NO-GO / BARRIER]: Fixing (a,u,b) (ARB), (a,u,k) (ARK), (b,c,k) (BCK), pinning c ≡ a(au-1)̄_b (mod b) (ABR), hyperbola τ-counting (AKR), and raw CS in (a,u) or (b,c) all fail to beat Target_std.
+   * Sharp open target (b2) [OPEN]: On the top dyadic range of |u|, saving 11/16 of A (HB) / 3/5 of A (v_78) from v = (a - kb²)/(b+c) ≡ -(kb+1) (mod a) clears Target_std.
+   * 2. Track 4 — Exact Exhaustive Finite Numerics (Σ & 2D Delta-Method Kloosterman k-Sum)
+   * Exp 1 (100% Exhaustive Σ, Σ_2, N(R), k-Distribution) [VERIFIED / EMPIRICAL / TRAP]: Up to A = 24 (98,678 triples HB) and A = 18 (54,088 triples v_78): zero_r = 0 everywhere; Σ_2/(N H) matches exact uniform baseline 4 - 4/H within 1–2% (3.8931 vs 3.8333 HB A=24; 3.8856 vs 3.8750 v_78 A=18); L¹ matches 2 + 2(1-ln 2)/ln H. Raw N(R)/(2N/H) ≈ 0.48 is a dyadic-box factor (ln 2)² ≈ 0.48045 [TRAP]; against ∑ 2R/(bc), ratio is 0.90–1.05 (mean 0.99). Hits in |k| are sign-symmetric (zero = 0) and not trapped at O(1).
+   * Exp 2 (2D Delta-Method Kloosterman k-Sum) [EMPIRICAL]: For a = 5..19 (prime c ≈ a³), RMS(|K_{c,t}|)/K decays 0.4123 → 0.2625 while RMS(|K_{c,t}|)/√K stays flat in [0.92, 1.27] (Sato–Tate single-term RMS ∈ [0.88, 1.13]), confirming clean √K cancellation on top of √c at finite scales.
+   * 3. Tracks 5, 6 (Mech B) & 7 (Audit 1) — 3-Factor CRT Collapse & Exhaustive 14-Split CS Audit of S_{DR,primal}
+   * Exact 3-Factor CRT Collapse [PROVED / VERIFIED]: e_b(n(ac)̄_b) e_c(n(ab)̄_c) = e_a(-n(bc)̄_a) e(n/(abc)), isolating the irreducible coupled symmetric core M'_{b,c} = e_b(n(c²)̄_b) e_c(n(b²)̄_c).
+   * Exhaustive 14-Split CS Ledger [VERIFIED / BARRIER / NO-GO]: 0/14 clear Target_std unconditionally (HB 69/160, v_78 46/102).
+   * • 2/14 fail diagonal: CS(abc|n), CS(bcn|a) [NO-GO].
+   * • 9/14 pass diagonal but fail ideal outer √U ceiling (3/4 U + V > Target_std) [BARRIER], including CS(an|bc) whose off-diagonal modulus B²C² ≫ H gives PV ≫ A+H [NO-GO].
+   * • 3/14 pass both diagonal and √U: CS(bc|an) clears D = 0 and Δn = 0 (68/160 HB, 45/102 v_78) [PROVED], but generic D ≠ 0, Δn ≠ 0 hits A²C² > B² [BARRIER]; CS(abn|c) and twin CS(acn|b) tie v_78 diagonal (46/102) and hit exact PV boundary B = (C²)^{1/2} on c_1 ≠ c_2 (jumping to B = q^{1/4} with e_b(n(c²)̄_b)) [BARRIER].
+   * 4. Track 2 & Track 7 (Audit 2) — 2D Delta-Method + Deshouillers–Iwaniec on S_t(h) [PROVED / FATAL-TRAP / NO-GO]
+   * Exact 2D Poisson formula proved for general g = gcd(c, t) and verified to ≤ 4.12e-14.
+   * Level-q = t Trap [FATAL-TRAP]: True Kloosterman sum is S(-n_1 n_2 t̄, -R(a,t,k); c) = S_{∞,0}(-n_1 n_2, -R; c√t) on Γ_0(t).
+   * DI / Kuznetsov + SLS Barrier [NO-GO / BARRIER]: Because N = R ~ D_1² ≫ C = D_1 and b_n has sparsity K/D_1² = X^{-1/2}, even optimistic q = 1, M = 1, θ = 0 gives D_1 K^{1/2} (7/20 HB vs K = 1/10; 35/102 v_78 vs K = 5/51), worse than Weil K D_1^{1/2}; (a,t)-averaging still stays +1/8 (HB) / +13/102 (v_78) above break-even K.
+   * 5. Track 3 — Original O_elem with m_1 = m_2 vs m_1 ≠ m_2 Coupled [PROVED / BARRIER / NO-GO / OPEN]
+   * Under bc | (a_i m + 1), m_1 = m_2 is strictly EMPTY at all three vertices (A < BC forces a_1 = a_2) [PROVED].
+   * On m_1 ≠ m_2, exact missing factor from A²M to heuristic A²M²/BC is 1_{m_1 ∈ [M, 2M]} (slack BC/M). Ridge hits a hard [BARRIER] (heuristic 2/5 > M B^{7/8} = 19/60 by 1/12). At v_78, 1/2 saving on BC/M hits 1/3 exactly [CONDITIONAL]; at HB 7/20, 1/2 saving misses by 3/160 (needs 11/16). Small/large |m_1 - m_2| splitting and shifted-product factorization (a_1 h + 1)(a_2 h - 1) = hqbc - 1 revert to A²M [NO-GO].
+Wave 55 Priorities
+   * 1. Attack the Irreducible Symmetric Core M'_{b,c} = e_b(n (c²)̄_b) e_c(n (b²)̄_c) (Track 6's 3-factor CRT collapse): Check whether variable-modulus bilinear bounds (without CS(b|c) first!) — e.g., quadratic reciprocity / Heath-Brown cubic/quadratic character sums / Blomer–Pascadi (2026) / Fouvry–Kowalski–Michel — can save B^{11/24} (HB) and B^{1/2} (v_78) on ∑_{b~B} ∑_{c~B} e_b(n (c²)̄_b) e_c(n (b²)̄_c), AND run an exact finite numerical SVD/cancellation check on M'_{b,c}.
+   * 2. Attack Strategy (b2) on Top-Range |u| of Σ: Test whether the single congruence v = (a - kb²)/(b+c) ≡ -(kb+1) (mod a) (i.e., a - kb² + (kb+1)(b+c) ≡ 0 (mod a(b+c))!) yields a bilinear/divisor-in-progression saving of ≥ 11/16 of A (HB) / ≥ 3/5 of A (v_78) in the narrowed top dyadic range of |u|.
+   * 3. S_t(h) Beyond ℓ² DI/SLS: Since Wave 54 proved ℓ² DI/SLS fails due to K/D_1² sparsity while K_{c,t}(m,h) empirically cancels cleanly as √K, explore direct k-completion / Weyl-quadratic Kloosterman bounds on ∑_{k~K} e(h a² k/t) S(m, -R(a,t,k); c) that exploit the quadratic polynomial structure of R(a,t,k) rather than treating b_n as a generic sparse sequence.
+Wave 53 — Exact S_DR Reciprocity & a/s Separation mod bc (New L¹ Target Σ), Closure of Cramer O_elem Mirage, and S_t(h) Weyl / Square-Sieve / Delta-Method Audit (7 Parallel Tracks)
+Executive Summary
+   * New Exact Separation Identity on S_DR [PROVED / VERIFIED] & Sharp New Open Target Σ [PROVED-CANDIDATE / CONDITIONAL / OPEN]: Because b(b - s) = -b(s - b) ≡ b² (mod s), both moduli in S_DR share the exact same denominator x = b(b - s) = -bc (with s = b + c). Applying Bézout reciprocity and CRT mod b, mod c yields the exact separation identity (verified 2,580/2,580 exact Fraction tuples, max float error 2.22e-16):
+   * Φ(a, b+c, n, b) = e(-n(a+b+c)/(a(b+c)bc)) · e((n(ā_{bc} + s̄_{bc}))/(bc)) = e_b(n (ac)̄_b + n (c²)̄_b) · e_c(n (ab)̄_c + n (b²)̄_c) · e(-n(a+b+c)/(a(b+c)bc)).
+   * The archimedean phase is flat (≪ X^{-3/10} HB, X^{-5/17} v_78). On primal S_DR = ∑_{a,b,c,n} Φ, Poisson completion in b ~ B mod as cancels B identically, giving Weil_std = H A^{3/2} C^{3/2} (19/40 HB, 1/2 v_78) and Target_std = 69/160 (HB), 23/51 (v_78) [PROVED / VERIFIED]. Summing n ~ H FIRST gives the pure 1D geometric-progression L¹ sum Σ = ∑_{a,b,c} min(H, ||(ā_{bc} + (b+c)̄_{bc})/(bc)||^{-1}): proving Σ ≪_ε ABC·X^ε clears Target_std at BOTH vertices — HB 7/20: 64/160 < 69/160 (+1/32 margin) and v_78: 42/102 < 46/102 (+2/51 margin) (even beating ABC H^{1/2} by > 3/160 HB and > 1/51 v_78 suffices!). Finite numerics confirm Σ / (ABC log H) ≈ 1.0–2.2 with 0 hits at u = 0, and 2D S(n,b) exhibits exact √(AC) decay (slope -0.4994) [EMPIRICAL].
+   * Cramer O_elem Cross-Energy Bridge Closed as Normalization Mirage [PROVED / FATAL-TRAP / NO-GO]: Track 2 proved from first principles that because G_0 = A²M/K > B at all three vertices, the divisor bound on g_0 | Δ gives S_2^{off} ≪_ε (AM)². Dividing by B yields (AM)²/B, which fails M B^{7/8} by +19/160 (HB), +5/51 (v_78), +13/60 (Ridge) and is strictly worse than trivial A²M by M/B > 1 everywhere. Only fixed-g_0 average S_2^{off}/G_0 = KM clears the target.
+   * S_t(h) Analytic Closures & Clean a-Averaged Numerics [PROVED / BARRIER / NO-GO / EMPIRICAL]: Averaging S_t(h) over all integers a ∈ [A, 2A] (A ≤ 24) with parity filter d = t/gcd(h,t) > H_0 completely removes composite-a noise and restores ~A^{-0.51} decay (R_rms √M_0 ∈ [1.013, 1.041]) [EMPIRICAL]. Analytically, Weyl differencing in k (circular with h-sum; K ≪ D_1² fixed h), Heath-Brown's square sieve (non-negativity kills e(hy/t), 2D completion D_1^{4/3} ≫ D_1 > K), and DFI/HB delta-method (t-twist cancels identically, but Q = D_1 = a²K stalls at D_1/2 for 3D and break-even K for 2D even with full √c saving) all hit hard barriers [BARRIER / NO-GO / FATAL-TRAP].
+Track-by-Track Audited Findings
+   * 1. Tracks 3, 5, 6 (Mech B) & 7 (Audit 1) — S_DR Exact Reciprocity Separation mod bc & L¹ Geometric Sum Σ
+   * Exact Identity [PROVED / VERIFIED]: For gcd(a, s) = gcd(|b(b-s)|, as) = 1, x = b(b-s) = -bc (s = b+c):
+   * (x̄_a)/a + (x̄_s)/s ≡ (a+s)/(as·x) - (ā_{|x|} + s̄_{|x|})/x (mod 1),
+   * with CRT split ā_{bc}/(bc) ≡ (ac)̄_b/b + (ab)̄_c/c (mod 1) and s̄_{bc}/(bc) ≡ (c²)̄_b/b + (b²)̄_c/c (mod 1). Verified on 2,580/2,580 exact Fraction tuples (max float err 2.22e-16).
+   * Primal S_DR Weil Baseline [PROVED / VERIFIED]: Poisson in b ~ B mod as gives (B/AC)·ACH·(AC/B)·(AC)^{1/2} = H A^{3/2} C^{3/2} (B cancels identically):
+   * • HB 7/20: Trivial = 1/2, Weil_std = 19/40 (76/160), Target_std = 69/160, ABC = 64/160 (margin +1/32), ABC H^{1/2} = 72/160 (misses by -3/160).
+   * • v_78: Trivial = 9/17, Weil_std = 1/2 (51/102), Target_std = 46/102 (23/51), ABC = 42/102 (margin +2/51), ABC H^{1/2} = 48/102 (misses by -1/51).
+   * Naive Dropping Trap Caught [FATAL-TRAP]: Dropping s̄_{bc}/(bc) (leaving au ≡ 1 (mod bc) with |m| ≤ A/H = O(1)) is invalid because the true n-frequency is (ā_{bc} + (b+c)̄_{bc})/(bc).
+   * True Open Target Σ [PROVED-CANDIDATE / CONDITIONAL / OPEN]: Bounding Σ = ∑_{a,b,c} min(H, ||(ā_{bc} + (b+c)̄_{bc})/(bc)||^{-1}) ≪_ε ABC·X^ε reduces to equidistribution of u ≡ (a+b+c) (a(b+c))̄_{bc} (mod bc) at scale |u| ≤ BC/H (equivalently a(b+c)u - (a+b+c) = kbc ⇔ c(au - 1 - kb) = b + a - abu, with k ~ AC/H = 3/20 HB, 7/51 v_78; u = 0 is impossible). Naive divisor counting on c | (b+a-abu) loses factor B; fixed-(b,c) PV in a mod bc loses 1/20 (HB) / 1/17 (v_78) [NO-GO].
+   * 2. Track 4 — Exact Finite Numerics (b(b-s) Separation & a-Averaged S_t(h))
+   * Exp 1 (Reciprocity Separation & 2D Cancellation) [VERIFIED / EMPIRICAL]: Identity 0/2,580 failures (max err 2.22e-16); separated inner a-sum T_a(n,b,s) (A = 8..40) has RMS(|T_a|/√N_a) ∈ [0.989, 1.018] (OLS slope -0.473 for A ≥ 16); full 2D sum S(n,b) has OLS slope d log(RMS(|S|/(AC))) / d log(AC) = -0.4994 (target -0.5000) and RMS(|S|/√N) ∈ [0.875, 0.997]. Direct L¹ evaluation of Σ (Tracks 5 & 7) gives Σ/(ABC log H) ≈ 1.0–2.2 with 0 hits at u = 0.
+   * Exp 2 (a-Averaged S_t(h) with Parity Filter) [VERIFIED / EMPIRICAL / TRAP]: Averaging over all integers a ∈ [A, 2A] (A = 5..24, 5,496 (a,t) pairs at A=24) with d = t/gcd(h,t) > H_0 (H_0 = 4, 8) yields clean OLS slope -0.512 (-0.468 for A = 11..24) with R_rms √M_0 ∈ [1.013, 1.041]; d = 2 parity-lock spike persists at 0.812–0.892 [TRAP].
+   * 3. Track 2 & Track 7 (Audit 3) — Closure of Cramer O_elem Cross-Energy Bridge [PROVED / FATAL-TRAP / NO-GO]
+   * Exact characterization Δ = a_1 a_2 (m_2 - m_1) + (a_1 - a_2) = 0 ⇔ (a_1, m_1) = (a_2, m_2) [PROVED].
+   * Because G_0 = A²M/K > B at all three vertices (G_0/B = 3/20 HB, 7/51 v_78, 4/15 Ridge), the divisor bound on g_0 | Δ yields S_2^{off} ≪_ε (AM)² (1 + B/G_0) ≍ (AM)². Dividing by B gives (AM)²/B, failing M B^{7/8} by +19/160 (HB), +5/51 (v_78), +13/60 (Ridge) and exceeding trivial A²M by m - b > 0 everywhere [FATAL-TRAP / NO-GO]. Only fixed-g_0 average S_2^{off}/G_0 = KM clears M B^{7/8}.
+   * 4. Track 1, Track 6 (Mech A) & Track 7 (Audit 2) — S_t(h) Weyl Differencing, Heath-Brown Square Sieve & DFI/HB Delta-Method [BARRIER / NO-GO / FATAL-TRAP]
+   * Weyl Differencing in k: With h-sum, circularly collapses to Parseval W_count(a) [FATAL-TRAP]; for fixed (t, h), K ≪ D_1 ≪ D_1² (even with a-averaging, AK < D_1 ≪ D_1²) [BARRIER].
+   * Heath-Brown Square Sieve: Non-negativity kills e(hy/t) [FATAL-TRAP]; Legendre symbols are blind to ±y mod a²t [BARRIER]; even unweighted 2D completion gives D_1^{4/3} (2/5 HB, 20/51 v_78) ≫ D_1 > K [NO-GO].
+   * DFI / HB Delta-Method on d_1 d_2 - (a²k - at + 1)² = at: t-twist cancels identically in 3D Poisson (t^{-2} cancels CRT t², dual lengths collapse to (1, 1, a²)) [PROVED], but oversized modulus Q = D_1 = a²K stalls 3D Poisson + full √c saving at D_1/2 (3/20 > 1/10 HB, 5/34 > 5/51 v_78) and 2D Poisson + full √c at exact break-even K [BARRIER]; beating K requires simultaneous extra cancellation in m ~ a² (3D) or k ~ K (2D) on top of full √c [CONDITIONAL / OPEN].
+Wave 54 Priorities
+   * 1. Top New Lead — Attack the Primal S_DR Geometric-Progression L¹ Sum Σ:
+   * Target Σ = ∑_{a~A} ∑_{b~B} ∑_{c~C} min(H, ||(ā_{bc} + (b+c)̄_{bc})/(bc)||^{-1}) ≪_ε ABC·X^ε (or any saving > 3/160 HB & > 1/51 v_78 below ABC H^{1/2}!). Notice:
+   * • Write r ≡ (a+b+c)(a(b+c))̄_{bc} (mod bc) with |r| ≤ R = BC/H (⇔ c(ar - 1 - kb) = b + a - abr).
+   * • Attack this purely elementary 4-variable Diophantine / bilinear congruence (a, b, c, r) via: (i) 2nd moment / Erdős–Turán discrepancy in (a, b, c) with smooth harmonic weight m ≤ H (which is literally primal S_DR again — check exact non-circularity!), (ii) bilinear hyperbola / Kloosterman / Shparlinski–Kerr on c(ar - 1 - kb) = b + a - abr keeping c ~ C localized (avoiding Track 5's factor-of-B loss!), and (iii) exact finite numerics testing the distribution of k = (a(b+c)r - (a+b+c))/(bc) and c | (b+a-abr).
+   * 2. S_t(h) via 2D Delta-Method Simultaneous (c, k) Cancellation: Test whether Track 6 Mech A's 2D Poisson in (d_1, d_2) (which hits exact break-even K under √c alone) can extract even a tiny extra power saving in k ~ K (need > 1/60 HB, > 0⁺ v_78) via Kuznetsov / spectral averaging over c ~ D_1!
+   * 3. Open Problem 1: After closing the Cramer S_2/B mirage, check whether keeping m_1 = m_2 coupled (instead of squaring N(g_0, s)) yields any non-trivial bound on O_elem.

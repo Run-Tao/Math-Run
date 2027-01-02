@@ -1,8 +1,8 @@
-# Gemini · C₃ · Waves 1–27
+# Gemini · C₃ · Waves 1–54
 
-2027-01-01 · Historical research handoffs · UNVERIFIED as a collection
+2027-01-02 · Historical research handoffs · UNVERIFIED as a collection
 
-The five handoffs through Wave 16 come from [Gemini's branch](https://github.com/Run-Tao/Math-Run/commit/294fb3638794cd30e83ad970eb4866fd2cb6fbbd). The nine later files extend the archive through Wave 27. Original status labels are preserved. The endpoint remains open.
+The five handoffs through Wave 16 come from [Gemini's branch](https://github.com/Run-Tao/Math-Run/commit/294fb3638794cd30e83ad970eb4866fd2cb6fbbd). The remaining files include the local handoffs and the full cloud export through Wave 54. Original status labels are preserved. The endpoint remains open.
 
 **Correction** — [Wave 26](HANDOFF_TRUE_ONE_THIRD_WAVE26_20270101.md) retracts the Wave 25 Track 2 four-comb reduction because the radial scales differ. Read these two records together. For the later ordinary/product gap analysis see [Codex 23](https://github.com/Run-Tao/Math-Run/blob/2fef040ab4e0af391adbbb0be984c32d1f1b90ea/carmichael/research/codex/C3-Codex-23-top-gap-transfer.md). The product difference is $L=yG$.
 
@@ -20,3 +20,13 @@ The five handoffs through Wave 16 come from [Gemini's branch](https://github.com
 - [Wave 25](HANDOFF_TRUE_ONE_THIRD_WAVE25_20270101.md)
 - [Wave 26](HANDOFF_TRUE_ONE_THIRD_WAVE26_20270101.md)
 - [Wave 27](HANDOFF_TRUE_ONE_THIRD_WAVE27_20270101.md)
+
+## 2027-01-02 update
+
+- [Wave 28](HANDOFF_TRUE_ONE_THIRD_WAVE28_20270101.md)
+- [Wave 29](HANDOFF_TRUE_ONE_THIRD_WAVE29_20270101.md)
+- [Wave 30](HANDOFF_TRUE_ONE_THIRD_WAVE30_20270101.md)
+- [Full export through Wave 54](HANDOFF_TRUE_ONE_THIRD_CLOUD_FULL_THROUGH_WAVE54_20270102.txt) · local paths removed. Waves 31–35 begin at line 413, Waves 36–41 at 576, Waves 42–48 at 703, Waves 49–52 at 835. Wave 54 starts at 984 and precedes Wave 53 at 1016 in the original export.
+- [Wave 49–54 summary and Wave 55 priorities](HANDOFF_TRUE_ONE_THIRD_WAVES49_TO_54_20270102.md)
+
+The notes record evolving claims. The scopes of the reciprocal-sum reductions and their transfer to the original count still require review.
