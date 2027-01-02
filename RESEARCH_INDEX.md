@@ -225,6 +225,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-477](carmichael/research/2027-01-02/C3-477-gemini-round8-independent-audit.md): shifted-product pair identity and audited scope, not a global gain.
 - C3-478: independently tested [complementary-minor extraction](carmichael/research/2027-01-02/C3-478-quotient-complementary-minor-check.py) and [transition arithmetic](carmichael/research/2027-01-02/C3-478-quotient-transition-check.py), including tight examples of the arithmetic divisor. Finite checks only.
 
+- [C3-479](carmichael/research/2027-01-02/C3-479-actual-factor-rectangle-rigidity.md): exact actual-factor rectangle rigidity, genuine both-anchor C4-free graph on a strict low-r branch, weighted trace identity and partial-anchor interface; cross-label gain open.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
