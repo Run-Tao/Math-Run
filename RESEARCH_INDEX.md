@@ -326,6 +326,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-557](carmichael/research/2027-01-02/C3-557-fixed-short-tuple-arc-weak-occupancy-equivalence.md): fixed short coordinate and narrow physical arc recover weak lifts, rigorous dependency not independent density; actual h0 count open.
 - [C3-558](carmichael/research/2027-01-02/C3-558-joint-first-h-CRT-low-fourier-deletions.md): exact elementary low CRT Fourier band deletions for joint h projection, generic high remains.
 - [C3-559](carmichael/research/2027-01-02/C3-559-single-row-sheared-u-c-only-differencing.md): exact correlated clamped symbol smooth in c and all-composite two-shift signed attenuation by Z^(3/4) at cap; far above direct target.
+- [C3-560](carmichael/research/2027-01-02/C3-560-sheared-double-difference-joint-frequency-average.md): actual joint-frequency averaged double-difference signed c contraction Z^-1 at cap, still above direct target.
+- [C3-561](carmichael/research/2027-01-02/C3-561-full-integer-graph-shear-determinant-arithmetic.md): exact shear-stable integer determinant divisibility by all prime powers of label α with effective reduced m/u heights, filtered profile limitations; no generic cover.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
