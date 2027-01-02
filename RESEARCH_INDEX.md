@@ -157,6 +157,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-420](carmichael/research/2027-01-02/C3-420-cross-s-cubic-conductor-switch.md): actual shared-harmonic cross-s CRT congruence with cubic center and exact reverse completion to the original trace pair; no automatic short-rectangle cancellation.
 - [C3-421](carmichael/research/2027-01-02/C3-421-prime-square-quartic-local-correlations.md): dominant prime-square quartic complete parameter-shift correlations and genuine isolated incomplete parameter average, with exact complementary-CRT cancellation caveat; full coupled real phase remains open.
 
+- [C3-422](carmichael/research/2027-01-02/C3-422-swapped-x-modulus-Kloosterman-mean.md): exact physical swapped-modulus graph and sufficient signed weighted Kloosterman mean; actual varying-modulus mean remains unproved.
+- [C3-423](carmichael/research/2027-01-02/C3-423-native-centered-radical-reciprocal-bootstrap.md): exact forward conditional centered bootstrap, unconditional reverse centered reciprocal energy A²K⁵ at balance (diagonal A²K⁴ for G≤K²), and exact two-way smooth gap-retained comb kernel equivalence. The generic high-gap factor K is open; no global exponent improvement.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
