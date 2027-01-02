@@ -285,7 +285,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-517](carmichael/research/2027-01-02/C3-517-direct-pair-large-P-anchor-exact-weak-integrality.md): exact single-window large pair modulus full-integrality test on genuine coprime weak lifts, zero term Z31, explicit finite residue covariance; signed collision mean open.
 
 - [C3-518](carmichael/research/2027-01-02/C3-518-projective-first-digit-ray-lattice-cylinder.md): exact prime projective low ray and high rank-two inverse-square cylinder, complete Fourier support; actual weighted average open.
-- [C3-519](carmichael/research/2027-01-02/C3-519-modular-only-full-weak-anchor.md): pure modular short-Y integrality equivalence on genuine weak pairs even L,s overlap, lower conductor deletion; high covariance unsolved.
+- [C3-519](carmichael/research/2027-01-02/C3-519-modular-only-full-weak-anchor.md): pure modular short-Y integrality equivalence on genuine weak pairs even L,s overlap; factorial off-diagonal collision suffices, same-q sector divisor-small, distinct-q covariance open.
 - [C3-520](carmichael/research/2027-01-02/C3-520-weak-pair-same-t-residue-collision-rigidity.md): exact fixed-(s,t,h) two-point rigidity by short lattice determinants and grouped same-t, same-s-residue energy; cross-group covariance remains open.
 - [C3-521](carmichael/research/2027-01-02/C3-521-shared-norm-E0-square-h-reciprocity-collision.md): shared physical norm-square shifted inverse; unit mixed complete collision cap Z42, exact fixed-k diagonal; actual short signed h mean unproved.
 
