@@ -1,0 +1,8 @@
+﻿'TrackAR8Identities.c3_452_discriminant_identity' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.c3_452_quartic_conic_collapse' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.p26_dual_n0' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.p26_dual_subterm1' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.p26_dual_subterm3' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.p26_clear_n0' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.p26_clear_subterm1' depends on axioms: [propext, Quot.sound]
+'TrackAR8Identities.p26_clear_subterm3' depends on axioms: [propext, Quot.sound]
