@@ -184,6 +184,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-442](carmichael/research/2027-01-02/C3-442-surface-local-saturation-shear.md): purely local determinant saturation and exact shear limitation, not an actual short-box lower bound.
 - [C3-443](carmichael/research/2027-01-02/C3-443-gemini-round4-independent-audit.md): audited valid parts and explicit exact-graph counterexample to a CRT claim, plus moving-gap and phase corrections.
 - [C3-444](carmichael/research/2027-01-02/C3-444-full-triple-local-conductor-pruning.md): exact full-window modular conductor and one-pivot relative conductor removal; high-conductor correlation open.
+- [C3-445](carmichael/research/2027-01-02/C3-445-noncollinear-primitive-content-height.md): exact noncollinear primitive content D²|E³, area fibers and matrix gap divisibility; [Lean algebra](carmichael/research/2027-01-02/C3NoncollinearContentAlgebra.lean) kernel-checked.
+- [C3-446](carmichael/research/2027-01-02/C3-446-linear-degree-projective-mahler-height.md): degree-linear height gain using exact Mahler measure and factor deficit allocation, no repeated-root requirement in stated regimes; nonpersistent surface still open.
+- [C3-447](carmichael/research/2027-01-02/C3-447-shared-s-and-product-conductor-pruning.md): exact auxiliary shared-s and product raw conductor removal with all phase masks; high joint signed mean open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
