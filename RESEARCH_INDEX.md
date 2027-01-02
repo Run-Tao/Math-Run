@@ -286,6 +286,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-518](carmichael/research/2027-01-02/C3-518-projective-first-digit-ray-lattice-cylinder.md): exact prime projective low ray and high rank-two inverse-square cylinder, complete Fourier support; actual weighted average open.
 - [C3-519](carmichael/research/2027-01-02/C3-519-modular-only-full-weak-anchor.md): pure modular short-Y integrality equivalence on genuine weak pairs even L,s overlap, lower conductor deletion; high covariance unsolved.
+- [C3-520](carmichael/research/2027-01-02/C3-520-weak-pair-same-t-residue-collision-rigidity.md): exact fixed-(s,t,h) two-point rigidity by short lattice determinants and grouped same-t, same-s-residue energy; cross-group covariance remains open.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
