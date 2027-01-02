@@ -46,4 +46,20 @@ There is a direct necessary projection independent of any second anchor: from J0
   u1 ≡ U_R:=−a1[t dbar_L+X dbar_L²(Hδ+X)]−Dbar X (mod a1 L).
 This is an exact integer residue (indeed a1 L A_raw=U_R). At fixed a labels the enlarged raw population is unchanged and physical u1~U0. Smooth positive counting of integer u in this one class modulo a1L majorizes the actual full pair count, with exact polynomial phase e_{a1L}(n U_R), harmonic length a1L/U0=Z23. Over all coprime a pairs, cap raw population ≪X_total^epsilon A²M=Z44, so zero mode ≤Z21, strictly below the DIRECT pair target Z34. This drops the s-factor of the exact full-u residue and does not imply actual full lifts; nonzero harmonics remain OPEN. The two projections are distinct: D_c version shorter harmonics N_D and self-dependent genuine second anchor, direct one longer harmonics but no primed mask/weight. Neither creates independent oscillators or a proved aggregate gain.
 
-Independent AI cross-check passed both the fixed polynomial anchor and direct partial-u projection; neither proves the needed signed estimate, and no external peer review is claimed.
+## Exact joint partial projections and one physical factor test
+
+A further elementary equivalence clarifies what can be dropped without inventing independence. Fix raw q,s,t,δ as above, coprime labels. Let κ be a candidate short k-gap satisfying the necessary congruence
+  Lκ≡X+a1δ (mod d), X=s t,
+where d signed nonzero (modulus |d|). Define genuine candidate integers
+  m1=(X+a1δ−Lκ)/d, m2=m1+δ,
+retaining original physical m intervals. Choose any short candidate u1≡U_R (mod a1L) from the direct polynomial projection of §2 and set u2=(X+a2 u1)/a1. This is integral because U_R≡−Dbar X modulo a1 and a2≡d modulo a1. The original physical u intervals must still be retained.
+
+Exactly, m1≡dbar_L(X+a1δ) (mod L), hence m2≡dbar_L(X+a2δ) (mod L). The exact full-u residue J0 construction gives a particular algebraic n*=a1m*+1 with qJ0=s n*+a1 and n*≡1+a1 dbar_L(a1δ+X) (mod a1L). Since J0≡U_R modulo a1L, n1=a1m1+1≡n* modulo a1L, we obtain
+  q u1−s n1−a1 = a1 L r
+for an integer r. The exact identities a1 u2−a2 u1=X=s t, a1 n2−a2 n1=qt imply the second residual is q u2−s n2−a2=a2 L r. Modulo a_i, q u_i≡s and q m_i+s≡0, so k_i=(u_i+m_i)/a_i are integral; their difference is κ from the defining equations. Both residuals have the SAME integer relative error r, not independently varying missing equations. Its actual size is
+  |r|≪(Q U0+C AM)/(A L)≪C M/A²,
+which is Z9 at cap. The physical b~Z15 is unit a1L, since all labels coprime to q=bc. Thus if one additionally retains just the exact weak congruence b|s n1+a1, then b|r. On C M/A²=o(B) this forces r=0 and both FULL original equations, with all original intervals and positivity still required. Conversely every genuine full tuple obeys these three partial projections.
+
+The independent single-small-factor κ filter b|P(c), P(X)=L t X²+(dH−L²κ)X+L d, is related by the exact identity a2 d (s n1+a1)=P(s)+a1 q t s. If gcd(d,b)=1 it is equivalent to the exact b-weak congruence. More generally it forces b/gcd(b,d)|r (a2,a1L units b), so it is also sufficient when b/gcd(b,d)≫C M/A²; otherwise keep the exact b-weak test and do not cancel the nonunit d. This is an exact partial-projection equivalence on the stated cap inequalities, not a signed or probabilistic joint mean. It explains why multiplying their individual densities without a genuine coupled average is invalid. Independent audit requested.
+
+Independent mathematical AI cross-check passed the fixed polynomial anchor, direct partial-u and exact combined short-anchor section, including gcd(d,b) distinction and original interval masks. No independent product density, signed estimate or external peer review is claimed.
