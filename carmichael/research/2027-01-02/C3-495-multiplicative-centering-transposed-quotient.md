@@ -76,3 +76,32 @@ The degree-22 tail gives 13/22<3/4, linear-y and other divisor caps zero. Thus (
 Each actual first full neighbour at fixed (b,c) has its k value in only O(1) length-Z bands containing any second full neighbour with |k2−k1|≲Z (all a anywhere in the dyad). Sum this local fibre cap over the actual N1≪X^epsilon BM=Z^33 first neighbours. The resulting genuinely unilateral near-k pair sector satisfies
   L2(|k2−k1|≲Z) ≪ X^epsilon Z^(34−71/436).
 No restriction on |a2−a1|, and no count of global k bands is incurred. All actual mutual gcd masks may be retained. This is conditional on the same PR14 chain; it does NOT control generic far-k pairs or prove the endpoint. More generally (2),(4),(5) yield scale-adaptive near-rectangle caps. Independent internal hostile review passed Sections 1–3, including rational determinant-one complementary scalar invariance, compactness at δ=0, and all six cap inequalities. Scope is actual both-full pairs with small k gap, not generic far-k or the endpoint.
+
+
+## 4. Stronger shifted-height cancellation and unilateral k gap Z² (independently reviewed)
+
+The large magnitude of the shifted y-basepoint supplies a genuine new lower height, not only its denominator. We give a proof avoiding any assumption gcd(E0,s)=1 (which need not hold).
+
+Let c_h=P_h(x*) and f=max{h:c_h≠0}, n_f=deg P_f. The nonzero polynomial P(Y)=Σ c_hY^h has multiplicity r at y*=−E0/D, where |y*|~X^K because k0~X^K and E/D is bounded. The reciprocal polynomial W(z)=z^f P(1/z) has root z*=1/y* of the same multiplicity (nonzero). Taylor-expand W at z*: W(0)=Σ_{l>=r} W^[l](z*)(−z*)^l, where brackets are Hasse coefficients. Expanding those derivatives gives an exact linear combination of c_h z*^{f−h} with h<=f−r and coefficients bounded in terms of the fixed degree. As W(0)=c_f≠0, for some h<=f−r,
+  |c_h| ≫ |c_f| |y*|^{f−h}.
+The denominator rational-root bound from the previous transposed theorem gives D^r | s^{n_f} c_f; this is legitimate since gcd(D,s)=1, independent of gcd(E0,s). Thus |c_f|≫X^{r D0−n_f γ}. On the other hand the scaled coefficient norm bounds
+  |c_h|≪X^{H_v−h v+i(β−u)}
+because |x*|~X^β and deg P_h<=i. Since f−h>=r and K>=v, comparison proves the new uniform lower height
+  H_v >= f v + r D0 − n_f γ − i(β−u) + r(K−v) − o(1).     (6)
+No false numerator divisibility after clearing unequal coefficient denominators is used. This is a genuine archimedean consequence of the exact shifted rational multiplicity together with the old leading-coefficient denominator bound.
+
+Now at cap keep u=13, θ=4/5,p=3/2 and take v=2 (k band width Z²). Then J_z=34, Rs''=52/109. The local curve numerator in (4) is 64r+25j/4−4ℓ−2H_v. We prove P_c''<=1/2 with all cases. For n_f=2r, (6) gives H_v>=2f+31r−2ℓ while the old elementary height gives H_v>=2f+26r. For n_f<2r, (6) gives H_v>=2f+31r+17−2ℓ while the old refined height gives H_v>=2f+26r+19. Combine by the maximum in each case. For n_f>2r retain the old height H_v>=2f+26r+13 and ℓ>=r+1.
+
+If f=j:
+- n_f=2r: if the new bound dominates, numerator<=2r+9j/4 directly; otherwise ℓ>=5r/2 from comparing heights and gives the same numerator bound. Denominator >=(r+3j/2)^2. The ratio (2r+9j/4)/(r+3j/2)^2 decreases in r>=1 (derivative sign −2r−3j/2), and at r=1 decreases in j>=2, so <=(2+9·2/4)/16=13/32<1/2.
+- n_f<2r: if the new bound dominates, numerator<=2r+9j/4−34; otherwise ℓ>=(5r−2)/2 yields the same bound from the old height. Since r<=j, positive parts divided by 9j²/4 have maximum <=(17/4)^2/(9·34)<1/2.
+- n_f>2r: old height gives numerator<=12r+9j/4−26−4ℓ<=8r+9j/4−30<=(41/4)j−30. Positive parts divided by 9j²/4 have maximum <=(41/4)^2/(9·30)<1/2.
+
+If f<j, lower f to r, j>=r+1:
+- n_f=2r: combining new and old bounds as above, numerator<=−2r+25j/4. For r=1 independently H_v>=2j+32 gives numerator<=9j/4−4ℓ and ratio <=1/j<=1/2. For r>=2, denominator >=(r+3j/2)^2; the function (−2r+25j/4)/(r+3j/2)^2 decreases for positive numerator and r>=2, since derivative numerator is 2r−31j/2<0 by r<j. At r=2, j>=3, the ratio (−4+25j/4)/(2+3j/2)^2 decreases in j (derivative sign 49/2−75j/8<0), giving <=59/169<1/2.
+- n_f<2r: same combination yields numerator<=−2r+25j/4−34, positive parts bounded by (25/4)^2/(9·34)<1/2 after dividing by 9j²/4.
+- n_f>2r: old height yields numerator<=10r+25j/4−26−4ℓ<=6r+25j/4−30 <=(49/4)j−36. Positive parts divided by 9j²/4 have maximum <=2401/5184<1/2.
+
+Use ordinary fixed total degree >=26 rather than 22 as the large-degree tail, giving max(u,v)/26=13/26=1/2. The remaining type bounds were proved for ALL i,j, hence this larger fixed cutoff is harmless. Linear-y/divisor cases unchanged. Consequently P_c''<=1/2, and local occupancy <= X^epsilon Z^(52/109+1/2)= X^epsilon Z^(213/218). Multiplying the local-neighbour bound by the actual first-incidence count BM=Z^33 and using O(1) adjacent length-Z² k bands for each first actual label gives
+  L2(|k2−k1|≲Z²) ≪ X^epsilon Z^(34−5/218)
+with NO restriction on a gap. Same inherited PR14 conditional scope and strict cap-neighbourhood margin. This strengthens §3, but the large complementary |Δk| sector remains open. Independent internal hostile audit passed the reciprocal-polynomial shifted-height gain, degree-26 tail, all type inequalities and actual pair transfer. No global bound follows.
