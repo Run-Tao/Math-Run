@@ -237,12 +237,14 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-485](carmichael/research/2027-01-02/C3-485-Eisenstein-lattice-stabilizer-duality-CM.md): exact universal Eisenstein lattice stabilizer, dual index exchange abc→a+b+c and uniform CM hyperbolic proximity; no counting theorem.
 - [C3-486](carmichael/research/2027-01-02/C3-486-physical-short-basis-axis-population.md): actual factor-shape restriction and selected cap short-axis pruning; generic and largest-axis sector open.
 
-- [C3-487](carmichael/research/2027-01-02/C3-487-transposed-fixed-row-integral-quotient-fibre.md): exact transposed full graph and asymmetric quotient height transfer; actual maximal-box fibre Z^(335/109), improving the elementary Z^5 bound, pair Z^(3932/109), still above target Z^34. Uses inherited PR14 analytical proof chain.
+- [C3-487](carmichael/research/2027-01-02/C3-487-transposed-fixed-row-integral-quotient-fibre.md): exact transposed full graph and asymmetric quotient height transfer; actual maximal-box fibre Z^(335/109), improving the elementary Z^5 bound, pair Z^(3932/109), still above target Z^34; local block controls all genuine |Δa|≲Z^10 at Z^(34−7/176). Uses inherited PR14 analytical proof chain.
 
 - [C3-488](carmichael/research/2027-01-02/C3-488-gemini-round10-independent-audit.md): repaired Gemini Round 10 double-divisibility equivalence, strict-window relaxed counterexample, actual-graph scope and corrected simplex exponent; no stronger cap.
 - [C3-489](carmichael/research/2027-01-02/C3-489-total-sum-square-modulus-low-order-and-prime-completion.md): small total-sum modulus S², all-gcd low-order sector at Z33 and exact prime second-digit carry; high-order aggregate open.
 - [C3-490](carmichael/research/2027-01-02/C3-490-single-anchor-coloured-rectangle-and-codegree.md): genuine single-colour rectangle exclusion, cross-colour ordering, and nearby-k actual codegree; no full pair cap.
 - [C3-491](carmichael/research/2027-01-02/C3-491-transposed-general-profile-surface-architecture-barrier.md): structural limitation of the transposed contiguous-profile determinant cost, not a lower bound for actual fibres.
+
+- [C3-492](carmichael/research/2027-01-02/C3-492-prime-total-sum-carrier-second-fourth-moments.md): exact complete near-diagonal second moment and persistent fourth-moment count, with cubic-character centered obstruction; no full positive or signed transfer.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
