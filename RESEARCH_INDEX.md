@@ -202,6 +202,12 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-457](carmichael/research/2027-01-02/C3-457-short-k-anchored-symmetric-traces.md): alternative exact short-k reciprocal two-label trace, no coupled mean.
 - [C3-458](carmichael/research/2027-01-02/C3-458-prime-pair-spectral-shift-covariance.md): signed local spectral shift covariance and exact enlarged degeneracies.
 - [C3-459](carmichael/research/2027-01-02/C3-459-joint-nt-local-fourier-and-fixed-s-pooling.md): exact joint n,t local transform and fixed-s quartic pooling; actual signed global transfer open.
+- [C3-460](carmichael/research/2027-01-02/C3-460-gemini-round5-6-independent-audit.md): independently reviewed R5/R6 valid parts and explicit counterexamples/local trace corrections.
+- [C3-461](carmichael/research/2027-01-02/C3-461-one-full-anchor-character-family-pruning.md): one genuine full anchor, signed low nonanchor character-family deletion.
+- [C3-462](carmichael/research/2027-01-02/C3-462-fixed-s-prime-pair-spectral-covariance.md): complete local fixed-s spectral covariance including singular roots.
+- [C3-463](carmichael/research/2027-01-02/C3-463-short-k-dual-h-gap-involution.md): exact short-k dual h-gap reparameterization, no independent saving.
+- [C3-464](carmichael/research/2027-01-02/C3-464-cheap-leading-root-infinity-counterexample.md): exact cheap-leading-root counterexample to inferring projective multiplicity from the top coefficient alone.
+- [C3-465](carmichael/research/2027-01-02/C3-465-noncollinear-local-full-factor-trace.md): local good-prime skeleton trace including the true factor equation, no short-interval global transfer.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
