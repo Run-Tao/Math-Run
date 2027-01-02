@@ -224,3 +224,43 @@ Here again w is in a fixed compact band away from zero. Smooth Fourier separatio
 and in G≲K² the bound is instead X^ε A²K⁴ by the verified diagonal CD there. If P is the separated product of two individual rational combs (hard σ~1, fixed nonzero band separation), normalization P/K² gives the corresponding mixed fourth bound X^ε A² K, not the desired X^ε A². For small G this statement with P/K² retains the actual smooth gap mask and must not be asserted for a full unrestricted product. This gives exact equivalence of the diagonal CD hypothesis to the genuine smooth gap-retained reciprocal-comb diagonal class (in the same finite derivative sense), and a conditional implication from the fixed separated mixed fourth at the largest gaps. It does not claim a stronger published reciprocal-comb exponent than earlier root/comb transforms; the value is the direct two-way identification of the actual centered weights and bands.
 
 **Independent audit of §8: PASS within exact smooth gap-retained scope.** The two kernel substitutions and Jacobians, uniform derivatives, band-preserving frequency shifts, and weighted Cauchy estimates have been checked. The resulting equivalence is not an unconditional diagonal bound in the largest gaps, and no global upper exponent is changed. This is an internal AI cross-audit, not human peer review.
+
+
+## 9. Independent smooth-factor transference to twisted full divisor short-band moments
+This is a separate conditional arithmetic route, not an assertion that a full divisor moment bounds a rectangular signed moment by positivity. It uses the actual normalized smooth rectangle weights and can thus preserve their high-frequency support exactly. It identifies a familiar but still difficult analytic sufficient input for CD.
+
+At balance the short rectangular comb has T₀=X₀=N A²=A³K, short pulse width A=X₀^{3/10}, factors Q=A K and J=X₀/Q=A². A genuine smooth reciprocal comb D_i(t)/K after Poisson in its short integer numerator b has the centered pulse representation
+     Σ_{q~Q} Σ_m Φ_{q/Q,t/X₀}((q m−t)/A),
+with all exact labels retained, bounded normalized smooth q,t derivatives and uniformly Schwartz pulse kernel whose Fourier support lies in a fixed compact band separated from zero. This is the earlier audited short-product representation (C3-350/359). Smooth Fourier separation in q/Q,t/X₀ and using an enlarged m/J weight equal to one on the principal product range reduces by absolute summable coefficient norms and L² triangle to rectangle sums
+       \mathcal D_W(x)=Σ_{a,b\in Z_{>0}} W(a/Q,b/J) φ((ab−x)/A)
+on x~X₀, with W fixed compact smooth in positive factors, φ Schwartz and its Fourier support away from zero. Terms outside the principal product range have negligible tails; no factor mask on genuine products is dropped. In mixed fourth estimates the two frequency bands can be retained in their respective kernels.
+
+Define the true weighted product coefficient
+       C_W(n)=Σ_{ab=n} W(a/Q,b/J).
+Write u=n/X₀ and v=a/Q. On fixed positive normalized supports its weight is
+       \widetilde W(u,v)= W(v,u/v).
+Take Mellin/Fourier inversion in log v, and smooth periodic Fourier expansion in u on a fixed enlarged rectangle:
+       \widetilde W(u,v)=∫_\mathbb R Σ_{\ell\in Z}
+                       c_\ell(η) e(\ell u/c_*) v^{iη}\,dη
+with the harmless convention constant included in c. The coefficients are rapidly decreasing in both η and ℓ by repeated derivatives of the fixed smooth compact weight; smooth exterior cutoffs in u can be put equal to one on the principal positive n/X₀ range. This is exact Mellin inversion on the real log-support and exact Fourier expansion on the enlarged fixed interval, not a replacement of the rectangle by an unweighted all-divisor sum. Therefore
+       C_W(n)=∫ Σ_\ell c_\ell(η) Q^{-iη} e(\ell n/(c_* X₀))
+                          σ_{iη}(n)\,dη,
+where σ_{iη}(n)=Σ_{a|n} a^{iη} is the classical twisted divisor coefficient. The formula is used on the principal compact n/X₀ range; outside, retain the harmless exterior cutoff (or use the rapidly small pulse tails). All identities and exchanges are first finite label sums; the absolutely summable coefficient seminorms justify the integral/sum interchanges.
+
+Inside the short pulse,
+       e(\ell n/(c_* X₀))=
+       e(\ell x/(c_* X₀)) e((\ell A/(c_* X₀)) ((n−x)/A)).
+The first factor has unit modulus (and is harmless in a mixed product norm); the second simply modulates φ by frequency \ell A/(c_*X₀). On effective subpower ℓ this tends to zero, so compact Fourier bands stay away from zero and separated bands remain separated; the remote Fourier tails are arbitrarily negligible by smoothness. The smooth exterior cutoff in n/X₀ may be frozen at x/X₀ with error O(X^{Oζ} A/X₀) per nearby n, harmless by divisor bounds; or leave it in the twisted short-sum theorem. The number of nearby n is O(X^ζ A), coefficients divisor-bounded (|σ_{iη}(n)|≤d(n) uniformly for real η), so this error is much smaller than diagonal amplitude. For Mellin twists restrict |η| to an arbitrary small subpower enlargement using coefficient decay and divisor bounds; alternatively use a theorem with polynomial dependence on |η|.
+
+Consequently a sufficient classical-type signed theorem is the following, uniformly for real η and ψ (or with polynomial dependence on them and on fixed kernel seminorms), fixed smooth cutoffs and fixed separated nonzero bandpass kernels at h=A, x~X₀:
+ \[
+ \frac1{X₀}\int W_0(x/X₀)
+       \left|\sum_n σ_{iη}(n)\phi((n-x)/h)\right|²
+       \left|\sum_m σ_{iψ}(m)\phi'((m-x)/h)\right|² dx
+       \ll_\epsilon X₀^\epsilon h².                       \tag{8}
+ \]
+At the exact C3 normalized scales this would imply the required mixed weighted reciprocal comb fourth and hence CD, via L² triangle for the two factors, the exact Mellin/Fourier decomposition above, and the audited §8 kernel transfer. An individual fourth bound of that size for all such twists would suffice by Cauchy as well. The smooth finite derivative uniformity must be strong enough to sum the Mellin/Fourier coefficients; an arbitrary pointwise assertion for each kernel without uniform seminorms is insufficient.
+
+No theorem (8) is claimed here. This is a connection to bandpass twisted-divisor short-interval fourth moments, not a license to use a positive full-d(n) bound for actual centered rectangle weights. A targeted check of Tanigawa–Zhai, *On the fourth power moment of Δ(x) and E(x) in short intervals*, arXiv:0805.1525, shows their Theorem 1 assumes h≫X₀^{3/7}, whereas the native pulse h=X₀^{3/10}; it also concerns a different unweighted sharp difference. It does not provide (8). The broader recent almost-all-interval uniformity theorem arXiv:2411.05770 supplies o(h times logarithmic size) for standard full divisor sums, not the h² signed fourth of these actual twisted kernels. These targeted incompatibility checks are not exhaustive novelty claims. The normalized smooth rectangle has genuinely been used to preserve all its masks as an exact Mellin superposition, but the required high-band diagonal remains unproved. Therefore no generic contraction or global exponent follows.
+
+**Independent audit of §9: PASS for conditional transference only.** The simultaneous Mellin/Fourier reconstruction, cutoff, smooth band-preserving modulation, finite seminorm dependence, and mixed norm triangle have been checked. Equation (8) is a still-unproved sufficient signed theorem at h=X0^(3/10); ordinary published divisor increment bounds at larger scales do not prove it. No new CD bound or global endpoint. Internal AI audit, not human peer review.
