@@ -56,3 +56,29 @@ If \(\alpha<1,\upsilon<4\) by fixed margins, there are no actual neighbours: the
 For the whole \(e=\pm1\) sector (\(\alpha=0\)), every U dyad up to \(Z^9\) is controlled by the target \(Z^{34+\epsilon}\): for \(\upsilon\le4\) the safe exponent is \(15+\upsilon\) (strict subrange empty), for \(4\le\upsilon\le9\) it is \(7+3\upsilon\le34\). Equivalently the w_* range up to \(Z^{24}\) is controlled. At largest \(U\asymp Z^{10}\) (\(w_*\asymp Z^{25}\)), the safe bound is \(Z^{35+\epsilon}\), not the endpoint. The whole physical \(e=\pm1\) population is at most \(Z^{25+\epsilon}\) rows, compared with \(\asymp Z^{32}\) artificial relaxed rows in the countermodel. This is a useful physical rarity bound and a selected small-axis pruning, but does not prove a sharp bound for all \(e=\pm1\), let alone generic e. For arbitrary e dyads use the displayed exponent condition, without asserting closure beyond it.
 
 Independent internal audit passed (A), nonzero exceptions, exact Cramer and empty rows, (B) and cap cutoff. No full endpoint is asserted.
+
+
+## Combined recut using the independently audited transposed PR14 pointwise cap
+
+The new transposed integral quotient result (C3-487, Sections 1–3) gives, at the same cap, an actual full-neighbour bound
+\(n(b,c)\ll_\epsilon X^\epsilon Z^\vartheta\), \(\vartheta=335/109\),
+on each actual physical row. This uses the PR14 integral determinant, arithmetic quotient and repaired prime-pool ingredients; therefore the following combination inherits precisely that analytical scope. It is not a new unconditional proof of those ingredients, or an all-box application of the fixed cap exponent.
+
+Replace the first term of the minimum in (B) by \(\min(1+K,Z^\vartheta)\).
+At cap \(Z^\vartheta<Z^5\), the combined dyad exponent is
+\[
+ \min(32,15+\alpha+\upsilon)
+ +2\min\{\vartheta,\max(0,\alpha-1,\upsilon-4)\},
+ \qquad \alpha\le7+o(1),\quad\upsilon\le10+o(1).
+\]
+In particular \(\alpha+\upsilon\le19-2\vartheta=1401/109\)
+suffices by the population term and the pointwise cap alone (with the usual allowed \(X^\epsilon\) for dyad constants). At the largest \(\upsilon=10\) this means \(\alpha\le311/109\).
+For \(e=\pm1\), \(\alpha=0\), ALL allowed u dyads are now covered, not just U≤Z^9: the population ≤\(X^\epsilon Z^{25}\) and squared full-neighbour cap give
+\[
+ X^\epsilon Z^{25+670/109}
+   =X^\epsilon Z^{3395/109}
+   \ll X^\epsilon Z^{34}.
+\]
+This closes the previous last small-axis Z-power gap on the actual pair count in this restricted e=±1 sector. It does not close Gemini's stronger raw congruence-divisor sum, which can count nonphysical lattice points. The generic axes \(E\sim Z^7,U\sim Z^{10}\) remain outside the new dyadic deletion. In particular applying the pointwise cap to all remaining rows and the full positive vertex count gives only \(Z^{3932/109+\epsilon}\) (approximately \(Z^{36.0734}\)) for the aggregate, not the target.
+
+Independent internal audit checked the combined exact axis thresholds and preserved inherited analytical scope. Generic axes remain open.
