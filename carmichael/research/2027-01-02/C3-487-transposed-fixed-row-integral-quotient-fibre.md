@@ -85,3 +85,32 @@ Since 335/109≈3.0734<5, this genuinely improves the prior fixed-k divisor cap 
 approximately Z^{36.0734}, leaving about 2.0734 powers of Z above the direct target Z³⁴. The gain is an actual fibre arithmetic-determinant mechanism, not merely an altered target number. The uniform pointwise expression (2) also applies on neighbouring boxes; by the finite-type/large-degree cap and strict inequalities at the benchmark, the strict improvement over K survives on an open neighbourhood of the benchmark logs. No all-box endpoint or global exponent propagation is inferred.
 
 Two independent internal reviews (arithmetic-proof and geometry-proof audits) passed Sections 1–3, including the graph reconstruction, asymmetric basepoint, iterated height gain α−u, quotient transfer, and exact curve-type inequalities. This is a structural selected-fibre improvement under the inherited PR14 analytical chain; not externally peer reviewed or a global exponent claim.
+
+## 4. Local-block near-label deletion, preserving genuine full pair weights
+
+A useful stronger consequence of the same proof keeps each horizontal block separate: for every fixed actual (b,c) and interval of a values of width O(X^u) inside its dyad,
+  n_block(b,c) ≪ X^{ε+R_s+max(R_s,P_c)}.               (10)
+There is no X^{α−u} factor in this statement. Partition the physical a interval into fixed half-open blocks of width comparable to X^u. For any genuine first full neighbour, all genuine second labels with |a₂−a₁|≲X^u lie in O(1) of these blocks. The uniform (10), summed over first full neighbours using N₁≪X^ε BM, therefore proves the actual ordered distinct-pair bound, for all mutual gcds,
+  L₂(|a₂−a₁|≲X^u) ≪ X^ε BM · X^{R_s+max(R_s,P_c)}.    (11)
+Physical pair masks (including low gcd) can only reduce this positive bound. It uses the full equations at both neighbours, not the necessary weak difference or q-only relaxed graph, and is not a signed Fourier truncation.
+
+In the cap Z units choose u=10, θ=4/5, p=3/2. The surface numerator is strictly negative: c_x u+(θ/2+1/3)J−(θ/2+1/6)D₀=−4/15. Hence R_s=0. Formula (3) now becomes
+  P(G)=[64r+(11/2)j−7ℓ−2H]/(ℓ+3j/2)².               (12)
+Here ℓ=i−r. We verify P_c≤169/176<1 by elementary inequalities, with u=10 and α−u=3 in (4)–(7).
+
+For f=j:
+- n₀<2r: H≥5j+20r+22; the numerator is ≤24r−44−(9/2)j−7ℓ≤(39/2)r−44. Positive values divided by 9r²/4 have supremum (39/2)²/(9·44)=169/176.
+- n₀>2r: H≥5j+20r+10, ℓ≥r+1, so numerator ≤(25/2)r−27. Positive values require r≥3 and denominator ≥(5r/2+1)², giving ≤2/r≤2/3.
+- n₀=2r: H≥5j+20r+min(17,3r), ℓ≥r, hence numerator ≤(25/2)r−2min(17,3r). For 2≤r≤5, ratio ≤26/(25r)≤13/25; for r≥6 use ≤2/r≤1/3. For r=1 use actual j≥2 and ℓ≥1 to get numerator at most 2 and denominator at least 16.
+
+For f<j lower f to r and use j≥r+1:
+- n₀<2r: H≥25r+22 gives numerator ≤14r+(11/2)j−44−7ℓ≤(39/2)j−58. Positive values divided by 9j²/4 have maximum (39/2)²/(9·58)<169/176.
+- n₀>2r: H≥25r+10, ℓ≥r+1, so numerator ≤7r+(11/2)j−27≤(25/2)j−34 and denominator ≥(2+3j/2)². The ratio is <169/176 for j≥2, as follows by expanding the quadratic inequality (negative discriminant).
+- n₀=2r: H≥25r+3, ℓ≥r gives numerator ≤7r+(11/2)j−6. If r=1, the independent H≥5j+32 from (4) makes the numerator nonpositive. For r≥2 the ratio (7r+(11/2)j−6)/(r+3j/2)² decreases in r at fixed j (derivative sign −7r−j/2+12<0). Set r=2, j≥3, and use the decreasing ratio ((11/2)j+8)/(2+3j/2)²; its value at j=3 is 98/169<169/176.
+
+The separate linear-y and fixed-coordinate cap is zero, and the ordinary high-degree cap 10/22 is smaller. Thus (10) gives n_block≪X^ε Z^{169/176}. At the benchmark BM=Z³³ and the target is Z³⁴. Equation (11) proves
+  L₂(|a₂−a₁|≲Z^{10}) ≪ X^ε Z^{33+169/176}
+      = X^ε Z^{5977/176} ≪ X^ε Z^{34−7/176}.
+This is a substantial true near-label deletion at the cap (previous positive short-slope scale Z³), not an optimization of the global target. All labels whose loss remains are separated by gaps beyond this scale; no cancellation in that far complement follows. The strict surface margin (−4/15), strict persistent and target margins, and finite-type/large-degree bound show that the same width u=10/99 in X logs closes the corresponding near-label sector on an open neighbourhood of the benchmark. On other dyadic boxes (10)–(11) give the exact scale-adaptive criterion to check; no all-box assertion is made here.
+
+Independent internal hostile audit passed the local-block transfer and all six exact degree-type inequalities. This is a broad near-label deletion on the inherited PR14 analytical chain; far-label pairs remain open.
