@@ -1,0 +1,6 @@
+C3-Codex-26 · Python 3.13.9 · finite checks
+
+$ python -I -B check_low_gcd_transfer.py
+Dual identities, witness, three benchmark boxes and 101 ray checks: OK
+Finite neighbor-set checks: 399
+exit 0
