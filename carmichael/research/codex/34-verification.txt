@@ -1,0 +1,29 @@
+Python 3.13.9
+python -I -B check_two_jet_transfer.py
+two-jet tests 900
+limit 4000870140/11872675367 width 146650350/1696096481 slopes 5547/23447 -603275062/1721971127 -1696096481/1721971127
+target 277/822 gain vs 30 16366967/252226083648
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(-87928392106167211, 13740226670953156500000), (7, 4, 4, 0), -1, 4, Fraction(49, 25), (Fraction(253, 1918), Fraction(1, 7), Fraction(1, 7), Fraction(1117, 5754)))
+surface 5547/23447000000 degree 380244916032893/11225522531790000000
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 14, 'VR1': 15} distinct 39
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(-87928392106167211, 13740226670953156500000), (7, 4, 4, 0), -1, 4, Fraction(49, 25), (Fraction(253, 1918), Fraction(1, 7), Fraction(1, 7), Fraction(1117, 5754)))
+surface 5547/23447000000 degree 380244916032893/11225522531790000000
+target 4000870140/11872675367 gain vs 30 69229909139925/1040875359834025408
+   without 411 {'UF': 5, 'UR': 9, 'VF': 5, 'VR': 9} distinct 18
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(0, 1), (7, 4, 4, 0), -1, 4, Fraction(49, 25), (Fraction(1566161428, 11872675367), Fraction(1, 7), Fraction(1, 7), Fraction(2304773659, 11872675367)))
+surface 0 degree 315685/11872675367
+   with 411 {'UF0': 5, 'UF1': 0, 'UR0': 15, 'UR1': 16, 'VF0': 5, 'VF1': 0, 'VR0': 14, 'VR1': 15} distinct 39
+uncovered 0 [] refined 3 types 16646
+worst (Fraction(0, 1), (7, 4, 4, 0), -1, 4, Fraction(49, 25), (Fraction(1566161428, 11872675367), Fraction(1, 7), Fraction(1, 7), Fraction(2304773659, 11872675367)))
+surface 0 degree 315685/11872675367
+PASS. Exact exponent transfer only.
+exit 0
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+lean C3OddJet.lean
+'C3OddJet.cancel' depends on axioms: [propext, Quot.sound]
+'C3OddJet.newPin' does not depend on any axioms
+exit 0
