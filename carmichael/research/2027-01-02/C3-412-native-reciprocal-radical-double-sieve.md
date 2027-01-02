@@ -208,4 +208,68 @@ For d=0, necessarily a′=a. Poisson jointly in the two linear carrier variables
 The native high smooth t contribution (both signs of d and t, including zero d) satisfies the asserted upper bound, in the stated scope. The gain comes from a structural choice of transform: integrating the continuous native t only *after* the exact h,h′ stationary transform gives the constant coefficient C, so a real-target divisor mean operates without the nonzero q-mode curvature loss. This is not a proof that such q-modes individually vanish in another rational-arc decomposition. The result does not apply to arbitrary masks varying at scale H^{-2}, sharp native t windows, the other low/intermediate t bands, or the full weighted centered variance. At balance the gap is still T²; further cancellation in the actual k,k′,j,l averages would be needed, and independent savings on separately bounded variables cannot simply be multiplied. No literature priority or external validation asserted.
 Independent AI reviewer PASS: checked actual C3-366/358 determinant setup, all exact phases, compressed saddle in t with parameter C₀dH, actual mixed a derivatives, full sigma range including smallest d, constant-coefficient near-product divisor arithmetic and variation, aggregate and zero-d exact resonance. This applies only to the common fixed smooth native t band with all labels retained. Comparison: C3-331’s older signed a-gap bound in the centered x chart already yields the same T^10 normalized scale at balance when its explicit gap budget is evaluated at G~A; the present direct native t transform and improved skew support/BV are the distinct claims, not balance-exponent priority. Double Poisson in (a,d) also appears already in C3-339, so no novelty there.
 
-Root review and independent mathematical cross-check: PASS for §§1–6, including weighted coefficient-family and the full common smooth intermediate range. The stronger gap-retained reciprocal companion proposed afterward is not included here before its separate review. Native smooth high band at balance is T^(17/2), still above T^8 by half a power; the skew all-gap cutoff controls only the stated U range. No sharp rational mask, full centered covariance, or global endpoint claim.
+Root review and independent mathematical cross-check: PASS for §§1–6, including weighted coefficient-family and the full common smooth intermediate range. The separately reviewed gap-retained reciprocal companion is included below. Native smooth high band at balance is T^(17/2), still above T^8 by half a power; the skew all-gap cutoff controls only the stated U range. No sharp rational mask, full centered covariance, or global endpoint claim.
+
+
+## 7. Gap-retained reciprocal energy, paired with C3-394: stronger adjacent native endpoint gap
+A further independently auditable refinement of the reciprocal side, not just tuning a cutoff. The previous E_w used the global reciprocal RS energy and therefore lost the actual gap scale G. The exact reciprocal equality has a curved quadratic center just as the C3-394 root-difference pair relation does, but with the two roles of the sizes interchanged.
+
+### 7.1 Reciprocal pair-spacing lemma
+Let a,b range over arbitrary fixed comparable positive A intervals, with a-d,b-e also in such positive A intervals; let d,e be positive integers of comparable size G≤c A with c sufficiently small fixed (the application has G/A power-small). N≳A and all parameters of polynomial height. Define w(a,d)=a(a-d)/d, and retain pairs within c'/Y₁, Y₁=N G²/A². Uniformly
+ \[
+  E_{w,G}\ll_\epsilon X^\epsilon
+    \left( A G+\frac{A² G}{N}+\frac{\sqrt N\,G^{7/2}}{A}
+                     +A²\sqrt{G/N}\right).               \tag{10}
+ \]
+This pairs two *retained* comparable d,e gaps across the whole a,b intervals, not intra-short-box spacing. It may be combined with the earlier global reciprocal bound by taking the minimum.
+
+Proof. On comparable w~A²/G, the given inequality implies
+          |d/[a(a-d)]−e/[b(b-e)]| ≪ 1/(N A²).
+For fixed d,e, the unique positive real equality-center at fixed a is
+ b_*(a)=(e+sqrt(e²+4(e/d)a(a-d)))/2.
+It obeys b_*(b_*-e)=(e/d)a(a-d)>0 and the relevant root b_*>e; its size is comparable to A. The reciprocal function e/[b(b-e)] has fixed derivative magnitude ≍G/A³ on the positive comparable enlarged intervals. Hence the spacing relation forces
+       |b−b_*(a)|≪η:=A/(N G).
+This uses the exact positive root, not any Taylor approximation to b_*. If the fixed constants give η bounded below, the trivial O(A(1+η)) per gap pair is ≪Aη and is covered by the second term of (10) after summation. Otherwise only O(1) integer b is possible per a, and one must have ||b_*(a)||≲η. For e=d, b_*=a exactly, so its aggregate costs O(A G+A²/N) (in the small η case simply AG).
+
+For e≠d, r=|e-d|≥1, write Q(a)=(e/d)(2a-d)²+e(e-d). The exact second derivative of b_* is
+       b_*''(a)=2(e/d) e(e-d)/Q(a)^{3/2},
+of fixed sign and absolute size ≍G r/A³ throughout the original comparable a interval. The positive Q(a) compares with A² for the chosen fixed gap margin. Majorize the near-integer condition by the ordinary positive Fejér kernel of integer order M≈η^{-1}=N G/A (small enough fixed coefficient so it majorizes the required expanded interval); if it is below the constant threshold use the just described trivial case. Then
+       #{a: ||b_*(a)||≲η}
+       ≪ A/M + (1/M) Σ_{1≤m<M}|Σ_a e(m b_*(a))|.
+On an enlarged fixed comparable interval in a, the elementary second derivative bound gives
+       |Σ_a e(m b_*(a))|≪ √(m G r/A)+√(A³/(m G r)).
+Thus the per-gap-pair bound is at most
+       A²/(NG) + G√(Nr)/A + A²/(G√(N r)).
+There are O(G) choices of d and O(1) choices of e for each d,r; sum r≤CG, using Σ√r≪G^{3/2} and Σr^{-1/2}≪√G. Add the d=e terms and obtain (10). This uses no assumed equidistribution of rational carriers. It remains valid when the spacing tolerance is multiplied by 2^j with the same modification N→N/2^j in the bound, until the parameters enter a bounded bandwidth regime where the displayed trivial argument applies. Each term increases by at most 2^j; enough smooth convolution decay makes all farther polynomial tails negligible. This allows the same positive weighted-energy shell usage in §5.
+
+### 7.2 Native endpoint-compatible skew gap
+Return to the native U≍C₀ B, N=C₀ B K. Use (10) for E_w at resolution 1/Y₁. For E_y at resolution 1/X₁=G/A², apply the actual C3-394 §2 root-pair spacing with L=NG/A, R=A; its positive gap ranges are retained by the actual conormal angle |√N₁−√N₂|~G√N/A, so both integer differences |N₁−N₂| are comparable to L. Their signs can be handled by label order, and actual product factor multiplicities remain divisor-bounded. Thus
+ \[
+  E_{y,G}\ll_\epsilon X^\epsilon
+       (N L+N²L/A+\sqrt A\,L^{7/2}/N+N²\sqrt{L/A}).
+                                                               \tag{11}
+ \]
+This is the same C3-394 lemma, not a newly asserted root-spacing theorem. Both small fixed gap margins G≪A and L≪N are automatically obeyed below the stated cutoff. All bounds increase polynomially in the enlarged shell tolerances, as required by the §5 weighted pair-energy proof.
+
+Using the same compressed-shape/radial coefficient-family estimate (cost C₀), exact native stationary scalar and uncentered double sieve, the ratio to the exact centered target A K H ρ^{-1/3} is
+ \[
+  \ll X^\epsilon C₀ ρ^{-2/3}
+        \sqrt{\frac{E_{w,G}}{A²}\frac{E_{y,G}}{N²}}.          \tag{12}
+ \]
+Here E_* may be replaced by their positive gap-retained upper bounds (10)–(11). All terms in those upper bounds increase with G. Let
+       z=L/A=NG/A²,
+       z_*=(C₀ K³/(B ρ^{8/3}))^{2/9}.
+On the live adjacent scales z_*≳1 since K³/B=T^(4δ), ρ≤1, C₀≳1. At the boundary G_*=(A²/N)z_*, the normalized E_w terms other than its curvature term are bounded above by O(G_*/A)=O(A z_*/N), using N≥A and z_*≥const. Its normalized curvature term is
+       E_w/A² (curvature) = A⁴ z_*^{7/2}/N³.
+This dominates A z_*/N because A³/N² grows by a fixed power on every native adjacent ray (A³/N²=T^[1−(17/3)δ]/C₀²≥T^[1−(19/3)δ]). The normalized E_y terms of (11) other than its curvature term are bounded by O(z_*), since L/N≤z_* and √z_*≲z_*. Its curvature term is the same A⁴ z_*^{7/2}/N³. This is ≤O(z_*) because the definition of z_* is exactly
+          (A⁴/N³) z_*^{9/2}=ρ^{4/3}/C₀²≲1.
+Consequently the normalized product of the two energies at the boundary is O(ρ^{4/3}/C₀²), and (12) is endpoint-compatible. Monotonicity of each positive upper-bound expression extends this to all smaller G≥1. In the very small actual windows with L bounded the same upper bounds cover them or the physical product-angle condition is empty; on all native rays N/A grows polynomially, so L=NG/A≫1 for G≥1. The d=0 sector remains separately at the already proved O(X^ε A K H). Continuous terms are again negligible by the common smooth t partition. No approximation to the finite digits or product masks was used.
+
+In explicit scales this yields the uniform native high-band endpoint cutoff
+ \[
+       \boxed{\displaystyle G\lesssim G_*=
+       B^{7/9}K^{-1/3}ρ^{38/27}C₀^{-7/9}.}                  \tag{13}
+ \]
+At exact balance it is G≲K²=T² as C3-394. On adjacent rays 0≤δ≤.1 with C₀≤ρ^{-1/3}, the uniform power is G≲T^(2−19δ/9), improving the earlier direct native-scale uniform G≲T^(2−17δ/3) from the C3-394 shell on skew rays. This is a new reciprocal-gap companion and weighted two-energy transfer, not a claimed breakthrough on the larger-gap complement. Entire native band still exceeds endpoint by the bound of §5; larger gaps remain unconstrained at endpoint. No full centered variance or global exponent is inferred. This section has passed independent mathematical cross-check and root review.
+
+Final §7 review: PASS for the exact curved equality center, Fejér and van der Corput estimate, reciprocal and radical resolution and dyadic tails, and the skew algebra at the boundary. The comparison with C3-394 is made on their common native-scale range (in particular C0 comparable to one for the prior highest outer U). Larger gaps and the whole covariance remain open.
