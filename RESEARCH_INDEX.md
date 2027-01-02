@@ -297,6 +297,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-528](carmichael/research/2027-01-02/C3-528-actual-full-high-g-factorial-translation-bound.md): complete actual full h=0 high shared q-gcd g≳Q/T factorial branch, including entire same-w despite nonzero cross determinant, by physical translation and composite weighted inverse spacing; generic low gcd open.
 - [C3-529](carmichael/research/2027-01-02/C3-529-two-physical-probe-individual-signed-axes.md): actual individual two-probe positive enlargement; signed axes Z29/Z28, diagonal BM, selected prime offdiag local gain only, global offdiag open.
 - [C3-530](carmichael/research/2027-01-02/C3-530-prime-square-multiplicative-total-sum-character.md): exact prime-square primitive ordinary character chart, shifted-k fourth diagonal and physical ratio moment structure; nonpersistent signed mixed transfer open.
+- [C3-531](carmichael/research/2027-01-02/C3-531-actual-full-second-cross-zero-deletion.md): actual full h=0 second-plane zero determinant far-a retained sector ≤Z^(1035/26), with inherited gcd mask; both nonzero cross determinants remain.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
