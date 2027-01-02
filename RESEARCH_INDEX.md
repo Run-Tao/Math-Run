@@ -266,6 +266,12 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-504](carmichael/research/2027-01-02/C3-504-observable-directional-centering.md): exact primitive linear observable centering for a q-unit k coefficient, signed scale and height hypotheses; no uniform directional aggregate.
 
+- [C3-505](carmichael/research/2027-01-02/C3-505-physical-high-digit-affine-line-discrepancy.md): exact all-gcd positive high-digit line chart, strict prime low contribution and actual rich directions; generic singleton incidence remains open.
+- [C3-506](carmichael/research/2027-01-02/C3-506-transposed-near-R-shear-quotient.md): actual all-a near-R |ΔR|≲Z^33 pair deletion at Z^(34−161/654), using only archimedean inverse shear on unchanged integer quotient; includes diagonal far m/k.
+- [C3-507](carmichael/research/2027-01-02/C3-507-gemini-round11-independent-audit.md): corrected Round 11 true full-row recovery, far region and restricted cell scope, covering-cost (not universal lower-bound) diagnostics, total-sum counterexample.
+- [C3-508](carmichael/research/2027-01-02/C3-508-actual-full-difference-resultant-rigidity.md): exact actual full-difference resultant and physical row recovery, restricted multiplicity; no aggregate endpoint.
+- [C3-509](carmichael/research/2027-01-02/C3-509-prime-high-kernel-exact-second-norm.md): physical prime high kernel exact norm and artificial phase-aligned norm-only limitation, not a Carmichael countermodel.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
