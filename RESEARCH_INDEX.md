@@ -227,6 +227,10 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 
 - [C3-479](carmichael/research/2027-01-02/C3-479-actual-factor-rectangle-rigidity.md): exact actual-factor rectangle rigidity, genuine both-anchor C4-free graph on a strict low-r branch, weighted trace identity and partial-anchor interface; cross-label gain open.
 
+- [C3-480](carmichael/research/2027-01-02/C3-480-actual-conic-gram-and-inverse-square-h-projection.md): all-composite conic incidence Gram and actual inverse-square h-window projection, with common-vector and low-frequency scopes; varying high t masks remain open.
+- [C3-481](carmichael/research/2027-01-02/C3-481-uniform-shifted-full-graph-and-local-harmonic.md): uniform shifted graph transfer of the existing candidate bounds, exact high inverse phase at square modulus; no signed gain.
+- [C3-482](carmichael/research/2027-01-02/C3-482-gemini-round9-independent-audit.md): valid Gauss lattice recovery, restricted curvature and repaired pure diagonal; the former does not beat the existing fixed-k fibre bound.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
