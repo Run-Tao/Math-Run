@@ -257,7 +257,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-498](carmichael/research/2027-01-02/C3-498-far-gap-h-progression-hyperbola-cell-collapse.md): actual primitive h-progression and modular hyperbola small-cell collapse at far physical gap, no aggregate saving.
 - [C3-499](carmichael/research/2027-01-02/C3-499-graph-only-rectangle-codegree-countermodel.md): graph-only diagnostic meets updated fibre and rectangle-codegree constraints but omits full arithmetic; not a counterexample to the endpoint conjecture.
 
-- [C3-500](carmichael/research/2027-01-02/C3-500-m-centered-content-sensitive-transposed-quotient.md): m-centered exact prime-content-sensitive quotient scalar, no near-m sector count yet.
+- [C3-500](carmichael/research/2027-01-02/C3-500-m-centered-content-sensitive-transposed-quotient.md): m-centered exact prime-content-sensitive quotient scalar and content-to-height jet mechanism; all-a |Δm|≲Z^15 actual pair sector reaches Z^(34−1027/125568) under inherited PR14, including far k; generic complement open.
 - [C3-501](carmichael/research/2027-01-02/C3-501-weighted-jet-row-factorial-overlap.md): simultaneous weighted row-jet and universal classwise divisibility without prime overlap; bounded-degree factorial term alone is not a power saving.
 
 - [C3-502](carmichael/research/2027-01-02/C3-502-prime-averaged-natural-fourth-total-sum-carrier.md): natural complete fourth moment averaged over prime total sums, including joint carry completion, all denominator gcds and exceptional Fourier/tuple strata under standard cited local Fourier inputs. Actual weighted H_p transfer and composite-S branch open.
