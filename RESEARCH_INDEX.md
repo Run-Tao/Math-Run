@@ -133,6 +133,9 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-402](carmichael/research/2027-01-02/C3-402-actual-broad-conormal-height-transport.md): actual common carrier height transport with exact smaller physical amplitude / larger q-mode compensation; upper heights only.
 - [C3-403](carmichael/research/2027-01-02/C3-403-positive-center-broad-arc-all-height.md): all-frequency exhaustion and moving approximant cutoff give T^(120/11+2δ/3+ε) for the entire fixed smooth positive-center broad rational-arc discrete–discrete term, including d=0; still above T^8 and not the full covariance.
 
+- [C3-404](carmichael/research/2027-01-02/C3-404-direct-whole-band-curved-strip-benchmark.md): direct curved thin-strip discrepancy gives T^(32/3−δ/9+ε)/C₀ for the smoothly unmasked full t ≍ 1/H band; not transferable to arbitrary selected rational arc weights.
+- [C3-405](carmichael/research/2027-01-02/C3-405-additive-conductor-primitive-gap-signed.md): exact short-factor additive-frequency conductor fibres and shifted root vector estimate, with separate Möbius and finite Fourier inversion allowing sharp primitive-gap and content masks on selected harmonics; generic dense harmonic sector remains open.
+
 All these additions received independent mathematical cross-checks and are restricted to their stated charts. No change to the global exponent.
 
 ## 3. Codex collaboration (PR #7, merged reviewed archive)
