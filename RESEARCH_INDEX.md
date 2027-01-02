@@ -237,6 +237,8 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-485](carmichael/research/2027-01-02/C3-485-Eisenstein-lattice-stabilizer-duality-CM.md): exact universal Eisenstein lattice stabilizer, dual index exchange abc→a+b+c and uniform CM hyperbolic proximity; no counting theorem.
 - [C3-486](carmichael/research/2027-01-02/C3-486-physical-short-basis-axis-population.md): actual factor-shape restriction and selected cap short-axis pruning; generic and largest-axis sector open.
 
+- [C3-487](carmichael/research/2027-01-02/C3-487-transposed-fixed-row-integral-quotient-fibre.md): exact transposed full graph and asymmetric quotient height transfer; actual maximal-box fibre Z^(335/109), improving the elementary Z^5 bound, pair Z^(3932/109), still above target Z^34. Uses inherited PR14 analytical proof chain.
+
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
 All these additions received independent internal mathematical cross-checks, restricted to their stated scopes. The newest global proof candidate is not externally peer-reviewed.
