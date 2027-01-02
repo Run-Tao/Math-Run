@@ -1,0 +1,151 @@
+% Internal independent mathematical audit PASS, January 2, 2027. Exact partial-anchor formula only, no global signed estimate.
+\subsection{Joint \(t,c\) completion of the partial anchor}
+\label{sec:partial-c-joint-kl}
+This identity concerns the positive partial-anchor majorant, not the
+exact two-full-anchor graph. Work on \(r=1\),
+\((bc,dL)=1\), \((b,c)=1\), where \(d=a_1-a_2=\sigma D\),
+\(D>0\), \(L=a_1a_2\), and \(A_\Sigma=a_1+a_2\).
+In particular \((d,L)=(A_\Sigma,L)=1\).
+Choose \(U_2\equiv \overline{a_2}\pmod D\), \(U_2\equiv0\pmod L\).
+In the partial phase (the preceding partial \(cD\) anchor), fix
+\(a_i,b,n\), and set \(R_b=U_2b+1\). Its modular part is exactly
+\[
+ e_{DL}(nR_b t)e_b(n\sigma\overline L\,\overline c)
+ e_{L^2}(n\sigma[A_\Sigma\overline c-L\overline c^{\,2}]).
+\]
+The real correction from the preceding identity is incorporated
+in the weight \(\Phi(t,c)\), together with the smooth signed
+\(t\)-dyad, \(c\)-dyad and \(K/(cD)\widehat w(nK/(cD))\).
+Use \(bct\equiv d\pmod L\), which determines \(t\) modulo \(L\)
+once \(c\) is fixed. The coprimality \(c,D\) may be handled by
+Möbius inversion \(c=f v,\ f\mid D\); the display below uses
+\(f=1\), and the other terms are described below. No additional
+hard edge mask is silently replaced by a smooth symbol.
+
+Write \(\widehat\Phi(\xi,\eta)=\int_{\mathbb R^2}\Phi(t,c)
+e(-\xi t-\eta c)\,dt\,dc\), and write the normalized complete
+Kloosterman sum
+\[
+ {\cal K}_m(A,B)=m^{-1}\sum_{x\bmod m}^{*}
+                 e_m(A\overline x+B x).
+\]
+Assume temporarily \((n,L)=1\). With all dual indices signed,
+Poisson in \(t\) modulo \(L\) and \(c\) modulo \(bL^2\)
+gives the following exact identity:
+\begin{align}
+ {\cal S}_{b,n}
+ =\frac1L\sum_{h,\lambda\in\mathbb Z}
+ &\widehat\Phi\left(\frac hL-\frac{nR_b}{DL},
+                         \frac{\lambda}{bL^2}\right)
+ {\cal K}_b(n\sigma\overline L,\lambda\overline{L^2}) \notag\\
+ &\times e_{L^2}(\lambda\overline b\,\kappa)
+ {\cal K}_{L^2}(A_h,\lambda\overline b),              \tag{J1}\\
+ A_h&=n\sigma A_\Sigma+L h d\overline b,\qquad
+ \kappa=-L\overline{A_\Sigma}\pmod {L^2}.
+\end{align}
+Here \({\cal S}_{b,n}\) on the left is the physical sum over
+unit \(c\bmod bL\) with the indicated exact \(t\)-congruence,
+but without a separate \(c,D\) mask until the Möbius sum below.
+Every inverse has the modulus of its containing character.
+The representation of \(A_h,\kappa\) in \(\mathbb Z/L^2\)
+is immaterial.
+
+Indeed the \(t\)-progression contributes
+\(L^{-1}e_L(h d\overline b\,\overline c)\) and translates
+the real dual frequency by \(nR_b/(DL)\).
+The \(b\)-part of the completed \(c\) sum is exactly the first
+Kloosterman factor. The \(L^2\)-part before simplification has
+phase
+\[
+ e_{L^2}(A_h\overline c-n\sigma L\overline c^{\,2}
+                      +\lambda\overline b\,c).
+\]
+The shift \(\kappa\) is divisible by \(L\), and
+\(A_h\kappa\equiv -n\sigma L\pmod {L^2}\). Since \(\kappa^2=0\)
+modulo \(L^2\), expansion of the unit inverse is EXACT:
+\[
+ A_h\overline{c-\kappa}
+ \equiv A_h\overline c-n\sigma L\overline c^{\,2}\pmod {L^2}.
+\]
+Translation by \(\kappa\) preserves the unit mask and gives (J1).
+The same algebraic identity actually holds for all integers \(n\),
+since it used only the fixed unit \(A_\Sigma\bmod L\), not an
+inverse of \(n\). The assumption \((n,L)=1\) is used only for
+the simple root multiplicity below.
+
+For a divisor \(f\mid D\), write \(c=fv\). As \((f,bL)=1\),
+replace \(c\) by \(fv\) in the modular expression and in the
+\(t\)-congruence. The \(b\)-inverse coefficient in (J1) becomes
+\(n\sigma\overline{Lf}\); the \(L^2\)-coefficient \(A_h\) becomes
+\(\overline f\,A_h\); the square-inverse coefficient becomes
+\(-n\sigma L\overline f^{\,2}\). The identical shift is now
+\(\kappa_f\equiv\overline f\,\kappa\pmod{L^2}\).
+Use \(\Phi(t,fv)\) in the real Fourier transform and sum (J1)
+with coefficient \(\mu(f)\) over \(f\mid D\). This restores
+precisely the \(c,D\) coprimality, with no change in the modular
+denominators; the effective \(v\)-length is \(C/f\).
+
+\paragraph{Exact root support and the scale cycle.}
+For \(f=1\), write \(l=\lambda\overline b\pmod{L^2}\).
+The normalized \(L^2\) sum in (J1), at \((n,L)=1\), can itself
+be written exactly as
+\[
+ {\cal K}_{L^2}(A_h,l)
+ =\frac1L
+   \sum_{\substack{x\bmod L\\(x,L)=1\\
+         l\equiv n\sigma A_\Sigma\overline x^{\,2}\ (L)}}
+       e_{L^2}(A_h\overline x+l x).
+                                                               \tag{J2}
+\]
+In (J2), the expression is independent of the lift of \(x\)
+because of its stationary congruence. It follows by writing
+the unit variable as \(x+Lz\) and summing \(z\bmod L\).
+The number of roots is \(O_\epsilon(X^\epsilon)\) (ordinary
+prime-power square-root count, including the bounded factor
+at 2). For nonunit \(n\), the same formula holds, but the
+number of roots may include a content factor \((n,L)\).
+The root condition uses \(l\), the local \(L^2\) Fourier index:
+in the global index \(\lambda\) the congruence is
+\[
+ \lambda\equiv n\sigma A_\Sigma b\,\overline x^{\,2}\pmod L.
+\]
+Equivalently, putting \(t_0\equiv d\overline{b x}\pmod L\)
+gives \(l\equiv n\sigma A_\Sigma b^2 t_0^2 \overline d^{\,2}
+\pmod L\), or the same congruence for \(\lambda\) with \(b^3\).
+This distinguishes the two dual indices; there is no lost CRT
+unit.
+
+Inserting (J2), the \(h\)-phase is exactly
+\(e_L(h t_0)\). Hence the second completion does not introduce
+an independent random \(h\)-coefficient: for fixed root \(x\)
+the signed \(h\)-sum is simply the Poisson inversion restoring
+the physical \(t\)-progression. Also, writing
+\(\lambda=\lambda_0+Lj\), the \(L^2\)-phase and the fixed
+translation in (J1) are linear in \(j\) for this root.
+The \(b\)-Kloosterman factor is periodic in \(j\bmod b\)
+because \((b,L)=1\). Thus full signed inversion in \(j\)
+exactly restores the physical \(c\)-progression; it is not
+an additional independent complete-period gain.
+
+For smooth symbols at their stated scales (no hard omitted
+masks), the transformed weight is negligible outside
+\[
+ |h-nR_b/D|\ll X^\epsilon L/T,\qquad
+ |\lambda|\ll X^\epsilon bL^2/C
+\]
+and has size \(O(X^\epsilon KT/D)\) in the effective
+\(n\)-range. For \(f\mid D\) replace \(C\) by \(C/f\)
+in the \(\lambda\)-range and multiply this size bound by
+\(1/f\). At the maximal cap and \(r=1,f=1\), \(h\)-length
+is \(Z^{14}\), global \(\lambda\)-length \(Z^{50}\),
+and \(j\)-length \(Z^{24}\). The \(n\)-length is \(Z^{25}\).
+Even the square-root complete bounds for both local
+Kloosterman sums, followed by absolute summation of all
+dual indices, are much larger than the physical necessary
+difference count. Conversely, exact signed summation
+at fixed \(n,b\) returns the original graph by the above
+inversions. The potential new estimate would have to couple
+\(n,b\) and the shared stationary root, or exploit additional
+actual anchor information; (J1)--(J2) alone are no such
+estimate. This is a fully coupled algebraic simplification
+of the partial positive majorant, not an endpoint bound.
