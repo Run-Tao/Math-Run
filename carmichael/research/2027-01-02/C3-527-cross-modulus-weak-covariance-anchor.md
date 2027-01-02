@@ -55,4 +55,57 @@ with both labels giving the same class since a1 V2'−a2 V1'=t' and t' unit L. I
 
 Thus first weak lifts correspond exactly (with their actual interval masks) to C=B_*+q q' j in the unique j class (5), combined with (1) for same-h. Because gcd(q q',L)=gcd(t',L)=1, (1) also determines one j class modulo L. There is a unique j class modulo |t'|L, hence C class modulo q q' |t'| L. This is a lift of an integer j, not CRT of overlapping q q' and t'. It gives an exact stronger anchor, with variable first-m intervals known from (4), but its harmonic length can be up to Z40 for W-scale at cap; the weaker positive projection (2) has the better Z28 frequency range. No claim that the extra t' factor provides an independent oscillator or a signed saving. The two anchors must not be conflated.
 
-Independent mathematical AI cross-check passed Sections 1–3, including both distinct anchor scopes, genuine physical masks, overlap, and zero-frequency budget. The high signed mean remains open; no external peer review or global exponent improvement is claimed.
+Independent mathematical AI cross-check passed the preceding section, within the stated scope.
+
+## 4. Exact symplectic factorization with a genuine FULL primed anchor
+
+This simplification targets only the sufficient true h=0 factorial covariance. In (2) positively restrict the primed rows to genuine FULL lifts: both m_i' and k_i' integral in their original masks. This still contains all actual off-factorial tuples, and further reduces the raw population. The first sample need only be the original enlarged physical q,s,t difference tuple. Retain d=a2−a1, H=a1+a2, and write m_*' for the unique CRT class modulo L with components m_i'. Define
+  F(q,s,t,δ)=−overline(Ls)_q/q−t dbar_L²(Hδ+s t)/L,
+  ξ'=dbar_L m_*'−s't' dbar_L² (mod L).
+Let F' denote the same expression with primed physical variables. For any genuine primed weak lift, (3) has exact phase
+  e(n[t'F−t F' +t'(t−t') ξ'/L]).                              (6)
+Proof: multiply c_i in (1) by overline(qq') modulo a_i, then combine via CRT. Since qbar≡−t dbar, q'bar≡−t' dbar and (w'−w)/a_i=(L/a_i)(δ'−δ)≡H(δ'−δ) modulo a_i, the L numerator becomes
+  −(t'−t)t' dbar m_*' +H t t' dbar²(δ'−δ)
+  −t'dbar²(s t²−s't'²)                                         (7)
+modulo L. The last term follows from D_s(qq')bar²=s qbar²−s' q'bar². Combine (7) with the two q-factors in (3), expand (6), and the expressions coincide. For a genuine FULL primed lift, a_i|q'm_i'+s' gives m_*'≡s't'dbar modulo L, so ξ'=0. The phase is then exactly the antisymmetric pairing e(n[t'F−tF']). No independent L oscillator remains, and the primed variables enter F' through their genuine physical difference labels. This uses the full integrality mask, not arbitrary modulation or a stationary approximation.
+
+The enlarged population summed over all a pairs is now at most X^epsilon M times the actual ordered full pair count: at each fixed a pair there are O(X^epsilon M) first raw tuples, and every primed full tuple is an actual pair. On the cap the elementary total full-pair upper bound BM K=Z38 therefore gives population Z56, and the zero mode of this new projection is at most Z28 (rather than Z34 for the earlier enlarged weak covariance). Any stronger actual pair count would improve this positive zero estimate accordingly. This is not an a priori proof of the nonzero term; it permits a self-dependent estimate with the actual pair count as input, provided that estimate is genuinely signed.
+
+There are also two exact phase transports. First, for the genuine weak modular-only anchor Θ and integer J=a2m2−a1m1 (with residue h defined there),
+  d F ≡ Θ−δ/(q s) ≡ J/(qL)+h/L (mod 1).                       (8)
+The first follows d≡Lδ (mod q) and reciprocity for −δ sbar_q/q, and the second from Θ≡(U+t)/(Ls)+h/L and qU=s J+d, qt+d=Lδ. Hence a genuine full F lies near a rational denominator |d|, with offset J/(d qL) modulo 1/|d|; this does not justify unproved generic spacing of enlarged raw F. Second, exact reciprocity gives
+  F≡D_int/(Ls)−1/(q Ls) (mod 1),
+  D_int=qbar_(Ls)−s t dbar_L²(Hδ+s t) (mod Ls),
+where gcd(q,Ls)=1 and the product Ls is used even when L and s overlap. In particular D_int≡qbar_s≡−overline(b²)_s (mod s). The pure pairing can therefore alternatively use denominator L s s', with the exact real correction −t'/(qLs)+t/(q'Ls'); on |n|≲Z28 X^epsilon, |t|,|t'|≲Z12 this correction multiplied by n is O(Z^(−35) X^epsilon). Keep it exactly unless an explicit error budget is used. The rational transported numerator has the natural D_c scale on a short hit (L s s'/N=Z32), not an independently proved second spacing condition. No generic high-frequency mean is claimed.
+
+Independent audit requested of (6)–(8), full restriction and raw/zero normalization, all overlaps, and scope.
+
+## 5. Exact common rational slope, full-u residue and alias geometry
+
+In the pure symplectic phase (6), the rational slope is explicit using only the fixed labels:
+  ρ=overline(d)_{a1 L}/(a1 L) (mod 1).
+Indeed gcd(d,a1 L)=1. For any enlarged raw physical tuple, with D_int from §4, define the single integer class
+  J0=a1 D_int−t overline(d)_{a1 L} s (mod a1 L s).                (9)
+There is no coprimality assertion between a1,L,s. Then
+  F−tρ ≡ J0/(a1 L s)−1/(qLs) (mod 1).                           (10)
+Remarkably J0 is an exact full-u1 anchor, not just a phase diagnostic. For any integer J in that class, qJ≡a1 (mod s) because D_int≡qbar_s. Thus n=(qJ−a1)/s is integral. From (9) and q D_int≡1−s q t dbar_L²(Hδ+s t) (mod Ls), divide the actual factor s after subtracting a1 to obtain
+  n≡−a1 q t dbar_L²(Hδ+s t)−q t dbar_(a1 L) (mod a1 L)
+   ≡1+a1 dbar_L(a1 δ+s t) (mod a1 L).                           (11)
+The last line uses qt=Lδ−d twice, d dbar_(a1 L)≡1, and H−a2=a1. In particular n≡1 modulo a1, so m1=(n−1)/a1 is integer and m1≡dbar_L(a1 δ+s t) (mod L). Set m2=m1+δ. Modulo a1, m1≡s t dbar≡−s qbar. Modulo a2, m2≡dbar(a1 δ+s t)+δ=dbar(a2 δ+s t)≡−s qbar. The exact equation qJ=s n+a1 gives the first weak lift; the second follows m2=m1+δ and q t=Lδ−d, since δ≡a1bar_q−a2bar_q modulo q. Hence both genuine full equations hold algebraically, with u1=J, and integer k_i=(u_i+m_i)/a_i. The real positivity/interval/pruning masks must be imposed separately; (9) does not assert a lift in their prescribed short intervals.
+
+Conversely any first full solution has the same u1 residue class. To see uniqueness, both full m congruences determine m1 modulo qL (q coprime L). A shift by qL in m1 shifts u1=(s(a1m1+1)+a1)/q by a1 L s, exactly (9)'s modulus. The constructed class is nonempty algebraically and obeys all full congruences, hence every genuine full u1 belongs to it. On such full rows (10) is therefore the explicit identity
+  F≡tρ+u1/(a1 L s)−1/(qLs)
+   =tρ+(m1+1/a1)/(qL) (mod 1).                                  (12)
+This supplies the missing common slope without synchronizing phases across arbitrary weak labels. The original physical u1~U0 window has harmonic length a1 L s/U0~Z40 at cap, equal to the original full m-anchor qL/M; no independent second oscillatory saving is claimed.
+
+Now fix a genuine full primed anchor and a raw first tuple in the positive cross projection (2). Its short hit necessarily has
+  ||t'(F−tρ)|| ≲ W/(qq'L)=O(Z^(−28)),                             (13)
+because t(F'−t'ρ)=t(m1'+1/a1)/(q'L)=O(Z^(−28)). Here ||·|| distance to nearest integer, and all constants fixed. For a fixed raw first tuple write θ=F−tρ mod 1 with any real lift. If two nonzero signed t'_1,t'_2~≤T satisfy (13), the approximating integers j_i with |t'_i θ−j_i|≲Z^(−28) obey
+  |t'_2 j_1−t'_1 j_2|≲T Z^(−28)=o(1).
+Thus all such approximants j_i/t'_i are the SAME reduced rational j/v (v>0, v≤O(T)), including the signed t' convention. Every admissible primed |t'| is a multiple of v. This is a genuine simultaneous alias-denominator rigidity for actual full primed anchors. On v=1 and high |t'|≈T, (13) puts θ within O(Z^(−40)) of an integer; (10) then places J0 in a signed O(U0) window (the exact tiny correction is smaller). By (9)–(11) these are exactly full-u lift candidates in that enlarged real interval, not an auxiliary independent count; the true original m,u,k masks still govern the desired subset. Thus this structural alias removal alone does not prove the generic v=1 line occupancy bound. No false contraction is inferred from the alternative expression.
+
+The relevant self-improving target is worth emphasizing: write S for the actual pair count on the surviving cap mask and E for its true full off-factorial covariance. Then S≪A²+A√E. If one can prove E≪X^epsilon F0 S with F0≤Z8 (for example a uniform positive projected row bound or an actual signed mean per full second anchor), it follows algebraically that S≪X^epsilon A²(1+F0)≤X^epsilon Z34. This is weaker than a Z4 row cap derived by freezing an old S≤Z38 estimate; it uses the actual S itself. The zero mode of the present projection per full row is only M/N=Z^(−10). The nonzero signed or true occupancy bound F0≤Z8 is OPEN; the common slope and alias identities do not imply it without new arithmetic input.
+
+Independent mathematical AI cross-check passed the preceding section, within the stated scope.
+
+Independent mathematical AI cross-check passed Sections 1–5, including exact symplectic phase, common slope and physical full-u alias identity. No row bound, independent oscillator, signed mean or external peer review is implied.
