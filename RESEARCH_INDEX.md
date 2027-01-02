@@ -319,6 +319,7 @@ All entries below have independent AI mathematical cross-checks. Each result is 
 - [C3-550](carmichael/research/2027-01-02/C3-550-single-row-square-factor-projection-and-axes.md): direct single-row square-factor projection, all six factor roles and composite signed axes within Z33; double nonzero requires Z12 weighted saving, neighboring transfer open.
 - [C3-551](carmichael/research/2027-01-02/C3-551-single-factor-boundary-scaled-Mahler-rigidity.md): physical fixed-curve scaled Mahler boundary criterion even rational factors, no low-cost cover established.
 - [C3-552](carmichael/research/2027-01-02/C3-552-joint-first-h-other-label-integral-residue.md): true joint first-h projection mod p²p′ retaining separable other-label lifted phase, zero per labels Z^-5; no high signed estimate.
+- [C3-553](carmichael/research/2027-01-02/C3-553-one-factor-integer-graph-weighted-hilbert-diagnostic.md): exact weighted Gröbner/Hilbert multiplicity1956, limitation of ordinary dense archimedean full-monomial certification only; no arithmetic cover barrier.
 
 [PR #14 independent global transfer audit](carmichael/review/codex/PR14-independent-global-transfer-audit.md): new internally cross-checked proposed full-box upper exponent 29/86 and fixed-budget limit 104208155/309034224, under the inherited analytic inputs. Finite Python/Lean checks do not formalize the analytic proof. The 1/3 endpoint remains open.
 
